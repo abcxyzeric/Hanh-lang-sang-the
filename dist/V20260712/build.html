@@ -18663,15 +18663,34 @@ Phó Huy Ninh chớp mắt với bạn, chờ hồi đáp của bạn.
                             return node;
                         }
                         const entries = Object.entries(node);
+                        const mappedTargetKeys = new Set(
+                            entries
+                                .filter(([rawKey]) => Object.prototype.hasOwnProperty.call(keyMap, rawKey))
+                                .map(([rawKey]) => keyMap[rawKey])
+                        );
+                        const nextEntries = [];
                         for (const [rawKey, rawVal] of entries) {
-                            const nextKey = Object.prototype.hasOwnProperty.call(keyMap, rawKey) ? keyMap[rawKey] : rawKey;
-                            const nextVal = visit(rawVal);
-                            if (nextKey !== rawKey) delete node[rawKey];
-                            node[nextKey] = nextVal;
+                            if (!Object.prototype.hasOwnProperty.call(keyMap, rawKey)) continue;
+                            nextEntries.push([keyMap[rawKey], visit(rawVal)]);
                         }
+                        for (const [rawKey, rawVal] of entries) {
+                            if (Object.prototype.hasOwnProperty.call(keyMap, rawKey)) continue;
+                            if (mappedTargetKeys.has(rawKey)) continue;
+                            nextEntries.push([rawKey, visit(rawVal)]);
+                        }
+                        for (const rawKey of Object.keys(node)) delete node[rawKey];
+                        for (const [nextKey, nextVal] of nextEntries) node[nextKey] = nextVal;
                         return node;
                     };
                     return visit(root);
+                }
+
+                function cloneOpeningMvuData(value) {
+                    if (value === null || value === undefined) return value;
+                    try {
+                        if (typeof structuredClone === 'function') return structuredClone(value);
+                    } catch (e) { }
+                    return JSON.parse(JSON.stringify(value));
                 }
 
                 function prepareOpeningMvuDataForInternal(mvuData) {
@@ -18704,13 +18723,14 @@ Phó Huy Ninh chớp mắt với bạn, chờ hồi đáp của bạn.
                     }
 
                     try {
-                        const mvuData = mvu.getMvuData({ type: 'message', message_id: 'latest' });
-                        if (!mvuData) {
+                        const rawMvuData = mvu.getMvuData({ type: 'message', message_id: 'latest' });
+                        if (!rawMvuData) {
                             if (!silent) {
                                 alert('Không thể lấy dữ liệu MVU, ghi độ khó thất bại.');
                             }
                             return false;
                         }
+                        const mvuData = cloneOpeningMvuData(rawMvuData);
                         prepareOpeningMvuDataForInternal(mvuData);
                         if (!mvuData.stat_data) mvuData.stat_data = {};
                         if (!mvuData.stat_data.\u7CFB\u7EDF\u914D\u7F6E) mvuData.stat_data.\u7CFB\u7EDF\u914D\u7F6E = {};
@@ -18772,13 +18792,14 @@ Phó Huy Ninh chớp mắt với bạn, chờ hồi đáp của bạn.
                     }
 
                     try {
-                        const mvuData = mvu.getMvuData({ type: 'message', message_id: 'latest' });
-                        if (!mvuData) {
+                        const rawMvuData = mvu.getMvuData({ type: 'message', message_id: 'latest' });
+                        if (!rawMvuData) {
                             if (!silent) {
                                 alert('Không lấy được dữ liệu MVU, ghi thế giới quan thất bại.');
                             }
                             return false;
                         }
+                        const mvuData = cloneOpeningMvuData(rawMvuData);
                         prepareOpeningMvuDataForInternal(mvuData);
                         if (!mvuData.stat_data) mvuData.stat_data = {};
                         if (!mvuData.stat_data.\u7CFB\u7EDF\u914D\u7F6E) mvuData.stat_data.\u7CFB\u7EDF\u914D\u7F6E = {};
@@ -19130,12 +19151,13 @@ Phó Huy Ninh chớp mắt với bạn, chờ hồi đáp của bạn.
 
                     try {
                         // 1. Lấy dữ liệu MVU hiện tại
-                        const mvuData = mvu.getMvuData({ type: 'message', message_id: 'latest' });
-                        if (!mvuData) {
+                        const rawMvuData = mvu.getMvuData({ type: 'message', message_id: 'latest' });
+                        if (!rawMvuData) {
                             console.error('[Mở đầu RPG] Không thể lấy dữ liệu MVU');
                             alert('Không thể lấy dữ liệu trò chơi');
                             return false;
                         }
+                        const mvuData = cloneOpeningMvuData(rawMvuData);
                         prepareOpeningMvuDataForInternal(mvuData);
 
                         // Đảm bảo stat_data tồn tại

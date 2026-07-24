@@ -53,6 +53,33 @@
   "Tài sản cốt lõi": "\u6838\u5FC3\u8D44\u4EA7",
   "Bộ sưu tập quân cờ chủng tộc": "\u79CD\u65CF\u68CB\u5B50\u6536\u85CF",
   "Đồng hồ tận thế": "\u672B\u65E5\u65F6\u949F",
+  "Thần Linh Chủng": "\u795E\u7075\u79CD",
+  "Huyễn Tưởng Chủng": "\u5E7B\u60F3\u79CD",
+  "Tinh Linh Chủng": "\u7CBE\u7075\u79CD",
+  "Long Tinh Chủng": "\u9F99\u7CBE\u79CD",
+  "Cự Nhân Chủng": "\u5DE8\u4EBA\u79CD",
+  "Thiên Dực Chủng": "\u5929\u7FFC\u79CD",
+  "Sâm Tinh Chủng": "\u68EE\u7CBE\u79CD",
+  "Yêu Ma Chủng": "\u5996\u9B54\u79CD",
+  "Yêu Tinh Chủng": "\u5996\u7CBE\u79CD",
+  "Cơ Khải Chủng": "\u673A\u51EF\u79CD",
+  "Địa Tinh Chủng": "\u5730\u7CBE\u79CD",
+  "Hấp Huyết Chủng": "\u5438\u8840\u79CD",
+  "Nguyệt Vịnh Chủng": "\u6708\u548F\u79CD",
+  "Thú Nhân Chủng": "\u517D\u4EBA\u79CD",
+  "Hải Tê Chủng": "\u6D77\u6816\u79CD",
+  "Nhân Loại Chủng": "\u4EBA\u7C7B\u79CD",
+  "Tuế Viễn": "\u5C81\u8FDC",
+  "Hoang": "\u8352",
+  "Trác Chiếu": "\u5353\u7167",
+  "Phan Nam Quân": "\u6F58\u5357\u541B",
+  "Bách Lý Uyên": "\u767E\u91CC\u6E0A",
+  "Vạn Nghiệp Thi Tiên": "\u4E07\u4E1A\u5C38\u4ED9",
+  "Lính tạp": "\u6742\u5175",
+  "Tinh nhuệ": "\u7CBE\u9510",
+  "Thủ lĩnh": "\u9996\u9886",
+  "Lãnh chúa": "\u9886\u4E3B",
+  "Huyền thoại": "\u4F20\u5947",
   "Tin đồn": "\u4F20\u95FB",
   "Chiến đấu": "\u6218\u6597",
   "Sự kiện hiện tại": "\u5F53\u524D\u4E8B\u4EF6",
@@ -70,6 +97,7 @@
   "Bên ủy thác": "\u59D4\u6258\u65B9",
   "Tiêu đề": "\u6807\u9898",
   "Tóm tắt": "\u7B80\u4ECB",
+  "Tiến độ": "\u8FDB\u5EA6",
   "Mục tiêu": "\u76EE\u6807",
   "Phần thưởng": "\u5956\u52B1",
   "Giao trả": "\u4EA4\u4ED8",
@@ -118,6 +146,7 @@
   "Hệ số cấp độ": "\u7B49\u7EA7\u7CFB\u6570",
   "Sát thương cố định": "\u56FA\u5B9A\u4F24\u5BB3",
   "Cây kỹ năng": "\u6280\u80FD\u6811",
+  "Kỹ năng": "\u6280\u80FD",
   "Danh sách kỹ năng": "\u6280\u80FD\u5217\u8868",
   "Tên kỹ năng": "\u6280\u80FD\u540D",
   "Tổng SP": "\u603BSP",
@@ -161,6 +190,10 @@
   "Tên vật phẩm": "\u9053\u5177\u540D",
   "Số lượng": "\u6570\u91CF",
   "Hiệu quả": "\u6548\u679C",
+  "Tiêu hao": "\u6D88\u8017",
+  "Số lần còn lại": "\u5269\u4F59\u6B21\u6570",
+  "Giới hạn số lần": "\u6B21\u6570\u4E0A\u9650",
+  "Điều kiện hồi phục": "\u6062\u590D\u6761\u4EF6",
   "Danh sách trang bị": "\u88C5\u5907\u5217\u8868",
   "Định danh trang bị duy nhất": "\u88C5\u5907\u552F\u4E00\u6807\u8BC6",
   "Loại": "\u7C7B\u578B",
@@ -268,6 +301,33 @@
   "\u6838\u5FC3\u8D44\u4EA7": "Tài sản cốt lõi",
   "\u79CD\u65CF\u68CB\u5B50\u6536\u85CF": "Bộ sưu tập quân cờ chủng tộc",
   "\u672B\u65E5\u65F6\u949F": "Đồng hồ tận thế",
+  "\u795E\u7075\u79CD": "Thần Linh Chủng",
+  "\u5E7B\u60F3\u79CD": "Huyễn Tưởng Chủng",
+  "\u7CBE\u7075\u79CD": "Tinh Linh Chủng",
+  "\u9F99\u7CBE\u79CD": "Long Tinh Chủng",
+  "\u5DE8\u4EBA\u79CD": "Cự Nhân Chủng",
+  "\u5929\u7FFC\u79CD": "Thiên Dực Chủng",
+  "\u68EE\u7CBE\u79CD": "Sâm Tinh Chủng",
+  "\u5996\u9B54\u79CD": "Yêu Ma Chủng",
+  "\u5996\u7CBE\u79CD": "Yêu Tinh Chủng",
+  "\u673A\u51EF\u79CD": "Cơ Khải Chủng",
+  "\u5730\u7CBE\u79CD": "Địa Tinh Chủng",
+  "\u5438\u8840\u79CD": "Hấp Huyết Chủng",
+  "\u6708\u548F\u79CD": "Nguyệt Vịnh Chủng",
+  "\u517D\u4EBA\u79CD": "Thú Nhân Chủng",
+  "\u6D77\u6816\u79CD": "Hải Tê Chủng",
+  "\u4EBA\u7C7B\u79CD": "Nhân Loại Chủng",
+  "\u5C81\u8FDC": "Tuế Viễn",
+  "\u8352": "Hoang",
+  "\u5353\u7167": "Trác Chiếu",
+  "\u6F58\u5357\u541B": "Phan Nam Quân",
+  "\u767E\u91CC\u6E0A": "Bách Lý Uyên",
+  "\u4E07\u4E1A\u5C38\u4ED9": "Vạn Nghiệp Thi Tiên",
+  "\u6742\u5175": "Lính tạp",
+  "\u7CBE\u9510": "Tinh nhuệ",
+  "\u9996\u9886": "Thủ lĩnh",
+  "\u9886\u4E3B": "Lãnh chúa",
+  "\u4F20\u5947": "Huyền thoại",
   "\u4F20\u95FB": "Tin đồn",
   "\u6218\u6597": "Chiến đấu",
   "\u5F53\u524D\u4E8B\u4EF6": "Sự kiện hiện tại",
@@ -285,6 +345,7 @@
   "\u59D4\u6258\u65B9": "Bên ủy thác",
   "\u6807\u9898": "Tiêu đề",
   "\u7B80\u4ECB": "Tóm tắt",
+  "\u8FDB\u5EA6": "Tiến độ",
   "\u76EE\u6807": "Mục tiêu",
   "\u5956\u52B1": "Phần thưởng",
   "\u4EA4\u4ED8": "Giao trả",
@@ -333,6 +394,7 @@
   "\u7B49\u7EA7\u7CFB\u6570": "Hệ số cấp độ",
   "\u56FA\u5B9A\u4F24\u5BB3": "Sát thương cố định",
   "\u6280\u80FD\u6811": "Cây kỹ năng",
+  "\u6280\u80FD": "Kỹ năng",
   "\u6280\u80FD\u5217\u8868": "Danh sách kỹ năng",
   "\u6280\u80FD\u540D\u79F0": "Tên kỹ năng",
   "\u6280\u80FD\u540D": "Tên kỹ năng",
@@ -377,6 +439,10 @@
   "\u9053\u5177\u540D": "Tên vật phẩm",
   "\u6570\u91CF": "Số lượng",
   "\u6548\u679C": "Hiệu quả",
+  "\u6D88\u8017": "Tiêu hao",
+  "\u5269\u4F59\u6B21\u6570": "Số lần còn lại",
+  "\u6B21\u6570\u4E0A\u9650": "Giới hạn số lần",
+  "\u6062\u590D\u6761\u4EF6": "Điều kiện hồi phục",
   "\u88C5\u5907\u5217\u8868": "Danh sách trang bị",
   "\u88C5\u5907\u552F\u4E00\u6807\u8BC6": "Định danh trang bị duy nhất",
   "\u7C7B\u578B": "Loại",
@@ -522,8 +588,10 @@
   "Ác mộng": "\u5669\u68A6",
   "Tùy chỉnh": "\u81EA\u5B9A\u4E49",
   "Vũ khí": "\u6B66\u5668",
+  "Khiên": "\u76FE\u724C",
   "Giáp": "\u9632\u5177",
   "Trang sức": "\u9996\u9970",
+  "Trang bị đặc biệt": "\u7279\u6B8A\u88C5\u5907",
   "Tay chính": "\u4E3B\u624B",
   "Tay phụ": "\u526F\u624B",
   "Giáp vai": "\u62A4\u80A9",
@@ -574,8 +642,10 @@
   "Hành lang Sáng thế": "\u521B\u4E16\u56DE\u5ECA",
   "Hành Lang Sáng Thế": "\u521B\u4E16\u56DE\u5ECA",
   "Sword Art Online": "\u5200\u5251\u795E\u57DF",
+  "Kiếm Hổ Phách": "\u7425\u73C0\u4E4B\u5251",
   "Hổ Phách Chi Kiếm": "\u7425\u73C0\u4E4B\u5251",
   "Đại Minh Chí Dị": "\u5927\u660E\u5FD7\u5F02",
+  "Đồ Long và Đô Thị Thường Nhật": "\u5C60\u9F99\u4E0E\u90FD\u5E02\u65E5\u5E38",
   "Đồ Long Và Đô Thị Thường Nhật": "\u5C60\u9F99\u4E0E\u90FD\u5E02\u65E5\u5E38",
   "Giáng lâm toàn thể": "\u5B8C\u6574\u4F53\u964D\u4E34",
   "Giáng lâm chưa hoàn chỉnh": "\u4E0D\u5B8C\u6574\u4F53\u964D\u4E34"
@@ -626,8 +696,10 @@
   "\u5669\u68A6": "Ác mộng",
   "\u81EA\u5B9A\u4E49": "Tùy chỉnh",
   "\u6B66\u5668": "Vũ khí",
+  "\u76FE\u724C": "Khiên",
   "\u9632\u5177": "Giáp",
   "\u9996\u9970": "Trang sức",
+  "\u7279\u6B8A\u88C5\u5907": "Trang bị đặc biệt",
   "\u4E3B\u624B": "Tay chính",
   "\u526F\u624B": "Tay phụ",
   "\u62A4\u80A9": "Giáp vai",
@@ -678,12 +750,61 @@
   "\u521B\u4E16\u56DE\u5ECA": "Hành lang Sáng thế",
   "\u521B\u4E16\u56DE\u5ECA5.0\u5148\u884C\u7248": "Hành lang Sáng thế",
   "\u5200\u5251\u795E\u57DF": "Sword Art Online",
-  "\u7425\u73C0\u4E4B\u5251": "Hổ Phách Chi Kiếm",
+  "\u7425\u73C0\u4E4B\u5251": "Kiếm Hổ Phách",
   "\u5927\u660E\u5FD7\u5F02": "Đại Minh Chí Dị",
-  "\u5C60\u9F99\u4E0E\u90FD\u5E02\u65E5\u5E38": "Đồ Long Và Đô Thị Thường Nhật",
+  "\u5C60\u9F99\u4E0E\u90FD\u5E02\u65E5\u5E38": "Đồ Long và Đô Thị Thường Nhật",
   "\u5B8C\u6574\u4F53\u964D\u4E34": "Giáng lâm toàn thể",
   "\u4E0D\u5B8C\u6574\u4F53\u964D\u4E34": "Giáng lâm chưa hoàn chỉnh"
 };
+    // Các path z.record có key do người chơi/AI/mod đặt. Chỉ field schema bên
+    // trong từng record được đổi sang key nội bộ; bản thân tên kỹ năng, trang
+    // bị, đặc chất, nhiệm vụ, nhân vật... phải được giữ nguyên tuyệt đối.
+    const CALC_DYNAMIC_RECORD_PATHS_VI = [
+        ['Nhân vật', 'Cây kỹ năng', 'Danh sách kỹ năng'],
+        ['Nhân vật', 'Cây kỹ năng', 'Danh sách kỹ năng', '*', 'Hiệu ứng đặc biệt'],
+        ['Nhân vật', 'Kỹ năng tài nguyên'],
+        ['Nhân vật', 'Kỹ năng tài nguyên', '*', 'Hiệu quả'],
+        ['Nhân vật', 'Đạo lộ', 'Yếu tố'],
+        ['Nhân vật', 'Đạo lộ', 'Kỳ tích'],
+        ['Nhân vật', 'Đạo lộ', 'Quyền năng'],
+        ['Nhân vật', 'Độ thuần thục', 'Chiến đấu'],
+        ['Nhân vật', 'Độ thuần thục', 'Sinh hoạt'],
+        ['Nhân vật', 'Vật triệu hồi'],
+        ['Nhân vật', 'Ô kỹ năng chủ động'],
+        ['Nhân vật', 'Ô kỹ năng chủ động', '*', 'Hiệu ứng đặc biệt'],
+        ['Nhân vật', 'Ô kỹ năng thức tỉnh'],
+        ['Nhân vật', 'Ô kỹ năng thức tỉnh', '*', 'Hiệu ứng đặc biệt'],
+        ['Nhân vật', 'Hiệu ứng trạng thái'],
+        ['Nhân vật', 'Túi đồ', 'Vật phẩm'],
+        ['Nhân vật', 'Danh sách trang bị'],
+        ['Nhân vật', 'Danh vọng'],
+        ['Danh sách nhiệm vụ'],
+        ['Người ở gần'],
+        ['Người ở gần', '*', 'Danh sách trang bị'],
+        ['Danh sách gắn kết'],
+        ['Danh sách gắn kết', '*', 'Danh sách trang bị'],
+        ['Danh sách gắn kết', '*', 'Kỹ năng'],
+        ['Danh sách gắn kết', '*', 'Áo nghĩa liên kết'],
+        ['Nhân vật', 'Đặc chất'],
+        ['Tài sản cốt lõi'],
+        ['Tài sản cốt lõi', '*', 'Chuỗi xây dựng'],
+        ['Tài sản cốt lõi', '*', 'Nhân sự trú đóng'],
+        ['Tin đồn', 'Chuyện phố phường'],
+        ['Tin đồn', 'Giao dịch tình báo'],
+        ['Tin đồn', 'Cáo thị và hịch văn']
+    ];
+    const CALC_DYNAMIC_RECORD_PATHS = CALC_DYNAMIC_RECORD_PATHS_VI.map(path => (
+        path.map(segment => (
+            segment === '*' ? segment : (CALC_VI_TO_ZH_KEY_MAP[segment] || segment)
+        ))
+    ));
+    const isCalculatorDynamicRecordPath = path => {
+        const canonicalPath = path.map(segment => CALC_VI_TO_ZH_KEY_MAP[segment] || segment);
+        return CALC_DYNAMIC_RECORD_PATHS.some(pattern => (
+            pattern.length === canonicalPath.length
+            && pattern.every((segment, index) => segment === '*' || segment === canonicalPath[index])
+        ));
+    };
     const CALC_RUNTIME_TRANSLATIONS = [
   [
     "[\u54C1\u8D28\u8FC1\u79FB]",
@@ -1023,16 +1144,16 @@
   ]
 ];
 
+    const CALC_RUNTIME_TRANSLATIONS_SORTED = [
+        ...CALC_RUNTIME_TRANSLATIONS,
+        ...Object.entries(CALC_ZH_TO_VI_KEY_MAP),
+        ...Object.entries(CALC_ZH_TO_VI_VALUE_MAP)
+    ].sort((a, b) => String(b[0]).length - String(a[0]).length);
+
     function translateCalcRuntimeText(value) {
         if (typeof value !== 'string') return value;
         let out = value;
-        for (const [from, to] of CALC_RUNTIME_TRANSLATIONS) {
-            if (out.includes(from)) out = out.split(from).join(to);
-        }
-        for (const [from, to] of Object.entries(CALC_ZH_TO_VI_KEY_MAP)) {
-            if (out.includes(from)) out = out.split(from).join(to);
-        }
-        for (const [from, to] of Object.entries(CALC_ZH_TO_VI_VALUE_MAP)) {
+        for (const [from, to] of CALC_RUNTIME_TRANSLATIONS_SORTED) {
             if (out.includes(from)) out = out.split(from).join(to);
         }
         return out;
@@ -1056,7 +1177,7 @@
 
     function remapCalculatorData(root, keyMap, valueMap) {
         const seen = new WeakSet();
-        const visit = (node) => {
+        const visit = (node, path = []) => {
             if (node === null || node === undefined) return node;
             if (typeof node === 'string') {
                 return Object.prototype.hasOwnProperty.call(valueMap, node) ? valueMap[node] : node;
@@ -1065,16 +1186,42 @@
             if (seen.has(node)) return node;
             seen.add(node);
             if (Array.isArray(node)) {
-                for (let i = 0; i < node.length; i++) node[i] = visit(node[i]);
+                for (let i = 0; i < node.length; i++) node[i] = visit(node[i], path);
                 return node;
             }
             const entries = Object.entries(node);
-            for (const [rawKey, rawVal] of entries) {
-                const nextKey = Object.prototype.hasOwnProperty.call(keyMap, rawKey) ? keyMap[rawKey] : rawKey;
-                const nextVal = visit(rawVal);
-                if (nextKey !== rawKey) delete node[rawKey];
-                node[nextKey] = nextVal;
+            const preserveEntryKeys = isCalculatorDynamicRecordPath(path);
+            if (preserveEntryKeys) {
+                for (const rawKey of Object.keys(node)) delete node[rawKey];
+                for (const [rawKey, rawVal] of entries) {
+                    node[rawKey] = visit(rawVal, [...path, rawKey]);
+                }
+                return node;
             }
+            const mappedTargetKeys = new Set(
+                entries
+                    .filter(([rawKey]) => Object.prototype.hasOwnProperty.call(keyMap, rawKey))
+                    .map(([rawKey]) => keyMap[rawKey])
+            );
+            const nextEntries = [];
+
+            // Luôn ưu tiên key thuộc ngôn ngữ nguồn. Nếu một bản lưu lỗi đồng thời
+            // chứa cả "Nhân vật" và "人物", nhánh Việt (nguồn chuẩn của card Việt)
+            // phải thắng khi chuẩn bị dữ liệu runtime; không để nhánh Trung cũ,
+            // rỗng hoặc chỉ chứa một phần ghi đè cây kỹ năng/trang bị thật.
+            for (const [rawKey, rawVal] of entries) {
+                if (!Object.prototype.hasOwnProperty.call(keyMap, rawKey)) continue;
+                const nextKey = keyMap[rawKey];
+                nextEntries.push([nextKey, visit(rawVal, [...path, nextKey])]);
+            }
+            for (const [rawKey, rawVal] of entries) {
+                if (Object.prototype.hasOwnProperty.call(keyMap, rawKey)) continue;
+                if (mappedTargetKeys.has(rawKey)) continue;
+                nextEntries.push([rawKey, visit(rawVal, [...path, rawKey])]);
+            }
+
+            for (const rawKey of Object.keys(node)) delete node[rawKey];
+            for (const [nextKey, nextVal] of nextEntries) node[nextKey] = nextVal;
             return node;
         };
         return visit(root);
@@ -5063,6 +5210,20 @@
         host.__card36PrepareCalculatorRuntimeData = prepareCalculatorRuntimeData;
         host.__card36RestoreCalculatorRuntimeData = restoreCalculatorRuntimeData;
         host.__card36TranslateRuntimeText = translateCalcRuntimeText;
+        host.__card36RestoreCalculatorKey = key => (
+            Object.prototype.hasOwnProperty.call(CALC_ZH_TO_VI_KEY_MAP, key)
+                ? CALC_ZH_TO_VI_KEY_MAP[key]
+                : key
+        );
+        host.__card36RestoreCalculatorValue = value => (
+            Object.prototype.hasOwnProperty.call(CALC_ZH_TO_VI_VALUE_MAP, value)
+                ? CALC_ZH_TO_VI_VALUE_MAP[value]
+                : value
+        );
+        host.__card36MvuBridgeReady = true;
+        try {
+            host.dispatchEvent(new CustomEvent('card36:mvu-bridge-ready'));
+        } catch (eventError) {}
     } catch (e) {}
 
 })();

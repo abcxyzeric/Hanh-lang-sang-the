@@ -7,6 +7,8 @@
 // @match        */*
 // @grant        none
 // ==/UserScript==
+import './htlper-calculator.js';
+
 !(function () {
   "use strict";
 
@@ -114,7 +116,7 @@
     ['\u5C60\u9F99\u4E0E\u90FD\u5E02\u65E5\u5E38', 'Đồ Long và Đô Thị Thường Nhật'],
     ['\u521B\u4E16\u56DE\u5ECA', 'Hành lang Sáng thế'],
     ['\u5927\u660E\u5FD7\u5F02', 'Đại Minh Chí Dị'],
-    ['\u7425\u73C0\u4E4B\u5251', 'Hổ Phách Chi Kiếm'],
+    ['\u7425\u73C0\u4E4B\u5251', 'Kiếm Hổ Phách'],
     ['\u5200\u5251\u795E\u57DF', 'Sword Art Online'],
     ['\u6742\u5175', 'Lính tạp'],
     ['\u7CBE\u9510', 'Tinh nhuệ'],
@@ -163,6 +165,7 @@
     ['\u6B66\u5668', 'Vũ khí'],
     ['\u9632\u5177', 'Giáp'],
     ['\u9996\u9970', 'Trang sức'],
+    ['\u7279\u6B8A\u88C5\u5907', 'Trang bị đặc biệt'],
     ['\u4E3B\u624B', 'Tay chính'],
     ['\u526F\u624B', 'Tay phụ'],
     ['\u62A4\u80A9', 'Giáp vai'],
@@ -184,6 +187,7 @@
     ['\u667A\u529B', 'Trí lực'],
     ['\u611F\u77E5', 'Cảm nhận'],
     ['\u9B45\u529B', 'Mị lực'],
+    ['\u901F\u5EA6', 'Tốc độ'],
     ['\u795E\u7075\u79CD', 'Thần Linh Chủng'],
     ['\u5E7B\u60F3\u79CD', 'Huyễn Tưởng Chủng'],
     ['\u7CBE\u7075\u79CD', 'Tinh Linh Chủng'],
@@ -302,6 +306,18 @@
     try { return window.parent || window; } catch (e) { return window; }
   };
 
+  const isStatusBarMvuBridgeReady = () => {
+    try {
+      const host = getStatusBarHost();
+      return host.__card36MvuBridgeReady === true
+        && typeof host.__card36PrepareCalculatorRuntimeData === 'function'
+        && typeof host.__card36RestoreCalculatorRuntimeData === 'function'
+        && typeof host.__card36RestoreCalculatorKey === 'function';
+    } catch (e) {
+      return false;
+    }
+  };
+
   const cloneStatusBarData = (value) => {
     if (value === null || value === undefined) return value;
     try {
@@ -338,34 +354,99 @@
     const cloned = cloneStatusBarData(statData);
     try {
       const host = getStatusBarHost();
-      if (typeof host.__card36PrepareCalculatorRuntimeData === 'function') {
+      if (isStatusBarMvuBridgeReady()) {
         return host.__card36PrepareCalculatorRuntimeData(cloned);
       }
     } catch (e) {
       try { console.warn('[RPG StatusBar]', 'Chuẩn bị dữ liệu status bar thất bại:', e); } catch (_) { }
     }
-    return cloned || {};
+    try { console.warn('[RPG StatusBar]', 'Cầu nối MVU Việt chưa sẵn sàng; tạm dừng đọc để tránh dùng nhầm key.'); } catch (_) { }
+    return {};
   };
 
   const restoreStatusBarRuntimeData = (value) => {
     const cloned = cloneStatusBarData(value);
     try {
       const host = getStatusBarHost();
-      if (typeof host.__card36RestoreCalculatorRuntimeData === 'function') {
+      if (isStatusBarMvuBridgeReady()) {
         return host.__card36RestoreCalculatorRuntimeData(cloned);
       }
     } catch (e) {
       try { console.warn('[RPG StatusBar]', 'Khôi phục dữ liệu status bar thất bại:', e); } catch (_) { }
     }
-    return cloned;
+    throw new Error('Cầu nối MVU Việt chưa sẵn sàng; đã hủy ghi dữ liệu để tránh tạo nhánh key Trung.');
   };
 
   const encodeJsonPointerToken = (token) => String(token || '').replace(/~/g, '~0').replace(/\//g, '~1');
 
+  const STATUSBAR_DYNAMIC_PATCH_KEY_RULES = [
+    { prefix: ['\u4EBA\u7269', '\u88C5\u5907\u5217\u8868'], suffixMin: 1 },
+    { prefix: ['\u4EBA\u7269', '\u80CC\u5305', '\u9053\u5177'], suffixMin: 0 },
+    { prefix: ['\u4EBA\u7269', '\u7279\u8D28'], suffixMin: 0 },
+    { prefix: ['\u4EBA\u7269', '\u72B6\u6001\u6548\u679C'], suffixMin: 0 },
+    { prefix: ['\u4EBA\u7269', '\u4E3B\u52A8\u6280\u80FD\u69FD'], suffixMin: 1 },
+    { prefix: ['\u4EBA\u7269', '\u89C9\u9192\u6280\u80FD\u69FD'], suffixMin: 1 },
+    { prefix: ['\u4EBA\u7269', '\u8FDE\u643A\u5965\u4E49\u69FD'], suffixMin: 1 },
+    { prefix: ['\u4EBA\u7269', '\u6280\u80FD\u6811', '\u6280\u80FD\u5217\u8868'], suffixMin: 1 },
+    { prefix: ['\u4EFB\u52A1\u5217\u8868'], suffixMin: 0 },
+    { prefix: ['\u7F81\u7ECA\u5217\u8868'], suffixMin: 0 }
+  ];
+
+  const STATUSBAR_DYNAMIC_RECORD_CONTAINERS = [
+    { path: ['\u4EBA\u7269', '\u88C5\u5907\u5217\u8868'] },
+    { path: ['\u4EBA\u7269', '\u80CC\u5305', '\u9053\u5177'] },
+    { path: ['\u4EBA\u7269', '\u7279\u8D28'] },
+    { path: ['\u4EBA\u7269', '\u72B6\u6001\u6548\u679C'] },
+    { path: ['\u4EBA\u7269', '\u4E3B\u52A8\u6280\u80FD\u69FD'] },
+    { path: ['\u4EBA\u7269', '\u89C9\u9192\u6280\u80FD\u69FD'] },
+    { path: ['\u4EBA\u7269', '\u6280\u80FD\u6811', '\u6280\u80FD\u5217\u8868'] },
+    { path: ['\u4EFB\u52A1\u5217\u8868'] },
+    { path: ['\u9644\u8FD1\u7684\u4EBA'] },
+    { path: ['\u7F81\u7ECA\u5217\u8868'] },
+    { path: ['\u7F81\u7ECA\u5217\u8868', '*', '\u88C5\u5907\u5217\u8868'] },
+    { path: ['\u7F81\u7ECA\u5217\u8868', '*', '\u6280\u80FD'] },
+    { path: ['\u7F81\u7ECA\u5217\u8868', '*', '\u8FDE\u643A\u5965\u4E49'] },
+    { path: ['\u6838\u5FC3\u8D44\u4EA7'] },
+    { path: ['\u6838\u5FC3\u8D44\u4EA7', '*', '\u5EFA\u8BBE\u5E8F\u5217'] },
+    { path: ['\u5F53\u524D\u4E8B\u4EF6', '\u60CA\u609A\u4E50\u56ED\u526F\u672C'] },
+    { path: ['\u5F53\u524D\u4E8B\u4EF6', '\u9F99\u65CF\u526F\u672C'] }
+  ];
+
+  const doesStatusBarDynamicContainerMatch = (parts, pattern) => (
+    pattern.length <= parts.length
+    && pattern.every((segment, index) => segment === '*' || segment === parts[index])
+  );
+
+  const getStatusBarDynamicPatchKeyIndices = (parts) => {
+    const dynamicIndices = new Set();
+    for (const rule of STATUSBAR_DYNAMIC_RECORD_CONTAINERS) {
+      if (!doesStatusBarDynamicContainerMatch(parts, rule.path)) continue;
+      if (rule.preserveTail) {
+        for (let index = rule.path.length; index < parts.length; index += 1) {
+          dynamicIndices.add(index);
+        }
+      } else if (parts.length > rule.path.length) {
+        dynamicIndices.add(rule.path.length);
+      }
+    }
+    return dynamicIndices;
+  };
+
+  const restoreStatusBarSchemaKey = (key) => {
+    const host = getStatusBarHost();
+    if (!isStatusBarMvuBridgeReady()) {
+      throw new Error('Cầu nối MVU Việt chưa sẵn sàng.');
+    }
+    return host.__card36RestoreCalculatorKey(key);
+  };
+
   const restoreStatusBarPatchPath = (path) => {
     if (typeof path !== 'string' || !path.startsWith('/')) return path;
     const parts = splitPatchPath(path);
-    return '/' + parts.map(part => encodeJsonPointerToken(translateStatusBarRuntimeText(part))).join('/');
+    const dynamicKeyIndices = getStatusBarDynamicPatchKeyIndices(parts);
+    return '/' + parts.map((part, index) => (
+      encodeJsonPointerToken(dynamicKeyIndices.has(index) ? part : restoreStatusBarSchemaKey(part))
+    )).join('/');
   };
 
   const restoreStatusBarPatchForWrite = (patch) => {
@@ -1197,10 +1278,10 @@
     ];
     currentNames.forEach((skillName) => {
       if (nextNames.includes(skillName)) return;
-      patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u6280\u80FD\u6811/\u6280\u80FD\u5217\u8868/${skillName}/\u662F\u5426\u88C5\u5907`, value: false });
+      patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u6280\u80FD\u6811/\u6280\u80FD\u5217\u8868/${encodeJsonPointerToken(skillName)}/\u662F\u5426\u88C5\u5907`, value: false });
     });
     nextNames.forEach((skillName) => {
-      patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u6280\u80FD\u6811/\u6280\u80FD\u5217\u8868/${skillName}/\u662F\u5426\u88C5\u5907`, value: true });
+      patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u6280\u80FD\u6811/\u6280\u80FD\u5217\u8868/${encodeJsonPointerToken(skillName)}/\u662F\u5426\u88C5\u5907`, value: true });
     });
     return applyMvuPatches(patches);
   };
@@ -1493,11 +1574,25 @@
     return maxLevel;
   };
 
+  const normalizeSkillPointState = (skillTree) => {
+    if (!skillTree || typeof skillTree !== 'object') return { totalSP: 0, usedSP: 0 };
+    const rawTotal = Number(skillTree.\u603BSP);
+    const rawUsed = Number(skillTree.\u5DF2\u4F7F\u7528SP);
+    const totalSP = Number.isFinite(rawTotal) ? Math.max(0, Math.floor(rawTotal)) : 0;
+    const usedSP = Number.isFinite(rawUsed) ? Math.max(0, Math.floor(rawUsed)) : 0;
+    skillTree.\u603BSP = totalSP;
+    skillTree.\u5DF2\u4F7F\u7528SP = usedSP;
+    return { totalSP, usedSP };
+  };
+  let skillMutationInFlight = false;
+  let attributeMutationInFlight = false;
+
   /**
    * 学习/升级技能
    */
   const upgradeSkill = (skillName, skillTree, charLevel) => {
-    const skill = skillTree.\u6280\u80FD\u5217\u8868[skillName];
+    normalizeSkillPointState(skillTree);
+    const skill = skillTree?.\u6280\u80FD\u5217\u8868?.[skillName];
     if (!skill) return { success: false, msg: 'Kỹ năng không tồn tại' };
 
     const tier = TIER_CONFIG[skill.\u9636\u4F4D];
@@ -1531,7 +1626,7 @@
 
     // 检查SP
     const spCost = tier.SP\u6D88\u8017;
-    const availableSP = skillTree.\u603BSP - skillTree.\u5DF2\u4F7F\u7528SP;
+    const availableSP = Math.max(0, skillTree.\u603BSP - skillTree.\u5DF2\u4F7F\u7528SP);
     if (availableSP < spCost) {
       return { success: false, msg: `Không đủ SP (cần ${spCost}, còn ${availableSP})` };
     }
@@ -1547,7 +1642,8 @@
    * 降低技能等级（返还SP）
    */
   const downgradeSkill = (skillName, skillTree) => {
-    const skill = skillTree.\u6280\u80FD\u5217\u8868[skillName];
+    normalizeSkillPointState(skillTree);
+    const skill = skillTree?.\u6280\u80FD\u5217\u8868?.[skillName];
     if (!skill) return { success: false, msg: 'Kỹ năng không tồn tại' };
 
     // 职业特殊技能不能降级
@@ -1574,7 +1670,8 @@
    * 技能升到满级（受角色等级限制）
    */
   const maxSkill = (skillName, skillTree, charLevel) => {
-    const skill = skillTree.\u6280\u80FD\u5217\u8868[skillName];
+    normalizeSkillPointState(skillTree);
+    const skill = skillTree?.\u6280\u80FD\u5217\u8868?.[skillName];
     if (!skill) return { success: false, msg: 'Kỹ năng không tồn tại' };
 
     const tier = TIER_CONFIG[skill.\u9636\u4F4D];
@@ -1610,7 +1707,7 @@
 
     const levelsToUp = currentMaxLevel - currentLevel;
     const spCost = tier.SP\u6D88\u8017 * levelsToUp;
-    const availableSP = skillTree.\u603BSP - skillTree.\u5DF2\u4F7F\u7528SP;
+    const availableSP = Math.max(0, skillTree.\u603BSP - skillTree.\u5DF2\u4F7F\u7528SP);
 
     if (availableSP < spCost) {
       // SP不够满级，升到能升的最高级
@@ -1633,7 +1730,8 @@
    * 重置技能到1级（返还SP）
    */
   const resetSkillToMin = (skillName, skillTree) => {
-    const skill = skillTree.\u6280\u80FD\u5217\u8868[skillName];
+    normalizeSkillPointState(skillTree);
+    const skill = skillTree?.\u6280\u80FD\u5217\u8868?.[skillName];
     if (!skill) return { success: false, msg: 'Kỹ năng không tồn tại' };
 
     // 职业特殊技能不能重置
@@ -1823,6 +1921,7 @@
    * 重置所有技能到1级，返还SP
    */
   const resetAllSkills = (skillTree, charLevel) => {
+    normalizeSkillPointState(skillTree);
     if (!skillTree || !skillTree.\u6280\u80FD\u5217\u8868) {
       return { success: false, msg: 'Không tồn tại dữ liệu cây kỹ năng' };
     }
@@ -1859,6 +1958,7 @@
    * 更新MVU变量中的技能树和技能槽
    */
   const updateMvuSkillTree = async (skillTree, \u4EBA\u7269) => {
+    normalizeSkillPointState(skillTree);
     const sanitizeSkillSlotMap = (slots) => Object.fromEntries(
       Object.entries(slots || {}).map(([skillName, slotData]) => {
         if (!slotData || typeof slotData !== 'object') return [skillName, slotData];
@@ -3344,7 +3444,9 @@ ${lockedSkillsJson}
   const renderFusionTagsSection = (rawTags) => {
     const tags = normalizeItemEquipTags(rawTags);
     if (!tags.length) return '';
-    const tagsHtml = tags.map(tag => `<span class="f-tag-chip">${translateStatusBarRuntimeText(tag)}</span>`).join('');
+    const tagsHtml = tags
+      .map(tag => `<span class="f-tag-chip">${escapeFusionText(translateStatusBarRuntimeText(tag))}</span>`)
+      .join('');
     return `
       <div class="f-section-title"><i class="ri-price-tag-3-line"></i> Nhãn</div>
       <div class="f-tag-chips-box">${tagsHtml}</div>
@@ -3516,6 +3618,12 @@ ${lockedSkillsJson}
     // ========== 技能等级加减按钮事件 ==========
     $(`#${SCRIPT_ID}-popup`).on('click', '.level-btn:not(.disabled)', async function (e) {
       e.stopPropagation();
+      if (skillMutationInFlight) {
+        showToast('info', 'Đang lưu thay đổi kỹ năng, vui lòng chờ');
+        return;
+      }
+      skillMutationInFlight = true;
+      try {
       const skillName = $(this).attr('data-skill');
       const action = $(this).attr('data-action');
       if (!skillName || !action) return;
@@ -3559,11 +3667,20 @@ ${lockedSkillsJson}
       } else {
         log.warn(`Thao tác kỹ năng thất bại: ${result.msg}`);
       }
+      } finally {
+        skillMutationInFlight = false;
+      }
     });
 
     // ========== 职业特殊技能习得按钮事件 ==========
     $(`#${SCRIPT_ID}-popup`).on('click', '.skill-learn-special', async function (e) {
       e.stopPropagation();
+      if (skillMutationInFlight) {
+        showToast('info', 'Đang lưu thay đổi kỹ năng, vui lòng chờ');
+        return;
+      }
+      skillMutationInFlight = true;
+      try {
       const skillName = $(this).attr('data-skill');
       if (!skillName) return;
 
@@ -3582,6 +3699,9 @@ ${lockedSkillsJson}
         }
         updateSkillPopupContent(skillName);
         log.info(`Đã học kỹ năng đặc biệt nghề ${skillName}`);
+      }
+      } finally {
+        skillMutationInFlight = false;
       }
     });
 
@@ -3868,8 +3988,8 @@ ${lockedSkillsJson}
     if (value === 'Hành lang Sáng thế' || value === 'Hành Lang Sáng Thế' || value === '\u521B\u4E16\u56DE\u5ECA5.0\u5148\u884C\u7248') return '\u521B\u4E16\u56DE\u5ECA';
     if (value === 'Sword Art Online') return '\u5200\u5251\u795E\u57DF';
     if (value === 'Đại Minh Chí Dị') return '\u5927\u660E\u5FD7\u5F02';
-    if (value === 'Đồ Long Và Đô Thị Thường Nhật' || value === 'Đồ long và đô thị thường nhật') return '\u5C60\u9F99\u4E0E\u90FD\u5E02\u65E5\u5E38';
-    if (value === 'Hổ Phách Chi Kiếm') return '\u7425\u73C0\u4E4B\u5251';
+    if (value === 'Đồ Long và Đô Thị Thường Nhật' || value === 'Đồ Long Và Đô Thị Thường Nhật' || value === 'Đồ long và đô thị thường nhật') return '\u5C60\u9F99\u4E0E\u90FD\u5E02\u65E5\u5E38';
+    if (value === 'Kiếm Hổ Phách' || value === 'Hổ Phách Chi Kiếm') return '\u7425\u73C0\u4E4B\u5251';
     return value;
   };
   const getCurrentWorldView = (data) => normalizeWorldViewName(data?.\u7CFB\u7EDF\u914D\u7F6E?.\u4E16\u754C\u89C2 || data?.['Cấu hình hệ thống']?.['Thế giới quan'] || '');
@@ -4513,7 +4633,7 @@ ${lockedSkillsJson}
     if (status.running.length > 0) { showToast('warning', `${catalog.title} đã có hạng mục đang tiến hành: ${formatScenarioNameList(status.running)}`); return; }
     if (!status.next) { showToast('info', `${catalog.title} danh sách cố định đã hoàn tất toàn bộ`); return; }
     if (status.next.name !== entry.name) { showToast('warning', `Không thể nhảy thứ tự phụ bản, hãy hoàn thành trước「${status.next.name}」`); return; }
-    const saved = await applyMvuPatches([{ op: 'add', path: `/\u5F53\u524D\u4E8B\u4EF6/${catalog.key}/${entry.name}`, value: '\u8FDB\u884C\u4E2D' }]);
+    const saved = await applyMvuPatches([{ op: 'add', path: `/\u5F53\u524D\u4E8B\u4EF6/${encodeJsonPointerToken(catalog.key)}/${encodeJsonPointerToken(entry.name)}`, value: '\u8FDB\u884C\u4E2D' }]);
     if (!saved) return;
     $(`#${SCRIPT_ID}-popup`).remove();
     showToast('success', `Đã kích hoạt: ${entry.name}`);
@@ -4807,7 +4927,7 @@ ${lockedSkillsJson}
     const gradeDisplay = getGradeDisplay(grade);
     const bonusEntries = Object.entries(bonus).filter(([, v]) => v !== 0);
     const bonusHtml = bonusEntries.length > 0
-      ? bonusEntries.map(([k, v]) => `<span class="f-bonus-tag">${k} <em>${v > 0 ? '+' : ''}${v}</em></span>`).join('')
+      ? bonusEntries.map(([k, v]) => `<span class="f-bonus-tag">${escapeFusionText(translateStatusBarRuntimeText(k))} <em>${v > 0 ? '+' : ''}${v}</em></span>`).join('')
       : '';
     const tagSection = renderFusionTagsSection(data.\u6807\u7B7E);
 
@@ -4826,7 +4946,7 @@ ${lockedSkillsJson}
         <div class="f-data-group">
           <div class="f-data-row">
             <span class="f-data-label"><i class="ri-layout-grid-line"></i> Loại trang bị</span>
-            <span class="f-data-val">${translateStatusBarRuntimeText(type)}</span>
+            <span class="f-data-val">${escapeFusionText(translateStatusBarRuntimeText(type))}</span>
           </div>
         </div>
         ${tagSection}
@@ -4836,7 +4956,7 @@ ${lockedSkillsJson}
         ` : ''}
         <div class="f-section-title"><i class="ri-flashlight-line"></i> Hiệu ứng</div>
         ${renderFusionEffectContent(translateStatusBarRuntimeText(effect))}
-        ${desc ? `<div class="f-flavor">"${translateStatusBarRuntimeText(desc)}"</div>` : ''}
+        ${desc ? `<div class="f-flavor">"${formatFusionText(translateStatusBarRuntimeText(desc))}"</div>` : ''}
       </div>
     `;
   };
@@ -5116,14 +5236,15 @@ ${lockedSkillsJson}
       const isCollected = \u79CD\u65CF\u68CB\u5B50\u6536\u85CF[race.name] === true;
       const statusClass = isCollected ? 'collected' : 'not-collected';
       const statusIcon = isCollected ? 'ri-checkbox-circle-fill' : 'ri-checkbox-blank-circle-line';
-      const statusText = isCollected ? '\u5DF2\u6536\u85CF' : '\u672A\u83B7\u5F97';
+      const statusText = isCollected ? 'Đã thu thập' : 'Chưa nhận được';
+      const raceDisplayName = translateStatusBarRuntimeText(race.name);
 
       return `
         <div class="race-item ${statusClass}">
           <div class="race-rank">#${race.rank}</div>
           <div class="race-icon"><i class="${race.icon}"></i></div>
           <div class="race-info">
-            <div class="race-name">${race.name}</div>
+            <div class="race-name">${raceDisplayName}</div>
           </div>
           <div class="race-status">
             <i class="${statusIcon}"></i>
@@ -5876,7 +5997,7 @@ ${lockedSkillsJson}
         const purchasedEquip = buildEquipShopPurchaseRecord(item);
         const patches = [{ op: 'add', path: '/\u4EBA\u7269/RP', value: latestRP - cost }];
         if (!hasEquipList) patches.push({ op: 'add', path: '/\u4EBA\u7269/\u88C5\u5907\u5217\u8868', value: {} });
-        patches.push({ op: 'add', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${newKey}`, value: purchasedEquip });
+        patches.push({ op: 'add', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(newKey)}`, value: purchasedEquip });
         const success = await applyMvuPatches(patches);
         if (!success) return;
 
@@ -5982,6 +6103,8 @@ ${lockedSkillsJson}
     return TRAIT_SLOT_OCCUPYING_TAGS.has(primary);
   };
 
+  let shopMutationInFlight = false;
+
   // \u7279\u8D28\u5546\u5E97\u5185\u81EA\u5B9A\u4E49\u786E\u8BA4\u5F39\u7A97
   const showShopConfirm = (msg, onConfirm) => {
     const { $ } = getCore();
@@ -6005,9 +6128,23 @@ ${lockedSkillsJson}
     $(`#${SCRIPT_ID}-popup .ts-confirm-no`).on('click', function () {
       $(`#${SCRIPT_ID}-popup .ts-confirm`).remove();
     });
-    $(`#${SCRIPT_ID}-popup .ts-confirm-yes`).on('click', function () {
-      $(`#${SCRIPT_ID}-popup .ts-confirm`).remove();
-      onConfirm();
+    $(`#${SCRIPT_ID}-popup .ts-confirm-yes`).on('click', async function () {
+      if (shopMutationInFlight) {
+        showToast('info', 'Đang lưu giao dịch trước, vui lòng chờ');
+        return;
+      }
+      shopMutationInFlight = true;
+      const $confirm = $(`#${SCRIPT_ID}-popup .ts-confirm`);
+      $confirm.find('button').prop('disabled', true);
+      try {
+        $confirm.remove();
+        await onConfirm();
+      } catch (error) {
+        log.error('Giao dịch cửa hàng thất bại:', error);
+        showToast('error', 'Giao dịch thất bại: ' + (error?.message || 'Lỗi không xác định'));
+      } finally {
+        shopMutationInFlight = false;
+      }
     });
   };
 
@@ -6402,9 +6539,19 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
       if (freshNonNeg >= freshTotalSlots) { showToast('error', 'Không còn ô trống, hãy mua ô trước'); return; }
 
       showShopConfirm(`Xác nhận tốn <b style="color:var(--ts-danger,#c0392b)">${cost} RP</b> để tạo ${typeName} tự định nghĩa「<b>${name}</b>」?`, async () => {
+        const latestData = fetchLatestMvuData();
+        const latestPerson = latestData?.\u4EBA\u7269 || {};
+        const latestRP = parseInt(latestPerson.RP, 10) || 0;
+        const latestTraits = latestPerson.\u7279\u8D28 || {};
+        const latestOccupied = Object.entries(latestTraits).filter(([k, v]) => isSlotOccupying(k, v)).length;
+        const latestLevel = parseInt(latestPerson.\u7B49\u7EA7, 10) || 1;
+        const latestSlots = 3 + Math.floor(latestLevel / 10) + (parseInt(latestPerson.\u989D\u5916\u7279\u8D28\u69FD, 10) || 0);
+        if (latestTraits[name]) { showToast('error', `Đã tồn tại đặc chất cùng tên「${name}」`); return; }
+        if (latestOccupied >= latestSlots) { showToast('error', 'Không còn ô trống, hãy mua ô trước'); return; }
+        if (latestRP < cost) { showToast('error', 'Không đủ RP'); return; }
         const patches = [
-          { op: 'replace', path: '/\u4EBA\u7269/RP', value: freshRP - cost },
-          { op: 'add', path: `/\u4EBA\u7269/\u7279\u8D28/${name}`, value: { \u6807\u7B7E: [tag], \u63CF\u8FF0: effect } }
+          { op: 'replace', path: '/\u4EBA\u7269/RP', value: latestRP - cost },
+          { op: 'add', path: `/\u4EBA\u7269/\u7279\u8D28/${encodeJsonPointerToken(name)}`, value: { \u6807\u7B7E: [tag], \u63CF\u8FF0: effect } }
         ];
         const success = await applyMvuPatches(patches);
         if (!success) return;
@@ -6461,9 +6608,19 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
           : `nhận <b style="color:var(--ts-accent,#2d6a4f)">${Math.abs(trait.cost)} RP</b>`;
 
         showShopConfirm(`Xác nhận ${costMsg} để khắc「<b>${trait.name}</b>」vào số mệnh của ngươi?`, async () => {
+          const latestData = fetchLatestMvuData();
+          const latestPerson = latestData?.\u4EBA\u7269 || {};
+          const latestRP = parseInt(latestPerson.RP, 10) || 0;
+          const latestTraits = latestPerson.\u7279\u8D28 || {};
+          const latestOccupied = Object.entries(latestTraits).filter(([k, v]) => isSlotOccupying(k, v)).length;
+          const latestLevel = parseInt(latestPerson.\u7B49\u7EA7, 10) || 1;
+          const latestSlots = 3 + Math.floor(latestLevel / 10) + (parseInt(latestPerson.\u989D\u5916\u7279\u8D28\u69FD, 10) || 0);
+          if (latestTraits[trait.name]) { showToast('error', `Đã tồn tại đặc chất cùng tên「${trait.name}」`); return; }
+          if (latestOccupied >= latestSlots) { showToast('error', 'Không còn ô trống'); return; }
+          if (latestRP < trait.cost) { showToast('error', 'Không đủ RP'); return; }
           const patches = [
-            { op: 'replace', path: '/\u4EBA\u7269/RP', value: freshRP - trait.cost },
-            { op: 'add', path: `/\u4EBA\u7269/\u7279\u8D28/${trait.name}`, value: { \u6807\u7B7E: [tag], \u63CF\u8FF0: trait.effect } }
+            { op: 'replace', path: '/\u4EBA\u7269/RP', value: latestRP - trait.cost },
+            { op: 'add', path: `/\u4EBA\u7269/\u7279\u8D28/${encodeJsonPointerToken(trait.name)}`, value: { \u6807\u7B7E: [tag], \u63CF\u8FF0: trait.effect } }
           ];
           const success = await applyMvuPatches(patches);
           if (!success) return;
@@ -6508,13 +6665,21 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
     $(`#${SCRIPT_ID}-popup .ts-buy-slot`).on('click', function () {
       if (currentRP < slotCost) return;
       showShopConfirm(`Xác nhận tốn <b style="color:var(--ts-danger,#c0392b)">${slotCost} RP</b> để mở rộng thêm 1 ô đặc chất?`, async () => {
+        const latestData = fetchLatestMvuData();
+        const latestPerson = latestData?.\u4EBA\u7269 || {};
+        const latestRP = parseInt(latestPerson.RP, 10) || 0;
+        const latestTraits = latestPerson.\u7279\u8D28 || {};
+        const latestOccupied = Object.entries(latestTraits).filter(([k, v]) => isSlotOccupying(k, v)).length;
+        const latestExtraSlots = parseInt(latestPerson.\u989D\u5916\u7279\u8D28\u69FD, 10) || 0;
+        const latestSlotCost = latestOccupied;
+        if (latestRP < latestSlotCost) { showToast('error', 'Không đủ RP'); return; }
         const patches = [
-          { op: 'replace', path: '/\u4EBA\u7269/RP', value: currentRP - slotCost },
-          { op: 'replace', path: '/\u4EBA\u7269/\u989D\u5916\u7279\u8D28\u69FD', value: extraSlots + 1 }
+          { op: 'replace', path: '/\u4EBA\u7269/RP', value: latestRP - latestSlotCost },
+          { op: 'replace', path: '/\u4EBA\u7269/\u989D\u5916\u7279\u8D28\u69FD', value: latestExtraSlots + 1 }
         ];
         const success = await applyMvuPatches(patches);
         if (!success) return;
-        showToast('success', `Đã tốn ${slotCost} RP để mở rộng ô đặc chất`);
+        showToast('success', `Đã tốn ${latestSlotCost} RP để mở rộng ô đặc chất`);
         $(`#${SCRIPT_ID}-popup`).remove();
         setTimeout(() => { refreshStatusBar(); showTraitShopPopup(); }, 100);
       });
@@ -6562,9 +6727,22 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
 
       // \u81EA\u5B9A\u4E49\u786E\u8BA4\u5F39\u7A97
       showShopConfirm(`Xác nhận tốn <b style="color:var(--ts-danger,#c0392b)">${traitCost} RP</b> để mua「<b>${traitName}</b>」?`, async () => {
+        const latestData = fetchLatestMvuData();
+        const latestPerson = latestData?.\u4EBA\u7269 || {};
+        const latestRP = parseInt(latestPerson.RP, 10) || 0;
+        const latestTraits = latestPerson.\u7279\u8D28 || {};
+        const latestOccupied = Object.entries(latestTraits).filter(([k, v]) => isSlotOccupying(k, v)).length;
+        const latestLevel = parseInt(latestPerson.\u7B49\u7EA7, 10) || 1;
+        const latestSlots = 3 + Math.floor(latestLevel / 10) + (parseInt(latestPerson.\u989D\u5916\u7279\u8D28\u69FD, 10) || 0);
+        if (hasOwnedShopTrait(new Set(Object.keys(latestTraits)), traitInfo || { name: traitName })) {
+          showToast('error', `Đã sở hữu đặc chất「${traitName}」`);
+          return;
+        }
+        if (latestOccupied >= latestSlots) { showToast('error', 'Không còn ô trống, hãy mua ô trước'); return; }
+        if (latestRP < traitCost) { showToast('error', 'Không đủ RP'); return; }
         const patches = [
-          { op: 'replace', path: '/\u4EBA\u7269/RP', value: freshRP - traitCost },
-          { op: 'add', path: `/\u4EBA\u7269/\u7279\u8D28/${traitName}`, value: { \u6807\u7B7E: [traitType], \u63CF\u8FF0: traitEffect } }
+          { op: 'replace', path: '/\u4EBA\u7269/RP', value: latestRP - traitCost },
+          { op: 'add', path: `/\u4EBA\u7269/\u7279\u8D28/${encodeJsonPointerToken(traitName)}`, value: { \u6807\u7B7E: [traitType], \u63CF\u8FF0: traitEffect } }
         ];
         const success = await applyMvuPatches(patches);
         if (!success) return;
@@ -6659,12 +6837,12 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
     const headerHtml = `
       <div class="f-header">
         <div class="f-meta-row">
-          <span class="f-quality">${quality}</span>
-          <span class="f-type">// ${slotName}</span>
+          <span class="f-quality">${escapeFusionText(translateStatusBarRuntimeText(quality))}</span>
+          <span class="f-type">// ${escapeFusionText(translateStatusBarRuntimeText(slotName))}</span>
         </div>
         <div class="f-title-row">
           <span class="f-enhance" data-val="${enhanceDataVal}">${enhanceDisplay}</span>
-          <span class="f-name">${name}</span>
+          <span class="f-name">${escapeFusionText(translateStatusBarRuntimeText(name))}</span>
         </div>
       </div>
     `;
@@ -6795,12 +6973,12 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
     const headerHtml = `
       <div class="f-header">
         <div class="f-meta-row">
-          <span class="f-quality">${quality}</span>
-          <span class="f-type">// ${slotName}</span>
+          <span class="f-quality">${escapeFusionText(translateStatusBarRuntimeText(quality))}</span>
+          <span class="f-type">// ${escapeFusionText(translateStatusBarRuntimeText(slotName))}</span>
         </div>
         <div class="f-title-row">
           <span class="f-enhance" data-val="${enhanceDataVal}">${enhanceDisplay}</span>
-          <span class="f-name">${name}</span>
+          <span class="f-name">${escapeFusionText(translateStatusBarRuntimeText(name))}</span>
         </div>
       </div>
     `;
@@ -6924,6 +7102,13 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         }
       }
 
+      const alreadyEquippedInTarget = findEquippedEntryBySlot(\u88C5\u5907\u5217\u8868, normalizedTargetSlot);
+      if (equipData.\u88C5\u5907\u7BB1 === false && alreadyEquippedInTarget?.[0] === equipKey) {
+        showToast('info', `Trang bị này đã được mặc ở ${translateStatusBarRuntimeText(normalizedTargetSlot)}`);
+        refreshStatusBar();
+        return;
+      }
+
       const patches = [];
       const currentWarehousePaths = Array.from(new Set(getWarehousePathList(data)));
       const warehouseExitPaths = [buildWarehouseEquipPath(equipKey)];
@@ -6942,13 +7127,13 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         if (isSpecialEquippedItem(currentInSlot[1]) && currentOriginSlot && getEquipStoredSlot(currentInSlot[1]) !== currentOriginSlot) {
           patches.push({
             op: 'replace',
-            path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${currentInSlot[0]}/\u90E8\u4F4D`,
+            path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(currentInSlot[0])}/\u90E8\u4F4D`,
             value: currentOriginSlot
           });
         }
         patches.push({
           op: 'replace',
-          path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${currentInSlot[0]}/\u88C5\u5907\u7BB1`,
+          path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(currentInSlot[0])}/\u88C5\u5907\u7BB1`,
           value: true
         });
       }
@@ -6958,14 +7143,14 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         if (originSlot && equipData.\u539F\u59CB\u90E8\u4F4D !== originSlot) {
           patches.push({
             op: 'add',
-            path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${equipKey}/\u539F\u59CB\u90E8\u4F4D`,
+            path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(equipKey)}/\u539F\u59CB\u90E8\u4F4D`,
             value: originSlot
           });
         }
         if (getEquipStoredSlot(equipData) !== SPECIAL_EQUIP_SLOT) {
           patches.push({
             op: 'replace',
-            path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${equipKey}/\u90E8\u4F4D`,
+            path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(equipKey)}/\u90E8\u4F4D`,
             value: SPECIAL_EQUIP_SLOT
           });
         }
@@ -6975,7 +7160,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
       if ((normalizedTargetSlot === '\u4E3B\u624B' || normalizedTargetSlot === '\u526F\u624B') && equipData.\u90E8\u4F4D !== normalizedTargetSlot) {
         patches.push({
           op: 'replace',
-          path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${equipKey}/\u90E8\u4F4D`,
+          path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(equipKey)}/\u90E8\u4F4D`,
           value: normalizedTargetSlot
         });
       }
@@ -6983,7 +7168,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
       // \u7A7F\u4E0A：\u8BBE\u7F6E\u88C5\u5907\u7BB1=false
       patches.push({
         op: 'replace',
-        path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${equipKey}/\u88C5\u5907\u7BB1`,
+        path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(equipKey)}/\u88C5\u5907\u7BB1`,
         value: false
       });
 
@@ -7060,7 +7245,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         if (originSlot && getEquipStoredSlot(equipData) !== originSlot) {
           patches.push({
             op: 'replace',
-            path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${equipKey}/\u90E8\u4F4D`,
+            path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(equipKey)}/\u90E8\u4F4D`,
             value: originSlot
           });
         }
@@ -7069,7 +7254,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
       // \u8131\u4E0B：\u8BBE\u7F6E\u88C5\u5907\u7BB1=true（\u90E8\u4F4D\u5B57\u6BB5\u4FDD\u7559\u4E0D\u53D8）
       patches.push({
         op: 'replace',
-        path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${equipKey}/\u88C5\u5907\u7BB1`,
+        path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(equipKey)}/\u88C5\u5907\u7BB1`,
         value: true
       });
 
@@ -7352,9 +7537,9 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
       const offBase = calcWeaponBase(offWeapon, \u4EBA\u7269?.\u7B49\u7EA7, data);
       if (offBase) {
         patches.push(
-          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${offWeaponKey}/\u4F24\u5BB3\u9AB0`, value: offBase.\u4F24\u5BB3\u9AB0 },
-          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${offWeaponKey}/\u7B49\u7EA7\u7CFB\u6570`, value: offBase.\u7B49\u7EA7\u7CFB\u6570 },
-          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${offWeaponKey}/\u56FA\u5B9A\u4F24\u5BB3`, value: offBase.\u56FA\u5B9A\u4F24\u5BB3 }
+          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(offWeaponKey)}/\u4F24\u5BB3\u9AB0`, value: offBase.\u4F24\u5BB3\u9AB0 },
+          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(offWeaponKey)}/\u7B49\u7EA7\u7CFB\u6570`, value: offBase.\u7B49\u7EA7\u7CFB\u6570 },
+          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(offWeaponKey)}/\u56FA\u5B9A\u4F24\u5BB3`, value: offBase.\u56FA\u5B9A\u4F24\u5BB3 }
         );
       }
     }
@@ -7378,9 +7563,9 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         }
 
         patches.push(
-          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${mainWeaponKey}/\u4F24\u5BB3\u9AB0`, value: finalDice },
-          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${mainWeaponKey}/\u7B49\u7EA7\u7CFB\u6570`, value: base.\u7B49\u7EA7\u7CFB\u6570 },
-          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${mainWeaponKey}/\u56FA\u5B9A\u4F24\u5BB3`, value: finalFixed },
+          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(mainWeaponKey)}/\u4F24\u5BB3\u9AB0`, value: finalDice },
+          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(mainWeaponKey)}/\u7B49\u7EA7\u7CFB\u6570`, value: base.\u7B49\u7EA7\u7CFB\u6570 },
+          { op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(mainWeaponKey)}/\u56FA\u5B9A\u4F24\u5BB3`, value: finalFixed },
           // \u540C\u6B65\u66F4\u65B0\u6B66\u5668\u9762\u677F（\u56FA\u5B9A\u4F24\u5BB3=\u6B66\u5668\u56FA\u4F24+\u5C5E\u6027\u8C03\u6574\u503C\u56FA\u4F24）
           { op: 'replace', path: `/\u4EBA\u7269/\u6218\u6597\u5C5E\u6027/\u6B66\u5668\u9762\u677F`, value: { \u4F24\u5BB3\u9AB0: finalDice, \u7B49\u7EA7\u7CFB\u6570: base.\u7B49\u7EA7\u7CFB\u6570, \u56FA\u5B9A\u4F24\u5BB3: finalFixed + attrFixedDmg } }
         );
@@ -7408,7 +7593,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         const armorSlot = isShieldLikeEquip(item) ? '\u76FE\u724C' : item.\u90E8\u4F4D;
         const def = calcArmorDefense(item, armorSlot);
         if (item.\u9632\u5FA1\u529B !== def) {
-          patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${key}/\u9632\u5FA1\u529B`, value: def });
+            patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(key)}/\u9632\u5FA1\u529B`, value: def });
         }
       }
     });
@@ -7419,7 +7604,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
       if (item.\u7C7B\u578B === '\u9996\u9970' && !isSpecialEquippedItem(item)) {
         const def = calcAccessoryDefense(item, item.\u90E8\u4F4D);
         if (item.\u9632\u5FA1\u529B !== def) {
-          patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${key}/\u9632\u5FA1\u529B`, value: def });
+            patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(key)}/\u9632\u5FA1\u529B`, value: def });
         }
       }
     });
@@ -7513,7 +7698,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         if (currentLv !== newLv) {
           patches.push({
             op: 'replace',
-            path: `/\u4EBA\u7269/${slotType}/${skillName}/\u6280\u80FD\u7B49\u7EA7`,
+              path: `/\u4EBA\u7269/${encodeJsonPointerToken(slotType)}/${encodeJsonPointerToken(skillName)}/\u6280\u80FD\u7B49\u7EA7`,
             value: newLv
           });
 
@@ -7528,7 +7713,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
             if (currentDmg !== newDmg) {
               patches.push({
                 op: 'replace',
-                path: `/\u4EBA\u7269/${slotType}/${skillName}/\u4F24\u5BB3\u500D\u7387`,
+              path: `/\u4EBA\u7269/${encodeJsonPointerToken(slotType)}/${encodeJsonPointerToken(skillName)}/\u4F24\u5BB3\u500D\u7387`,
                 value: newDmg
               });
             }
@@ -7539,7 +7724,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
             const newEffect = getSpecialEffectObj({ ...fullSkill, \u5F53\u524D\u7B49\u7EA7: newLv });
             patches.push({
               op: 'replace',
-              path: `/\u4EBA\u7269/${slotType}/${skillName}/\u7279\u6B8A\u6548\u679C`,
+              path: `/\u4EBA\u7269/${encodeJsonPointerToken(slotType)}/${encodeJsonPointerToken(skillName)}/\u7279\u6B8A\u6548\u679C`,
               value: newEffect
             });
           }
@@ -7625,18 +7810,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
     if (!parts.length) return parts;
 
     // \u8FD9\u4E9B\u5BB9\u5668\u7684 key \u6765\u81EA\u7528\u6237/AI\u6587\u672C，\u53EF\u80FD\u5305\u542B "/"，\u9700\u8981\u6309“\u524D\u7F00 + key + \u56FA\u5B9A\u540E\u7F00”\u91CD\u7EC4
-    const dynamicKeyRules = [
-      { prefix: ['\u4EBA\u7269', '\u88C5\u5907\u5217\u8868'], suffixMin: 1 },
-      { prefix: ['\u4EBA\u7269', '\u80CC\u5305', '\u9053\u5177'], suffixMin: 0 },
-      { prefix: ['\u4EBA\u7269', '\u4E3B\u52A8\u6280\u80FD\u69FD'], suffixMin: 1 },
-      { prefix: ['\u4EBA\u7269', '\u89C9\u9192\u6280\u80FD\u69FD'], suffixMin: 1 },
-      { prefix: ['\u4EBA\u7269', '\u8FDE\u643A\u5965\u4E49\u69FD'], suffixMin: 1 },
-      { prefix: ['\u4EBA\u7269', '\u6280\u80FD\u6811', '\u6280\u80FD\u5217\u8868'], suffixMin: 1 },
-      { prefix: ['\u4EFB\u52A1\u5217\u8868'], suffixMin: 0 },
-      { prefix: ['\u7F81\u7ECA\u5217\u8868'], suffixMin: 0 }
-    ];
-
-    for (const rule of dynamicKeyRules) {
+    for (const rule of STATUSBAR_DYNAMIC_PATCH_KEY_RULES) {
       const { prefix, suffixMin } = rule;
       if (parts.length < prefix.length + suffixMin + 1) continue;
       const isMatch = prefix.every((seg, idx) => parts[idx] === seg);
@@ -7654,6 +7828,45 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
     return parts;
   };
 
+  const isStatusBarPatchValuePersisted = (actual, expected) => {
+    if (expected === null || typeof expected !== 'object') return Object.is(actual, expected);
+    if (Array.isArray(expected)) {
+      return Array.isArray(actual)
+        && expected.length === actual.length
+        && expected.every((item, index) => isStatusBarPatchValuePersisted(actual[index], item));
+    }
+    if (!actual || typeof actual !== 'object') return false;
+    return Object.entries(expected).every(([key, value]) => (
+      Object.prototype.hasOwnProperty.call(actual, key)
+      && isStatusBarPatchValuePersisted(actual[key], value)
+    ));
+  };
+
+  const verifyStatusBarPatchWrite = (patchesForWrite) => {
+    const latest = mvuState.mvu.getMvuData({ type: 'message', message_id: 'latest' });
+    const statData = latest?.stat_data;
+    if (!statData) return false;
+    return patchesForWrite.every((patch) => {
+      const pathParts = splitPatchPath(patch.path);
+      if (patch.op === 'remove') return !_.has(statData, pathParts);
+      if (patch.op === 'replace' || patch.op === 'add') {
+        return _.has(statData, pathParts)
+          && isStatusBarPatchValuePersisted(_.get(statData, pathParts), patch.value);
+      }
+      return true;
+    });
+  };
+
+  const scheduleStatusBarRefreshAfterWrite = () => {
+    try { refreshStatusBar(); } catch (e) { }
+    setTimeout(() => {
+      try { refreshStatusBar(); } catch (e) { }
+    }, 80);
+    setTimeout(() => {
+      try { refreshStatusBar(); } catch (e) { }
+    }, 300);
+  };
+
   const applyMvuPatches = async (patches) => {
     if (!Array.isArray(patches) || patches.length === 0) {
       return true;
@@ -7666,13 +7879,28 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
           showToast('error', 'Hệ thống MVU không khả dụng');
           return false;
         }
+        if (!isStatusBarMvuBridgeReady()) {
+          showToast('error', 'Cầu nối MVU Việt chưa sẵn sàng; thao tác đã được hủy an toàn');
+          return false;
+        }
 
         // \u83B7\u53D6\u5F53\u524DMVU\u6570\u636E
-        const mvuData = mvuState.mvu.getMvuData({ type: 'message', message_id: 'latest' });
+        const rawMvuData = mvuState.mvu.getMvuData({ type: 'message', message_id: 'latest' });
+        const mvuData = cloneStatusBarData(rawMvuData);
         if (!mvuData || !mvuData.stat_data) {
           showToast('error', 'Không thể lấy dữ liệu trò chơi');
           return false;
         }
+
+        // Chuẩn hóa qua một vòng Việt -> nội bộ -> Việt để xóa các nhánh key Trung
+        // còn sót từ bản cache cũ. Chính sách va chạm trong helper luôn ưu tiên
+        // nhánh Việt đang là nguồn chuẩn của schema.
+        const preparedBase = prepareStatusBarRuntimeData(mvuData.stat_data);
+        if (!preparedBase || Object.keys(preparedBase).length === 0) {
+          showToast('error', 'Không thể chuẩn hóa dữ liệu MVU Việt');
+          return false;
+        }
+        mvuData.stat_data = restoreStatusBarRuntimeData(preparedBase);
 
         // Ghi về schema Việt: status bar dùng path Trung nội bộ, còn card Việt lưu key Việt.
         const patchesForWrite = patches.map(restoreStatusBarPatchForWrite);
@@ -7689,7 +7917,18 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
 
         // \u4FDD\u5B58\u66F4\u6539
         await mvuState.mvu.replaceMvuData(mvuData, { type: 'message', message_id: 'latest' });
+        let verified = verifyStatusBarPatchWrite(patchesForWrite);
+        if (!verified) {
+          await new Promise(resolve => setTimeout(resolve, 80));
+          verified = verifyStatusBarPatchWrite(patchesForWrite);
+        }
+        if (!verified) {
+          log.error('MVU đã trả về nhưng dữ liệu sau ghi không khớp patch yêu cầu', patchesForWrite);
+          showToast('error', 'MVU không lưu đúng thay đổi; đã dừng để tránh cộng/trừ lặp');
+          return false;
+        }
         log.debug(`Cập nhật dữ liệu MVU thành công, số patch: ${patchesForWrite.length}`);
+        scheduleStatusBarRefreshAfterWrite();
         return true;
       });
       return ok;
@@ -8967,8 +9206,11 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         const rawDisplayLevel = currentLevel + (isLearned ? tierBonus : 0);
         const displayLevel = isAwakening ? Math.min(rawDisplayLevel, 3) : rawDisplayLevel;
 
-        // \u622A\u53D6\u6280\u80FD\u540D\u79F0\u663E\u793A（\u6700\u591A4\u4E2A\u5B57，\u8D85\u8FC7\u663E\u793A...）
-        const displayName = skill.\u540D\u79F0.length > 4 ? skill.\u540D\u79F0.substring(0, 4) + '...' : skill.\u540D\u79F0;
+        // Chỉ dịch nhãn hiển thị; data-skill vẫn giữ tên nội bộ để tra đúng cây kỹ năng.
+        const skillDisplayName = translateStatusBarRuntimeText(skill.\u540D\u79F0 || '');
+        const displayName = skillDisplayName.length > 4
+          ? skillDisplayName.substring(0, 4) + '...'
+          : skillDisplayName;
 
         // \u7B49\u7EA7\u663E\u793A：\u6709\u88C5\u5907\u52A0\u6210\u65F6\u7528\u7EFF\u8272\u6807\u6CE8
         const levelText = isUnlocked
@@ -8979,15 +9221,15 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         const lockBtnTitle = isPinned ? 'Hủy khóa kỹ năng (lần sinh sau có thể thay thế)' : 'Khóa kỹ năng (lần sinh sau sẽ giữ lại)';
         const lockBtnIcon = isPinned ? 'ri-lock-fill' : 'ri-lock-unlock-line';
         return `
-              <div class="skill-node ${statusClass} ${shapeClass} ${isPinned ? 'node-pinned' : ''}" data-skill="${skill.\u540D\u79F0}" data-skill-tier="${skill.\u9636\u4F4D || tier}">
-                <button type="button" class="skill-lock-btn ${isPinned ? 'locked' : ''}" title="${lockBtnTitle}">
+              <div class="skill-node ${statusClass} ${shapeClass} ${isPinned ? 'node-pinned' : ''}" data-skill="${escapeFusionText(skill.\u540D\u79F0)}" data-skill-tier="${escapeFusionText(skill.\u9636\u4F4D || tier)}">
+                <button type="button" class="skill-lock-btn ${isPinned ? 'locked' : ''}" title="${escapeFusionText(lockBtnTitle)}">
                   <i class="${lockBtnIcon}"></i>
                 </button>
                 <div class="node-icon">${skillIconSvg}</div>
                 <div class="node-level">${levelText}</div>
                 ${equipBadge}
-                <div class="node-name">${displayName}</div>
-                <div class="skill-tooltip">${skillDisplayName} (Lv.${displayLevel}/${maxLevel}${tierBonus > 0 && isLearned ? ` [+${tierBonus}]` : ''})</div>
+                <div class="node-name">${escapeFusionText(displayName)}</div>
+                <div class="skill-tooltip">${escapeFusionText(skillDisplayName)} (Lv.${displayLevel}/${maxLevel}${tierBonus > 0 && isLearned ? ` [+${tierBonus}]` : ''})</div>
               </div>
             `;
       }).join('');
@@ -15370,6 +15612,12 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
 
     $panel.on('click', '.compact-attr-grid.allocating .c-attr-card', async function (e) {
       e.stopPropagation();
+      if (attributeMutationInFlight) {
+        showToast('info', 'Đang lưu điểm thuộc tính trước, vui lòng chờ');
+        return;
+      }
+      attributeMutationInFlight = true;
+      try {
       const attrName = String($(this).attr('data-attr') || $(this).data('attr') || '');
       if (!attrName) return;
       const data = fetchLatestMvuData();
@@ -15380,7 +15628,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
       if (pts <= 0) return;
 
       const patches = [
-        { op: 'replace', path: `/\u4EBA\u7269/\u5C5E\u6027/${attrName}`, value: currentBase + 1 },
+          { op: 'replace', path: `/\u4EBA\u7269/\u5C5E\u6027/${encodeJsonPointerToken(attrName)}`, value: currentBase + 1 },
         { op: 'replace', path: '/\u4EBA\u7269/\u5C5E\u6027/\u5C5E\u6027\u70B9', value: pts - 1 }
       ];
 
@@ -15414,6 +15662,9 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         $(this).attr('data-base', currentBase + 1);
         $(this).data('base', currentBase + 1);
         setTimeout(refreshStatusBar, 80);
+      }
+      } finally {
+        attributeMutationInFlight = false;
       }
     });
 
@@ -15552,10 +15803,10 @@ Phải sửa trạng thái kỹ năng tổ hợp trong &lt;json_patch&gt; của 
       ];
       currentNames.forEach((skillName) => {
         if (nextNames.includes(skillName)) return;
-        patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u6280\u80FD\u6811/\u6280\u80FD\u5217\u8868/${skillName}/\u662F\u5426\u88C5\u5907`, value: false });
+            patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u6280\u80FD\u6811/\u6280\u80FD\u5217\u8868/${encodeJsonPointerToken(skillName)}/\u662F\u5426\u88C5\u5907`, value: false });
       });
       nextNames.forEach((skillName) => {
-        patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u6280\u80FD\u6811/\u6280\u80FD\u5217\u8868/${skillName}/\u662F\u5426\u88C5\u5907`, value: true });
+            patches.push({ op: 'replace', path: `/\u4EBA\u7269/\u6280\u80FD\u6811/\u6280\u80FD\u5217\u8868/${encodeJsonPointerToken(skillName)}/\u662F\u5426\u88C5\u5907`, value: true });
       });
       const success = await applyMvuPatches(patches);
       if (!success) return;
@@ -16102,12 +16353,12 @@ Phải sửa trạng thái kỹ năng tổ hợp trong &lt;json_patch&gt; của 
 
         // \u5220\u9664\u9053\u5177
         items.forEach(name => {
-          patches.push({ op: 'remove', path: `/\u4EBA\u7269/\u80CC\u5305/\u9053\u5177/${name}` });
+          patches.push({ op: 'remove', path: `/\u4EBA\u7269/\u80CC\u5305/\u9053\u5177/${encodeJsonPointerToken(name)}` });
         });
 
         // \u5220\u9664\u88C5\u5907\u7BB1\u4E2D\u7684\u88C5\u5907
         equips.forEach(key => {
-          patches.push({ op: 'remove', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${key}` });
+          patches.push({ op: 'remove', path: `/\u4EBA\u7269/\u88C5\u5907\u5217\u8868/${encodeJsonPointerToken(key)}` });
         });
 
         const success = await applyMvuPatches(patches);
@@ -16196,7 +16447,7 @@ Phải sửa trạng thái kỹ năng tổ hợp trong &lt;json_patch&gt; của 
       if (!questName) return;
 
       showPanelConfirm(`Xác nhận xóa nhiệm vụ「${questName}」?`, async () => {
-        const patches = [{ op: 'remove', path: `/\u4EFB\u52A1\u5217\u8868/${questName}` }];
+        const patches = [{ op: 'remove', path: `/\u4EFB\u52A1\u5217\u8868/${encodeJsonPointerToken(questName)}` }];
         const success = await applyMvuPatches(patches);
         if (success) {
           showToast('success', `Đã xóa nhiệm vụ: ${questName}`);
@@ -16374,6 +16625,19 @@ Phải sửa trạng thái kỹ năng tổ hợp trong &lt;json_patch&gt; của 
           try { if (win.eventSource?.off) win.eventSource.off('mvu_data_updated', _mvuHandler); } catch (e) { }
         };
         log.info('Đã đăng ký listener sự kiện mvu_data_updated');
+      }
+      if (typeof win.addEventListener === 'function') {
+        const bridgeReadyHandler = () => {
+          refreshStatusBar();
+          setTimeout(refreshStatusBar, 80);
+        };
+        win.addEventListener('card36:mvu-bridge-ready', bridgeReadyHandler);
+        _cleanupRefs.docEvents.push({
+          target: win,
+          event: 'card36:mvu-bridge-ready',
+          handler: bridgeReadyHandler,
+          options: undefined
+        });
       }
     } catch (e) { log.warn('Đăng ký listener sự kiện MVU thất bại:', e); }
 

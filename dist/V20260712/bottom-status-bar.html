@@ -8447,32 +8447,47 @@
         }
       };
 
+      const isBottomStatusbarMvuBridgeReady = () => {
+        try {
+          const host = getBottomStatusbarBridgeHost();
+          return host.__card36MvuBridgeReady === true
+            && typeof host.__card36PrepareCalculatorRuntimeData === 'function'
+            && typeof host.__card36RestoreCalculatorRuntimeData === 'function';
+        } catch (e) {
+          return false;
+        }
+      };
+
       const prepareBottomStatusbarRuntimeData = (statData) => {
         const cloned = cloneBottomStatusbarData(statData);
         try {
           const host = getBottomStatusbarBridgeHost();
-          if (typeof host.__card36PrepareCalculatorRuntimeData === 'function') {
+          if (isBottomStatusbarMvuBridgeReady()) {
             return host.__card36PrepareCalculatorRuntimeData(cloned);
           }
         } catch (e) {
           try { console.warn('[status-bar] Chuẩn bị dữ liệu status bar thất bại:', e); } catch (_) { }
         }
-        return cloned || {};
+        try { console.warn('[status-bar] Cầu nối MVU Việt chưa sẵn sàng; tạm dừng đọc để tránh dùng nhầm key.'); } catch (_) { }
+        return {};
       };
 
       const restoreBottomStatusbarRuntimeData = (value) => {
         const cloned = cloneBottomStatusbarData(value);
         try {
           const host = getBottomStatusbarBridgeHost();
-          if (typeof host.__card36RestoreCalculatorRuntimeData === 'function') {
+          if (isBottomStatusbarMvuBridgeReady()) {
             return host.__card36RestoreCalculatorRuntimeData(cloned);
           }
         } catch (e) {
           try { console.warn('[status-bar] Khôi phục dữ liệu status bar thất bại:', e); } catch (_) { }
         }
-        return cloned;
+        throw new Error('Cầu nối MVU Việt chưa sẵn sàng; đã hủy ghi dữ liệu.');
       };
 
+      const encodeJsonPointerToken = (token) => String(token === undefined || token === null ? '' : token)
+        .replace(/~/g, '~0')
+        .replace(/\//g, '~1');
       const decodeJsonPointerToken = (token) => String(token || '').replace(/~1/g, '/').replace(/~0/g, '~');
 
       const applyBottomStatusbarPatchToData = (targetData, patch) => {
@@ -8707,39 +8722,117 @@
         input.select();
       });
 
-      const applyMvuPatches = (patches) => {
-        try {
-          if (!mvuState.ready && !mvuState.check()) return false;
-          const mvuData = mvuState.mvu.getMvuData({ type: 'message', message_id: 'latest' });
-          if (!mvuData?.stat_data) return false;
-          const workingData = {
-            ...mvuData,
-            stat_data: prepareBottomStatusbarRuntimeData(mvuData.stat_data)
-          };
-          (Array.isArray(patches) ? patches : []).forEach(patch => applyBottomStatusbarPatchToData(workingData.stat_data, patch));
-          workingData.stat_data = restoreBottomStatusbarRuntimeData(workingData.stat_data);
-          mvuState.mvu.replaceMvuData(workingData, { type: 'message', message_id: 'latest' });
-          return true;
-        } catch (e) { return false; }
+      let bottomStatusbarWriteQueue = Promise.resolve();
+      let bottomStatusbarQueuedWrites = 0;
+
+      const enqueueBottomStatusbarMvuWrite = (writeTask) => {
+        bottomStatusbarQueuedWrites += 1;
+        const queuedTask = bottomStatusbarWriteQueue.then(() => writeTask(), () => writeTask());
+        bottomStatusbarWriteQueue = queuedTask.catch(() => undefined);
+        queuedTask.finally(() => {
+          bottomStatusbarQueuedWrites -= 1;
+          if (bottomStatusbarQueuedWrites <= 0) {
+            bottomStatusbarQueuedWrites = 0;
+            bottomStatusbarWriteQueue = Promise.resolve();
+          }
+        });
+        return queuedTask;
       };
-      // Awaitable MVU patch path used when rendering depends on the completed write.
-      const applyMvuPatchesAndWait = async (patches) => {
+
+      const readBottomStatusbarPath = (root, path) => {
+        const parts = String(path || '').split('/').slice(1).filter(Boolean).map(decodeJsonPointerToken);
+        let current = root;
+        for (const part of parts) {
+          if (!current || typeof current !== 'object' || !Object.prototype.hasOwnProperty.call(current, part)) {
+            return { exists: false, value: undefined };
+          }
+          current = current[part];
+        }
+        return { exists: parts.length > 0, value: current };
+      };
+
+      const isBottomStatusbarValuePersisted = (actual, expected) => {
+        if (expected === null || typeof expected !== 'object') return Object.is(actual, expected);
+        if (Array.isArray(expected)) {
+          return Array.isArray(actual)
+            && actual.length === expected.length
+            && expected.every((item, index) => isBottomStatusbarValuePersisted(actual[index], item));
+        }
+        if (!actual || typeof actual !== 'object') return false;
+        return Object.entries(expected).every(([key, value]) => (
+          Object.prototype.hasOwnProperty.call(actual, key)
+          && isBottomStatusbarValuePersisted(actual[key], value)
+        ));
+      };
+
+      const verifyBottomStatusbarPatchWrite = (patches) => {
+        const latest = mvuState.mvu.getMvuData({ type: 'message', message_id: 'latest' });
+        const internalData = prepareBottomStatusbarRuntimeData(latest?.stat_data || {});
+        if (!internalData || Object.keys(internalData).length === 0) return false;
+        return (Array.isArray(patches) ? patches : []).every((patch) => {
+          const actual = readBottomStatusbarPath(internalData, patch.path);
+          if (patch.op === 'remove') return !actual.exists;
+          if (patch.op === 'replace' || patch.op === 'add') {
+            return actual.exists && isBottomStatusbarValuePersisted(actual.value, patch.value);
+          }
+          return true;
+        });
+      };
+
+      const scheduleBottomStatusbarRefreshAfterWrite = () => {
+        [0, 80, 300].forEach((delay) => {
+          setTimeout(() => {
+            try { _cachedData = null; } catch (e) { }
+            try { refresh(); } catch (e) { }
+          }, delay);
+        });
+      };
+
+      const performBottomStatusbarMvuWrite = async (patches) => {
         try {
           if (!mvuState.ready && !mvuState.check()) return false;
-          const mvuData = mvuState.mvu.getMvuData({ type: 'message', message_id: 'latest' });
+          if (!isBottomStatusbarMvuBridgeReady()) {
+            console.warn('[status-bar] Đã hủy ghi vì cầu nối MVU Việt chưa sẵn sàng.');
+            return false;
+          }
+          const rawMvuData = mvuState.mvu.getMvuData({ type: 'message', message_id: 'latest' });
+          const mvuData = cloneBottomStatusbarData(rawMvuData);
           if (!mvuData?.stat_data) return false;
+          const preparedData = prepareBottomStatusbarRuntimeData(mvuData.stat_data);
+          if (!preparedData || Object.keys(preparedData).length === 0) return false;
           const workingData = {
             ...mvuData,
-            stat_data: prepareBottomStatusbarRuntimeData(mvuData.stat_data)
+            stat_data: preparedData
           };
           (Array.isArray(patches) ? patches : []).forEach(patch => applyBottomStatusbarPatchToData(workingData.stat_data, patch));
           workingData.stat_data = restoreBottomStatusbarRuntimeData(workingData.stat_data);
           await mvuState.mvu.replaceMvuData(workingData, { type: 'message', message_id: 'latest' });
+          let verified = verifyBottomStatusbarPatchWrite(patches);
+          if (!verified) {
+            await new Promise(resolve => setTimeout(resolve, 80));
+            verified = verifyBottomStatusbarPatchWrite(patches);
+          }
+          if (!verified) {
+            console.warn('[status-bar] MVU đã trả về nhưng dữ liệu sau ghi không khớp; dừng để tránh cộng/trừ lặp.', patches);
+            return false;
+          }
+          scheduleBottomStatusbarRefreshAfterWrite();
           return true;
         } catch (e) {
           console.warn('[status-bar] MVU write failed:', e);
           return false;
         }
+      };
+
+      // Awaitable MVU patch path used when rendering depends on the completed write.
+      const applyMvuPatchesAndWait = async (patches) => {
+        const safePatches = Array.isArray(patches) ? patches : [];
+        if (safePatches.length === 0) return true;
+        if ((!mvuState.ready && !mvuState.check()) || !isBottomStatusbarMvuBridgeReady()) {
+          console.warn('[status-bar] Đã hủy ghi vì MVU hoặc cầu nối Việt chưa sẵn sàng.');
+          return false;
+        }
+        return await enqueueBottomStatusbarMvuWrite(() => performBottomStatusbarMvuWrite(safePatches));
       };
       const BOND_BRIEF_PATH_PREFIX = '/\u7f81\u7eca\u5217\u8868/';
       const normalizeBriefDisplayPath = (path) => typeof path === 'string' ? path.trim() : '';
@@ -9100,7 +9193,7 @@
         return null;
       }
 
-      function saveComboConfigState(data, nextState) {
+      async function saveComboConfigState(data, nextState) {
         var patches = [];
         var currentActiveSlots = data?.\u4EBA\u7269?.\u4E3B\u52A8\u6280\u80FD\u69FD || {};
         var nextActiveSlots = buildComboActiveMainSlots(data, nextState);
@@ -9119,21 +9212,21 @@
         patches.push({ op: 'add', path: '/\u4eba\u7269/\u4e3b\u52a8\u6280\u80fd\u69fd', value: nextActiveSlots });
         currentActiveNames.forEach(function (skillName) {
           if (nextActiveNames.includes(skillName)) return;
-          patches.push({ op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${skillName}/\u662f\u5426\u88c5\u5907`, value: false });
+          patches.push({ op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${encodeJsonPointerToken(skillName)}/\u662f\u5426\u88c5\u5907`, value: false });
         });
         nextActiveNames.forEach(function (skillName) {
-          patches.push({ op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${skillName}/\u662f\u5426\u88c5\u5907`, value: true });
+          patches.push({ op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${encodeJsonPointerToken(skillName)}/\u662f\u5426\u88c5\u5907`, value: true });
         });
-        return applyMvuPatches(patches);
+        return await applyMvuPatchesAndWait(patches);
       }
 
-      function setComboSlotAssignment(slotMeta, skillName) {
+      async function setComboSlotAssignment(slotMeta, skillName) {
         var data = fetchLatestMvuData();
         var nextState = getComboEquipState(data);
         var slotArray = getComboSlotArrayRef(nextState, slotMeta);
         if (!slotArray) return false;
         slotArray[slotMeta.slotIndex] = skillName || '';
-        return saveComboConfigState(data, nextState);
+        return await saveComboConfigState(data, nextState);
       }
 
       function openComboGroupConfigurator(focusGroupKey) {
@@ -9233,7 +9326,7 @@
           const currentLevel = skill.\u5F53\u524D\u7B49\u7EA7 || 0;
           if (isUnlocked && currentLevel === 0) {
             // \u81EA\u52A8\u5B66\u4E60：\u8BBE\u4E3A1\u7EA7
-            patches.push({ op: 'add', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${skillName}/\u5f53\u524d\u7b49\u7ea7`, value: 1 });
+            patches.push({ op: 'add', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${encodeJsonPointerToken(skillName)}/\u5f53\u524d\u7b49\u7ea7`, value: 1 });
             // \u5C1D\u8BD5\u81EA\u52A8\u88C5\u5907\u5230\u7A7A\u69FD\u4F4D
             const isAwk = skill.\u9636\u4F4D?.includes('\u89c9\u9192');
             if (skillSystemMode === 'combo' && !isAwk) return;
@@ -9244,7 +9337,7 @@
               if (equippedCount < maxSlots) {
                 patches.push({
                   op: 'add',
-                  path: `/\u4eba\u7269/${slotKey}/${skillName}`,
+                  path: `/\u4eba\u7269/${encodeJsonPointerToken(slotKey)}/${encodeJsonPointerToken(skillName)}`,
                   value: {
                     \u540D\u79F0: skillName,
                     \u7C7B\u578B: skill.\u7C7B\u578B || '\u4e3b\u52a8',
@@ -10082,7 +10175,14 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
       });
       const displayRuntimeLabel = (value) => {
         const text = String(value === undefined || value === null ? '' : value).trim();
-        return STATUSBAR_RUNTIME_LABELS[text] || normalizeQualityName(text) || text;
+        let output = STATUSBAR_RUNTIME_LABELS[text] || normalizeQualityName(text) || text;
+        try {
+          const host = getBottomStatusbarBridgeHost();
+          if (typeof host.__card36TranslateRuntimeText === 'function') {
+            output = host.__card36TranslateRuntimeText(output);
+          }
+        } catch (e) { }
+        return output;
       };
       const STATUSBAR_WORLDVIEW_ALIASES = Object.freeze({
         '\u5200\u5251\u795e\u57df': 'Sword Art Online',
@@ -10184,7 +10284,8 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
         const cd = tierConfig.\u51B7\u5374 || skillData.\u51B7\u5374 || 0;
         const spCost = tierConfig.SP\u6D88\u8017 || 0;
         const requiredLevel = tierConfig.\u4E60\u5F97\u7B49\u7EA7 || 1;
-        const desc = skillData.\u63CF\u8FF0 || '';
+        const skillDisplayName = displayRuntimeLabel(skillName);
+        const desc = displayRuntimeLabel(skillData.\u63CF\u8FF0 || '');
         // Đọc bội suất sát thương đã lưu (từ ô kỹ năng), nếu không có thì dùng giá trị cơ bản để xem trước (không dao động)
         let dmg = skillData.\u4F24\u5BB3\u500D\u7387;
         if (!dmg && level > 0) {
@@ -10195,7 +10296,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
           }
         }
         dmg = dmg || 0;
-        const special = getSpecialEffect(skillData);
+        const special = displayRuntimeLabel(getSpecialEffect(skillData));
         const tierColor = tierColors[tier] || '#95a5a6';
         const charLevel = data?.\u4EBA\u7269?.\u7B49\u7EA7 || 1;
         const isUnlocked = charLevel >= requiredLevel;
@@ -10239,7 +10340,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                 <span class="f-quality">${tierLabel}</span>
                 <span class="f-type">// ${typeLabel}</span>
               </div>
-              <div class="f-title-row"><span class="f-name">${skillName}</span></div>
+              <div class="f-title-row"><span class="f-name">${skillDisplayName}</span></div>
             </div>
             <div class="f-stat-bar">
               <div class="f-mini-stat"><span class="f-ms-label">Cấp</span><span class="f-ms-val">${level} <span style="font-size:0.8em;opacity:0.6">/ ${maxLevel}</span></span></div>
@@ -10269,23 +10370,38 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
         app.insertAdjacentHTML('afterend', html);
         // Tháo
         if (canManageSlot || canManageComboSlot) {
-          document.querySelector('.skill-unequip')?.addEventListener('click', () => {
+          document.querySelector('.skill-unequip')?.addEventListener('click', async (event) => {
             // Cấm đổi kỹ năng khi đang chiến đấu
             if (isInBattle()) { showBattleWarning('Không thể thay kỹ năng trong chiến đấu'); return; }
-            if (canManageComboSlot) {
-              const ok = setComboSlotAssignment(slotMeta, '');
-              if (!ok) return;
-              removePopup();
-              setTimeout(refresh, 100);
-              return;
+            const actionButton = event.currentTarget;
+            if (actionButton?.dataset?.mvuBusy === '1') return;
+            if (actionButton) {
+              actionButton.dataset.mvuBusy = '1';
+              actionButton.disabled = true;
             }
-            applyMvuPatches([
-              { op: 'remove', path: `/\u4eba\u7269/${slotType}/${skillName}` },
-              // Cập nhật đồng bộ trạng thái đang trang bị trong danh sách kỹ năng
-              { op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${skillName}/\u662f\u5426\u88c5\u5907`, value: false }
-            ]);
-            removePopup();
-            setTimeout(refresh, 100);
+            try {
+              if (canManageComboSlot) {
+                const ok = await setComboSlotAssignment(slotMeta, '');
+                if (!ok) return;
+                removePopup();
+                return;
+              }
+              const ok = await applyMvuPatchesAndWait([
+                { op: 'remove', path: `/\u4eba\u7269/${encodeJsonPointerToken(slotType)}/${encodeJsonPointerToken(skillName)}` },
+                // Cập nhật đồng bộ trạng thái đang trang bị trong danh sách kỹ năng
+                { op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${encodeJsonPointerToken(skillName)}/\u662f\u5426\u88c5\u5907`, value: false }
+              ]);
+              if (!ok) {
+                showBattleWarning('Tháo kỹ năng thất bại: dữ liệu MVU chưa được lưu');
+                return;
+              }
+              removePopup();
+            } finally {
+              if (actionButton?.isConnected) {
+                delete actionButton.dataset.mvuBusy;
+                actionButton.disabled = false;
+              }
+            }
           });
         }
         if (canManageSlot || canManageComboSlot) {
@@ -10300,22 +10416,18 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
       };
 
 
-      const clearEquippedSkillSlot = (slotType, replaceSkillName, slotMetaRaw) => {
+      const clearEquippedSkillSlot = async (slotType, replaceSkillName, slotMetaRaw) => {
         if (!replaceSkillName) return false;
         if (isInBattle()) { showBattleWarning('Không thể thay kỹ năng trong chiến đấu'); return false; }
         const slotMeta = parseSlotMeta(slotMetaRaw);
         if (slotMeta && slotMeta.comboSlot) {
-          const ok = setComboSlotAssignment(slotMeta, '');
-          if (ok) setTimeout(refresh, 100);
-          return ok;
+          return await setComboSlotAssignment(slotMeta, '');
         }
         if (!slotType) return false;
-        applyMvuPatches([
-          { op: 'remove', path: `/\u4eba\u7269/${slotType}/${replaceSkillName}` },
-          { op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${replaceSkillName}/\u662f\u5426\u88c5\u5907`, value: false }
+        return await applyMvuPatchesAndWait([
+          { op: 'remove', path: `/\u4eba\u7269/${encodeJsonPointerToken(slotType)}/${encodeJsonPointerToken(replaceSkillName)}` },
+          { op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${encodeJsonPointerToken(replaceSkillName)}/\u662f\u5426\u88c5\u5907`, value: false }
         ]);
-        setTimeout(refresh, 100);
-        return true;
       };
 
       // Bộ chọn kỹ năng
@@ -10378,7 +10490,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
             </div>
             <div class="combo-picker-info">
               <div class="combo-picker-bond-name">Tháo kỹ năng hiện tại</div>
-              <div class="combo-picker-skill-name" style="color:#c0392b">${replaceSkillName} · ${clearSlotLabel}</div>
+              <div class="combo-picker-skill-name" style="color:#c0392b">${displayRuntimeLabel(replaceSkillName)} · ${clearSlotLabel}</div>
             </div>
           </div>`;
         }
@@ -10393,7 +10505,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
           listHtml += `<div class="combo-picker-item" data-equip-skill="${name}" data-slot-type="${slotType}"${pickerSlotMetaAttr}>
             <div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:${tierColor};">${iconSvg}</div>
             <div class="combo-picker-info">
-              <div class="combo-picker-bond-name">${name}</div>
+              <div class="combo-picker-bond-name">${displayRuntimeLabel(name)}</div>
               <div class="combo-picker-skill-name" style="color:var(--text-sub)">${typeLabel} · ${tierLabel} · Lv.${lv}</div>
             </div>
           </div>`;
@@ -10412,31 +10524,41 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
         document.body.insertAdjacentHTML('beforeend', overlayHtml);
         const overlay = document.getElementById('combo-picker-overlay');
         requestAnimationFrame(() => overlay?.classList.add('show'));
-        overlay?.addEventListener('click', (e) => {
+        overlay?.addEventListener('click', async (e) => {
           if (e.target === overlay) { overlay.remove(); return; }
+          if (overlay.dataset.mvuBusy === '1') return;
           const clearItem = e.target.closest('[data-clear-skill-slot]');
           if (clearItem) {
-            const cleared = clearEquippedSkillSlot(clearItem.dataset.slotType, clearItem.dataset.replaceSkill, clearItem.dataset.slotMeta);
-            if (cleared) overlay.remove();
+            overlay.dataset.mvuBusy = '1';
+            try {
+              const cleared = await clearEquippedSkillSlot(clearItem.dataset.slotType, clearItem.dataset.replaceSkill, clearItem.dataset.slotMeta);
+              if (cleared) overlay.remove();
+            } finally {
+              if (overlay.isConnected) delete overlay.dataset.mvuBusy;
+            }
             return;
           }
           const item = e.target.closest('[data-equip-skill]');
           if (!item) return;
-          const equipped = equipSkillToSlot(item.dataset.equipSkill, item.dataset.slotType, replaceSkillName, item.dataset.slotMeta);
-          if (equipped) overlay.remove();
+          overlay.dataset.mvuBusy = '1';
+          try {
+            const equipped = await equipSkillToSlot(item.dataset.equipSkill, item.dataset.slotType, replaceSkillName, item.dataset.slotMeta);
+            if (equipped) overlay.remove();
+          } finally {
+            if (overlay.isConnected) delete overlay.dataset.mvuBusy;
+          }
         });
       };
 
-      const equipSkillToSlot = (skillName, slotType, replaceSkillName, slotMetaRaw) => {
+      const equipSkillToSlot = async (skillName, slotType, replaceSkillName, slotMetaRaw) => {
         // Cấm đổi kỹ năng khi đang chiến đấu
         if (isInBattle()) { showBattleWarning('Không thể thay kỹ năng trong chiến đấu'); return false; }
         const d = fetchLatestMvuData();
         const skill = d?.\u4EBA\u7269?.\u6280\u80FD\u6811?.\u6280\u80FD\u5217\u8868?.[skillName] || {};
         const slotMeta = parseSlotMeta(slotMetaRaw);
         if (slotMeta && slotMeta.comboSlot) {
-          const ok = setComboSlotAssignment(slotMeta, skillName);
+          const ok = await setComboSlotAssignment(slotMeta, skillName);
           if (!ok) return false;
-          setTimeout(refresh, 100);
           return true;
         }
         const slotConfig = getSkillSlotConfig(d);
@@ -10460,19 +10582,18 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
         if (skill.\u53EC\u5524\u7269\u540D\u79F0) slotData.\u53EC\u5524\u7269\u540D\u79F0 = skill.\u53EC\u5524\u7269\u540D\u79F0;
         const patches = [];
         if (replaceSkillName) {
-          patches.push({ op: 'remove', path: `/\u4eba\u7269/${slotType}/${replaceSkillName}` });
+          patches.push({ op: 'remove', path: `/\u4eba\u7269/${encodeJsonPointerToken(slotType)}/${encodeJsonPointerToken(replaceSkillName)}` });
           // Cập nhật đồng bộ trạng thái đang trang bị của kỹ năng bị thay thế
-          patches.push({ op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${replaceSkillName}/\u662f\u5426\u88c5\u5907`, value: false });
+          patches.push({ op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${encodeJsonPointerToken(replaceSkillName)}/\u662f\u5426\u88c5\u5907`, value: false });
         }
-        patches.push({ op: 'add', path: `/\u4eba\u7269/${slotType}/${skillName}`, value: slotData });
+        patches.push({ op: 'add', path: `/\u4eba\u7269/${encodeJsonPointerToken(slotType)}/${encodeJsonPointerToken(skillName)}`, value: slotData });
         // Cập nhật đồng bộ trạng thái đang trang bị trong danh sách kỹ năng
-        patches.push({ op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${skillName}/\u662f\u5426\u88c5\u5907`, value: true });
-        const applied = applyMvuPatches(patches);
+        patches.push({ op: 'replace', path: `/\u4eba\u7269/\u6280\u80fd\u6811/\u6280\u80fd\u5217\u8868/${encodeJsonPointerToken(skillName)}/\u662f\u5426\u88c5\u5907`, value: true });
+        const applied = await applyMvuPatchesAndWait(patches);
         if (!applied) {
           showBattleWarning('Trang bị kỹ năng thất bại: dữ liệu MVU chưa sẵn sàng');
           return false;
         }
-        setTimeout(refresh, 100);
         return true;
       };
 
@@ -10782,7 +10903,8 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                   <div class="bd-combat-list">
                     ${equipped.map(([k, v]) => {
                   const qColor = getQualityColor(v.\u54C1\u8D28);
-                  const nameHtml = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${v.\u540D\u79F0 || k}</span>` : `<span style="color: ${qColor};">${v.\u540D\u79F0 || k}</span>`;
+                  const equipDisplayName = displayRuntimeLabel(v.\u540D\u79F0 || k);
+                  const nameHtml = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${equipDisplayName}</span>` : `<span style="color: ${qColor};">${equipDisplayName}</span>`;
                   return `<div class="bd-combat-wrapper">
                         <div class="bd-combat-item" data-type="equip" data-bond-name="${name}" data-equip-key="${k}" data-info='${JSON.stringify(v).replace(/'/g, "&#39;")}' onclick="toggleCombatDetail(this)" style="border-left: 3px solid ${qColor};">
                           ${nameHtml}<span>${displayRuntimeLabel(v.\u90E8\u4F4D || '')}</span>
@@ -10798,7 +10920,8 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                   <div class="bd-combat-list">
                     ${inBox.map(([k, v]) => {
                   const qColor = getQualityColor(v.\u54C1\u8D28);
-                  const nameHtml = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${v.\u540D\u79F0 || k}</span>` : `<span style="color: ${qColor};">${v.\u540D\u79F0 || k}</span>`;
+                  const equipDisplayName = displayRuntimeLabel(v.\u540D\u79F0 || k);
+                  const nameHtml = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${equipDisplayName}</span>` : `<span style="color: ${qColor};">${equipDisplayName}</span>`;
                   return `<div class="bd-combat-wrapper">
                         <div class="bd-combat-item" data-type="equip" data-bond-name="${name}" data-equip-key="${k}" data-info='${JSON.stringify(v).replace(/'/g, "&#39;")}' onclick="toggleCombatDetail(this)" style="border-left: 3px solid ${qColor}; opacity: 0.7;">
                           ${nameHtml}<span>${displayRuntimeLabel(v.\u90E8\u4F4D || '')} 📦</span>
@@ -10814,7 +10937,8 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                   <div class="bd-combat-list">
                     ${Object.entries(equips).map(([k, v]) => {
                   const qColor = getQualityColor(v.\u54C1\u8D28);
-                  const nameHtml = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${v.\u540D\u79F0 || k}</span>` : `<span style="color: ${qColor};">${v.\u540D\u79F0 || k}</span>`;
+                  const equipDisplayName = displayRuntimeLabel(v.\u540D\u79F0 || k);
+                  const nameHtml = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${equipDisplayName}</span>` : `<span style="color: ${qColor};">${equipDisplayName}</span>`;
                   return `<div class="bd-combat-wrapper">
                         <div class="bd-combat-item" data-type="equip" data-bond-name="${name}" data-equip-key="${k}" data-info='${JSON.stringify(v).replace(/'/g, "&#39;")}' onclick="toggleCombatDetail(this)" style="border-left: 3px solid ${qColor};">
                           ${nameHtml}<span>${displayRuntimeLabel(v.\u90E8\u4F4D || '')}</span>
@@ -10833,7 +10957,8 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                   ${Object.entries(skills).map(([k, v]) => {
               const qStyle = getQualityBadgeStyle(v.\u54C1\u8D28);
               const itemStyle = qStyle ? ` style="border-left: 3px solid ${qStyle.color};"` : '';
-              const nameInner = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${k}</span>` : k;
+              const skillDisplayName = displayRuntimeLabel(k);
+              const nameInner = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${skillDisplayName}</span>` : skillDisplayName;
               return `
                     <div class="bd-combat-wrapper">
                       <div class="bd-combat-item" data-type="skill" data-info='${JSON.stringify({ \u540D\u79F0: k, ...v }).replace(/'/g, "&#39;")}' onclick="toggleCombatDetail(this)"${itemStyle}>
@@ -10853,7 +10978,8 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                   ${Object.entries(comboSkills).map(([k, v]) => {
               const qStyle = getQualityBadgeStyle(v.\u54C1\u8D28);
               const itemStyle = qStyle ? ` style="border-left: 3px solid ${qStyle.color};"` : '';
-              const nameInner = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${k}</span>` : k;
+              const comboDisplayName = displayRuntimeLabel(k);
+              const nameInner = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${comboDisplayName}</span>` : comboDisplayName;
               return `
                     <div class="bd-combat-wrapper" style="width: 100%;">
                       <div class="bd-combat-item bd-combo-skill" data-type="combo" data-info='${JSON.stringify({ \u540D\u79F0: k, ...v }).replace(/'/g, "&#39;")}' onclick="toggleCombatDetail(this)"${itemStyle}>
@@ -10895,27 +11021,31 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
         }
         const shareExpToggle = pane.querySelector('.bond-share-checkbox[data-detail-bond-share-exp]');
         if (shareExpToggle) {
-          shareExpToggle.addEventListener('change', function (e) {
+          shareExpToggle.addEventListener('change', async function (e) {
             e.stopPropagation();
+            if (this.dataset.mvuBusy === '1') return;
             const encodedName = this.dataset.detailBondShareExp || '';
             const bondName = decodeURIComponent(encodedName || '');
             if (!bondName) return;
             const nextValue = this.checked;
-            const success = applyMvuPatches([
-              { op: 'add', path: `/\u7f81\u7eca\u5217\u8868/${bondName}/\u5206\u4eab\u7ecf\u9a8c`, value: nextValue }
-            ]);
-            if (!success) {
-              this.checked = !nextValue;
-              return;
+            this.dataset.mvuBusy = '1';
+            this.disabled = true;
+            try {
+              const success = await applyMvuPatchesAndWait([
+                { op: 'add', path: `/\u7f81\u7eca\u5217\u8868/${encodeJsonPointerToken(bondName)}/\u5206\u4eab\u7ecf\u9a8c`, value: nextValue }
+              ]);
+              if (!success) this.checked = !nextValue;
+            } finally {
+              delete this.dataset.mvuBusy;
+              this.disabled = false;
             }
-            _cachedData = null;
-            setTimeout(refresh, 80);
           });
         }
         const detailVisibleToggle = pane.querySelector('.bond-detail-visible-checkbox[data-detail-bond-visible]');
         if (detailVisibleToggle) {
-          detailVisibleToggle.addEventListener('change', function (e) {
+          detailVisibleToggle.addEventListener('change', async function (e) {
             e.stopPropagation();
+            if (this.dataset.mvuBusy === '1') return;
             const encodedName = this.dataset.detailBondVisible || '';
             const bondName = decodeURIComponent(encodedName || '');
             if (!bondName) return;
@@ -10927,22 +11057,26 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
             let nextPaths = getBriefDisplayPathList(latestData).filter(path => path !== bondBriefPath);
             if (!shouldShowDetail) nextPaths.push(bondBriefPath);
 
-            const success = applyMvuPatches([{
-              op: 'add',
-              path: '/\u7cfb\u7edf\u914d\u7f6e/\u7b80\u8be6\u663e\u793a',
-              value: {
-                ...currentConfig,
-                \u7B80\u8981\u663E\u793A\u8DEF\u5F84: Array.from(new Set(nextPaths))
+            this.dataset.mvuBusy = '1';
+            this.disabled = true;
+            try {
+              const success = await applyMvuPatchesAndWait([{
+                op: 'add',
+                path: '/\u7cfb\u7edf\u914d\u7f6e/\u7b80\u8be6\u663e\u793a',
+                value: {
+                  ...currentConfig,
+                  \u7B80\u8981\u663E\u793A\u8DEF\u5F84: Array.from(new Set(nextPaths))
+                }
+              }]);
+              if (!success) {
+                this.checked = !shouldShowDetail;
+                return;
               }
-            }]);
-            if (!success) {
-              this.checked = !shouldShowDetail;
-              return;
+              showStatusNotice(shouldShowDetail ? 'success' : 'info', shouldShowDetail ? `Đã khôi phục hiển thị hồ sơ「${bondName}」` : `Đã ẩn và khóa hồ sơ「${bondName}」`);
+            } finally {
+              delete this.dataset.mvuBusy;
+              this.disabled = false;
             }
-
-            showStatusNotice(shouldShowDetail ? 'success' : 'info', shouldShowDetail ? `Đã khôi phục hiển thị hồ sơ「${bondName}」` : `Đã ẩn và khóa hồ sơ「${bondName}」`);
-            _cachedData = null;
-            setTimeout(refresh, 80);
           });
         }
       };
@@ -11008,18 +11142,18 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
             const bonusStr = Object.entries(data.\u5C5E\u6027\u52A0\u6210).map(([k, v]) => `<span style="background:rgba(59,66,89,0.08);padding:2px 6px;border-radius:4px;margin-right:4px;font-weight:600;">${displayRuntimeLabel(k)}<span style="color:#e74c3c;">+${v}</span></span>`).join('');
             detailHtml += `<div class="bd-combat-detail-row"><span class="label">Thuộc tính</span><span class="value">${bonusStr}</span></div>`;
           }
-          if (data.\u6548\u679C) detailHtml += `<div class="bd-combat-detail-row effect-row"><span class="label">Hiệu quả</span><span class="value">${data.\u6548\u679C}</span></div>`;
-          if (data.\u63CF\u8FF0) detailHtml += `<div class="bd-combat-detail-desc">${data.\u63CF\u8FF0}</div>`;
+          if (data.\u6548\u679C) detailHtml += `<div class="bd-combat-detail-row effect-row"><span class="label">Hiệu quả</span><span class="value">${displayRuntimeLabel(data.\u6548\u679C)}</span></div>`;
+          if (data.\u63CF\u8FF0) detailHtml += `<div class="bd-combat-detail-desc">${displayRuntimeLabel(data.\u63CF\u8FF0)}</div>`;
         } else if (type === 'combo') {
           if (data.\u54C1\u8D28) detailHtml += `<div class="bd-combat-detail-row"><span class="label">Phẩm chất</span><span class="value" style="color: ${qColor}; font-weight: 700;">${data.\u54C1\u8D28}</span></div>`;
           if (data.\u7C7B\u578B) detailHtml += `<div class="bd-combat-detail-row"><span class="label">Loại</span><span class="value" style="color: #e67e22;">${displaySkillType(data.\u7C7B\u578B)}</span></div>`;
-          if (data.\u6548\u679C) detailHtml += `<div class="bd-combat-detail-row effect-row"><span class="label">Hiệu quả</span><span class="value" style="color: #d35400; background: rgba(243, 156, 18, 0.06);">${data.\u6548\u679C}</span></div>`;
-          if (data.\u63CF\u8FF0) detailHtml += `<div class="bd-combat-detail-desc" style="color: #b8860b; background: rgba(243, 156, 18, 0.04);">${data.\u63CF\u8FF0}</div>`;
+          if (data.\u6548\u679C) detailHtml += `<div class="bd-combat-detail-row effect-row"><span class="label">Hiệu quả</span><span class="value" style="color: #d35400; background: rgba(243, 156, 18, 0.06);">${displayRuntimeLabel(data.\u6548\u679C)}</span></div>`;
+          if (data.\u63CF\u8FF0) detailHtml += `<div class="bd-combat-detail-desc" style="color: #b8860b; background: rgba(243, 156, 18, 0.04);">${displayRuntimeLabel(data.\u63CF\u8FF0)}</div>`;
         } else {
           if (data.\u54C1\u8D28) detailHtml += `<div class="bd-combat-detail-row"><span class="label">Phẩm chất</span><span class="value" style="color: ${qColor}; font-weight: 700;">${data.\u54C1\u8D28}</span></div>`;
           if (data.\u7C7B\u578B) detailHtml += `<div class="bd-combat-detail-row"><span class="label">Loại</span><span class="value">${displaySkillType(data.\u7C7B\u578B)}</span></div>`;
-          if (data.\u6548\u679C) detailHtml += `<div class="bd-combat-detail-row effect-row"><span class="label">Hiệu quả</span><span class="value">${data.\u6548\u679C}</span></div>`;
-          if (data.\u63CF\u8FF0) detailHtml += `<div class="bd-combat-detail-desc">${data.\u63CF\u8FF0}</div>`;
+          if (data.\u6548\u679C) detailHtml += `<div class="bd-combat-detail-row effect-row"><span class="label">Hiệu quả</span><span class="value">${displayRuntimeLabel(data.\u6548\u679C)}</span></div>`;
+          if (data.\u63CF\u8FF0) detailHtml += `<div class="bd-combat-detail-desc">${displayRuntimeLabel(data.\u63CF\u8FF0)}</div>`;
         }
         detailHtml += '</div>';
 
@@ -11104,8 +11238,8 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                 <div class="bd-card">
                    <div class="bd-card-title"><i class="ri-shirt-line"></i> Ngoại hình</div>
                    <div class="bd-info-row">
-                      <div class="bd-info-item"><span>Ngoại hình</span><span>${data.\u5916\u8C8C || 'Chưa ghi'}</span></div>
-                      <div class="bd-info-item"><span>Trang phục</span><span>${data.\u7740\u88C5 || 'Chưa ghi'}</span></div>
+                      <div class="bd-info-item"><span>Ngoại hình</span><span>${displayRuntimeLabel(data.\u5916\u8C8C || 'Chưa ghi')}</span></div>
+                      <div class="bd-info-item"><span>Trang phục</span><span>${displayRuntimeLabel(data.\u7740\u88C5 || 'Chưa ghi')}</span></div>
                    </div>
                 </div>
                 
@@ -11119,7 +11253,8 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                 <div class="bd-combat-list">
                   ${Object.entries(equips).map(([k, v]) => {
               const qColor = getQC(v.\u54C1\u8D28);
-              const nameHtml = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${v.\u540D\u79F0 || k}</span>` : `<span style="color: ${qColor};">${v.\u540D\u79F0 || k}</span>`;
+              const equipDisplayName = displayRuntimeLabel(v.\u540D\u79F0 || k);
+              const nameHtml = normalizeQualityName(v.\u54C1\u8D28) === 'Thần thoại' ? `<span class="myth-gradient-text">${equipDisplayName}</span>` : `<span style="color: ${qColor};">${equipDisplayName}</span>`;
               return `
                     <div class="bd-combat-wrapper">
                       <div class="bd-combat-item" data-type="equip" data-info='${JSON.stringify(v).replace(/'/g, "&#39;")}' onclick="toggleCombatDetail(this)" style="border-left: 3px solid ${qColor};">
@@ -11136,7 +11271,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                   ${Object.entries(skills).map(([k, v]) => `
                     <div class="bd-combat-wrapper">
                       <div class="bd-combat-item" data-type="skill" data-info='${JSON.stringify({ \u540D\u79F0: k, ...v }).replace(/'/g, "&#39;")}' onclick="toggleCombatDetail(this)">
-                        <span>${k}</span><span>${displaySkillType(v.\u7C7B\u578B || '')}</span>
+                        <span>${displayRuntimeLabel(k)}</span><span>${displaySkillType(v.\u7C7B\u578B || '')}</span>
                       </div>
                     </div>`).join('')}
                 </div>
@@ -11148,7 +11283,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                   ${Object.entries(comboSkills).map(([k, v]) => `
                     <div class="bd-combat-wrapper" style="width: 100%;">
                       <div class="bd-combat-item bd-combo-skill" data-type="combo" data-info='${JSON.stringify({ \u540D\u79F0: k, ...v }).replace(/'/g, "&#39;")}' onclick="toggleCombatDetail(this)">
-                        <span><i class="ri-links-line" style="color: #f39c12; margin-right: 4px;"></i>${k}</span><span style="color: #e67e22;">${displaySkillType(v.\u7C7B\u578B || 'Liên kết')}</span>
+                        <span><i class="ri-links-line" style="color: #f39c12; margin-right: 4px;"></i>${displayRuntimeLabel(k)}</span><span style="color: #e67e22;">${displaySkillType(v.\u7C7B\u578B || 'Liên kết')}</span>
                       </div>
                     </div>`).join('')}
                 </div>
@@ -11225,7 +11360,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
           okText: 'Xác nhận đổi tên',
           cancelText: 'Hủy',
           maxLength: 48
-        }).then(({ confirmed, value }) => {
+        }).then(async ({ confirmed, value }) => {
           if (!confirmed) return;
 
           const newName = String(value || '').trim();
@@ -11235,9 +11370,9 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
           if (assets[newName]) return showBattleWarning('Đã tồn tại tài sản trùng tên');
 
           const targetAsset = assets[oldName];
-          const success = applyMvuPatches([
-            { op: 'add', path: `/\u6838\u5fc3\u8d44\u4ea7/${newName}`, value: targetAsset },
-            { op: 'remove', path: `/\u6838\u5fc3\u8d44\u4ea7/${oldName}` }
+          const success = await applyMvuPatchesAndWait([
+            { op: 'add', path: `/\u6838\u5fc3\u8d44\u4ea7/${encodeJsonPointerToken(newName)}`, value: targetAsset },
+            { op: 'remove', path: `/\u6838\u5fc3\u8d44\u4ea7/${encodeJsonPointerToken(oldName)}` }
           ]);
 
           if (success) {
@@ -11246,21 +11381,18 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
               _activeBusinessSubTabs[newName] = _activeBusinessSubTabs[oldName];
               delete _activeBusinessSubTabs[oldName];
             }
-            _cachedData = null;
-            setTimeout(refresh, 100);
           }
         });
       };
       window.deleteNearbyPerson = (name) => {
         showBattleConfirm(`Xác nhận xóa「${name}」?`, { title: 'Xác nhận xóa', okText: 'Xác nhận xóa', cancelText: 'Hủy' })
-          .then((confirmed) => {
+          .then(async (confirmed) => {
             if (!confirmed) return;
-            const success = applyMvuPatches([
-              { op: 'remove', path: `/\u9644\u8fd1\u7684\u4eba/${name}` }
+            const success = await applyMvuPatchesAndWait([
+              { op: 'remove', path: `/\u9644\u8fd1\u7684\u4eba/${encodeJsonPointerToken(name)}` }
             ]);
             if (success) {
               closeNearbyDetail();
-              setTimeout(refresh, 100);
             }
           });
       };
@@ -11276,16 +11408,12 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
         const label = labelMap[rumorTab] || 'phân loại này';
 
         showBattleConfirm(`Xác nhận xóa một lượt toàn bộ tin đồn trong「${label}」?`, { title: 'Xác nhận dọn sạch', okText: 'Xác nhận dọn sạch', cancelText: 'Hủy' })
-          .then((confirmed) => {
+          .then(async (confirmed) => {
             if (!confirmed) return;
-            const success = applyMvuPatches([
+            await applyMvuPatchesAndWait([
               { op: 'remove', path: targetPath },
               { op: 'add', path: targetPath, value: {} }
             ]);
-            if (success) {
-              _cachedData = null;
-              setTimeout(refresh, 100);
-            }
           });
       };
 
@@ -11801,7 +11929,8 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
               const iconSvg = getSkillSvg(type, tier);
               const lv = skill.\u6280\u80FD\u7B49\u7EA7 || fullSkill.\u5F53\u524D\u7B49\u7EA7 || 1;
               const isCooling = skill.\u51B7\u5374\u4E2D === true;
-              const dName = sName.length > 4 ? sName.slice(0, 4) + '…' : sName;
+              const translatedSkillName = displayRuntimeLabel(sName);
+              const dName = translatedSkillName.length > 4 ? translatedSkillName.slice(0, 4) + '…' : translatedSkillName;
               const cls = `skill-slot ${isAwk ? 'awakening ' : ''}${slotExtraClass} active`.trim();
               let cdOverlay = '';
               if (isCooling) {
@@ -11822,7 +11951,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                 </div>
                 ${placeLvBadgeOutside ? lvBadgeHTML : ''}
                 <div class="skill-slot-name">${dName}</div>
-                <div class="skill-tooltip">${sName} Lv.${lv}</div>
+                <div class="skill-tooltip">${translatedSkillName} Lv.${lv}</div>
               </div>`;
             } else {
               const cls = `skill-slot ${isAwk ? 'awakening ' : ''}${slotExtraClass} empty`.trim();
@@ -11920,7 +12049,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
               <div class="${cpFillCls}" style="height:${cpPct}%"></div>
             </div>
             <div class="skill-slot-name combo-name">${dName}</div>
-            <div class="skill-tooltip">${skillName}（${bondName}）</div>
+              <div class="skill-tooltip">${displayRuntimeLabel(skillName)}（${displayRuntimeLabel(bondName)}）</div>
           </div>`;
         } else {
           comboHTML = `<div class="skill-slot-wrapper"><div class="skill-slot combo-ultimate empty" data-action="combo-pick" style="cursor:pointer">
@@ -11984,7 +12113,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
             return `<div class="summon-bar">
               <div class="summon-bar-icon"><i class="${icon}"></i></div>
               <div class="summon-bar-info">
-                <div class="summon-bar-name">${sName}</div>
+              <div class="summon-bar-name">${displayRuntimeLabel(sName)}</div>
                 <div class="summon-bar-meta">
                   <div class="summon-bar-hp-track"><div class="summon-bar-hp-fill" style="width:${hpPct}%"></div></div>
                   <span class="summon-bar-hp-text">${hp}/${hpMax}</span>
@@ -13312,10 +13441,10 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
                     <span class="f-quality" style="color:#d4a017">Áo nghĩa liên kết</span>
                     <span class="f-type">// ${comboType}</span>
                   </div>
-                  <div class="f-title-row"><span class="f-name">${skillName}</span></div>
+                  <div class="f-title-row"><span class="f-name">${displayRuntimeLabel(skillName)}</span></div>
                 </div>
                 <div class="f-stat-bar">
-                  <div class="f-mini-stat"><span class="f-ms-label">Đồng đội</span><span class="f-ms-val" style="color:#d4a017">${partner}</span></div>
+                  <div class="f-mini-stat"><span class="f-ms-label">Đồng đội</span><span class="f-ms-val" style="color:#d4a017">${displayRuntimeLabel(partner)}</span></div>
                 </div>
                 <div class="f-content">
                   ${dataRowsHtml ? `<div class="f-data-group">${dataRowsHtml}</div>` : ''}
@@ -13336,14 +13465,23 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
             document.body.insertAdjacentHTML('beforeend', html);
             requestAnimationFrame(() => document.getElementById('bottom-popup')?.classList.add('show'));
             // \u5378\u4E0B\u6309\u94AE
-            document.querySelector('.combo-unequip')?.addEventListener('click', () => {
+            document.querySelector('.combo-unequip')?.addEventListener('click', async (event) => {
               // \u6218\u6597\u4E2D\u7981\u6B62\u66F4\u6362\u6280\u80FD
               if (isInBattle()) { showBattleWarning('Không thể thay kỹ năng trong chiến đấu'); return; }
-              applyMvuPatches([
+              const actionButton = event.currentTarget;
+              if (actionButton?.dataset?.mvuBusy === '1') return;
+              if (actionButton) {
+                actionButton.dataset.mvuBusy = '1';
+                actionButton.disabled = true;
+              }
+              const ok = await applyMvuPatchesAndWait([
                 { op: 'replace', path: '/\u4eba\u7269/\u8fde\u643a\u5965\u4e49\u69fd', value: {} }
               ]);
-              removePopup();
-              setTimeout(refresh, 100);
+              if (ok) removePopup();
+              else if (actionButton?.isConnected) {
+                delete actionButton.dataset.mvuBusy;
+                actionButton.disabled = false;
+              }
             });
             // \u66F4\u6362\u6309\u94AE
             document.querySelector('.combo-change')?.addEventListener('click', () => {
@@ -13356,13 +13494,13 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
           });
         });
         // \u8FDE\u643A\u5965\u4E49\u9009\u62E9\u5668
-        const equipCombo = (bondName, skillName) => {
+        const equipCombo = async (bondName, skillName) => {
           // \u6218\u6597\u4E2D\u7981\u6B62\u66F4\u6362\u6280\u80FD
           if (isInBattle()) { showBattleWarning('Không thể thay kỹ năng trong chiến đấu'); return; }
           const d = fetchLatestMvuData();
           const bond = d?.\u7F81\u7ECA\u5217\u8868?.[bondName];
           const sData = bond?.\u8FDE\u643A\u5965\u4E49?.[skillName] || {};
-          applyMvuPatches([
+          return await applyMvuPatchesAndWait([
             {
               op: 'replace', path: '/\u4eba\u7269/\u8fde\u643a\u5965\u4e49\u69fd', value: {
                 \u4F19\u4F34: bondName, \u6280\u80FD\u540D: skillName,
@@ -13370,7 +13508,6 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
               }
             }
           ]);
-          setTimeout(refresh, 100);
         };
         const openComboPicker = () => {
           document.getElementById('combo-picker-overlay')?.remove();
@@ -13392,8 +13529,8 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
             listHtml += `<div class="combo-picker-item${isCurrent ? ' current' : ''}" data-bond="${bondName}" data-skill="${skillName}">
               ${avatarHtml}
               <div class="combo-picker-info">
-                <div class="combo-picker-bond-name">${bondName}</div>
-                <div class="combo-picker-skill-name">${skillName}</div>
+                 <div class="combo-picker-bond-name">${displayRuntimeLabel(bondName)}</div>
+                 <div class="combo-picker-skill-name">${displayRuntimeLabel(skillName)}</div>
               </div>
               ${isCurrent ? '<i class="ri-check-line" style="color:#d4a017;font-size:1rem;"></i>' : ''}
             </div>`;
@@ -13407,12 +13544,15 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
           document.body.insertAdjacentHTML('beforeend', overlayHtml);
           const overlay = document.getElementById('combo-picker-overlay');
           requestAnimationFrame(() => overlay?.classList.add('show'));
-          overlay?.addEventListener('click', (e) => {
+          overlay?.addEventListener('click', async (e) => {
             if (e.target === overlay) { overlay.remove(); return; }
+            if (overlay.dataset.mvuBusy === '1') return;
             const item = e.target.closest('.combo-picker-item');
             if (!item) return;
-            equipCombo(item.dataset.bond, item.dataset.skill);
-            overlay.remove();
+            overlay.dataset.mvuBusy = '1';
+            const ok = await equipCombo(item.dataset.bond, item.dataset.skill);
+            if (ok) overlay.remove();
+            else if (overlay.isConnected) delete overlay.dataset.mvuBusy;
           });
         };
         // \u7A7A\u69FD\u70B9\u51FB → \u6253\u5F00\u9009\u62E9\u5668
@@ -13605,7 +13745,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
           event.preventDefault();
           event.stopPropagation();
           if (isInBattle()) {
-            showBattleWarning('\u6218\u6597\u4e2d\u65e0\u6cd5\u66f4\u6362\u6280\u80fd');
+            showBattleWarning('Không thể thay kỹ năng trong chiến đấu');
             return;
           }
           openSkillPicker(slot.dataset.slotType, '', slot.dataset.slotMeta);
@@ -13624,7 +13764,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
             const $ = win.jQuery || window.jQuery;
             const $textarea = $ ? $(win.document).find('#send_textarea') : null;
             if ($textarea?.length) {
-              const text = `\u91ca\u653e${skillName}`;
+              const text = `Thi triển ${displayRuntimeLabel(skillName)}`;
               const current = $textarea.val() || '';
               if (!current.includes(text)) {
                 $textarea.val((current.trim() ? current + '\n' : '') + text);
@@ -13651,6 +13791,10 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
       let _refreshing = false;
       let _refreshPending = false;
       const refresh = async () => {
+        if (bottomStatusbarQueuedWrites > 0) {
+          _refreshPending = true;
+          return;
+        }
         if (_refreshing) {
           _refreshPending = true;
           return;
@@ -13773,6 +13917,15 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
       try {
         const win = getParent();
         if (win.eventSource?.on) win.eventSource.on('mvu_data_updated', refresh);
+      } catch (e) { }
+      try {
+        const bridgeHost = getBottomStatusbarBridgeHost();
+        if (!isBottomStatusbarMvuBridgeReady() && typeof bridgeHost.addEventListener === 'function') {
+          bridgeHost.addEventListener('card36:mvu-bridge-ready', () => {
+            _cachedData = null;
+            refresh();
+          }, { once: true });
+        }
       } catch (e) { }
       refresh();
       setInterval(refresh, 3000);
@@ -14084,11 +14237,11 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
         throw new Error('Không có giao diện AI khả dụng. Hãy kiểm tra thiết lập sinh toàn cục của SillyTavern trước.');
       }
 
-      function dungeonSetVar(params) {
+      async function dungeonSetVar(params) {
         const key = params && params.key;
         if (!key) throw new Error('Thiếu tên biến');
-        const path = '/' + String(key).split('.').filter(Boolean).join('/');
-        const ok = applyMvuPatches([{ op: 'replace', path, value: params.value }]);
+        const path = '/' + String(key).split('.').filter(Boolean).map(encodeJsonPointerToken).join('/');
+        const ok = await applyMvuPatchesAndWait([{ op: 'replace', path, value: params.value }]);
         if (!ok) throw new Error('Ghi biến thất bại (MVU chưa sẵn sàng)');
         return true;
       }
@@ -14198,7 +14351,7 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
           let result;
           if (msg.action === 'get_context') result = dungeonGetContext(msg.params || {});
           else if (msg.action === 'llm') result = await dungeonLLM(msg.params || {});
-          else if (msg.action === 'set_var') result = dungeonSetVar(msg.params || {});
+          else if (msg.action === 'set_var') result = await dungeonSetVar(msg.params || {});
           else if (msg.action === 'save_worldbook') result = await dungeonSaveWorldbook(msg.params || {});
           else if (msg.action === 'delete_worldbook') result = await dungeonDeleteWorldbook(msg.params || {});
           else if (msg.action === 'send_message') result = dungeonSendMessage(msg.params || {});
