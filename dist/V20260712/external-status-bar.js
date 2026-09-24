@@ -148,8 +148,8 @@ import './htlper-calculator.js';
     ['\u89C9\u9192\u4E09', 'Thức tỉnh ba'],
     ['\u89C9\u9192', 'Thức tỉnh'],
     ['\u57FA\u7840', 'Nền tảng'],
-    ['\u8F6C\u804C', 'Chuyển nghề'],
-    ['\u8FDB\u9636', 'Tiến giai'],
+    ['\u8F6C\u804C', 'Chuyển chức'],
+    ['\u8FDB\u9636', 'Nâng cao'],
     ['\u5FC5\u6740', 'Tất sát'],
     ['\u5965\u4E49', 'Áo nghĩa'],
     ['\u795E\u5668', 'Thần khí'],
@@ -891,8 +891,8 @@ import './htlper-calculator.js';
   // 阶 vị: giữ key nội bộ tiếng Trung, chỉ đổi nhãn hiển thị sang tiếng Việt.
   const TIER_NAME_MAP = {
     '\u57FA\u7840': 'Nền tảng',
-    '\u8F6C\u804C': 'Chuyển nghề',
-    '\u8FDB\u9636': 'Tiến giai',
+    '\u8F6C\u804C': 'Chuyển chức',
+    '\u8FDB\u9636': 'Nâng cao',
     '\u5FC5\u6740': 'Tất sát',
     '\u5965\u4E49': 'Áo nghĩa',
     '\u89C9\u9192\u4E00': 'Thức tỉnh một',
@@ -1763,8 +1763,9 @@ import './htlper-calculator.js';
     if (!skill) return { success: false, msg: 'Kỹ năng không tồn tại' };
     if ((skill.\u5F53\u524D\u7B49\u7EA7 || 0) === 0) return { success: false, msg: 'Kỹ năng chưa học' };
 
-    const tier = TIER_CONFIG[skill.\u9636\u4F4D];
-    const isAwakening = skill.\u9636\u4F4D.includes('\u89C9\u9192');
+    const skillTier = normalizeSkillTierKey(skill.\u9636\u4F4D) || '\u57FA\u7840';
+    const tier = TIER_CONFIG[skillTier];
+    const isAwakening = skillTier.includes('\u89C9\u9192');
     const slotKey = isAwakening ? '\u89C9\u9192\u6280\u80FD\u69FD' : '\u4E3B\u52A8\u6280\u80FD\u69FD';
     const latestDataForAuto = fetchLatestMvuData();
     const slotConfig = getSkillSlotConfig(latestDataForAuto);
@@ -1787,7 +1788,7 @@ import './htlper-calculator.js';
     const currentData = fetchLatestMvuData();
     const \u88C5\u5907\u5217\u8868 = currentData?.\u4EBA\u7269?.\u88C5\u5907\u5217\u8868 || {};
     const equipBonuses = collectAllEquipBonuses(\u88C5\u5907\u5217\u8868);
-    const tierBonus = equipBonuses[skill.\u9636\u4F4D] || 0;
+    const tierBonus = equipBonuses[skillTier] || 0;
     const effectiveLevel = isAwakening ? Math.min(skill.\u5F53\u524D\u7B49\u7EA7 + tierBonus, 3) : skill.\u5F53\u524D\u7B49\u7EA7 + tierBonus;
     const combatMode = getCombatValueMode(currentData);
     const initialDamage = calcSkillDamage({ ...skill, \u5F53\u524D\u7B49\u7EA7: effectiveLevel }, combatMode);
@@ -1799,7 +1800,7 @@ import './htlper-calculator.js';
       \u4F24\u5BB3\u500D\u7387: initialDamage,
       \u4F24\u5BB3\u6210\u957F\u503C: calcFixedSkillDamageStep(skill, initialDamage, effectiveLevel, DAMAGE_VERSION, combatMode),
       \u4F24\u5BB3\u500D\u7387\u7248\u672C: DAMAGE_VERSION,
-      \u9636\u4F4D: skill.\u9636\u4F4D,
+      \u9636\u4F4D: skillTier,
       \u53EC\u5524\u7269\u540D\u79F0: skill.\u53EC\u5524\u7269\u540D\u79F0 || '',
       \u7279\u6B8A\u6548\u679C: getSpecialEffectObj({ ...skill, \u5F53\u524D\u7B49\u7EA7: effectiveLevel }),
       \u63CF\u8FF0: skill.\u63CF\u8FF0 || ''
@@ -1884,7 +1885,7 @@ import './htlper-calculator.js';
         const baseLevel = skill.\u5F53\u524D\u7B49\u7EA7 || 0;
         if (baseLevel === 0) continue;
         // 计算装备加成后的实际等级（觉醒技能上限3）
-        const tier = skill.\u9636\u4F4D || '\u57FA\u7840';
+        const tier = normalizeSkillTierKey(skill.\u9636\u4F4D) || '\u57FA\u7840';
         const equipBonus = equipBonuses[tier] || 0;
         const isAwakening = tier.includes('\u89C9\u9192');
         const newLevel = isAwakening ? Math.min(baseLevel + equipBonus, 3) : baseLevel + equipBonus;
@@ -1904,7 +1905,7 @@ import './htlper-calculator.js';
    */
   const unequipSkillFromSlot = (skillName, skillTree, \u4EBA\u7269) => {
     const skill = skillTree.\u6280\u80FD\u5217\u8868[skillName];
-    const isAwakening = skill?.\u9636\u4F4D?.includes('\u89C9\u9192');
+    const isAwakening = normalizeSkillTierKey(skill?.\u9636\u4F4D).includes('\u89C9\u9192');
     const slotKey = isAwakening ? '\u89C9\u9192\u6280\u80FD\u69FD' : '\u4E3B\u52A8\u6280\u80FD\u69FD';
 
     if (!\u4EBA\u7269[slotKey][skillName]) {
@@ -2284,7 +2285,7 @@ Chỉ xuất JSON, theo cấu trúc ví dụ bên dưới.
   const SKILL_TREE_TIER_KEYS = new Set([
     'Tier1', 'Tier2', 'Tier3', 'Tier4', 'Tier5', '\u89C9\u9192', 'Thức tỉnh',
     '\u57FA\u7840', '\u8F6C\u804C', '\u8FDB\u9636', '\u5FC5\u6740', '\u5965\u4E49', '\u89C9\u9192\u4E00', '\u89C9\u9192\u4E8C', '\u89C9\u9192\u4E09',
-    'Nền tảng', 'Chuyển nghề', 'Tiến giai', 'Tất sát', 'Áo nghĩa',
+    'Cơ bản', 'Nền tảng', 'Chuyển chức', 'Chuyển nghề', 'Nâng cao', 'Tiến giai', 'Tất sát', 'Áo nghĩa',
     'Thức tỉnh một', 'Thức tỉnh hai', 'Thức tỉnh ba'
   ]);
   const SKILL_LOCK_STORAGE_KEY = `${SCRIPT_ID}_skill_locks_v1`;
@@ -2295,8 +2296,8 @@ Chỉ xuất JSON, theo cấu trúc ví dụ bên dưới.
     '\u89C9\u9192': '\u89C9\u9192', '\u89C9\u91921': '\u89C9\u9192\u4E00', '\u89C9\u91922': '\u89C9\u9192\u4E8C', '\u89C9\u91923': '\u89C9\u9192\u4E09',
     '\u57FA\u7840': '\u57FA\u7840', '\u8F6C\u804C': '\u8F6C\u804C', '\u8FDB\u9636': '\u8FDB\u9636', '\u5FC5\u6740': '\u5FC5\u6740', '\u5965\u4E49': '\u5965\u4E49',
     '\u89C9\u9192\u4E00': '\u89C9\u9192\u4E00', '\u89C9\u9192\u4E8C': '\u89C9\u9192\u4E8C', '\u89C9\u9192\u4E09': '\u89C9\u9192\u4E09',
-    'Nền tảng': '\u57FA\u7840', 'Cơ sở': '\u57FA\u7840',
-    'Chuyển nghề': '\u8F6C\u804C',
+    'Cơ bản': '\u57FA\u7840', 'Nền tảng': '\u57FA\u7840', 'Cơ sở': '\u57FA\u7840',
+    'Chuyển chức': '\u8F6C\u804C', 'Chuyển nghề': '\u8F6C\u804C',
     'Tiến giai': '\u8FDB\u9636', 'Nâng cao': '\u8FDB\u9636',
     'Tất sát': '\u5FC5\u6740', 'Tuyệt kỹ': '\u5FC5\u6740',
     'Áo nghĩa': '\u5965\u4E49',
@@ -2337,6 +2338,21 @@ Chỉ xuất JSON, theo cấu trúc ví dụ bên dưới.
   const normalizeSkillTierKey = (tierKey) => {
     const key = String(tierKey || '').trim();
     return SKILL_TIER_NORMALIZE_MAP[key] || key;
+  };
+
+  // Save cũ có thể trộn nhãn Việt trước đây (`Chuyển nghề/Tiến giai`)
+  // với nhãn hiện hành (`Chuyển chức/Nâng cao`). Runtime chỉ dùng enum
+  // nội bộ để mọi phép cộng trang bị và giới hạn cấp tra cùng một khóa.
+  // Chỉ chuẩn hóa bản clone khi chạy; không tự ghi đè save game.
+  const normalizeRuntimeSkillTreeTiers = (runtimeData) => {
+    const skillList = runtimeData?.\u4EBA\u7269?.\u6280\u80FD\u6811?.\u6280\u80FD\u5217\u8868;
+    if (!skillList || typeof skillList !== 'object' || Array.isArray(skillList)) return runtimeData;
+    Object.values(skillList).forEach((skill) => {
+      if (!skill || typeof skill !== 'object' || Array.isArray(skill)) return;
+      const normalizedTier = normalizeSkillTierKey(skill.\u9636\u4F4D);
+      if (normalizedTier) skill.\u9636\u4F4D = normalizedTier;
+    });
+    return runtimeData;
   };
 
   const normalizeSkillTypeKey = (typeKey) => {
@@ -2773,7 +2789,9 @@ Chỉ xuất JSON, theo cấu trúc ví dụ bên dưới.
       'Tier1': '\u57FA\u7840', 'Tier2': '\u8F6C\u804C', 'Tier3': '\u8FDB\u9636',
       'Tier4': '\u5FC5\u6740', 'Tier5': '\u5965\u4E49',
       '\u89C9\u91921': '\u89C9\u9192\u4E00', '\u89C9\u91922': '\u89C9\u9192\u4E8C', '\u89C9\u91923': '\u89C9\u9192\u4E09',
-      'Nền tảng': '\u57FA\u7840', 'Chuyển nghề': '\u8F6C\u804C', 'Tiến giai': '\u8FDB\u9636',
+      'Cơ bản': '\u57FA\u7840', 'Nền tảng': '\u57FA\u7840',
+      'Chuyển chức': '\u8F6C\u804C', 'Chuyển nghề': '\u8F6C\u804C',
+      'Nâng cao': '\u8FDB\u9636', 'Tiến giai': '\u8FDB\u9636',
       'Tất sát': '\u5FC5\u6740', 'Áo nghĩa': '\u5965\u4E49',
       'Thức tỉnh': '\u89C9\u9192', 'Thức tỉnh một': '\u89C9\u9192\u4E00', 'Thức tỉnh hai': '\u89C9\u9192\u4E8C', 'Thức tỉnh ba': '\u89C9\u9192\u4E09',
       // 兼容原始数据直接使用中文阶位名
@@ -4373,7 +4391,7 @@ ${lockedSkillsJson}
           "category": "Phần III: “Thủy Triều Trăng Đen”",
           "prerequisite": "Long Tộc III · Chương Tamamo-no-Mae",
           "location": "Cực Lạc Quán Osaka",
-          "summary": "Minamoto no Chisei dẫn Cục Thi Hành đột kích Cực Lạc Quán, tổng bộ Osaka của Mãnh Quỷ Chúng; cuộc thanh trừ xoay quanh Sakurai Kogure, Vương Tướng và chiến tranh hai phái, trong khi nguy cơ Bạch Vương hồi sinh thật sự vẫn âm thầm thúc đẩy sau màn."
+          "summary": "Minamoto Chisei dẫn Cục Thi Hành đột kích Cực Lạc Quán, tổng bộ Osaka của Mãnh Quỷ Chúng; cuộc thanh trừ xoay quanh Sakurai Kogure, Vương Tướng và chiến tranh hai phái, trong khi nguy cơ Bạch Vương hồi sinh thật sự vẫn âm thầm thúc đẩy sau màn."
         },
         {
           "order": "14",
@@ -4389,7 +4407,7 @@ ${lockedSkillsJson}
           "category": "Phần III: “Thủy Triều Trăng Đen”",
           "prerequisite": "Long Tộc III · Chương Khách sạn tình nhân",
           "location": "Tháp Tokyo",
-          "summary": "Vương Tướng, Tachibana Masamune, Minamoto no Chisei và Kazama Ruri cùng tụ ở Tháp Tokyo. Kagemusha, tử thị hình rồng, cái chết của Sakura và chân tướng hai anh em đẩy mọi tuyến về Giếng Đỏ."
+          "summary": "Vương Tướng, Tachibana Masamune, Minamoto Chisei và Kazama Ruri cùng tụ ở Tháp Tokyo. Kagemusha, tử thị hình rồng, cái chết của Sakura và chân tướng hai anh em đẩy mọi tuyến về Giếng Đỏ."
         },
         {
           "order": "16",
@@ -5002,7 +5020,7 @@ ${lockedSkillsJson}
     const comboSlotMetaRaw = data.__comboSlotMetaRaw || '';
     const isComboSlotPopup = !!comboSlotMetaRaw;
     const baseLevel = data.\u5F53\u524D\u7B49\u7EA7 || data.\u6280\u80FD\u7B49\u7EA7 || 0;
-    const tier = data.\u9636\u4F4D || '\u57FA\u7840';
+    const tier = normalizeSkillTierKey(data.\u9636\u4F4D) || '\u57FA\u7840';
     const tierConfig = TIER_CONFIG[tier] || {};
     const maxLevel = tierConfig.\u7B49\u7EA7\u4E0A\u9650 || data.\u7B49\u7EA7\u4E0A\u9650 || 1;
     const type = data.\u7C7B\u578B || '\u4E3B\u52A8';
@@ -5478,6 +5496,7 @@ ${lockedSkillsJson}
     'Thể chất': '\u4F53\u8D28',
     'Trí lực': '\u667A\u529B',
     'Cảm nhận': '\u611F\u77E5',
+    'Cảm giác': '\u611F\u77E5',
     'Mị lực': '\u9B45\u529B',
     'Toàn kỹ năng': '\u5168\u6280\u80FD',
     'Cơ bản': '\u57FA\u7840',
@@ -5485,6 +5504,7 @@ ${lockedSkillsJson}
     'Chuyển chức': '\u8F6C\u804C',
     'Chuyển nghề': '\u8F6C\u804C',
     'Nâng cao': '\u8FDB\u9636',
+    'Tiến giai': '\u8FDB\u9636',
     'Tuyệt sát': '\u5FC5\u6740',
     'Tất sát': '\u5FC5\u6740',
     'Áo nghĩa': '\u5965\u4E49',
@@ -7487,13 +7507,14 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
       const bonus = eq.\u5C5E\u6027\u52A0\u6210 || {};
       Object.entries(bonus).forEach(([key, val]) => {
         const v = parseFloat(val) || 0;
-        if (key === '\u5168\u6280\u80FD') {
+        const normalizedKey = normalizeSkillTierKey(normalizeEquipShopBonusKey(key));
+        if (normalizedKey === '\u5168\u6280\u80FD') {
           // \u5C55\u5F00\u4E3A\u57FA\u7840~\u5965\u4E49\u5404\u52A0\u5BF9\u5E94\u6570\u503C
           ALL_SKILL_TIERS.forEach(tier => {
             totals[tier] = (totals[tier] || 0) + v;
           });
-        } else if (BONUS_ATTR_MAP[key] || SKILL_TIER_KEYS.includes(key)) {
-          totals[key] = (totals[key] || 0) + v;
+        } else if (BONUS_ATTR_MAP[normalizedKey] || SKILL_TIER_KEYS.includes(normalizedKey)) {
+          totals[normalizedKey] = (totals[normalizedKey] || 0) + v;
         }
       });
     });
@@ -7950,7 +7971,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
       if (mvuState.ready || mvuState.check()) {
         const mvuData = mvuState.mvu.getMvuData({ type: 'message', message_id: 'latest' });
         if (mvuData?.stat_data && Object.keys(mvuData.stat_data).length > 0) {
-          return prepareStatusBarRuntimeData(mvuData.stat_data);
+          return normalizeRuntimeSkillTreeTiers(prepareStatusBarRuntimeData(mvuData.stat_data));
         }
       }
     } catch (error) {
@@ -8667,7 +8688,8 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         log.warn(`[Cây kỹ năng] Bỏ qua dữ liệu kỹ năng không hợp lệ: ${skillName}`);
         return;
       }
-      const tier = TIER_CONFIG[normalizeSkillTierKey(skill.\u9636\u4F4D)];
+      const normalizedTier = normalizeSkillTierKey(skill.\u9636\u4F4D);
+      const tier = TIER_CONFIG[normalizedTier];
       if (!tier) return;
 
       const isUnlocked = charLevel >= tier.\u4E60\u5F97\u7B49\u7EA7;
@@ -8680,7 +8702,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
         log.info(`Tự học kỹ năng: ${skillName}`);
 
         // \u5C1D\u8BD5\u81EA\u52A8\u88C5\u5907\u5230\u7A7A\u69FD\u4F4D
-        const isAwakening = skill.\u9636\u4F4D?.includes('\u89C9\u9192');
+        const isAwakening = normalizedTier.includes('\u89C9\u9192');
         if (skillSystemMode === 'combo' && !isAwakening) {
           return;
         }
@@ -8694,12 +8716,12 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
 
           // \u5982\u679C\u8FD8\u6709\u7A7A\u69FD\u4F4D，\u81EA\u52A8\u88C5\u5907
           if (equippedCount < maxSlots) {
-            const tierConfig = TIER_CONFIG[skill.\u9636\u4F4D] || {};
+            const tierConfig = TIER_CONFIG[normalizedTier] || {};
             // \u8BA1\u7B97\u88C5\u5907\u6280\u80FD\u7B49\u7EA7\u52A0\u6210
             const autoEquip\u88C5\u5907\u5217\u8868 = latestDataForAuto?.\u4EBA\u7269?.\u88C5\u5907\u5217\u8868 || {};
             const autoEquipBonuses = collectAllEquipBonuses(autoEquip\u88C5\u5907\u5217\u8868);
-            const autoTierBonus = autoEquipBonuses[skill.\u9636\u4F4D] || 0;
-            const autoIsAwakening = skill.\u9636\u4F4D?.includes('\u89C9\u9192');
+            const autoTierBonus = autoEquipBonuses[normalizedTier] || 0;
+            const autoIsAwakening = normalizedTier.includes('\u89C9\u9192');
             const autoEffectiveLevel = autoIsAwakening ? Math.min(1 + autoTierBonus, 3) : 1 + autoTierBonus;
             const autoInitialDamage = calcSkillDamage({ ...skill, \u5F53\u524D\u7B49\u7EA7: autoEffectiveLevel }, autoCombatMode);
             \u4EBA\u7269[slotKey][skillName] = {
@@ -8710,7 +8732,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
               \u4F24\u5BB3\u500D\u7387: autoInitialDamage,
               \u4F24\u5BB3\u6210\u957F\u503C: calcFixedSkillDamageStep(skill, autoInitialDamage, autoEffectiveLevel, DAMAGE_VERSION, autoCombatMode),
               \u4F24\u5BB3\u500D\u7387\u7248\u672C: DAMAGE_VERSION,
-              \u9636\u4F4D: skill.\u9636\u4F4D,
+              \u9636\u4F4D: normalizedTier,
               \u53EC\u5524\u7269\u540D\u79F0: skill.\u53EC\u5524\u7269\u540D\u79F0 || '',
               \u7279\u6B8A\u6548\u679C: getSpecialEffectObj({ ...skill, \u5F53\u524D\u7B49\u7EA7: autoEffectiveLevel }),
               \u63CF\u8FF0: skill.\u63CF\u8FF0 || ''
@@ -15058,7 +15080,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
                     <div class="c-attr-score">INT</div>
                   </div>
                   <div class="c-attr-card">
-                    <div class="c-attr-name">Cảm giác</div>
+                    <div class="c-attr-name">Cảm nhận</div>
                     <div class="c-attr-mod">10</div>
                     <div class="c-attr-score">WIS</div>
                   </div>

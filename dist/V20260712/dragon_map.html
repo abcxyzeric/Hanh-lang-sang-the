@@ -1547,13 +1547,12 @@
     async function loadLayerData(layerIdx) {
       if (layerDataCache[layerIdx]) return layerDataCache[layerIdx];
       const cfg = LAYER_CONFIGS[layerIdx];
-      // 1. Tùy chọn fetch từ CDN (hiện để trống, giữ đồng nhất với bản Amber Sword)
-      if (cfg.cdnUrl) {
+      // 1. Tùy chọn fetch từ CDN nếu có cfg.cdnUrl
+      if (cfg && cfg.cdnUrl) {
         try {
           const resp = await fetch(cfg.cdnUrl);
           if (resp.ok) {
             const text = await resp.text();
-            // Định dạng file JS: var XXX = {...}; tách phần JSON
             const match = text.match(/=\s*(\{[\s\S]*\})\s*;?\s*$/);
             if (match) {
               const json = JSON.parse(match[1]);
@@ -1564,9 +1563,36 @@
           console.warn(`Tải tầng ${layerIdx + 1} từ CDN thất bại:`, e.message);
         }
       }
-      // 2. Dùng biến toàn cục đã được dragon_mapdata.js cùng thư mục nạp
-      const localData = window[cfg.localVar];
+
+      // 2. Dùng biến toàn cục đã được dragon_mapdata.js nạp (window hoặc window.parent)
+      let localData = window[cfg?.localVar] || window.MAP_JSON_DATA || window.parent?.MAP_JSON_DATA;
       if (localData && localData.mapData) { layerDataCache[layerIdx] = localData; return localData; }
+
+      // 3. Chờ script nạp bất đồng bộ nếu chưa xong (tối đa 2 giây)
+      for (let i = 0; i < 40; i++) {
+        localData = window[cfg?.localVar] || window.MAP_JSON_DATA || window.parent?.MAP_JSON_DATA;
+        if (localData && localData.mapData) { layerDataCache[layerIdx] = localData; return localData; }
+        await new Promise(r => setTimeout(r, 50));
+      }
+
+      // 4. Fallback cuối cùng: fetch trực tiếp file './dragon_mapdata.js'
+      try {
+        const resp = await fetch('./dragon_mapdata.js');
+        if (resp.ok) {
+          const text = await resp.text();
+          const match = text.match(/=\s*(\{[\s\S]*\})\s*;?\s*$/);
+          if (match) {
+            const json = JSON.parse(match[1]);
+            if (json && json.mapData) {
+              layerDataCache[layerIdx] = json;
+              window.MAP_JSON_DATA = json;
+              return json;
+            }
+          }
+        }
+      } catch (e) {
+        console.warn('Fallback fetch dragon_mapdata.js thất bại:', e.message);
+      }
       return null;
     }
       // Chủ đề nền của từng tầng
@@ -1794,19 +1820,48 @@
         window.alert(reason);
       }
       function buildSpawnSelectionPayload(node) {
+        const name = node.name || '';
+        const continent = getLayerDisplayName(currentLayerIndex);
+        const tier = node.tier || '';
+        const danger = node.dangerLevel || '';
+        const terrain = node.newLandscape || node.physicalConsequences?.terrain || node.summary || '';
+        const daily = node.peopleDaily || node.brief || node.summary || '';
+        const threat = node.monsters || node.environmentalHazards || node.danger || '';
+        const placeType = (typeConfig[node.type] || typeConfig.poi || {}).label || '';
+        const nodeId = node.id || '';
         return {
-          Tên: node.name || '',
-          '\u5927\u9646': getLayerDisplayName(currentLayerIndex),
-          '\u533A\u57DF': node.name || '',
-          '\u573A\u6240': node.name || '',
-          Tầng: node.tier || '',
-          '\u5730\u533A\u7B49\u7EA7': node.dangerLevel || '',
-          '\u5371\u9669\u7B49\u7EA7': node.dangerLevel || '',
-          'Đặc trưng địa mạo': node.newLandscape || node.physicalConsequences?.terrain || node.summary || '',
-          'Mô tả khu dân cư': node.peopleDaily || node.brief || node.summary || '',
-          'Mối đe dọa xung quanh': node.monsters || node.environmentalHazards || node.danger || '',
-          'Loại địa điểm': (typeConfig[node.type] || typeConfig.poi || {}).label || '',
-          'ID node': node.id || '',
+          '\u540d\u79f0': name,
+          Tên: name,
+          tên: name,
+          name: name,
+          '\u5927\u9646': continent,
+          'Đại lục': continent,
+          '\u533A\u57DF': name,
+          'Khu vực': name,
+          '\u573A\u6240': name,
+          'Địa điểm': name,
+          '\u5C42\u7EA7': tier,
+          Tầng: tier,
+          tier: tier,
+          '\u5730\u533A\u7B49\u7EA7': danger,
+          'Cấp khu vực': danger,
+          levelRange: danger,
+          '\u5371\u9669\u7B49\u7EA7': danger,
+          'Mức nguy hiểm': danger,
+          '\u5730\u8C8C\u7279\u5F81': terrain,
+          'Đặc trưng địa mạo': terrain,
+          '\u805A\u843D\u63cf\u8ff0': daily,
+          'Mô tả khu dân cư': daily,
+          desc: daily,
+          '\u5468\u8FB9\u5A01\u80C1': threat,
+          'Mối đe dọa xung quanh': threat,
+          '\u5730\u70B9\u7c7b\u578b': placeType,
+          'Loại địa điểm': placeType,
+          type: placeType,
+          '\u8282\u70B9ID': nodeId,
+          'ID node': nodeId,
+          id: nodeId,
+          '\u5730\u56FE\u5C42\u7EA7': currentLayerIndex,
           'Tầng bản đồ': currentLayerIndex
         };
       }

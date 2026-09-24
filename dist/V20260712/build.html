@@ -10826,7 +10826,7 @@
                 const amberSpawnMapFrame = ref(null);
                 const amberMapEmbedLoading = ref(true);
                 const amberMapEmbedSrcdoc = ref('');
-                const OPENING_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@7d802fc/dist/V20260712/';
+                const OPENING_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@dde2a69/dist/V20260712/';
                 const OPENING_MAP_ASSET_VERSION = '20260723-review-map-fix-1';
                 const openingAssetUrl = (fileName, version = OPENING_MAP_ASSET_VERSION) => `${OPENING_CDN_BASE_URL}${fileName}?v=${version}`;
                 const amberMapDebugUrl = openingAssetUrl('amber_sword_worldmap.html');
@@ -14955,23 +14955,23 @@
 
                 function normalizeCommonSpawnSelection(rawSpawn) {
                     if (!rawSpawn || typeof rawSpawn !== 'object') return null;
-                    const name = String(rawSpawn.\u540d\u79f0 || rawSpawn.name || rawSpawn.\u573A\u6240 || '').trim();
+                    const name = String(rawSpawn.\u540d\u79f0 || rawSpawn['Tên'] || rawSpawn['tên'] || rawSpawn.name || rawSpawn.\u573A\u6240 || rawSpawn['Địa điểm'] || '').trim();
                     if (!name) return null;
-                    const levelRange = rawSpawn.levelRange ?? rawSpawn.\u5730\u533A\u7B49\u7EA7 ?? '';
+                    const levelRange = rawSpawn.levelRange ?? rawSpawn.\u5730\u533A\u7B49\u7EA7 ?? rawSpawn['Cấp khu vực'] ?? '';
                     return {
                         \u540d\u79f0: name,
-                        \u5927\u9646: String(rawSpawn.\u5927\u9646 || '').trim(),
-                        \u533A\u57DF: String(rawSpawn.\u533A\u57DF || '').trim(),
-                        \u573A\u6240: String(rawSpawn.\u573A\u6240 || name).trim(),
-                        \u5C42\u7EA7: String(rawSpawn.\u5C42\u7EA7 || rawSpawn.tier || '').trim(),
+                        \u5927\u9646: String(rawSpawn.\u5927\u9646 || rawSpawn['Đại lục'] || '').trim(),
+                        \u533A\u57DF: String(rawSpawn.\u533A\u57DF || rawSpawn['Khu vực'] || '').trim(),
+                        \u573A\u6240: String(rawSpawn.\u573A\u6240 || rawSpawn['Địa điểm'] || name).trim(),
+                        \u5C42\u7EA7: String(rawSpawn.\u5C42\u7EA7 || rawSpawn['Tầng'] || rawSpawn.tier || '').trim(),
                         \u5730\u533A\u7B49\u7EA7: typeof levelRange === 'number' ? levelRange : String(levelRange).trim(),
-                        \u5371\u9669\u7B49\u7EA7: String(rawSpawn.\u5371\u9669\u7B49\u7EA7 || '').trim(),
-                        \u5730\u8C8C\u7279\u5F81: String(rawSpawn.\u5730\u8C8C\u7279\u5F81 || '').trim(),
-                        \u805A\u843D\u63cf\u8ff0: String(rawSpawn.\u805A\u843D\u63cf\u8ff0 || rawSpawn.desc || '').trim(),
-                        \u5468\u8FB9\u5A01\u80C1: String(rawSpawn.\u5468\u8FB9\u5A01\u80C1 || '').trim(),
-                        \u5730\u70B9\u7c7b\u578b: String(rawSpawn.type || rawSpawn.\u5730\u70B9\u7c7b\u578b || '').trim(),
-                        \u8282\u70B9ID: String(rawSpawn.\u8282\u70B9ID || '').trim(),
-                        \u5730\u56FE\u5C42\u7EA7: Number.isFinite(Number(rawSpawn.\u5730\u56FE\u5C42\u7EA7)) ? Number(rawSpawn.\u5730\u56FE\u5C42\u7EA7) : null
+                        \u5371\u9669\u7B49\u7EA7: String(rawSpawn.\u5371\u9669\u7B49\u7EA7 || rawSpawn['Mức nguy hiểm'] || '').trim(),
+                        \u5730\u8C8C\u7279\u5F81: String(rawSpawn.\u5730\u8C8C\u7279\u5F81 || rawSpawn['Đặc trưng địa mạo'] || '').trim(),
+                        \u805A\u843D\u63cf\u8ff0: String(rawSpawn.\u805A\u843D\u63cf\u8ff0 || rawSpawn['Mô tả khu dân cư'] || rawSpawn.desc || '').trim(),
+                        \u5468\u8FB9\u5A01\u80C1: String(rawSpawn.\u5468\u8FB9\u5A01\u80C1 || rawSpawn['Mối đe dọa xung quanh'] || '').trim(),
+                        \u5730\u70B9\u7c7b\u578b: String(rawSpawn.type || rawSpawn.\u5730\u70B9\u7c7b\u578b || rawSpawn['Loại địa điểm'] || '').trim(),
+                        \u8282\u70B9ID: String(rawSpawn.\u8282\u70B9ID || rawSpawn['ID node'] || rawSpawn.id || '').trim(),
+                        \u5730\u56FE\u5C42\u7EA7: Number.isFinite(Number(rawSpawn.\u5730\u56FE\u5C42\u7EA7 ?? rawSpawn['Tầng bản đồ'])) ? Number(rawSpawn.\u5730\u56FE\u5C42\u7EA7 ?? rawSpawn['Tầng bản đồ']) : null
                     };
                 }
 
@@ -16378,8 +16378,8 @@
                     return list.find(i => i.name === character.identity);
                 });
                 const STARTER_SHOP_REMOTE_URLS = Object.freeze([
-                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@7d802fc/dist/V20260712/start_equipment_shop.json?v=20260724-mvu-runtime-1',
-                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@7d802fc/dist/V20260712/start_equipment_shop_v1_3.json?v=20260724-mvu-runtime-1'
+                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@dde2a69/dist/V20260712/start_equipment_shop.json?v=20260724-mvu-runtime-2',
+                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@dde2a69/dist/V20260712/start_equipment_shop_v1_3.json?v=20260724-mvu-runtime-2'
                 ]);
                 const STARTER_SHOP_DEFAULT_PRICE_MAP = Object.freeze({
                     \u666E\u901A: 0,
@@ -18844,15 +18844,85 @@ Phó Huy Ninh chớp mắt với bạn, chờ hồi đáp của bạn.
                 const SKILL_TIER_KEY_MAP = {
                     'Tier1': '\u57FA\u7840', 'Tier2': '\u8F6C\u804C', 'Tier3': '\u8FDB\u9636',
                     'Tier4': '\u5FC5\u6740', 'Tier5': '\u5965\u4E49',
+                    'tier1': '\u57FA\u7840', 'tier2': '\u8F6C\u804C', 'tier3': '\u8FDB\u9636',
+                    'tier4': '\u5FC5\u6740', 'tier5': '\u5965\u4E49',
+                    // Vietnamese aliases
+                    'Cơ bản': '\u57FA\u7840', 'cơ bản': '\u57FA\u7840', 'Co ban': '\u57FA\u7840', 'co ban': '\u57FA\u7840',
+                    'Chuyển chức': '\u8F6C\u804C', 'chuyển chức': '\u8F6C\u804C', 'Chuyen chuc': '\u8F6C\u804C', 'chuyen chuc': '\u8F6C\u804C',
+                    'Chuyển nghề': '\u8F6C\u804C', 'chuyển nghề': '\u8F6C\u804C',
+                    'Nâng cao': '\u8FDB\u9636', 'nâng cao': '\u8FDB\u9636', 'Nang cao': '\u8FDB\u9636', 'nang cao': '\u8FDB\u9636',
+                    'Tiến giai': '\u8FDB\u9636', 'tiến giai': '\u8FDB\u9636',
+                    'Tuyệt sát': '\u5FC5\u6740', 'tuyệt sát': '\u5FC5\u6740', 'Tuyet sat': '\u5FC5\u6740', 'tuyet sat': '\u5FC5\u6740',
+                    'Tất sát': '\u5FC5\u6740', 'tất sát': '\u5FC5\u6740',
+                    'Áo nghĩa': '\u5965\u4E49', 'áo nghĩa': '\u5965\u4E49', 'Ao nghia': '\u5965\u4E49', 'ao nghia': '\u5965\u4E49',
+                    'Thức tỉnh': '\u89c9\u9192', 'thức tỉnh': '\u89c9\u9192', 'Thuc tinh': '\u89c9\u9192', 'thuc tinh': '\u89c9\u9192',
+                    'Thức tỉnh 1': '\u89c9\u9192\u4E00', 'Thức tỉnh 2': '\u89c9\u9192\u4E8C', 'Thức tỉnh 3': '\u89c9\u9192\u4E09',
+                    'thức tỉnh 1': '\u89c9\u9192\u4E00', 'thức tỉnh 2': '\u89c9\u9192\u4E8C', 'thức tỉnh 3': '\u89c9\u9192\u4E09',
+                    'Thức tỉnh I': '\u89c9\u9192\u4E00', 'Thức tỉnh II': '\u89c9\u9192\u4E8C', 'Thức tỉnh III': '\u89c9\u9192\u4E09',
+                    'thức tỉnh i': '\u89c9\u9192\u4E00', 'thức tỉnh ii': '\u89c9\u9192\u4E8C', 'thức tỉnh iii': '\u89c9\u9192\u4E09',
+                    'Thức tỉnh một': '\u89c9\u9192\u4E00', 'Thức tỉnh hai': '\u89c9\u9192\u4E8C', 'Thức tỉnh ba': '\u89c9\u9192\u4E09',
                     '\u89c9\u91921': '\u89c9\u9192\u4E00', '\u89c9\u91922': '\u89c9\u9192\u4E8C', '\u89c9\u91923': '\u89c9\u9192\u4E09',
+                    'Awakening': '\u89c9\u9192', 'awakening': '\u89c9\u9192',
+                    'Awakening1': '\u89c9\u9192\u4E00', 'Awakening2': '\u89c9\u9192\u4E8C', 'Awakening3': '\u89c9\u9192\u4E09',
                     // Tương thích dữ liệu gốc dùng trực tiếp tên cấp bậc tiếng Trung
                     '\u57FA\u7840': '\u57FA\u7840', '\u8F6C\u804C': '\u8F6C\u804C', '\u8FDB\u9636': '\u8FDB\u9636',
                     '\u5FC5\u6740': '\u5FC5\u6740', '\u5965\u4E49': '\u5965\u4E49',
+                    '\u89c9\u9192': '\u89c9\u9192',
                     '\u89c9\u9192\u4E00': '\u89c9\u9192\u4E00', '\u89c9\u9192\u4E8C': '\u89c9\u9192\u4E8C', '\u89c9\u9192\u4E09': '\u89c9\u9192\u4E09'
                 };
                 const AWAKENING_STAGE_MAP = {
                     '\u89c9\u9192\u4E00': '\u89c9\u9192\u4E00', '\u89c9\u9192\u4E8C': '\u89c9\u9192\u4E8C', '\u89c9\u9192\u4E09': '\u89c9\u9192\u4E09',
                     '\u89c9\u91921': '\u89c9\u9192\u4E00', '\u89c9\u91922': '\u89c9\u9192\u4E8C', '\u89c9\u91923': '\u89c9\u9192\u4E09',
+                    'Thức tỉnh 1': '\u89c9\u9192\u4E00', 'Thức tỉnh 2': '\u89c9\u9192\u4E8C', 'Thức tỉnh 3': '\u89c9\u9192\u4E09',
+                    'thức tỉnh 1': '\u89c9\u9192\u4E00', 'thức tỉnh 2': '\u89c9\u9192\u4E8C', 'thức tỉnh 3': '\u89c9\u9192\u4E09',
+                    'Thức tỉnh I': '\u89c9\u9192\u4E00', 'Thức tỉnh II': '\u89c9\u9192\u4E8C', 'Thức tỉnh III': '\u89c9\u9192\u4E09',
+                    'thức tỉnh i': '\u89c9\u9192\u4E00', 'thức tỉnh ii': '\u89c9\u9192\u4E8C', 'thức tỉnh iii': '\u89c9\u9192\u4E09',
+                    'Thức tỉnh một': '\u89c9\u9192\u4E00', 'Thức tỉnh hai': '\u89c9\u9192\u4E8C', 'Thức tỉnh ba': '\u89c9\u9192\u4E09',
+                    'Awakening1': '\u89c9\u9192\u4E00', 'Awakening2': '\u89c9\u9192\u4E8C', 'Awakening3': '\u89c9\u9192\u4E09'
+                };
+
+                const extractSkillTree = (obj) => {
+                    if (!obj || typeof obj !== 'object' || Array.isArray(obj)) return null;
+                    return obj['\u6280\u80fd\u6811'] || obj['Cây kỹ năng'] || obj['cây kỹ năng'] || obj['Cây chức năng'] || obj['cây chức năng'] || obj['Kỹ năng'] || obj['kỹ năng'] || obj['skillTree'] || obj['skill_tree'] || obj['SkillTree'] || null;
+                };
+
+                const normalizeSingleSkill = (skill, fallbackTier = '\u57FA\u7840') => {
+                    if (!skill || typeof skill !== 'object') return skill;
+                    const res = { ...skill };
+                    const name = res['\u540d\u79f0'] ?? res['Tên'] ?? res['tên'] ?? res['Tên kỹ năng'] ?? res['tên kỹ năng'] ?? res['name'] ?? '';
+                    res['\u540d\u79f0'] = String(name).trim();
+
+                    const rawType = res['\u7c7b\u578b'] ?? res['Loại'] ?? res['loại'] ?? res['Loại kỹ năng'] ?? res['type'] ?? '\u4E3B\u52A8';
+                    const typeStr = String(rawType).trim();
+                    if (/^(Chủ động|chu dong|Active|active|\u4E3B\u52A8)$/i.test(typeStr)) {
+                        res['\u7c7b\u578b'] = '\u4E3B\u52A8';
+                    } else if (/^(Triệu hồi|trieu hoi|Summon|summon|\u53EC\u5524)$/i.test(typeStr)) {
+                        res['\u7c7b\u578b'] = '\u53EC\u5524';
+                    } else if (/^(Đặc biệt nghề nghiệp|dac biet nghe nghiep|Class Special|class_special|\u804c\u4e1a\u7279\u6b8a)$/i.test(typeStr)) {
+                        res['\u7c7b\u578b'] = '\u804c\u4e1a\u7279\u6b8a';
+                    } else if (/^(Đặc biệt|dac biet|Special|special|\u7279\u6B8A)$/i.test(typeStr)) {
+                        res['\u7c7b\u578b'] = '\u7279\u6B8A';
+                    } else {
+                        res['\u7c7b\u578b'] = typeStr;
+                    }
+
+                    const desc = res['\u63cf\u8ff0'] ?? res['Mô tả'] ?? res['mô tả'] ?? res['description'] ?? res['desc'] ?? '';
+                    res['\u63cf\u8ff0'] = String(desc).trim();
+
+                    const effect = res['\u7279\u6b8a\u6548\u679c'] ?? res['Hiệu ứng đặc biệt'] ?? res['hiệu ứng đặc biệt'] ?? res['Hiệu ứng'] ?? res['hiệu ứng'] ?? res['specialEffect'] ?? res['special_effect'];
+                    if (effect !== undefined) {
+                        res['\u7279\u6b8a\u6548\u679c'] = effect;
+                    }
+
+                    const tierVal = res['\u9636\u4f4d'] ?? res['Cấp bậc'] ?? res['cấp bậc'] ?? res['tier'] ?? fallbackTier;
+                    const mappedTier = SKILL_TIER_KEY_MAP[String(tierVal).trim()] || AWAKENING_STAGE_MAP[String(tierVal).trim()] || String(tierVal).trim();
+                    res['\u9636\u4f4d'] = mappedTier;
+
+                    const summon = res['\u53ec\u5524\u7269\u540d\u79f0'] ?? res['Vật triệu hồi'] ?? res['vật triệu hồi'] ?? res['Tên vật triệu hồi'] ?? res['tên vật triệu hồi'] ?? res['summonName'] ?? res['summon_name'];
+                    if (summon !== undefined) {
+                        res['\u53ec\u5524\u7269\u540d\u79f0'] = String(summon).trim();
+                    }
+                    return res;
                 };
 
                 // Khi kỹ năng Chủ động/Triệu hồi có mô tả dạng cơ chế, yêu cầu cung cấp hiệu ứng đặc biệt (dùng để đọc theo cấp khi nâng cấp)
@@ -21506,11 +21576,11 @@ Lượt này tạm thời chưa tiếp xúc đối tượng duyên định; về
                     if (!obj || typeof obj !== 'object' || Array.isArray(obj)) return -9999;
 
                     let score = 0;
-                    if (obj['\u804c\u4e1a\u540d']) score += 20;
-                    if (obj['\u804c\u4e1a\u63cf\u8ff0']) score += 10;
-                    if (obj['\u6280\u80fd\u8054\u52a8\u601d\u8def']) score += 8;
+                    if (obj['\u804c\u4e1a\u540d'] || obj['Tên nghề'] || obj['Tên nghề nghiệp'] || obj['Nghề nghiệp'] || obj['className']) score += 20;
+                    if (obj['\u804c\u4e1a\u63cf\u8ff0'] || obj['Mô tả nghề'] || obj['Mô tả nghề nghiệp'] || obj['classDescription']) score += 10;
+                    if (obj['\u6280\u80fd\u8054\u52a8\u601d\u8def'] || obj['Ý tưởng liên động kỹ năng'] || obj['Liên động kỹ năng'] || obj['skillSynergy']) score += 8;
 
-                    const tree = obj['\u6280\u80fd\u6811'];
+                    const tree = extractSkillTree(obj);
                     if (!tree || typeof tree !== 'object' || Array.isArray(tree)) return score - 120;
                     score += 60;
 
@@ -21897,26 +21967,30 @@ ${JSON.stringify(sourcePayload, null, 2)}`;
 
                 const prepareSkillTreeSkeletonForStageTwo = (parsed) => {
                     const skeleton = cloneJson(parsed) || {};
-                    const rawTree = skeleton?.['\u6280\u80fd\u6811'];
+                    const rawTree = extractSkillTree(skeleton);
                     if (!rawTree || typeof rawTree !== 'object') {
                         throw new Error("Kết quả bước 1 không đúng quy chuẩn: thiếu field schema cây kỹ năng");
                     }
+                    skeleton['\u6280\u80fd\u6811'] = rawTree;
 
-                    for (const [tierKey, skills] of Object.entries(rawTree)) {
-                        if (!Array.isArray(skills)) continue;
+                    for (const [rawTierKey, rawSkills] of Object.entries(rawTree)) {
+                        if (!Array.isArray(rawSkills)) continue;
+                        const mappedTier = SKILL_TIER_KEY_MAP[rawTierKey] || rawTierKey;
 
-                        if (tierKey === '\u89c9\u9192') {
-                            skills.forEach((skill, idx) => {
-                                if (!skill || typeof skill !== 'object') return;
+                        if (mappedTier === '\u89c9\u9192' || rawTierKey === '\u89c9\u9192') {
+                            rawSkills.forEach((rawSkill, idx) => {
+                                if (!rawSkill || typeof rawSkill !== 'object') return;
+                                normalizeSingleSkill(rawSkill, mappedTier);
                                 const fallbackStage = ['\u89c9\u9192\u4E00', '\u89c9\u9192\u4E8C', '\u89c9\u9192\u4E09'][idx] || '\u89c9\u9192\u4E09';
-                                skill.\u7279\u6b8a\u6548\u679c = buildPlaceholderSpecialEffectMap(skill, tierKey, fallbackStage);
+                                rawSkill.\u7279\u6b8a\u6548\u679c = buildPlaceholderSpecialEffectMap(rawSkill, mappedTier, fallbackStage);
                             });
                             continue;
                         }
 
-                        skills.forEach((skill) => {
-                            if (!skill || typeof skill !== 'object') return;
-                            skill.\u7279\u6b8a\u6548\u679c = buildPlaceholderSpecialEffectMap(skill, tierKey);
+                        rawSkills.forEach((rawSkill) => {
+                            if (!rawSkill || typeof rawSkill !== 'object') return;
+                            normalizeSingleSkill(rawSkill, mappedTier);
+                            rawSkill.\u7279\u6b8a\u6548\u679c = buildPlaceholderSpecialEffectMap(rawSkill, mappedTier);
                         });
                     }
 
@@ -22043,16 +22117,25 @@ ${JSON.stringify(sourcePayload, null, 2)}`;
 
                 const normalizeGeneratedSkillTreePayload = (parsed) => {
                     const normalizedPayload = cloneJson(parsed) || {};
-                    if (!normalizedPayload['\u6280\u80fd\u6811']) throw new Error("Cấu trúc JSON không đúng quy chuẩn: thiếu field schema cây kỹ năng");
+                    const rawTree = extractSkillTree(normalizedPayload);
+                    if (!rawTree || typeof rawTree !== 'object') throw new Error("Cấu trúc JSON không đúng quy chuẩn: thiếu field schema cây kỹ năng");
+
+                    // Đảm bảo các field top-level có key tiếng Trung nội bộ
+                    normalizedPayload['\u804c\u4e1a\u540d'] = normalizedPayload['\u804c\u4e1a\u540d'] || normalizedPayload['Tên nghề'] || normalizedPayload['Tên nghề nghiệp'] || normalizedPayload['Nghề nghiệp'] || character.class;
+                    normalizedPayload['\u804c\u4e1a\u63cf\u8ff0'] = normalizedPayload['\u804c\u4e1a\u63cf\u8ff0'] || normalizedPayload['Mô tả nghề'] || normalizedPayload['Mô tả nghề nghiệp'] || '';
+                    normalizedPayload['\u6280\u80fd\u8054\u52a8\u601d\u8def'] = normalizedPayload['\u6280\u80fd\u8054\u52a8\u601d\u8def'] || normalizedPayload['Ý tưởng liên động kỹ năng'] || normalizedPayload['Liên động kỹ năng'] || [];
 
                     const VALID_TIER_KEYS = Object.keys(SKILL_TIER_CONFIG);
-                    const rawTree = normalizedPayload['\u6280\u80fd\u6811'];
                     const normalizedTree = {};
 
-                    for (const [key, skills] of Object.entries(rawTree)) {
-                        if (key === '\u89c9\u9192' && Array.isArray(skills)) {
+                    for (const [key, rawSkills] of Object.entries(rawTree)) {
+                        if (!Array.isArray(rawSkills)) continue;
+                        const mappedTier = SKILL_TIER_KEY_MAP[key] || key;
+
+                        if (mappedTier === '\u89c9\u9192' || key === '\u89c9\u9192') {
                             const awakeningBuckets = { '\u89c9\u9192\u4E00': [], '\u89c9\u9192\u4E8C': [], '\u89c9\u9192\u4E09': [] };
-                            skills.forEach((skill, idx) => {
+                            rawSkills.forEach((rawSkill, idx) => {
+                                const skill = normalizeSingleSkill(rawSkill, '\u89c9\u9192');
                                 const stage = skill.\u9636\u4f4d && AWAKENING_STAGE_MAP[skill.\u9636\u4f4d];
                                 const targetStage = stage || (['\u89c9\u9192\u4E00', '\u89c9\u9192\u4E8C', '\u89c9\u9192\u4E09'][idx] || '\u89c9\u9192\u4E09');
                                 skill.\u9636\u4f4d = targetStage;
@@ -22071,27 +22154,27 @@ ${JSON.stringify(sourcePayload, null, 2)}`;
                         const normalizedKey = SKILL_TIER_KEY_MAP[key];
                         if (!normalizedKey) {
                             console.warn(`[Sinh cây kỹ năng] Cấp bậc chưa rõ "${key}", đã xử lý như "Cơ bản"`);
-                            if (Array.isArray(skills)) {
-                                if (!normalizedTree['\u57FA\u7840']) normalizedTree['\u57FA\u7840'] = [];
-                                for (const skill of skills) {
-                                    skill.\u9636\u4f4d = '\u57FA\u7840';
-                                    const tierCfg = SKILL_TIER_CONFIG['\u57FA\u7840'];
-                                    skill.\u7279\u6b8a\u6548\u679c = normalizeSkillSpecialEffect(skill, tierCfg, true);
-                                    normalizedTree['\u57FA\u7840'].push(skill);
-                                }
+                            if (!normalizedTree['\u57FA\u7840']) normalizedTree['\u57FA\u7840'] = [];
+                            for (const rawSkill of rawSkills) {
+                                const skill = normalizeSingleSkill(rawSkill, '\u57FA\u7840');
+                                skill.\u9636\u4f4d = '\u57FA\u7840';
+                                const tierCfg = SKILL_TIER_CONFIG['\u57FA\u7840'];
+                                skill.\u7279\u6b8a\u6548\u679c = normalizeSkillSpecialEffect(skill, tierCfg, true);
+                                normalizedTree['\u57FA\u7840'].push(skill);
                             }
                             continue;
                         }
 
-                        if (Array.isArray(skills)) {
-                            for (const skill of skills) {
-                                const mappedSkillTier = SKILL_TIER_KEY_MAP[skill.\u9636\u4f4d];
-                                const normalizedSkillTier = mappedSkillTier
-                                    || (VALID_TIER_KEYS.includes(skill.\u9636\u4f4d) ? skill.\u9636\u4f4d : normalizedKey);
-                                skill.\u9636\u4f4d = normalizedSkillTier;
-                                const tierCfg = SKILL_TIER_CONFIG[normalizedSkillTier] || SKILL_TIER_CONFIG[normalizedKey] || SKILL_TIER_CONFIG['\u57FA\u7840'];
-                                skill.\u7279\u6b8a\u6548\u679c = normalizeSkillSpecialEffect(skill, tierCfg, true);
-                            }
+                        const skills = [];
+                        for (const rawSkill of rawSkills) {
+                            const skill = normalizeSingleSkill(rawSkill, normalizedKey);
+                            const mappedSkillTier = SKILL_TIER_KEY_MAP[skill.\u9636\u4f4d] || AWAKENING_STAGE_MAP[skill.\u9636\u4f4d];
+                            const normalizedSkillTier = mappedSkillTier
+                                || (VALID_TIER_KEYS.includes(skill.\u9636\u4f4d) ? skill.\u9636\u4f4d : normalizedKey);
+                            skill.\u9636\u4f4d = normalizedSkillTier;
+                            const tierCfg = SKILL_TIER_CONFIG[normalizedSkillTier] || SKILL_TIER_CONFIG[normalizedKey] || SKILL_TIER_CONFIG['\u57FA\u7840'];
+                            skill.\u7279\u6b8a\u6548\u679c = normalizeSkillSpecialEffect(skill, tierCfg, true);
+                            skills.push(skill);
                         }
                         normalizedTree[normalizedKey] = skills;
                     }

@@ -4897,7 +4897,27 @@ var MAP_JSON_DATA = {
       },
       {
         "source": "city_tokyo",
+        "target": "city_tokyo_scene_1",
+        "type": "scene"
+      },
+      {
+        "source": "city_tokyo",
+        "target": "city_tokyo_scene_2",
+        "type": "scene"
+      },
+      {
+        "source": "city_tokyo",
         "target": "city_tokyo_scene_3",
+        "type": "scene"
+      },
+      {
+        "source": "city_tokyo",
+        "target": "city_tokyo_scene_4",
+        "type": "scene"
+      },
+      {
+        "source": "city_tokyo",
+        "target": "city_tokyo_scene_5",
         "type": "scene"
       },
       {

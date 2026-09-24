@@ -10186,13 +10186,24 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
       };
       const STATUSBAR_WORLDVIEW_ALIASES = Object.freeze({
         '\u5200\u5251\u795e\u57df': 'Sword Art Online',
+        'Sword Art Online': 'Sword Art Online',
+        'SAO': 'Sword Art Online',
+        'Aincrad': 'Sword Art Online',
         '\u7425\u73c0\u4e4b\u5251': 'Kiếm Hổ Phách',
+        'Kiếm Hổ Phách': 'Kiếm Hổ Phách',
         '\u5927\u660e\u5fd7\u5f02': 'Đại Minh Chí Dị',
+        'Đại Minh Chí Dị': 'Đại Minh Chí Dị',
         '\u5c60\u9f99\u4e0e\u90fd\u5e02\u65e5\u5e38': 'Đồ Long và Đô Thị Thường Nhật',
         '\u5c60\u9f99\u4e0e\u60ca\u609a\u90fd\u5e02\u65e5\u5e38': 'Đồ Long và Đô Thị Thường Nhật',
+        'Đồ Long và Đô Thị Thường Nhật': 'Đồ Long và Đô Thị Thường Nhật',
+        'Đồ Long và Kinh Tủng Đô Thị Thường Nhật': 'Đồ Long và Đô Thị Thường Nhật',
+        'Long Tộc': 'Đồ Long và Đô Thị Thường Nhật',
+        'Đô thị Long Tộc': 'Đồ Long và Đô Thị Thường Nhật',
+        'Đô Thị Long Tộc': 'Đồ Long và Đô Thị Thường Nhật',
         '\u521b\u4e16\u56de\u5eca': 'Hành lang Sáng thế',
         '\u521b\u4e16\u56de\u5eca5.0\u5148\u884c\u7248': 'Hành lang Sáng thế',
-        'Hành Lang Sáng Thế': 'Hành lang Sáng thế'
+        'Hành Lang Sáng Thế': 'Hành lang Sáng thế',
+        'Hành lang Sáng thế': 'Hành lang Sáng thế'
       });
       const normalizeStatusbarWorldview = (value) => {
         const text = String(value || '').trim();
@@ -11483,8 +11494,12 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
       };
 
       // ==================== Hàm render ====================
-      const STATUSBAR_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@7d802fc/dist/V20260712/';
+      const STATUSBAR_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@dde2a69/dist/V20260712/';
       const STATUSBAR_MAP_ASSET_VERSION = '20260723-sao-dungeon-timeout-1';
+      // Được tools/embed_runtime_assets.mjs thay bằng bốn trang bản đồ đã
+      // ghép dữ liệu vào cùng HTML. Nhờ vậy iframe không cần nạp thêm
+      // dragon_mapdata.js/map-data*.js qua đường dẫn tương đối hoặc CDN.
+      const STATUSBAR_INLINE_WORLD_MAP_PAGES = /*__CARD36_INLINE_WORLD_MAP_PAGES__*/ {};
       const statusbarAssetUrl = (fileName, version = STATUSBAR_MAP_ASSET_VERSION) => `${STATUSBAR_CDN_BASE_URL}${fileName}?v=${version}`;
       const amberMapDebugUrl = statusbarAssetUrl('amber_sword_worldmap.html');
       let _amberMapEmbedSrcdoc = '';
@@ -11569,6 +11584,80 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
         }
       };
 
+      const STATUSBAR_INLINE_MAP_SCRIPT_FILES = new Set([
+        'dragon_mapdata.js',
+        'amber_sword_mapdata.js',
+        'jiuzhouMapData.js'
+      ]);
+
+      const getInlineWorldMapPage = (targetUrl) => {
+        try {
+          const fileName = decodeURIComponent(new URL(String(targetUrl || ''), window.location.href).pathname.split('/').pop() || '');
+          const page = STATUSBAR_INLINE_WORLD_MAP_PAGES[fileName];
+          return typeof page === 'string' && page.trim() ? page : '';
+        } catch (error) {
+          return '';
+        }
+      };
+
+      const inlineKnownMapDependencies = async (html, pageUrl) => {
+        const text = String(html || '');
+        if (!text.trim()) return '';
+
+        const scriptTagPattern = /<script\b([^>]*?)\bsrc\s*=\s*(["'])([^"']+)\2([^>]*)>\s*<\/script\s*>/gi;
+        const matches = Array.from(text.matchAll(scriptTagPattern));
+        if (!matches.length) return text;
+
+        const replacements = new Map();
+        for (const match of matches) {
+          const sourceValue = String(match[3] || '').trim();
+          if (!sourceValue) continue;
+
+          let dependencyUrl;
+          let fileName;
+          try {
+            dependencyUrl = new URL(sourceValue, pageUrl);
+            fileName = decodeURIComponent(dependencyUrl.pathname.split('/').pop() || '');
+          } catch (error) {
+            console.warn('[status-bar] Không thể phân giải tệp dữ liệu bản đồ:', sourceValue, error);
+            continue;
+          }
+
+          if (!STATUSBAR_INLINE_MAP_SCRIPT_FILES.has(fileName)) continue;
+
+          try {
+            const response = await fetch(dependencyUrl.href, {
+              method: 'GET',
+              mode: 'cors',
+              credentials: 'omit',
+              cache: 'no-store'
+            });
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+            const scriptText = (await response.text()).replace(/<\/script/gi, '<\\/script');
+            replacements.set(
+              match.index,
+              `${'<scr' + 'ipt'} data-statusbar-inline-map="${fileName}">\n${scriptText}\n${'</scr' + 'ipt>'}`
+            );
+          } catch (error) {
+            console.warn(`[status-bar] Nhúng tệp dữ liệu bản đồ ${fileName} thất bại:`, error);
+          }
+        }
+
+        if (!replacements.size) return text;
+
+        let cursor = 0;
+        const chunks = [];
+        for (const match of matches) {
+          const replacement = replacements.get(match.index);
+          if (!replacement) continue;
+          chunks.push(text.slice(cursor, match.index), replacement);
+          cursor = match.index + match[0].length;
+        }
+        chunks.push(text.slice(cursor));
+        return chunks.join('');
+      };
+
       const injectBaseHrefIntoHtml = (html, pageUrl, bootstrapConfig = null) => {
         const text = String(html || '');
         if (!text.trim()) return '';
@@ -11630,13 +11719,30 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
         _amberMapDirectUrl = '';
         applyAmberMapFrameToDom();
 
+        const inlineWorldMapPage = getInlineWorldMapPage(targetUrl);
+        if (inlineWorldMapPage) {
+          _amberMapEmbedSrcdoc = injectBaseHrefIntoHtml(inlineWorldMapPage, targetUrl, {
+            mode: 'browse',
+            embed: '1'
+          });
+          _amberMapHydratedUrl = targetUrl;
+          _amberMapHydratingUrl = '';
+          applyAmberMapFrameToDom();
+          return;
+        }
+
         if (!targetUrl || !/^https?:\/\//i.test(targetUrl)) {
           _amberMapHydratingUrl = '';
           return;
         }
 
         try {
-          const response = await fetch(targetUrl, { method: 'GET', mode: 'cors', credentials: 'omit' });
+          const response = await fetch(targetUrl, {
+            method: 'GET',
+            mode: 'cors',
+            credentials: 'omit',
+            cache: 'no-store'
+          });
           if (_amberMapHydratingUrl !== targetUrl) return;
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
 
@@ -11652,7 +11758,9 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
           const text = await response.text();
           if (_amberMapHydratingUrl !== targetUrl) return;
           if (/(<!doctype\s+html|<html\b)/i.test(text)) {
-            _amberMapEmbedSrcdoc = injectBaseHrefIntoHtml(text, targetUrl, {
+            const hydratedText = await inlineKnownMapDependencies(text, targetUrl);
+            if (_amberMapHydratingUrl !== targetUrl) return;
+            _amberMapEmbedSrcdoc = injectBaseHrefIntoHtml(hydratedText, targetUrl, {
               mode: 'browse',
               embed: '1'
             });
@@ -11712,6 +11820,17 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
         _dungeonMapEmbedSrcdoc = '';
         _dungeonMapDirectUrl = '';
         applyDungeonMapFrameToDom();
+
+        // Dùng bản đồ phụ bản đã nhúng trong card trước. Điều này tránh phụ
+        // thuộc CORS, cache hoặc worker bên ngoài, tương tự ba bản đồ thế giới.
+        const inlineDungeonMapPage = getInlineWorldMapPage(targetUrl);
+        if (inlineDungeonMapPage) {
+          _dungeonMapEmbedSrcdoc = injectBaseHrefIntoHtml(inlineDungeonMapPage, targetUrl);
+          _dungeonMapHydratedUrl = targetUrl;
+          _dungeonMapHydratingUrl = '';
+          applyDungeonMapFrameToDom();
+          return;
+        }
 
         if (!targetUrl || !/^https?:\/\//i.test(targetUrl)) {
           _dungeonMapHydratingUrl = '';
@@ -11778,28 +11897,29 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
       };
 
       const renderStatusBar = (data) => {
-        const \u4EBA\u7269 = data.\u4EBA\u7269 || {};
-        const \u4E16\u754C\u4FE1\u606F = data.\u4E16\u754C\u4FE1\u606F || {};
-        const \u7CFB\u7EDF\u914D\u7F6E = data.\u7CFB\u7EDF\u914D\u7F6E || {};
-        const \u7F81\u7ECA\u5217\u8868 = data.\u7F81\u7ECA\u5217\u8868 || {};
-        const \u58F0\u671B = \u4EBA\u7269.\u58F0\u671B || {};
-        const \u4F20\u95FB = data.\u4F20\u95FB || {};
-        const \u9644\u8FD1\u7684\u4EBA = data.\u9644\u8FD1\u7684\u4EBA || {};
-        const \u6838\u5FC3\u8D44\u4EA7 = data.\u6838\u5FC3\u8D44\u4EA7 || {};
-        const \u4F4D\u7F6E = \u4E16\u754C\u4FE1\u606F.\u4F4D\u7F6E || {};
-        const \u72B6\u6001\u6548\u679C = \u4EBA\u7269.\u72B6\u6001\u6548\u679C || {};
-        const \u9053\u9014 = \u4EBA\u7269.\u9053\u9014 || {};
-        const \u6280\u80FD\u6811 = \u4EBA\u7269.\u6280\u80FD\u6811 || {};
-        const \u6280\u80FD\u5217\u8868 = \u6280\u80FD\u6811.\u6280\u80FD\u5217\u8868 || {};
-        const \u6218\u6597\u4E2D = data?.\u6218\u6597?.\u662F\u5426\u6218\u6597\u4E2D === true;
+        const \u4EBA\u7269 = data.\u4EBA\u7269 || data['Nhân vật'] || {};
+        const \u4E16\u754C\u4FE1\u606F = data.\u4E16\u754C\u4FE1\u606F || data['Thông tin thế giới'] || {};
+        const \u7CFB\u7EDF\u914D\u7F6E = data.\u7CFB\u7EDF\u914D\u7F6E || data['Cấu hình hệ thống'] || {};
+        const \u7F81\u7ECA\u5217\u8868 = data.\u7F81\u7ECA\u5217\u8868 || data['Danh sách gắn kết'] || {};
+        const \u58F0\u671B = \u4EBA\u7269.\u58F0\u671B || \u4EBA\u7269['Danh vọng'] || {};
+        const \u4F20\u95FB = data.\u4F20\u95FB || data['Tin đồn'] || {};
+        const \u9644\u8FD1\u7684\u4EBA = data.\u9644\u8FD1\u7684\u4EBA || data['Người ở gần'] || {};
+        const \u6838\u5FC3\u8D44\u4EA7 = data.\u6838\u5FC3\u8D44\u4EA7 || data['Tài sản cốt lõi'] || {};
+        const \u4F4D\u7F6E = \u4E16\u754C\u4FE1\u606F.\u4F4D\u7F6E || \u4E16\u754C\u4FE1\u606F['Vị trí'] || {};
+        const \u72B6\u6001\u6548\u679C = \u4EBA\u7269.\u72B6\u6001\u6548\u679C || \u4EBA\u7269['Hiệu ứng trạng thái'] || {};
+        const \u9053\u9014 = \u4EBA\u7269.\u9053\u9014 || \u4EBA\u7269['Đạo lộ'] || {};
+        const \u6280\u80FD\u6811 = \u4EBA\u7269.\u6280\u80FD\u6811 || \u4EBA\u7269['Cây kỹ năng'] || {};
+        const \u6280\u80FD\u5217\u8868 = \u6280\u80FD\u6811.\u6280\u80FD\u5217\u8868 || \u6280\u80FD\u6811['Danh sách kỹ năng'] || {};
+        const \u6218\u6597 = data.\u6218\u6597 || data['Chiến đấu'] || {};
+        const \u6218\u6597\u4E2D = \u6218\u6597.\u662F\u5426\u6218\u6597\u4E2D === true || \u6218\u6597['Đang chiến đấu'] === true || \u6218\u6597['Có đang chiến đấu'] === true;
         const \u4F7F\u7528\u65B0\u6570\u503C\u4F53\u7CFB = getCombatValueMode(data) === 'new';
-        const \u653B\u51FB\u6B21\u6570\u539F\u503C = Number(\u4EBA\u7269?.\u6218\u6597\u5C5E\u6027?.\u6BCF\u56DE\u5408\u52A8\u4F5C\u8D44\u6E90?.\u653B\u51FB\u6B21\u6570);
+        const \u653B\u51FB\u6B21\u6570\u539F\u503C = Number(\u4EBA\u7269?.\u6218\u6597\u5C5E\u6027?.\u6BCF\u56DE\u5408\u52A8\u4F5C\u8D44\u6E90?.\u653B\u51FB\u6B21\u6570 || \u4EBA\u7269?.['Thuộc tính chiến đấu']?.['Tài nguyên hành động mỗi lượt']?.['Số lần tấn công']);
         const \u5FEB\u901F\u91CA\u653E\u4E0A\u9650 = \u4F7F\u7528\u65B0\u6570\u503C\u4F53\u7CFB
           ? Math.max(0, Math.floor(Number.isFinite(\u653B\u51FB\u6B21\u6570\u539F\u503C) ? \u653B\u51FB\u6B21\u6570\u539F\u503C : 1))
           : 3;
-        const \u65F6\u95F4 = \u4E16\u754C\u4FE1\u606F.\u65F6\u95F4 || '';
-        const \u5E74\u5386 = \u4E16\u754C\u4FE1\u606F.\u5E74\u5386 || '';
-        const \u4E16\u754C\u89C2 = \u7CFB\u7EDF\u914D\u7F6E.\u4E16\u754C\u89C2 || '';
+        const \u65F6\u95F4 = \u4E16\u754C\u4FE1\u606F.\u65F6\u95F4 || \u4E16\u754C\u4FE1\u606F['Thời gian'] || '';
+        const \u5E74\u5386 = \u4E16\u754C\u4FE1\u606F.\u5E74\u5386 || \u4E16\u754C\u4FE1\u606F['Niên lịch'] || '';
+        const \u4E16\u754C\u89C2 = \u7CFB\u7EDF\u914D\u7F6E.\u4E16\u754C\u89C2 || \u7CFB\u7EDF\u914D\u7F6E['Thế giới quan'] || '';
         const \u4E16\u754C\u89C2\u663E\u793A = normalizeStatusbarWorldview(\u4E16\u754C\u89C2);
         const isSaoWorldview = \u4E16\u754C\u89C2\u663E\u793A === 'Sword Art Online';
         const isAmberWorldview = \u4E16\u754C\u89C2\u663E\u793A === 'Kiếm Hổ Phách';
@@ -13967,24 +14087,41 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
 
       function dungeonGetContext(params) {
         const data = fetchLatestMvuData() || {};
-        const \u4E16\u754C\u4FE1\u606F = data.\u4E16\u754C\u4FE1\u606F || {};
-        const \u4F4D\u7F6E = \u4E16\u754C\u4FE1\u606F.\u4F4D\u7F6E || {};
-        const \u4EBA\u7269 = data.\u4EBA\u7269 || {};
-        const \u573A\u6240 = \u4F4D\u7F6E.\u573A\u6240 || '';
-        const \u533A\u57DF = \u4F4D\u7F6E.\u533A\u57DF || '';
-        const \u5927\u9646 = \u4F4D\u7F6E.\u5927\u9646 || '';
-        let \u573A\u6240\u8BE6\u60C5 = data.\u5F53\u524D\u573A\u6240\u8BE6\u60C5 || '';
+        const \u4E16\u754C\u4FE1\u606F = data.\u4E16\u754C\u4FE1\u606F || data['Thông tin thế giới'] || {};
+        const \u4F4D\u7F6E = \u4E16\u754C\u4FE1\u606F.\u4F4D\u7F6E || \u4E16\u754C\u4FE1\u606F['Vị trí'] || {};
+        const \u4EBA\u7269 = data.\u4EBA\u7269 || data['Nhân vật'] || {};
+        const \u573A\u6240 = \u4F4D\u7F6E.\u573A\u6240 || \u4F4D\u7F6E['Địa điểm'] || '';
+        const \u533A\u57DF = \u4F4D\u7F6E.\u533A\u57DF || \u4F4D\u7F6E['Khu vực'] || '';
+        const \u5927\u9646 = \u4F4D\u7F6E.\u5927\u9646 || \u4F4D\u7F6E['Đại lục'] || '';
+        let \u573A\u6240\u8BE6\u60C5 = data.\u5F53\u524D\u573A\u6240\u8BE6\u60C5 || data['Chi tiết địa điểm hiện tại'] || data['Chi tiết địa điểm'] || '';
         if (\u573A\u6240\u8BE6\u60C5 && typeof \u573A\u6240\u8BE6\u60C5 !== 'string') {
           try { \u573A\u6240\u8BE6\u60C5 = JSON.stringify(\u573A\u6240\u8BE6\u60C5); } catch (e) { \u573A\u6240\u8BE6\u60C5 = ''; }
         }
+        const sysCfg = data.\u7CFB\u7EDF\u914D\u7F6E || data['Cấu hình hệ thống'] || {};
+        const worldview = sysCfg.\u4E16\u754C\u89C2 || sysCfg['Thế giới quan'] || '';
+        const fullLocation = [\u5927\u9646, \u533A\u57DF, \u573A\u6240].filter(Boolean).join(' > ');
+        const charName = \u4EBA\u7269.\u540D\u79F0 || \u4EBA\u7269['Tên'] || 'Nhà mạo hiểm';
+        const charClass = \u4EBA\u7269.\u804C\u4E1A || \u4EBA\u7269['Nghề nghiệp'] || '';
+        const charLevel = \u4EBA\u7269.\u7B49\u7EA7 || \u4EBA\u7269['Cấp độ'] || 1;
         return {
           \u573A\u6240, \u533A\u57DF, \u5927\u9646,
-          \u4F4D\u7F6E\u5B8C\u6574: [\u5927\u9646, \u533A\u57DF, \u573A\u6240].filter(Boolean).join(' > '),
-          level: \u4EBA\u7269.\u7B49\u7EA7 || 1,
-          \u540D\u79F0: \u4EBA\u7269.\u540D\u79F0 || 'Nhà mạo hiểm',
-          \u804C\u4E1A: \u4EBA\u7269.\u804C\u4E1A || '',
-          \u4E16\u754C\u89C2: (data.\u7CFB\u7EDF\u914D\u7F6E || {}).\u4E16\u754C\u89C2 || '',
+          'Địa điểm': \u573A\u6240,
+          'Khu vực': \u533A\u57DF,
+          'Đại lục': \u5927\u9646,
+          \u4F4D\u7F6E\u5B8C\u6574: fullLocation,
+          'Địa điểm đầy đủ': fullLocation,
+          'Vị trí đầy đủ': fullLocation,
+          level: charLevel,
+          'Cấp độ': charLevel,
+          \u540D\u79F0: charName,
+          'Tên': charName,
+          name: charName,
+          \u804C\u4E1A: charClass,
+          'Nghề nghiệp': charClass,
+          \u4E16\u754C\u89C2: worldview,
+          'Thế giới quan': worldview,
           \u573A\u6240\u8BE6\u60C5,
+          'Chi tiết địa điểm': \u573A\u6240\u8BE6\u60C5,
           history: dungeonGetRecentChatText(params && params.history != null ? params.history : 8)
         };
       }
@@ -14194,38 +14331,56 @@ ${CHARACTER_PROFILE_FORMAT_SAMPLE.trim()}
             return await callForumApiForMode();
           }
           if (TH && typeof TH.generateRaw === 'function') {
-            return await TH.generateRaw({
-              user_input: full,
-              should_stream: false,
-              ordered_prompts: ['user_input'],
-              max_chat_history: 0,
-              overrides: {
-                world_info_before: '', persona_description: '', char_description: '',
-                char_personality: '', scenario: '', world_info_after: '',
-                dialogue_examples: '', chat_history: { with_depth_entries: false, author_note: '', prompts: [] }
+            try {
+              return await TH.generateRaw({
+                user_input: full,
+                should_stream: false,
+                ordered_prompts: ['user_input'],
+                max_chat_history: 0,
+                overrides: {
+                  world_info_before: '', persona_description: '', char_description: '',
+                  char_personality: '', scenario: '', world_info_after: '',
+                  dialogue_examples: '', chat_history: { with_depth_entries: false, author_note: '', prompts: [] }
+                }
+              });
+            } catch (err) {
+              console.warn('[status-bar][bản đồ phụ bản] generateRaw (clean) thất bại, fallback generate:', err);
+              if (TH && typeof TH.generate === 'function') {
+                return await TH.generate({ user_input: full, should_stream: false, max_chat_history: 0 });
               }
-            });
+              throw err;
+            }
+          }
+          if (TH && typeof TH.generate === 'function') {
+            return await TH.generate({ user_input: full, should_stream: false, max_chat_history: 0 });
           }
           throw new Error('Không có giao diện AI khả dụng. Hãy kiểm tra thiết lập sinh toàn cục của SillyTavern trước.');
         }
 
-        // \u9ED8\u8BA4 world \u6A21\u5F0F：generateRaw —— \u5E26\u4E16\u754C\u4E66（world_info_before/after）\u4F46\u4E0D\u5E26\u9884\u8BBE/\u4EBA\u8BBE/\u5BF9\u8BDD\u793A\u4F8B
-        // \u4E16\u754C\u4E66\u6309\u53D1\u9001\u5185\u5BB9\u91CC\u7684\u5173\u952E\u8BCD\u89E6\u53D1，user_input \u5DF2\u542B\u5730\u70B9/\u7B49\u7EA7/\u8FD1\u671F\u5267\u60C5，\u8DB3\u4EE5\u6FC0\u6D3B\u5730\u7406\u4E0E\u52BF\u529B\u8BCD\u6761
+        // \u9ED8\u8BA4 world \u6A21\u5F0F：generateRaw —— \u5E26\u4E16\u754C\u4E66（world_info_before/after）\u4F4D\u4E0D\u5E26\u9884\u8BBE/\u4EBA\u8BBE/\u5BF9\u8BDD\u793A\u4F8B
         if (hasStoredForumApi) {
           return await callForumApiForMode();
         }
         if (TH && typeof TH.generateRaw === 'function') {
-          return await TH.generateRaw({
-            user_input: full,
-            should_stream: false,
-            ordered_prompts: ['world_info_before', 'user_input', 'world_info_after'],
-            max_chat_history: 0,
-            overrides: {
-              persona_description: '', char_description: '', char_personality: '',
-              scenario: '', dialogue_examples: '',
-              chat_history: { with_depth_entries: false, author_note: '', prompts: [] }
+          try {
+            return await TH.generateRaw({
+              user_input: full,
+              should_stream: false,
+              ordered_prompts: ['world_info_before', 'user_input', 'world_info_after'],
+              max_chat_history: 0,
+              overrides: {
+                persona_description: '', char_description: '', char_personality: '',
+                scenario: '', dialogue_examples: '',
+                chat_history: { with_depth_entries: false, author_note: '', prompts: [] }
+              }
+            });
+          } catch (err) {
+            console.warn('[status-bar][bản đồ phụ bản] generateRaw (world) thất bại, fallback generate:', err);
+            if (TH && typeof TH.generate === 'function') {
+              return await TH.generate({ user_input: full, should_stream: false, max_chat_history: 0 });
             }
-          });
+            throw err;
+          }
         }
         // \u9000\u8DEF：generate（\u5E26\u9884\u8BBE+\u4E16\u754C\u4E66）\u6216\u624B\u673A API（\u5E26\u9884\u8BBE+\u4E16\u754C\u4E66），\u81F3\u5C11\u4FDD\u8BC1\u4E16\u754C\u4E66\u5728\u573A
         if (TH && typeof TH.generate === 'function') {

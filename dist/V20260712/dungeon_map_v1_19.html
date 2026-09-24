@@ -463,6 +463,36 @@ function safeParseJson(text, requiredKeys) {
   return keys ? null : fallback;
 }
 
+function normalizeStructData(obj) {
+  if (!obj || typeof obj !== 'object') return null;
+  const rawNodes = obj.nodes || obj.cac_node || obj['các node'] || obj.danh_sach_node || obj['danh sách node'] || obj.rooms || obj['phòng'] || obj['\u8282\u70B9'] || null;
+  if (!Array.isArray(rawNodes)) return null;
+
+  const nodes = rawNodes.map(n => {
+    if (!n || typeof n !== 'object') return n;
+    return {
+      ...n,
+      id: String(n.id || n.node_id || n.id_node || n.ID || '').trim(),
+      name: String(n.name || n.ten || n['tên'] || n.title || n['tiêu đề'] || n['\u540D\u79F0'] || '').trim(),
+      type: String(n.type || n.loai || n['loại'] || n['\u7C7B\u578B'] || 'discovery').trim(),
+      hidden: Boolean(n.hidden || n.an || n['ẩn'])
+    };
+  });
+
+  const rawEdges = obj.edges || obj.cac_canh || obj['các cạnh'] || obj.lien_ket || obj['liên kết'] || obj.cac_duong_di || obj['các đường đi'] || obj.links || obj['\u8FB9'] || [];
+  const edges = Array.isArray(rawEdges) ? rawEdges.map(e => {
+    if (!e || typeof e !== 'object') return e;
+    return {
+      source: String(e.source || e.from || e.nguon || e['nguồn'] || '').trim(),
+      target: String(e.target || e.to || e.dich || e['đích'] || '').trim(),
+      label: String(e.label || e.nhan || e['nhãn'] || e.name || e.desc || 'lối đi').trim()
+    };
+  }) : [];
+
+  const title = String(obj.title || obj.ten || obj['tên'] || obj.name || '').trim();
+  return { ...obj, nodes, edges, title };
+}
+
 // ==================== Cầu nối RPC host cross-origin ====================
 // Trang này thường được nhúng như iframe khác origin trong thanh trạng thái dưới, không thể truy cập trực tiếp TavernHelper của quán rượu.
 // Chính sách cùng origin sẽ chặn window.parent. Mọi thao tác cần năng lực của quán rượu đều ủy quyền qua postMessage
@@ -968,13 +998,13 @@ async function generate() {
     const structPrompt = buildStructurePrompt({ ctx, note, size, history, includeHidden });
     let structResp = await callLLM(structPrompt, 'Tạo cấu trúc bản đồ.');
     logDebug('Bước 1 · cấu trúc', structResp);
-    let structData = safeParseJson(structResp, 'nodes');
+    let structData = normalizeStructData(safeParseJson(structResp, ['nodes', 'cac_node', 'danh_sach_node', 'các node', 'nút', 'rooms']));
     if (!structData?.nodes?.length) {
       // Thử lại một lần
       setProgress(20, 'Phân tích cấu trúc thất bại, thử lại một lần...');
       structResp = await callLLM(structPrompt, 'Chỉ xuất JSON nghiêm ngặt, không thêm bất kỳ giải thích hay văn xuôi nào.');
       logDebug('Bước 1 · cấu trúc (thử lại)', structResp);
-      structData = safeParseJson(structResp, 'nodes');
+      structData = normalizeStructData(safeParseJson(structResp, ['nodes', 'cac_node', 'danh_sach_node', 'các node', 'nút', 'rooms']));
       if (!structData?.nodes?.length) {
         throw new Error('Tạo cấu trúc thất bại: không thể phân tích JSON từ phản hồi. Mở phần "Gỡ lỗi" bên dưới để xem nội dung mô hình trả về (thường là có văn xuôi hoặc bị cắt).');
       }
@@ -1010,17 +1040,20 @@ async function generate() {
     try {
       const fillResp = await callLLM(fillPrompt, 'Điền toàn bộ nội dung node trong một lần.');
       logDebug('Bước 2 · điền nội dung (toàn bộ)', fillResp);
-      const fillData = safeParseJson(fillResp, 'rooms');
-      if (fillData?.rooms) {
-        fillData.rooms.forEach(r => {
-          const node = nodes.find(n => n.id === r.id);
+      const fillData = safeParseJson(fillResp, ['rooms', 'phong', 'cac_phong', 'các phòng', 'nodes']);
+      const rawRooms = fillData?.rooms || fillData?.cac_phong || fillData?.['các phòng'] || fillData?.phong || fillData?.nodes || [];
+      if (Array.isArray(rawRooms) && rawRooms.length) {
+        rawRooms.forEach(r => {
+          if (!r || typeof r !== 'object') return;
+          const rId = String(r.id || r.node_id || r.id_node || r.ID || '').trim();
+          const node = nodes.find(n => n.id === rId || n.name === (r.name || r['tên']));
           if (node) {
-            node.summary = r.summary || '';
-            node.hook = r.hook || '';
-            node.monsters = r.monsters || '';
-            node.environmentFeatures = r.environmentFeatures || '';
-            node.secrets = r.secrets || '';
-            if (node.hidden) node.discovery = r.discovery || '';
+            node.summary = r.summary || r.mo_ta || r['mô tả'] || r.tom_tat || r['tóm tắt'] || '';
+            node.hook = r.hook || r.goi_y || r['gợi ý'] || '';
+            node.monsters = r.monsters || r.quai_vat || r['quái vật'] || '';
+            node.environmentFeatures = r.environmentFeatures || r.dac_diem_moi_truong || r['đặc điểm môi trường'] || '';
+            node.secrets = r.secrets || r.bi_mat || r['bí mật'] || '';
+            if (node.hidden) node.discovery = r.discovery || r.cach_phat_hien || r['cách phát hiện'] || '';
           }
         });
       } else {
