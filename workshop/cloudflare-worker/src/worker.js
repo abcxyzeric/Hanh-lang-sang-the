@@ -11,7 +11,7 @@ const NO_STORE_HEADERS = {
   "Expires": "0",
 };
 const TRANSLATED_DATA_PREFIX = "/workshop-data/api";
-const WORKSHOP_SHELL_VERSION = "20261204-v61-sync-1";
+const WORKSHOP_SHELL_VERSION = "20261204-v61-sync-2";
 
 function withCors(response) {
   const headers = new Headers(response.headers);
