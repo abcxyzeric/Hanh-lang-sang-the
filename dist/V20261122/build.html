@@ -12335,8 +12335,8 @@ if (typeof window !== 'undefined') {
                 const CARD36_INLINE_OPENING_WORLD_MAPS = /*__CARD36_INLINE_OPENING_WORLD_MAPS__*/ {};
                 const CARD36_INLINE_JIUZHOU_MAP_DATA = /*__CARD36_INLINE_JIUZHOU_MAP_DATA__*/ null;
                 const CARD36_INLINE_STARTER_SHOP = /*__CARD36_INLINE_STARTER_SHOP__*/ null;
-                const OPENING_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@3e9132d/dist/V20261122/';
-                const OPENING_MAP_ASSET_VERSION = '20261204-v61-1';
+                const OPENING_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@cc1815f/dist/V20261122/';
+                const OPENING_MAP_ASSET_VERSION = '20261204-v61-2';
                 const openingAssetUrl = (fileName, version = OPENING_MAP_ASSET_VERSION) => `${OPENING_CDN_BASE_URL}${fileName}?v=${version}`;
                 const amberMapDebugUrl = openingAssetUrl('amber_sword_worldmap.html');
                 const dragonSpawnMapFrame = ref(null);
@@ -18124,8 +18124,8 @@ if (typeof window !== 'undefined') {
                     };
                 });
                 const STARTER_SHOP_REMOTE_URLS = Object.freeze([
-                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@3e9132d/dist/V20261122/start_equipment_shop.json?v=20261204-v61-1',
-                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@3e9132d/dist/V20261122/start_equipment_shop_v1_3.json?v=20261204-v61-1'
+                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@cc1815f/dist/V20261122/start_equipment_shop.json?v=20261204-v61-2',
+                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@cc1815f/dist/V20261122/start_equipment_shop_v1_3.json?v=20261204-v61-2'
                 ]);
                 const STARTER_SHOP_DEFAULT_PRICE_MAP = Object.freeze({
                     \u666E\u901A: 0,
@@ -19173,15 +19173,24 @@ if (typeof window !== 'undefined') {
                     if (earthseaMapEmbedSrcdoc.value || earthseaMapHydrating) return;
                     earthseaMapHydrating = true;
                     try {
-                        const res = await fetch(earthseaMapEmbedUrl, { mode: 'cors', credentials: 'omit', cache: 'no-store' });
-                        if (res.ok) {
-                            const text = await res.text();
-                            if (/(<!doctype\s+html|<html\b)/i.test(text)) {
-                                earthseaMapEmbedSrcdoc.value = text;
+                        const candidates = [earthseaMapEmbedUrl];
+                        if (earthseaMapEmbedUrl.startsWith('https://cdn.jsdelivr.net/')) {
+                            candidates.push(earthseaMapEmbedUrl.replace('https://cdn.jsdelivr.net/', 'https://testingcf.jsdelivr.net/'));
+                        }
+                        for (const url of candidates) {
+                            try {
+                                const res = await fetch(url, { mode: 'cors', credentials: 'omit', cache: 'no-store' });
+                                if (res.ok) {
+                                    const text = await res.text();
+                                    if (/(<!doctype\s+html|<html\b)/i.test(text)) {
+                                        earthseaMapEmbedSrcdoc.value = text;
+                                        break;
+                                    }
+                                }
+                            } catch (e) {
+                                console.warn('[Mở đầu] Thử tải hải đồ Quỷ Bí Địa Hải thất bại:', url, e);
                             }
                         }
-                    } catch (err) {
-                        console.warn('[Mở đầu] Tải hải đồ Quỷ Bí Địa Hải thất bại:', err);
                     } finally {
                         earthseaMapHydrating = false;
                     }
@@ -19189,7 +19198,7 @@ if (typeof window !== 'undefined') {
                 watch(isEarthseaWorldview, (active) => {
                     if (active) hydrateEarthseaMapEmbed();
                 }, { immediate: true });
-                const earthseaMapFrameSrc = computed(() => earthseaMapEmbedSrcdoc.value ? 'about:blank' : earthseaMapEmbedUrl);
+                const earthseaMapFrameSrc = computed(() => (earthseaMapEmbedSrcdoc.value || /jsdelivr\.net/i.test(earthseaMapEmbedUrl)) ? 'about:blank' : earthseaMapEmbedUrl);
                 const earthseaSpawnMapFrame = ref(null);
                 // Hải đồ mở đầu chỉ trưng bày: nhân vật chưa khởi hành, vị trí trên hải đồ luôn là Cảng Đảo San Hô.
                 function postEarthseaOpeningState() {
