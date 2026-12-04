@@ -6629,8 +6629,12 @@ ${lockedSkillsJson}
 
   // ==================== Popup cửa hàng đặc chất ====================
   const EQUIP_SHOP_SOURCE_URLS = Object.freeze([
-    './start_equipment_shop.json',
-    './start_equipment_shop_v1_3.json'
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@cc1815f/dist/V20261122/start_equipment_shop_v1_3.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@cc1815f/dist/V20261122/start_equipment_shop_v1_3.json',
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@cc1815f/dist/V20261122/start_equipment_shop.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@cc1815f/dist/V20261122/start_equipment_shop.json',
+    './start_equipment_shop_v1_3.json',
+    './start_equipment_shop.json'
   ]);
   const EQUIP_SHOP_DEFAULT_PRICE_MAP = Object.freeze({
     \u666E\u901A: 0,
@@ -6822,7 +6826,7 @@ ${lockedSkillsJson}
       for (let i = 0; i < EQUIP_SHOP_SOURCE_URLS.length; i++) {
         const targetUrl = EQUIP_SHOP_SOURCE_URLS[i];
         try {
-          const response = await fetch(targetUrl, { method: 'GET', credentials: 'omit', cache: 'no-store' });
+          const response = await fetch(targetUrl, { method: 'GET', mode: 'cors', credentials: 'omit', cache: 'no-store' });
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
           const payload = await response.json();
           const normalized = normalizeEquipShopPayload(payload);
@@ -7288,6 +7292,17 @@ ${lockedSkillsJson}
     { name: 'Người Trong Gương', legacyName: '\u955C\u4E2D\u4EBA', cost: 5, category: 'special', icon: 'ri-ghost-smile-line', desc: 'Bóng bạn trong gương... dường như có suy nghĩ riêng.', effect: 'Bạn có thể đặt câu hỏi với mặt gương, thật giả câu trả lời do một lần kiểm định quyết định (thành công là thật, thất bại là dẫn sai); chỉ khi hỏi dồn nhiều lần trong cùng một ngày mới tích lũy [Lạc Lối], đầy thì kích hoạt mất kiểm soát tinh thần ngắn.' },
     { name: 'Kẻ Hành Mộng', legacyName: '\u68A6\u884C\u8005', cost: 6, category: 'special', icon: 'ri-moon-clear-line', desc: 'Bạn có thể tự do bước đi trong cõi mộng.', effect: 'Tỉnh táo khi ngủ. Có thể thử lẻn vào giấc mơ người khác, cần đối kháng kiểm định với chủ giấc mơ: thành công nhìn thấu một bí mật chôn sâu; thất bại bị chủ giấc mơ phát giác; đại thất bại chịu sát thương tinh thần hoặc mắc kẹt trong mộng cho tới khi được đánh thức.' }
   ];
+
+  const TRAIT_LEGACY_NAME_DISPLAY_MAP = new Map(
+    TRAIT_SHOP_DATA.flatMap(t => t.legacyName ? [[String(t.legacyName).trim(), t.name]] : [])
+  );
+  const getTraitDisplayName = (name) => TRAIT_LEGACY_NAME_DISPLAY_MAP.get(String(name || '').trim()) || name;
+  const getTraitAliasNames = (trait) => [trait?.name, trait?.legacyName].filter(Boolean).map(name => String(name).trim());
+  const hasOwnedShopTrait = (ownedSet, trait) => getTraitAliasNames(trait).some(name => ownedSet.has(name));
+  const findTraitShopItem = (traitName) => {
+    const name = String(traitName || '').trim();
+    return TRAIT_SHOP_DATA.find(t => getTraitAliasNames(t).includes(name));
+  };
 
   const FREE_TRAIT_NAMES = new Set([
     'Máu bị nguyền',
@@ -10522,8 +10537,9 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
 
   // ==================== \u7279\u8D28\u9875\u9762\u72EC\u7ACB\u89C6\u56FE ====================
   const getTraitTags = (value) => {
-    if (typeof value === 'string') return ['Tích cực'];
+    if (!value || typeof value === 'string') return ['Tích cực'];
     if (Array.isArray(value.\u6807\u7B7E) && value.\u6807\u7B7E.length > 0) return value.\u6807\u7B7E;
+    if (Array.isArray(value['Nhãn']) && value['Nhãn'].length > 0) return value['Nhãn'];
     // \u517C\u5BB9\u65E7\u6570\u636E
     if (value.\u7C7B\u578B) return [value.\u7C7B\u578B];
     return ['Tích cực'];
@@ -10588,7 +10604,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
     }
 
     entries.forEach(([name, value]) => {
-      const desc = typeof value === 'string' ? value : (value.\u63CF\u8FF0 || '');
+      const desc = typeof value === 'string' ? value : (value?.\u63CF\u8FF0 || value?.['Mô tả'] || '');
       const tags = getTraitTags(value);
       const primary = getTraitPrimaryTag(tags);
       const { cls: primaryCls } = tagStyleMap[primary] || defaultTagStyle;
@@ -10629,7 +10645,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
       const tags = getTraitTags(value);
       const primary = getTraitPrimaryTag(tags);
       const { cls } = tagStyleMap[primary] || defaultTagStyle;
-      return `<span class="trait-chip ${cls}">${name}</span>`;
+      return `<span class="trait-chip ${cls}">${getTraitDisplayName(name)}</span>`;
     }).join('');
 
     $summary.html(`<div class="trait-chips-row">${chips}</div>`);
@@ -11822,6 +11838,8 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
     margin-bottom: 12px;
 }
 #${SCRIPT_ID}-panel .traits-page-title {
@@ -11831,6 +11849,8 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
     display: flex;
     align-items: center;
     gap: 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 #${SCRIPT_ID}-panel .traits-page-title i {
     color: var(--accent);
@@ -11862,6 +11882,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
     display: flex;
     align-items: center;
     gap: 4px;
+    white-space: nowrap;
     transition: all 0.2s;
 }
 #${SCRIPT_ID}-panel .traits-shop-btn:hover {
@@ -12491,6 +12512,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
     display: flex;
     align-items: center;
     gap: 4px;
+    white-space: nowrap;
     transition: all 0.2s;
 }
 #${SCRIPT_ID}-panel .batch-destroy-confirm:hover {
@@ -12508,6 +12530,7 @@ ri-sword-line ri-shield-line ri-fire-fill ri-drop-fill ri-skull-line ri-ghost-2-
     display: flex;
     align-items: center;
     gap: 4px;
+    white-space: nowrap;
     transition: all 0.2s;
 }
 #${SCRIPT_ID}-panel .batch-warehouse-confirm:hover {
