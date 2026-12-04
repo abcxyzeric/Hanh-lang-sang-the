@@ -9,7 +9,7 @@
     "updatedAt": 1773631851557,
     "data": {
       "name": "",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "Kẻ bại trận vô danh",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo nổi trung tâm - hẻm sau thành bang Bạch Thạch",
       "class": "Trữ Quân Tinh Thần",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Trữ Quân Tinh Thần",
       "customClassStyle": "Slay the Spire 2 · Trữ Quân",
       "customClassWeapon": "Pháp trượng",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Ngôi Sao Dẫn Lối",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dẫn ánh sáng từ vì sao sáng đầu tiên trên trời cao để tấn công chính xác. Có thể tiêu hao tài nguyên sao để tăng thêm lực phá hoại.",
             "特殊效果": {
               "1": "tiêu hao 1 tầng「Huy Tinh」với 1 tầng「Nhật Diệu」, đòn tấn công nàygâytương đươngsát thương cơ bản 12% thêm sát thương cuối cùng.",
@@ -55,11 +55,11 @@
               "14": "tiêu hao 1 tầng「Huy Tinh」với 1 tầng「Nhật Diệu」gâythêm sát thương cuối cùngnâng lên thành 15%, vàtrongtrúng đònkhu vựctạo raánh sáng mờtầm nhìn.",
               "15": "tiêu hao 1 tầng「Huy Tinh」với 1 tầng「Nhật Diệu」gâythêm sát thương cuối cùngnâng lên thành 20%, và khiếnmục tiêu Nhanh nhẹnkiểm định miễn trừđang ởbất lợi."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Huy Quang",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Rút dư huy của mặt trời chuyển hóa thành ánh sáng sao, là kỹ năng chuyển hóa tài nguyên nền tảng duy trì hệ thống ma pháp tinh tú của Trữ Quân.",
             "特殊效果": {
               "1": "chínhhành độngthi triển, kéo dài 1 lượt. tiêu hao 1 tầng「Nhật Diệu」, lập tức nhận 3 tầng「Huy Tinh」.",
@@ -78,11 +78,11 @@
               "14": "chínhhành độngthi triển, kéo dài 1 lượt. tiêu hao 0 tầng「Nhật Diệu」, lập tức nhận 11 tầng「Huy Tinh」, trong lượt D C miễn trừ+3, cấp giáp+2, chịuđếnsát thương cuối cùnggiảm 5%.",
               "15": "chínhhành độngthi triển, kéo dài 1 lượt. tiêu hao 0 tầng「Nhật Diệu」, lập tức nhận 13 tầng「Huy Tinh」, trong lượt D C miễn trừ+3, cấp giáp+3, chịuđếnsát thương cuối cùnggiảm 10%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Chuỗi Tinh Vị",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Sắp xếp lại quỹ đạo các vì sao, hy sinh số lượng sao để ngưng tụ huy quang rực rỡ như liệt dương.",
             "特殊效果": {
               "1": "chínhhành độngthi triển, kéo dài 1 lượt. tiêu hao 2 tầng「Huy Tinh」, nhận 2 tầng「Nhật Diệu」.",
@@ -101,22 +101,22 @@
               "14": "chínhhành độngthi triển, kéo dài 1 lượt. tiêu hao 0 tầng「Huy Tinh」, nhận 10 tầng「Nhật Diệu」, kế tiếpmột lầnkiểm định tấn côngnhậnưu thếvàsát thương cuối cùng tăng 15%, bạo kíchphạm vimở rộnglớntới 19-20.",
               "15": "chínhhành độngthi triển, kéo dài 1 lượt. tiêu hao 0 tầng「Huy Tinh」, nhận 12 tầng「Nhật Diệu」, kế tiếpmột lầnkiểm định tấn côngnhậnưu thếvàsát thương cuối cùng tăng 20%, bạo kíchphạm vimở rộnglớntới 19-20."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Lưỡi Kiếm Truy Tung",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Trữ Quân dùng quyền bính thay đổi logic tìm địch của kiếm trận, biến một lần ám sát đơn lẻ thành chiến pháp trận liệt quét ngang ngàn quân.",
             "特殊效果": {
               "1": "chínhhành độngthi phápsau đólập tức nhận 7 tầng「Chú Kiếm」. bản thântrậntrêntất cả「kiếm của quân vương」chế độ tấn côngvĩnh viễntừđơn mục tiêusát thươngchuyển hóalàm AOEchém quétsát thương."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Bức Xạ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kích nổ tinh huy còn lưu trong cơ thể, ánh sáng lan ra như gợn nước, gây xung kích không phân biệt lên phạm vi lớn kẻ địch.",
             "特殊效果": {
               "1": "dựa trênbản thâncó「Huy Tinh」số tầng, mỗicó 1 tầng「Huy Tinh」, vào trong phạm vikẻ địchgâytương đương「Huy Tinh」số tầng× 3% sát thương AOE bổ sung.",
@@ -135,11 +135,11 @@
               "14": "cơ bảnhệ sốtăng: gâysát thương AOE bổ sunghệ sốnâng lên thành「Huy Tinh」số tầng× 6%, vàsau khi trúng đònkhiếnmục tiêutốc độgiảm một nửa 1 lượt.",
               "15": "gâysát thương AOE bổ sunghệ sốnâng lên thành「Huy Tinh」số tầng× 7%, bịkẻ địch trúng đònbắt buộcthực hiệnmiễn trừ Thể chất, thất bại thìthìrơi vào[mù]1 lượt."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Sao Chổi",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu một sao chổi nặng từ quỹ đạo ngoài rơi xuống mặt đất, triệt để nghiền nát đội hình và hệ thống phòng ngự của địch.",
             "特殊效果": {
               "1": "tiêu hao 5 tầng「Huy Tinh」. khi trúng đònthêmgắn 3 tầng[suy yếu](Sức mạnhkiểm địnhbất lợi) với 3 tầng[dễ tổn thương](chịuđếnsát thương cuối cùng tăng 5%), kéo dài 2 lượt.",
@@ -158,11 +158,11 @@
               "14": "gắn[suy yếu] và [dễ tổn thương] số tầngtăng lên thành 11 tầng(dễ tổn thươngmức khuếch đại đạt 15%), và khi rơi xuống đấttạo ra 1 lượtchấn nhiếpkhống chế.",
               "15": "gắn[suy yếu] và [dễ tổn thương] số tầngtăng lên thành 15 tầng(dễ tổn thươngmức khuếch đại đạt 25%), vàkhu vực trung tâmkẻ địchbịcưỡng chế đánh gục."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Vương Tọa Phong Ấn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Ngồi lên vương tọa phong ấn giữa hư không, cưỡng ép đồng hóa pháp tắc quanh thân thành luống ươm của quần tinh.",
             "特殊效果": {
               "1": "tiêu hao 1 tầng「Huy Tinh」với 3 tầng「Nhật Diệu」, nhận[vương tọa] trạng thái, kéo dài 3 lượt. trong thời gian đókhi bắt đầu mỗi lượttự độngnhận 3 tầng「Huy Tinh」.",
@@ -181,13 +181,13 @@
               "14": "tiêu hao 1 tầng「Huy Tinh」với 3 tầng「Nhật Diệu」, nhận[vương tọa] trạng thái, kéo dài 7 lượt. trong thời gian đókhi bắt đầu mỗi lượttự độngnhận 8 tầng「Huy Tinh」, đang ở[vương tọa]khi Trí lựckiểm định+4.",
               "15": "tiêu hao 1 tầng「Huy Tinh」với 3 tầng「Nhật Diệu」, nhận[vương tọa] trạng thái, kéo dài 7 lượt. trong thời gian đókhi bắt đầu mỗi lượttự độngnhận 9 tầng「Huy Tinh」, đang ở[vương tọa]khi Trí lựckiểm định+4, miễn nhiễmtất cảvị trídịch chuyểnvàcưỡng chếkhống chếtrạng thái."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Trưng Triệu Tiến Lên",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Mở khe nứt kho vũ khí hư không, gọi thanh danh kiếm tượng trưng cho quyền lực tuyệt đối giáng xuống chiến trường.",
             "召唤物名称": "kiếm của quân vương",
             "特殊效果": {
@@ -202,11 +202,11 @@
               "9": "triệu hồi 3thanh「kiếm của quân vương」, 「kiếm của quân vương」kiểm định trúng đòn+2vànhậnlá chắn ánh sáng mờ. bản thânlập tức nhận 8 tầng「Chú Kiếm」.",
               "10": "triệu hồi 3thanh「kiếm của quân vương」, 「kiếm của quân vương」kiểm định trúng đòn+2vànhậnlá chắn ánh sáng mờ. bản thânlập tức nhận 8 tầng「Chú Kiếm」."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Kẻ Chinh Phục",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tuyên bố chủ quyền lãnh thổ của quân vương, dùng uy áp vương quyền mãnh liệt để trong thời gian rất ngắn rút lấy ý chí binh khí trên chiến trường, chuyển hóa thành lượng lớn dự trữ Chú Kiếm.",
             "特殊效果": {
               "1": "chínhhành độngthi pháp, lập tức nhận 5 tầng「Chú Kiếm」, kéo dài 3 lượt. trong thời gian đótất cảvật triệu hồigâysát thương cuối cùng tăng 5%.",
@@ -220,11 +220,11 @@
               "9": "chínhhành độngthi pháp, lập tức nhận 17 tầng「Chú Kiếm」, kéo dài 5 lượt. trong thời gian đótất cảvật triệu hồigâysát thương cuối cùng tăng 15%.",
               "10": "chínhhành độngthi pháp, lập tức nhận 20 tầng「Chú Kiếm」, kéo dài 5 lượt. trong thời gian đótất cảvật triệu hồigâysát thương cuối cùng tăng 15%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Phán Quyết Mưa Kiếm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nâng trượng hạ lệnh xóa sổ; toàn bộ kiếm của quân vương nghe lệnh lao tới khu vực chỉ định, phát động phối hợp đâm xuyên như mưa bão.",
             "特殊效果": {
               "1": "tiêu hao toàn bộ「Chú Kiếm」số tầng. mỗitiêu hao 1 tầng, trậntrên「kiếm của quân vương」bồi thêmmột lầnphán địnhsát thương. nếumục tiêuđang ở[dễ tổn thương], mỗimộtkíchkèmgiảm tốchiệu quả.",
@@ -238,13 +238,13 @@
               "9": "tiêu hao toàn bộ「Chú Kiếm」số tầng. mỗitiêu hao 1 tầng, trậntrên「kiếm của quân vương」bồi thêmmột lầnphán địnhsát thương. nếumục tiêuđang ở[dễ tổn thương], mỗimộtkíchkèmgiảm tốchiệu quả.",
               "10": "tiêu hao toàn bộ「Chú Kiếm」số tầng. mỗitiêu hao 1 tầng, trậntrên「kiếm của quân vương」bồi thêmmột lầnphán địnhsát thương. nếumục tiêuđang ở[dễ tổn thương], mỗimộtkíchkèmgiảm tốchiệu quả."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Thất Tinh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thắp sáng mệnh cách Bắc Đẩu Thất Tinh, trút bảy luồng quỹ đạo không thể ngăn cản xuống hiện thế. Đây là thủ đoạn hủy diệt thuần túy nhất của Trữ Quân.",
             "特殊效果": {
               "1": "tiêu hao 7 tầng「Huy Tinh」với 2 tầng「Nhật Diệu」, vào phạm vi lớnkhu vựcthực hiệnliên tục 7 lầnsát thương AOEkiểm định. vào đang ở[suy yếu]mục tiêu, mỗimột lầnkiểm định D C miễn trừthêm+2.",
@@ -255,11 +255,11 @@
               "6": "tiêu hao 7 tầng「Huy Tinh」với 2 tầng「Nhật Diệu」, vào phạm vi lớnkhu vựcthực hiệnliên tục 7 lầnsát thương AOEkiểm định. vào đang ở[suy yếu]mục tiêu, mỗimột lầnkiểm định D C miễn trừthêm+2.",
               "7": "tiêu hao 7 tầng「Huy Tinh」với 2 tầng「Nhật Diệu」, vào phạm vi lớnkhu vựcthực hiệnliên tục 7 lầnsát thương AOEkiểm định. vào đang ở[suy yếu]mục tiêu, mỗimột lầnkiểm định D C miễn trừthêm+2."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Dẫn Lực Tinh Thể",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Bóp nặn một hố đen vi mô trong không gian chỉ định, vô tình kéo mọi vật chất và kẻ phản nghịch xung quanh về trung tâm.",
             "特殊效果": {
               "1": "tiêu hao 3 tầng「Nhật Diệu」, tạo ramột kéo dài 2 lượtvòng xoáy hấp dẫn. trong phạm vikẻ địchmỗi lượtcầnthực hiệnmiễn trừ Sức mạnh, thất bại thìthìbịbị cưỡng chế kéo về trung tâm 2 ôvà[trói buộc].",
@@ -270,11 +270,11 @@
               "6": "tiêu hao 3 tầng「Nhật Diệu」, tạo ramột kéo dài 2 lượtvòng xoáy hấp dẫn. trong phạm vikẻ địchmỗi lượtcầnthực hiệnmiễn trừ Sức mạnh, thất bại thìthìbịbị cưỡng chế kéo về trung tâm 2 ôvà[trói buộc].",
               "7": "tiêu hao 3 tầng「Nhật Diệu」, tạo ramột kéo dài 2 lượtvòng xoáy hấp dẫn. trong phạm vikẻ địchmỗi lượtcầnthực hiệnmiễn trừ Sức mạnh, thất bại thìthìbịbị cưỡng chế kéo về trung tâm 2 ôvà[trói buộc]."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Quân Thế Của Vua",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Thổi vang tù và hư không; những bóng ma kỵ sĩ hoàng kim từng thề trung thành với Vương Tọa Tinh Thần sẽ cưỡi chiến mã ánh sao nghiền nát trận địch.",
             "召唤物名称": "Kỵ Sĩ Tinh Túcụm",
             "特殊效果": {
@@ -286,13 +286,13 @@
               "6": "tiêu hao toàn bộ「Nhật Diệu」, mỗitiêu hao 2 tầngtriệu hồi 1người「Kỵ Sĩ Tinh Tú」. kỵ sĩcócực caosát thương xung phongvàcó thểcưỡng chếthay đổidịch chuyển phe địch.",
               "7": "tiêu hao toàn bộ「Nhật Diệu」, mỗitiêu hao 2 tầngtriệu hồi 1người「Kỵ Sĩ Tinh Tú」. kỵ sĩcócực caosát thương xung phongvàcó thểcưỡng chếthay đổidịch chuyển phe địch."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Vũ Trụ Sụp Đổ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tước đoạt pháp tắc không gian trong khu vực chỉ định, mô phỏng điểm kết thúc khi vũ trụ tiến tới nhiệt tịch và sụp đổ. Sức mạnh này đủ nghiền nát lý trí lẫn thân thể phàm nhân.",
             "特殊效果": {
               "1": "tiêu hao toàn bộ「Huy Tinh」, mỗi tầngkhiếnsát thương cơ bảnhệ sốtăng 5%. vào khu vực mục tiêugâymang tính hủy diệtsát thương trường lực, trực tiếpphá hủykhu vựctrongtất cảkhông phảitường ma phápvớivật che chắn.",
@@ -301,11 +301,11 @@
               "4": "tiêu hao toàn bộ「Huy Tinh」, mỗi tầngkhiếnsát thương cơ bảnhệ sốtăng 5%. vào khu vực mục tiêugâymang tính hủy diệtsát thương trường lực, trực tiếpphá hủykhu vựctrongtất cảkhông phảitường ma phápvớivật che chắn.",
               "5": "tiêu hao toàn bộ「Huy Tinh」, mỗi tầngkhiếnsát thương cơ bảnhệ sốtăng 5%. vào khu vực mục tiêugâymang tính hủy diệtsát thương trường lực, trực tiếpphá hủykhu vựctrongtất cảkhông phảitường ma phápvớivật che chắn."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Tinh Trận Tử Tuyệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng quyền trượng khắc pháp trận chỉ hoàng tộc tinh tú mới có thể giải đọc xuống mặt đất. Kẻ tự tiện bước vào cấm khu tất sẽ đón nhận phán quyết của tinh huy.",
             "特殊效果": {
               "1": "bố trímộtvùngbán kính 40 thướctrận pháp tinh tú, kéo dài 4 lượt. đang ởnókẻ địchmỗi lượtcộng dồn 1 tầngkhông thể xua tan[suy yếu], vàtrongcố gắngbước ra khỏiranh giới pháp trậnkhigây ravụ nổ dữ dộibịđẩy lùivềtrung tâm.",
@@ -314,11 +314,11 @@
               "4": "bố trímộtvùngbán kính 40 thướctrận pháp tinh tú, kéo dài 4 lượt. đang ởnókẻ địchmỗi lượtcộng dồn 1 tầngkhông thể xua tan[suy yếu], vàtrongcố gắngbước ra khỏiranh giới pháp trậnkhigây ravụ nổ dữ dộibịđẩy lùivềtrung tâm.",
               "5": "bố trímộtvùngbán kính 40 thướctrận pháp tinh tú, kéo dài 4 lượt. đang ởnókẻ địchmỗi lượtcộng dồn 1 tầngkhông thể xua tan[suy yếu], vàtrongcố gắngbước ra khỏiranh giới pháp trậnkhigây ravụ nổ dữ dộibịđẩy lùivềtrung tâm."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Quân Lâm Thiên Hạ",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Trực tiếp triệu phần hình chiếu cục bộ của mẫu hạm tinh không hoặc vũ trang tinh hạch khổng lồ giáng lâm; cái bóng đồ sộ của nó bao phủ toàn bộ chiến trường.",
             "召唤物名称": "nền tảng tiêu diệt tinh hạch",
             "特殊效果": {
@@ -328,14 +328,14 @@
               "4": "mỗi trận chiếngiới hạn 1  lần. triệu hồikhổng lồlớnnền tảng tinh hạchchiếm giữchiếntrậnphía trên, nền tảngmỗi lượttự độngtiêu hao「Nhật Diệu」phóngtia truy dấu, vàtất cả「kiếm của quân vương」nhận[lơ lửng] và [bất tử] trạng thái.",
               "5": "mỗi trận chiếngiới hạn 1  lần. triệu hồikhổng lồlớnnền tảng tinh hạchchiếm giữchiếntrậnphía trên, nền tảngmỗi lượttự độngtiêu hao「Nhật Diệu」phóngtia truy dấu, vàtất cả「kiếm của quân vương」nhận[lơ lửng] và [bất tử] trạng thái."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Tinh Hà Rực Rỡ · Con Đường Gia Miện",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Cởi bỏ lớp áo non trẻ của “Trữ Quân” và chính thức nhận gia miện của quần tinh. Kích nổ toàn bộ Huy Tinh, Nhật Diệu và tầng Chú Kiếm trên sân, dựa vào tổng tài nguyên tiêu hao để giáng một lần chế tài chân lý phủ toàn bản đồ.",
             "特殊效果": {
               "1": "không"
@@ -345,8 +345,8 @@
         "觉醒二": [
           {
             "名称": "Chúa Tể Ngân Hà · Vương Tọa Tinh Khung",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Vương tọa chân lý rơi xuống từ tinh khung bị xé mở, thay đổi màu nền căn bản của toàn bộ chiến dịch. Trong lĩnh vực tinh khung này, bạn không cần bất kỳ vòng tuần hoàn tài nguyên tiền đề nào; mỗi lần vung trượng đều tương đương ném ra trọng lượng của cả một hệ sao.",
             "特殊效果": {
               "1": "không"
@@ -356,8 +356,8 @@
         "觉醒三": [
           {
             "名称": "Vạn Giới Quy Nhất · Trụ Sáng Thế",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Vượt qua cực hạn của vương quyền, trở thành người đại hành cho chính khái niệm vũ trụ. Từ hư vô triệu Trụ Sáng Thế thai nghén vạn vật, vừa sáng tạo thế giới mới vừa xóa sạch khỏi vị diện hiện tại mọi tồn tại bất kính với bạn.",
             "特殊效果": {
               "1": "không"
@@ -371,7 +371,7 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Quý duệ bẩm sinh"
+        "Quý Tộc Bẩm Sinh"
       ],
       "customTraits": [],
       "customExpertise": [],

@@ -5,7 +5,7 @@
     "ownerId": "837659596838797334",
     "ownerName": "ProP",
     "author": "ProP",
-    "authorAvatar": "",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/837659596838797334/aebc9407f767fe915857d1af686c21c4.png?size=128",
     "name": "Hỏa Long Chiến Pháp",
     "title": "Hỏa Long Chiến Pháp",
     "intro": "Bìa không liên quan. Cập nhật v2.0: đại tu mô tả kỹ năng, đơn giản hóa cấu trúc phức tạp.\nĐây là BD lấy ma pháp lửa và cường hóa đánh thường làm cốt lõi. Pháp sư chiến trường vừa có sinh tồn vừa có nhiều hành động trong một hiệp: cơ bản bốn hành động một hiệp, sau chuyển nghề thường trú sáu hành động dạng hoàn chỉnh, nâng cao tối đa tám hành động. Hai chế độ đánh thường có thể chuyển đổi, hiệu quả khác nhau. Không phải BD siêu mẫu vô não, chém lên rất có cảm giác.",
@@ -17,13 +17,13 @@
       "Sinh tồn",
       "Bộc phát"
     ],
-    "likes": 2,
+    "likes": 5,
     "liked": false,
-    "downloads": 14,
+    "downloads": 42,
     "status": "published",
     "createdAt": "2026-03-20 10:34:02",
-    "updatedAt": "2026-05-20 12:48:13",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-06 13:29:17",
+    "lastLikedAt": "2026-10-14 05:26:21",
     "presetData": {
       "name": "Nãi Long",
       "class": "Hỏa Long Chiến Pháp",
@@ -36,6 +36,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/2a271511-78fb-4a57-9c3e-1ae38cbfdad1/file"
+    "downloadUrl": "/api/presets/2a271511-78fb-4a57-9c3e-1ae38cbfdad1/file",
+    "lastDownloadedAt": "2026-11-01 12:01:46",
+    "activityAt": "2026-11-01 12:01:46"
   }
 }

@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "item": {
+    "id": "0cbc041d-15c9-4424-8a5a-148143892e7d",
+    "type": "extension",
+    "ownerId": "1131195952670199878",
+    "ownerName": "繁星今天睡大觉",
+    "author": "繁星今天睡大觉",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1131195952670199878/e8bf5dbbb5d43db76353e16ad57f7302.png?size=128",
+    "name": "Hành Lang Sáng Thế 6.0 DLC · Siêu phẩm 3A Già Thiên, Thế Giới Hoàn Mỹ",
+    "title": "Hành Lang Sáng Thế 6.0 DLC · Siêu phẩm 3A Già Thiên, Thế Giới Hoàn Mỹ",
+    "intro": "Cách chơi: Tải về giải nén, có cổng chuyển đổi thế giới quan và lối mở đầu riêng biệt\nHệ thống Đạo lộ đột phá độ kiếp chuẩn nguyên tác, cùng hệ thống chiến lực và chỉ số được cải biến mạnh mẽ\nhttps://wwbqj.lanzout.com/i7XpV4f975ub\nMật khẩu: 2nnt",
+    "overviewText": "Nơi sâu thẳm vũ trụ vừa băng lãnh vừa tăm tối, chín bộ xác rồng khổng lồ kéo theo một cỗ quan tài đồng cổ xưa, trường tồn qua vạn cổ.\nĐó là bức ảnh vô cùng chấn động mà tàu thăm dò không gian chụp được giữa khoảng không vũ trụ hoang vu.\nCửu Long Lạp Quan rốt cuộc là quay về thời thái cổ, hay đã tiến tới bờ bên kia của tinh không?\nMột thế giới tiên hiệp mênh mông, kỳ dị muôn hình vạn trạng, huyền bí khôn cùng.\nNhiệt huyết sôi trào tựa núi lửa, đam mê cuộn dâng như biển lớn, dục vọng sâu thẳm tựa vực sâu vô tận……\nĐăng thiên lộ, đạp ca hành, đàn chỉ Già Thiên.",
+    "coverUrl": "/api/content/0cbc041d-15c9-4424-8a5a-148143892e7d/cover",
+    "tags": [
+      "Cốt truyện",
+      "Phiêu lưu",
+      "Chiến đấu",
+      "Thế giới quan"
+    ],
+    "triggerWords": [
+      "1"
+    ],
+    "contentSections": [
+      {
+        "id": "cw-section-1794160345527-5",
+        "kind": "overview",
+        "content": "Nơi sâu thẳm vũ trụ vừa băng lãnh vừa tăm tối, chín bộ xác rồng khổng lồ kéo theo một cỗ quan tài đồng cổ xưa, trường tồn qua vạn cổ.\nĐó là bức ảnh vô cùng chấn động mà tàu thăm dò không gian chụp được giữa khoảng không vũ trụ hoang vu.\nCửu Long Lạp Quan rốt cuộc là quay về thời thái cổ, hay đã tiến tới bờ bên kia của tinh không?\nMột thế giới tiên hiệp mênh mông, kỳ dị muôn hình vạn trạng, huyền bí khôn cùng.\nNhiệt huyết sôi trào tựa núi lửa, đam mê cuộn dâng như biển lớn, dục vọng sâu thẳm tựa vực sâu vô tận……\nĐăng thiên lộ, đạp ca hành, đàn chỉ Già Thiên.",
+        "triggerWords": []
+      },
+      {
+        "id": "cw-section-1794160345527-4",
+        "kind": "content",
+        "content": "Một hạt bụi có thể lấp biển, một ngọn cỏ chém rụng nhật nguyệt tinh thần, chỉ trong cái búng tay trời long đất lở.\nQuần hùng trỗi dậy, vạn tộc san sát, chư thánh tranh bá, loạn thiên động địa. Hỏi đất trời mênh mông, ai người định đoạt nổi chìm?!\nMột thiếu niên bước ra từ Đại Hoang, mọi chuyện bắt đầu từ đây……",
+        "triggerWords": [
+          "1"
+        ]
+      }
+    ],
+    "worldbookPositionType": "after_character_definition",
+    "worldbookDepth": 0,
+    "worldbookOrder": 401,
+    "likes": 6,
+    "liked": false,
+    "contentText": "Một hạt bụi có thể lấp biển, một ngọn cỏ chém rụng nhật nguyệt tinh thần, chỉ trong cái búng tay trời long đất lở.\nQuần hùng trỗi dậy, vạn tộc san sát, chư thánh tranh bá, loạn thiên động địa. Hỏi đất trời mênh mông, ai người định đoạt nổi chìm?!\nMột thiếu niên bước ra từ Đại Hoang, mọi chuyện bắt đầu từ đây……",
+    "status": "published",
+    "createdAt": "2026-11-08 17:57:53",
+    "updatedAt": "2026-11-08 17:57:53",
+    "lastLikedAt": "2026-12-01 01:07:45",
+    "activityAt": "2026-12-01 01:07:45"
+  }
+}

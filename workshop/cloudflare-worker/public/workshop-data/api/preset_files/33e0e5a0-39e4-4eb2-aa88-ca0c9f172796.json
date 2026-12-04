@@ -9,7 +9,7 @@
     "updatedAt": 1775215026513,
     "data": {
       "name": "Chris Wu",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": 1,
       "selectedSpawnPoint": "Khu mâm tán cây · hành lang lá xanh",
       "class": "Quân Đoàn Trinh Sát",
-      "selectedBaseClass": "Nghề nghiệp tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Quân Đoàn Trinh Sát",
       "customClassStyle": "Yêu cầu sinh kỹ năng:\n1. Hiệu quả kỹ năng bắt buộc nhấn rõ đó là đòn đơn mục tiêu, kỹ năng AOE toàn sân hay AOE nhiều mục tiêu; tuyệt đối không sinh kỹ năng cần nhiều đoạn phán định và nhiều lần tấn công; không sinh bất kỳ kỹ năng nào liên quan tới giảm hồi chiêu.\n2. Kỹ năng được sinh phải ghi rõ trị số. Nếu sau khi tấn công có gắn debuff, bắt buộc ghi rõ trị số miễn trừ của debuff đó, ví dụ miễn trừ Thể chất DC15. Nếu gắn theo xác suất, phải viết trị số xác suất cụ thể.\n3. Tổng số debuff do mọi kỹ năng tạo ra không vượt quá 3 loại, buff trao cho bản thân không vượt quá 3 loại.\n4. Kỹ năng cần ghi rõ phạm vi tấn công và số ô di chuyển.\n5. Các trị số liên quan sát thương không viết bằng phần trăm: ví dụ tăng 10% tỷ lệ bạo kích = ngưỡng bạo kích -1, tăng 25% sát thương bạo kích = sát thương bạo kích +0.25. Không có kiểm định né tránh, chỉ có tăng AC. Trừ khi phán định của kỹ năng bản thân cần địch thực hiện miễn trừ thuộc tính, ví dụ khi trúng mục tiêu để gắn trạng thái cần miễn trừ Thể chất, nếu không thì không sinh hiệu quả khiến miễn trừ thuộc tính của địch chịu bất lợi; tăng ích cũng tương tự.\n6. Kỹ năng không được tăng sinh mệnh tối đa, chỉ có thể hồi phục sinh mệnh hoặc cung cấp sinh mệnh tạm thời.\n7. Mô tả kỹ năng không phóng đại, không dùng văn phong tô vẽ, không đánh giá chủ quan, chỉ mô tả khách quan cách tấn công. Mô tả kỹ năng không viết trị số chi tiết; trị số chỉ ghi trong hiệu quả đặc biệt.\n8. Trong hiệu quả đặc biệt của kỹ năng, tên trạng thái cần bọc bằng [], trước [] ghi rõ thời gian duy trì trạng thái, sau [] dùng ngoặc () ghi rõ hiệu quả trạng thái. Ví dụ với kỹ năng “X”:\n- Mô tả: Đòn đơn mục tiêu, dùng thiết bị cơ động lập thể áp sát nhanh mục tiêu địch, rút song đao chém về phía trước, có xác suất khiến địch tàn phế.\n- Hiệu quả đặc biệt (hiệu quả khi đầy cấp): Đột tiến 8 ô, sau khi tấn công trúng đòn, địch cần thực hiện miễn trừ Thể chất DC17; thất bại thì nhận 3 lượt [Tàn phế] (thứ tự hành động lùi lại 1 vị trí).\n- Chú ý: Hiệu quả trạng thái, sát thương DOT và giới hạn tầng đều cố định để tránh AI treo máy; nâng cấp kỹ năng chỉ tăng sát thương kỹ năng và số lượt duy trì trạng thái.\n9. Nếu xét liên động kỹ năng, thì dù là cơ bản, chuyển nghề, tất sát hay áo nghĩa, ba kỹ năng trong nhóm lần này đều phải hình thành vòng liên động kỹ năng hoàn chỉnh. Không được để cơ chế trong ba kỹ năng tất sát còn cần phát động kỹ năng cơ bản mới kích hoạt. Kỹ năng thức tỉnh chỉ cần xét liên động với tất sát và áo nghĩa.",
       "customClassWeapon": "Song nhận hợp kim",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Triển Khai Cơ Động Lập Thể",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bắn móc neo lên cao và kéo bản thân vút lên để giành quyền khống chế trên không. Cung cấp tư thế tác chiến cơ bản và tạo môi trường cho các chuỗi liên chiêu phía sau.",
             "特殊效果": {
               "1": "chủ động mởsau đó, nhận 2 lượt[ưu thế trên cao](khi di chuyển bỏ qua cản trở địa hình, AC+1).",
@@ -55,11 +55,11 @@
               "14": "chủ động mởsau đó, nhận 6 lượt[ưu thế trên cao](khi di chuyển bỏ qua cản trở địa hình, AC+3, ngưỡng bạo kích-1).",
               "15": "chủ động mởsau đó, nhận 6 lượt[ưu thế trên cao](khi di chuyển bỏ qua cản trở địa hình, AC+3, ngưỡng bạo kích-1, phán định trúng đòncóưu thế)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Bắn Móc Neo",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đòn đơn mục tiêu: bắn neo cố định vào cơ thể mục tiêu, sau đó dùng gas thu dây để áp sát nhanh, làm lộ sơ hở phòng thủ của nó.",
             "特殊效果": {
               "1": "phạm vi tấn công 6 ô. đòn tấn công đơn lẻsau khi trúng đòn, gâysát thương vật lý cơ bản, có 50% xác suấtgắn 1 lượt[lộ điểm yếu](chịuđếnsát thương cuối cùng+10%).",
@@ -78,11 +78,11 @@
               "14": "phạm vi tấn công 8 ô. đòn tấn công đơn lẻsau khi trúng đòn, gâysát thương vật lý cơ bản, sát thương cuối cùng+50%, nếubản thânđang ở[ưu thế trên cao] trạng thái, chắc chắngắn 4 lượt[lộ điểm yếu](chịuđếnsát thương cuối cùng+10%).",
               "15": "phạm vi tấn công 10 ô. đòn tấn công đơn lẻsau khi trúng đòn, gâysát thương vật lý cơ bản, sát thương cuối cùng+60%, nếubản thânđang ở[ưu thế trên cao] trạng thái, chắc chắngắn 4 lượt[lộ điểm yếu](chịuđếnsát thương cuối cùng+10%), vàsẽbản thânlập tứckéo tớimục tiêuô cận chiến."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Trảm Kích Xoay Vòng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "AOE nhiều mục tiêu: rút song nhận, mượn quán tính của bộ cơ động để thực hiện một vòng chém ngang phạm vi rộng. Dùng để kích nổ dấu yếu điểm.",
             "特殊效果": {
               "1": "đột tiến 3 ô, vào xung quanh bản thân 1 ôtrong phạm vitất cảkẻ địchgâymột lầnvật lýsát thương.",
@@ -101,13 +101,13 @@
               "14": "đột tiến 6 ô, vào xung quanh bản thân 2 ôtrong phạm vitất cảkẻ địchgâymột lầnvật lýsát thương, nếumục tiêucó mang[lộ điểm yếu], sát thương cuối cùngthêm+40%, và khiếnnó Thể chất D C miễn trừ 17, thất bại thìthìloại bỏ[lộ điểm yếu]vàgâyđịnh thân ngắn.",
               "15": "đột tiến 6 ô, vào xung quanh bản thân 2 ôtrong phạm vitất cảkẻ địchgâymột lầnvật lýsát thương, nếumục tiêucó mang[lộ điểm yếu], sát thương cuối cùngthêm+50%, và khiếnnó Thể chất D C miễn trừ 18, thất bại thìthìloại bỏ[lộ điểm yếu]vàgây thêmtrảm kích chí mạng, bịkẻ địch trúng đònkế tiếpmột lầntấn côngphán địnhchịu bất lợi."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Khí Gas Cao Áp",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Mở giới hạn phun khí gas, trong thời gian ngắn đẩy cơ động lực tới cực hạn, cường hóa sinh tồn và bộc phát, là kỹ năng khởi động Tier 2.",
             "特殊效果": {
               "1": "nhận 2 lượt[gas chấn động](khoảng cách di chuyển+2 ô, miễn nhiễmđòn đòn đòn đánh cơ hội).",
@@ -126,11 +126,11 @@
               "14": "nhận 6 lượt[gas chấn động](khoảng cách di chuyển+5 ô, miễn nhiễmđòn đòn đòn đánh cơ hội, Thể chấtkiểm định+2), mởkhihồi phụcbản thân 35 điểm HP, trong thời gian đócận chiếnkiểm định trúng đòn+3.",
               "15": "nhận 6 lượt[gas chấn động](khoảng cách di chuyển+6 ô, miễn nhiễmđòn đòn đòn đánh cơ hội, Thể chấtkiểm định+2, tự có bay cự ly ngắnvượt quachướng ngại), mởkhihồi phụcbản thân 40 điểm HP, trong thời gian đócận chiếnkiểm định trúng đòn+3, ngưỡng bạo kích-1."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Bán Nguyệt Phá Trảm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "AOE toàn sân: dựa vào tốc độ cực cao vẽ ra một quỹ đạo hình bán nguyệt trên chiến trường, gây sát thương cắt xé cho toàn bộ địch nằm trên đường cắt.",
             "特殊效果": {
               "1": "chọnphía trướchình quạt 4 ôphạm vi, vào khu vựctrongtất cảkẻ địchgâymột lầnmột đoạnvật lýsát thương.",
@@ -149,22 +149,22 @@
               "14": "chọnphía trướchình quạt 8 ôphạm vi, vào khu vựctrongtất cảkẻ địchgâymột lầnmột đoạnvật lýsát thương, sát thương cuối cùng+70%, nếubản thânđang ở[gas chấn động] trạng thái, kèmđẩy lùi 2 ôhiệu quả.",
               "15": "chọnphía trướchình quạt 10 ôphạm vi, vào khu vựctrongtất cảkẻ địchgâymột lầnmột đoạnvật lýsát thương, sát thương cuối cùng+80%, nếubản thânđang ở[gas chấn động] trạng thái, kèmđẩy lùi 2 ôvàphán định trúng đòn+2."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Song Nhận Siêu Cứng",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Thay lưỡi dao đặc chế, vĩnh viễn thay đổi tư thế tấn công và đặt nền cho lõi sát thương của nghề, khiến mọi kỹ năng chém trở nên chí mạng hơn và cực dễ chặt đứt thân thể.",
             "特殊效果": {
               "1": "bịhành độngcó hiệu lực, bản thâncơ bảntấn công cận chiếnsát thương bạo kích+0.5. khitấn côngvào kẻ địchgâybạo kíchkhi, gắn 2 lượt[chảy máu](khi kết thúc mỗi lượtmấthiện tại HP 5%), không có thểcộng dồn."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Xung Phong Quyết Tử",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Từ bỏ mọi ý nghĩ rút lui, đánh thức huyết tính, cung cấp tăng ích thuộc tính cao cho chuỗi liên đoạn chí mạng kế tiếp.",
             "特殊效果": {
               "1": "chủ động mởsau đó, nhận 2 lượt[ý chí quyết tử](miễn nhiễmsợ hãi, sinh mệnh thấp hơn 50% khisát thương cuối cùng+10%).",
@@ -178,11 +178,11 @@
               "9": "chủ động mởsau đó, nhận 5 lượt[ý chí quyết tử](miễn nhiễmsợ hãi, sinh mệnh thấp hơn 50% khisát thương cuối cùng+28%, khoảng cách di chuyển+1).",
               "10": "chủ động mởsau đó, nhận 5 lượt[ý chí quyết tử](miễn nhiễmsợ hãi, sinh mệnh thấp hơn 50% khisát thương cuối cùng+30%, khoảng cách di chuyển+2), ngay khoảnh khắc mởnhận 10 điểmsinh mệnh tạm thời."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Khí Gas Bộc Liệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "AOE nhiều mục tiêu: xả lượng lớn gas từ bộ cơ động rồi dùng tia lửa từ lưỡi dao châm cháy, gây xung kích phạm vi, phá hỏng vị trí đứng và chức năng cơ thể của địch.",
             "特殊效果": {
               "1": "vào xung quanh bản thân 2 ôphạm vigâyđơnlầnsát thương, kẻ địch trúng đòncầnthực hiện Thể chất D C miễn trừ 12, thất bại thìgắn 1 lượt[tàn phế](khoảng cách di chuyển giảm một nửa, AC-1).",
@@ -196,11 +196,11 @@
               "9": "vào xung quanh bản thân 3 ôphạm vigâyđơnlầnsát thương, sát thương cuối cùng+40%, kẻ địch trúng đòncầnthực hiện Thể chất D C miễn trừ 16, thất bại thìgắn 3 lượt[tàn phế](khoảng cách di chuyển giảm một nửa, AC-2).",
               "10": "vào xung quanh bản thân 4 ôphạm vigâyđơnlầnsát thương, sát thương cuối cùng+50%, kẻ địch trúng đòncầnthực hiện Thể chất D C miễn trừ 16, thất bại thìgắn 3 lượt[tàn phế](khoảng cách di chuyển giảm một nửa, AC-2), đang ở[ý chí quyết tử] trạng tháikế tiếp D Cphán địnhyêu cầutăng 2 điểm."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Loại Bỏ Yếu Huyệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đòn đơn mục tiêu: chập song đao, nhắm vào yếu huyệt của mục tiêu đã tàn phế hoặc bị làm chậm, đâm chuẩn xác rồi rút lưỡi, hoàn thành sát thương xuyên thấu.",
             "特殊效果": {
               "1": "vào cận chiến 1 ôđơn mục tiêugâyvật lýsát thương; mục tiêunếucó mang[tàn phế] trạng thái, nàylầntấn công, sát thương cuối cùng+10%.",
@@ -214,13 +214,13 @@
               "9": "vào cận chiến 1 ôđơn mục tiêugâyvật lýsát thương; đột tiếncó thể đạt tới 2 ô. mục tiêunếucó mang[tàn phế] trạng thái, nàylầntấn công, sát thương cuối cùng+50%, ngưỡng bạo kích-2.",
               "10": "vào cận chiến 1 ôđơn mục tiêugâyvật lýsát thương; đột tiếncó thể đạt tới 3 ô. mục tiêunếucó mang[tàn phế] trạng thái, nàylầntấn công, sát thương cuối cùng+60%, ngưỡng bạo kích-2, sát thương bạo kích+0.5."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Bắn Pháo Hiệu",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bắn pháo hiệu ánh sáng mạnh vào khu vực chỉ định, dùng để chỉ huy chiến trường và làm mù vùng lõi, tạo không gian an ổn cho việc lao vào đồ sát.",
             "特殊效果": {
               "1": "chỉ định vị trí bất kỳ trên sân, 5 ôtrong bán kínhkẻ địchcầnthực hiện Nhanh nhẹn D C miễn trừ 13, thất bại thìthìnhận 1 lượt[mù mắt](kiểm định trúng đòn-1).",
@@ -231,11 +231,11 @@
               "6": "chỉ định vị trí bất kỳ trên sân, 6 ôtrong bán kínhkẻ địchcầnthực hiện Nhanh nhẹn D C miễn trừ 15, thất bại thìthìnhận 3 lượt[mù mắt](kiểm định trúng đòn-3).",
               "7": "chỉ định vị trí bất kỳ trên sân, 6 ôtrong bán kínhkẻ địchcầnthực hiện Nhanh nhẹn D C miễn trừ 16, thất bại thìthìnhận 3 lượt[mù mắt](kiểm định trúng đòn-4)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Bổ Xuống Xoắn Ốc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "AOE nhiều mục tiêu: từ trên cao mượn trọng lực xoay người, hóa thành máy xay thịt rơi vào bầy địch, gây đòn nghiền nát cho kẻ địch trong phạm vi lớn.",
             "特殊效果": {
               "1": "có[ưu thế trên cao]mới có thểthi triển, chọn 8 ôtrongmộtđiểmrơi xuốngrơi, vào điểm rơixung quanh 2 ôgâysát thương, sát thương cuối cùng+10%, tấn côngsau đómất[ưu thế trên cao].",
@@ -246,11 +246,11 @@
               "6": "có[ưu thế trên cao]mới có thểthi triển, chọn 10 ôtrongmộtđiểmrơi xuốngrơi, vào điểm rơixung quanh 2 ôgâysát thương, sát thương cuối cùng+60%, tấn côngsau đómất[ưu thế trên cao].",
               "7": "có[ưu thế trên cao]mới có thểthi triển, chọn 10 ôtrongmộtđiểmrơi xuốngrơi, vào điểm rơixung quanh 2 ôgâysát thương, sát thương cuối cùng+70%, tấn côngsau đómất[ưu thế trên cao]."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Cơn Giận Của Binh Trưởng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đòn đơn mục tiêu: hóa phẫn nộ thành trảm kích cực tốc, khóa một mục tiêu rồi liên tục chém tức thời vào tử huyệt của nó, thể hiện năng lực xử quyết đơn thể cực hạn.",
             "特殊效果": {
               "1": "khóa định 3 ôtrongđơn mục tiêumục tiêugâymột lầnsát thương vật lý cực lớn. mục tiêu mỗicó 1 trạng thái bất thường, sát thương cuối cùng+10%.",
@@ -261,14 +261,14 @@
               "6": "khóa định 4 ôtrongđơn mục tiêumục tiêugâymột lầnsát thương vật lý cực lớn. mục tiêu mỗicó 1 trạng thái bất thường, sát thương cuối cùng+35%.",
               "7": "khóa định 5 ôtrongđơn mục tiêumục tiêugâymột lầnsát thương vật lý cực lớn. mục tiêu mỗicó 1 trạng thái bất thường, sát thương cuối cùng+40%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "觉醒一": [
           {
             "名称": "Dâng Hiến Trái Tim",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh một",
+            "类型": "特殊",
+            "阶位": "觉醒一",
             "描述": "Đưa ra giác ngộ cuối cùng, đặt sinh tử ra ngoài suy tính. Tăng mạnh độ khoan lỗi cho sinh tồn bộc phát và chuỗi trạng thái.",
             "特殊效果": {
               "1": "sau khi thức tỉnh, trong trận chiến này, miễn nhiễmtoàn bộphầnkhống chế tinh thầnvớisợ hãihiệu quả; khibản thân HPthấpở 50% khi, [lộ điểm yếu] và [tàn phế]D C miễn trừcưỡng chếphán địnhlàm thất bại thì; vàtất cảchínhhành độngkỹ năngsát thương cuối cùngthêmtăng 30%.",
@@ -280,8 +280,8 @@
         "觉醒二": [
           {
             "名称": "Mạnh Nhất Nhân Loại",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "AOE toàn sân: hóa thân tử thần chiến trường, dùng tốc độ mắt thường không thể bắt kịp để thu hoạch cổ chí mạng từng mục tiêu địch trên toàn sân.",
             "特殊效果": {
               "1": "thức tỉnhsau đótrận chiến nàygiới hạnnhất địnhsử dụng 1 lần, vào trong tầm nhìntất cảkẻ địchgâymột lầnchắc chắn trúng đònkhổng lồlượng lớnchémkíchsát thương; nếumục tiêuđang ở[chảy máu]hoặc[tàn phế] trạng thái, nàylầnsát thươngchắc chắn bạo kích, và bỏ quabất kỳgiảm trừ sát thươngvớilá chắn.",
@@ -292,8 +292,8 @@
         "觉醒三": [
           {
             "名称": "Đôi Cánh Tự Do",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Phá xiềng xích trọng lực và vận mệnh, mở Đôi Cánh Tự Do, tiến vào hình thái áo nghĩa tối thượng của cơ động lập thể.",
             "特殊效果": {
               "1": "thức tỉnhsau đónhậntrạng thái[Đôi Cánh Tự Do]: trận chiến nàytrong, tất cảkỹ năng đặc biệtthi triểnkhông tiêu haobất kỳlực di chuyển, ACvĩnh viễn+5; mỗikhibạnsử dụngđơn mục tiêutấn côngtiêu diệtbất kỳmục tiêusau đó, sẽlập tứcvề phía 3 ôtrongmục tiêu khácmiễn phíthi triểnmột lầnkhông chiếm lượt hành động[Trảm Kích Xoay Vòng](kế thừađầyhiệu quả)."
@@ -312,7 +312,7 @@
       "customTeammate": {
         "enabled": true,
         "name": "Mikasa Ackerman",
-        "gender": "Nữ",
+        "gender": "女",
         "race": "Chủng nhân loại",
         "affinity": 80,
         "oath": true,
@@ -330,9 +330,9 @@
         "equipment": [
           {
             "name": "Lưỡi dao Ackerman",
-            "type": "vũ khí",
-            "slot": "chínhtay",
-            "quality": "Thần khí",
+            "type": "武器",
+            "slot": "主手",
+            "quality": "神器",
             "effect": "[Đánh chính xác] kiểm định trúng đòn +2; [Bản năng chiến đấu] số lần hành động mỗi lượt +1",
             "desc": "Lưỡi dao sắc bén của Quân Đoàn Trinh Sát; trong tay Mikasa, nó là vũ khí chí mạng nhất.",
             "bonuses": {
@@ -351,9 +351,9 @@
           },
           {
             "name": "Thiết bị cơ động lập thể",
-            "type": "Phòng cụ",
-            "slot": "Dây lưng",
-            "quality": "Truyền thuyết",
+            "type": "防具",
+            "slot": "腰带",
+            "quality": "传说",
             "effect": "[Cơ động lập thể] AC+4; [Nhanh như chớp] luôn hành động đầu tiên khi chiến đấu; [Bóng quỷ trùng trùng] lần né đòn đầu tiên mỗi lượt lập tức phản kích địch 1 lần.",
             "desc": "Thiết bị cơ động lập thể của Quân Đoàn Trinh Sát.",
             "bonuses": {
@@ -374,20 +374,20 @@
         "skills": [
           {
             "name": "Lưỡi dao hợp kim",
-            "type": "Hỗ trợ",
+            "type": "辅助",
             "effect": "Sau khi phát động, 3 lần tấn công tiếp theo có sát thương cuối cùng +40%.",
             "desc": "Thay lưỡi dao sắc làm từ hợp kim để chuẩn bị cho các đòn tấn công tiếp theo."
           },
           {
             "name": "Trảm Kích Xoay Vòng",
-            "type": "sát thương",
+            "type": "伤害",
             "effect": "Đột tiến 8 ô, đồng thời gây một đòn AOE chém xoay theo hệ số Sức mạnh lên kẻ địch quanh bản thân 3 ô. Có 10% xác suất gắn cho địch 2 lượt [Chảy máu] (mỗi khi kết thúc lượt mất 5% sinh mệnh hiện tại), không cộng dồn.",
             "desc": "Mikasa dùng thiết bị cơ động lập thể di chuyển nhanh và hoàn thành một cú trảm xoay đẹp mắt."
           }
         ],
         "combo": {
           "name": "Có vẻ phải lật con át chủ bài cuối cùng rồi",
-          "type": "sát thương",
+          "type": "伤害",
           "effect": "Tiêu hao 100 CP để phát động. Gây sát thương vật lý bằng 2000% lực tấn công cơ bản của Mikasa, bỏ qua 50% kháng vật lý của đối phương. Sau khi phát động, Mikasa nhận 3 lượt trạng thái [Cơn giận băng sơn] (ngưỡng bạo kích -4, kiểm định trúng đòn +4).",
           "desc": "Mikasa ném bỏ lưỡi dao đã quăn trên tay, thay bằng lưỡi dao mới tinh, hô lớn “Có vẻ phải lật con át chủ bài cuối cùng rồi!”, sau đó lao tới địch nhanh như sấm và hoàn thành trảm kích."
         }

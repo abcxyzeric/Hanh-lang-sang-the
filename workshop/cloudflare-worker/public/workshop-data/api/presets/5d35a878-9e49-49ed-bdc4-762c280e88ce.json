@@ -19,13 +19,13 @@
       "Khống chế",
       "Sinh tồn"
     ],
-    "likes": 27,
+    "likes": 59,
     "liked": false,
-    "downloads": 624,
+    "downloads": 1404,
     "status": "published",
     "createdAt": "2026-03-17 15:49:29",
-    "updatedAt": "2026-05-25 04:32:27",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 14:41:14",
+    "lastLikedAt": "2026-11-18 16:54:08",
     "presetData": {
       "name": "Rimuru Tempest",
       "class": "Ma Vương · Rimuru",
@@ -38,6 +38,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/5d35a878-9e49-49ed-bdc4-762c280e88ce/file"
+    "downloadUrl": "/api/presets/5d35a878-9e49-49ed-bdc4-762c280e88ce/file",
+    "lastDownloadedAt": "2026-12-04 05:04:54",
+    "activityAt": "2026-12-04 05:04:54"
   }
 }

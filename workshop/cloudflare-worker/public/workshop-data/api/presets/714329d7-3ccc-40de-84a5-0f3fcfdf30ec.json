@@ -3,8 +3,8 @@
   "preset": {
     "id": "714329d7-3ccc-40de-84a5-0f3fcfdf30ec",
     "ownerId": "1433939604439830690",
-    "ownerName": "ヾ(๑╹ヮ╹๑)ﾉ”-yuyu-Não Cá",
-    "author": "ヾ(๑╹ヮ╹๑)ﾉ”-yuyu-Não Cá",
+    "ownerName": "ヾ(๑╹ヮ╹๑)ﾉ”-yuyu-鱼脑",
+    "author": "ヾ(๑╹ヮ╹๑)ﾉ”-yuyu-鱼脑",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1433939604439830690/74b35ddb207667a6006012f58042ceb9.png?size=128",
     "name": "Trữ Quân",
     "title": "Trữ Quân",
@@ -17,13 +17,13 @@
       "Triệu hồi",
       "Hy vọng mô hình thông minh hơn chút"
     ],
-    "likes": 0,
+    "likes": 1,
     "liked": false,
-    "downloads": 19,
+    "downloads": 26,
     "status": "published",
     "createdAt": "2026-03-16 12:54:26",
     "updatedAt": "2026-05-10 22:22:41",
-    "lastLikedAt": "",
+    "lastLikedAt": "2026-07-21 21:53:29",
     "presetData": {
       "name": "",
       "gender": "Nam",
@@ -410,6 +410,8 @@
         }
       }
     },
-    "downloadUrl": "/api/presets/714329d7-3ccc-40de-84a5-0f3fcfdf30ec/file"
+    "downloadUrl": "/api/presets/714329d7-3ccc-40de-84a5-0f3fcfdf30ec/file",
+    "lastDownloadedAt": "2026-10-11 15:20:49",
+    "activityAt": "2026-10-11 15:20:49"
   }
 }

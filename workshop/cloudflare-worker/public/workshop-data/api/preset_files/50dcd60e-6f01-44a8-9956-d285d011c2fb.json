@@ -9,7 +9,7 @@
     "updatedAt": 1774717474701,
     "data": {
       "name": "Robot lỗi",
-      "gender": "Không",
+      "gender": "无",
       "age": "Không rõ",
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới Nhai Thị Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Robot lỗi",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Robot lỗi",
       "customClassStyle": "Quả cầu nạp năng lượng dẫn động · lập trình chiến thuật",
       "customClassWeapon": "Móng vuốt cơ giới",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Nạp điện sét",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tạo ra một quả cầu nạp điện sét. Vào cuối mỗi hiệp, nó gây sát thương sét lên một kẻ địch ngẫu nhiên.",
             "特殊效果": {
               "1": "Tạo 1 quả cầu nạp điện sét. Bị động: cuối mỗi hiệp gây sát thương sét bằng 3% sinh mệnh tối đa của mục tiêu lên một kẻ địch ngẫu nhiên.",
@@ -55,11 +55,11 @@
               "14": "Tạo 4 quả cầu nạp điện sét. Sát thương bị động tăng lên 20%.",
               "15": "Tạo 5 quả cầu nạp điện sét. Sát thương bị động tăng lên 25%. Mỗi quả cầu sét hiện có khiến sát thương tấn công trong hiệp này tăng 5%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Nạp băng sương",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tạo ra một quả cầu nạp băng sương. Vào cuối mỗi hiệp, nó cung cấp đỡ đòn.",
             "特殊效果": {
               "1": "Tạo 1 quả cầu nạp băng sương. Bị động: cuối mỗi hiệp nhận đỡ đòn bằng 5% sinh mệnh tối đa.",
@@ -78,11 +78,11 @@
               "14": "Tạo 4 quả cầu nạp băng sương. Lượng đỡ đòn bị động tăng lên 28%.",
               "15": "Tạo 5 quả cầu nạp băng sương. Lượng đỡ đòn bị động tăng lên 30%. Mỗi quả cầu băng sương hiện có còn hồi thêm 2% sinh mệnh vào cuối hiệp."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Kích phát kép",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kích phát quả cầu nạp ở ngoài cùng bên phải, khiến hiệu ứng bùng nổ của nó được kích hoạt hai lần.",
             "特殊效果": {
               "1": "Kích phát quả cầu nạp ngoài cùng bên phải 2 lần. Cầu sét: gây sát thương bằng 8% sinh mệnh tối đa của mục tiêu; cầu băng sương: nhận 12% đỡ đòn; cầu bóng tối: gây sát thương bằng giá trị tích năng; cầu plasma: mọi sát thương kỹ năng trong hiệp này +10%.",
@@ -101,11 +101,11 @@
               "14": "Hiệu quả tăng lên 45% / 60% đỡ đòn / 50% sát thương.",
               "15": "Hiệu quả tăng lên 50% / 70% đỡ đòn / 60% sát thương. Sau khi kích phát, quả cầu đó không bị tiêu hao mà chuyển sang trạng thái quá tải (hiệu quả quả cầu +50%, kéo dài 2 hiệp)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Vuốt điện hồ quang",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đòn tấn công bằng móng vuốt quấn điện hồ quang. Mỗi lần sử dụng sẽ vĩnh viễn tăng sát thương của toàn bộ Vuốt điện hồ quang trong trận chiến này.",
             "特殊效果": {
               "1": "Gây sát thương sét bằng 3% sinh mệnh tối đa của mục tiêu. Toàn bộ sát thương Vuốt điện hồ quang trong trận này +2%.",
@@ -124,13 +124,13 @@
               "14": "Sát thương tăng lên 25%. Cộng dồn sát thương của móng vuốt +30%. Xác suất nhận thêm hành động tăng lên 60%.",
               "15": "Sát thương tăng lên 30%. Cộng dồn sát thương của móng vuốt +40%. Chắc chắn nhận thêm 1 hành động. Sau mỗi 3 lần công kích bằng móng vuốt, lần Vuốt điện hồ quang kế tiếp gây sát thương gấp đôi."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Tối ưu tập trung",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tối ưu thuật toán lõi của quả cầu nạp, tăng cường cả hiệu quả bị động lẫn hiệu quả kích phát của mọi quả cầu nạp.",
             "特殊效果": {
               "1": "Tập trung +1: mọi hiệu quả của quả cầu nạp +10%.",
@@ -149,20 +149,20 @@
               "14": "Tập trung +10: mọi hiệu quả của quả cầu nạp +200%.",
               "15": "Tập trung +12: mọi hiệu quả của quả cầu nạp +250%. Giá trị Tập trung có thể vượt trần, mỗi điểm Tập trung vượt thêm cung cấp 5% cộng thêm hiệu quả quả cầu."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Giao thức mở rộng",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Tăng giới hạn số ô quả cầu nạp, cho phép duy trì nhiều quả cầu nạp cùng lúc hơn.",
             "特殊效果": {
               "1": "Số ô quả cầu nạp +3."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Hình chiếu toàn ký",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tạo ra lá chắn hình chiếu toàn ký; hình chiếu sẽ ghi lại và sao chép kỹ năng vừa dùng gần nhất.",
             "特殊效果": {
               "1": "Nhận đỡ đòn bằng 5% sinh mệnh tối đa. Hình chiếu ghi lại kỹ năng vừa dùng trước đó, lần sử dụng kế tiếp sẽ tự động sao chép 1 lần với hiệu quả 50%.",
@@ -176,13 +176,13 @@
               "9": "Lượng đỡ đòn tăng lên 25%. Hiệu quả sao chép tăng lên 160%. Hình chiếu tồn tại liên tục và mỗi hiệp tự động sao chép 1 kỹ năng đã ghi lại.",
               "10": "Lượng đỡ đòn tăng lên 28%. Hiệu quả sao chép tăng lên 200%. Khi hình chiếu sao chép Vuốt điện hồ quang, lượng cộng dồn sát thương của móng vuốt tăng thêm 50%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Nạp bóng tối",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tạo ra một quả cầu nạp bóng tối. Mỗi hiệp nó tích trữ sát thương, khi kích phát sẽ gây lượng sát thương khổng lồ lên kẻ địch có sinh mệnh thấp nhất.",
             "特殊效果": {
               "1": "Tạo 1 quả cầu nạp bóng tối. Mỗi hiệp tích năng +6%. Khi kích phát gây sát thương bằng giá trị tích năng.",
@@ -196,11 +196,11 @@
               "9": "Tạo 3 quả cầu nạp bóng tối. Mỗi hiệp tích năng +20%.",
               "10": "Mỗi hiệp tích năng +25%. Khi kích phát, quả cầu bóng tối sẽ xử quyết trực tiếp mục tiêu có sinh mệnh thấp hơn 15%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Lõi plasma",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tạo ra một quả cầu nạp plasma. Mỗi hiệp nó cung cấp cộng thêm sát thương.",
             "特殊效果": {
               "1": "Tạo 1 quả cầu nạp plasma. Bị động: mọi sát thương kỹ năng mỗi hiệp +5%.",
@@ -214,11 +214,11 @@
               "9": "Tạo 3 quả cầu plasma. Cộng thêm sát thương bị động 20%.",
               "10": "Cộng thêm sát thương bị động tăng lên 25%. Số lượng quả cầu plasma không còn ảnh hưởng tới trần sát thương; mỗi quả cầu plasma cung cấp thêm 5% sát thương kỹ năng."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Điện động học",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kích hoạt trường điện động học, khiến quả cầu nạp điện sét đồng thời tấn công toàn bộ kẻ địch.",
             "特殊效果": {
               "1": "Tiến vào trạng thái [Điện động học], kéo dài 3 hiệp. Quả cầu nạp điện sét tấn công toàn bộ kẻ địch cùng lúc, sát thương không đổi.",
@@ -229,13 +229,13 @@
               "6": "Thời gian kéo dài tăng lên 8 hiệp. Sát thương sét +50%. [Cảm điện] có thể cộng dồn tối đa 3 tầng.",
               "7": "Thời gian kéo dài tăng lên 10 hiệp. Sát thương sét +60%. [Cảm điện] có thể cộng dồn tối đa 5 tầng. Trong trạng thái Điện động học, mỗi lần kích phát một quả cầu sét còn gây thêm 1 lần sát thương diện rộng."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Sấm dậy ngàn quân",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kích phát toàn bộ quả cầu nạp điện sét, giáng đòn hủy diệt lên toàn bộ kẻ địch.",
             "特殊效果": {
               "1": "Kích phát toàn bộ quả cầu nạp điện sét, mỗi quả gây sát thương sét diện rộng bằng 8% sinh mệnh tối đa của mục tiêu.",
@@ -246,11 +246,11 @@
               "6": "Sát thương của mỗi quả cầu sét tăng lên 18%. Sau khi kích phát, sát thương của toàn bộ quả cầu sét tăng vĩnh viễn 10%.",
               "7": "Sát thương của mỗi quả cầu sét tăng lên 20%. Sau khi kích phát, sát thương của toàn bộ quả cầu sét tăng vĩnh viễn 20%. Mỗi trận chiến có thể dùng kỹ năng này 2 lần."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Liên kích quá tải",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Quá tải năng lượng lõi, liên tục giải phóng Vuốt điện hồ quang để tạo bùng nổ sát thương.",
             "特殊效果": {
               "1": "Gây sát thương bằng 12% sinh mệnh tối đa của mục tiêu. Lập tức nhận 2 cơ hội thi triển Vuốt điện hồ quang bổ sung, không tính vào số lần hành động.",
@@ -261,11 +261,11 @@
               "6": "Sát thương tăng lên 30%. Nhận 5 lần Vuốt điện hồ quang bổ sung, sát thương +50%. Mỗi trận chiến có thể dùng kỹ năng này 2 lần.",
               "7": "Sát thương tăng lên 35%. Nhận 6 lần Vuốt điện hồ quang bổ sung, sát thương +100%. Toàn bộ đòn Vuốt điện hồ quang bổ sung chắc chắn bạo kích."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Hình thái hồi âm",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Tiến vào hình thái hồi âm; các kỹ năng lõi sẽ tự động lặp lại lần nữa khi phóng thích.",
             "召唤物名称": "Lõi hồi âm",
             "特殊效果": {
@@ -277,13 +277,13 @@
               "6": "Thời gian kéo dài tăng lên 8 hiệp. Hai kỹ năng đầu tiên chắc chắn có hiệu lực hai lần, kỹ năng thứ ba có 50% xác suất.",
               "7": "Thời gian kéo dài tăng lên 10 hiệp. Ba kỹ năng đầu tiên chắc chắn có hiệu lực hai lần, đồng thời mọi hiệu quả quả cầu nạp +30%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Tính toán siêu tần",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đổi lấy bùng nổ hành động cực hạn bằng cái giá là bị thiêu đốt.",
             "特殊效果": {
               "1": "Lập tức nhận 2 hành động bổ sung. Bản thân chịu sát thương thiêu đốt bằng 5% sinh mệnh tối đa.",
@@ -292,11 +292,11 @@
               "4": "Nhận 3 hành động bổ sung. Sát thương thiêu đốt tăng lên 8%. Mọi sát thương kỹ năng +20%.",
               "5": "Nhận 4 hành động bổ sung. Sát thương thiêu đốt tăng lên 10%. Mọi sát thương kỹ năng +50%; trong hiệp này, mỗi lần gây sát thương sẽ hồi cho bản thân 1% sinh mệnh tối đa."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Đòn đánh phá băng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tiêu hao toàn bộ quả cầu nạp băng sương, dựa trên số lượng tiêu hao để gây sát thương khổng lồ và đóng băng kẻ địch.",
             "特殊效果": {
               "1": "Tiêu hao toàn bộ quả cầu băng sương; mỗi quả cầu gây sát thương bằng 8% sinh mệnh tối đa của mục tiêu và gắn [Đóng băng] khiến mục tiêu không thể hành động trong hiệp kế tiếp.",
@@ -305,11 +305,11 @@
               "4": "Sát thương của mỗi quả cầu băng sương tăng lên 15%. [Đóng băng] kéo dài 3 hiệp.",
               "5": "Sát thương của mỗi quả cầu băng sương tăng lên 18%. [Đóng băng] kéo dài 3 hiệp, mục tiêu bị đóng băng không thể nhận bất kỳ tăng ích nào."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Tiến hóa thông minh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trí tuệ lõi không ngừng học hỏi mô thức chiến đấu, mỗi hiệp nhận lợi thế chiến thuật mới và giữ lại vĩnh viễn.",
             "特殊效果": {
               "1": "Vào đầu mỗi hiệp, ngẫu nhiên nhận 1 tăng ích vĩnh viễn (Tập trung +1 / giới hạn đỡ đòn +5% / sát thương sét +5%).",
@@ -318,14 +318,14 @@
               "4": "Hiệu quả tăng ích tăng 150%. Có thể chỉ định nhận tăng ích liên quan tới quả cầu nạp.",
               "5": "Vào đầu mỗi hiệp nhận 2 tăng ích vĩnh viễn, hiệu quả tăng 200%. Trong trạng thái Tiến hóa thông minh, toàn bộ quả cầu nạp tự động nâng cấp 1 lần mỗi hiệp (hiệu quả +5%)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Lõi quá tải",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Giải phóng toàn bộ năng lượng của lõi, tiến vào chế độ quá tải, khiến mọi hiệu ứng quả cầu nạp tăng vọt.",
             "特殊效果": {
               "1": "Tiến vào [Chế độ quá tải], kéo dài 5 hiệp. Mọi hiệu quả quả cầu nạp +100%; số ô quả cầu nạp tăng gấp đôi; vào đầu mỗi hiệp tự động tạo 1 quả cầu nạp ngẫu nhiên; mỗi lần kích phát một quả cầu sẽ nhận thêm 5% cộng thêm sát thương tạm thời.",
@@ -337,8 +337,8 @@
         "觉醒二": [
           {
             "名称": "Hình thái hoàn mỹ",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "Đạt tới đỉnh điểm tiến hóa máy móc, khiến mọi năng lực bị động có hiệu lực ngay từ đầu trận, hoàn thành khởi động tức thì.",
             "特殊效果": {
               "1": "Khi trận chiến bắt đầu, 3 kỹ năng quả cầu nạp ngẫu nhiên tự động có hiệu lực. Cuối mỗi hiệp, 1 kỹ năng quả cầu nạp ngẫu nhiên tự động có hiệu lực. Mọi hiệu quả quả cầu nạp +30%.",
@@ -349,8 +349,8 @@
         "觉醒三": [
           {
             "名称": "Giao thức sáng thế",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "Chạm tới giao thức lõi của đấng sáng tạo. Viết lại quy tắc chiến đấu, đẩy hệ quả cầu nạp tới cực hạn.",
             "特殊效果": {
               "1": "Mỗi trận chiến 1 lần. Chọn một hiệu ứng: 1. [Hệ cầu vô hạn] - số ô quả cầu nạp không có giới hạn, đầu mỗi hiệp lấp đầy toàn bộ ô trống; 2. [Viết lại pháp tắc] - mọi quả cầu nạp đồng thời sở hữu cả bốn hiệu ứng sét, băng sương, bóng tối và plasma; 3. [Mạch lặp vĩnh hằng] - sau khi kích phát, quả cầu nạp không biến mất mà chỉ đặt lại hiệu quả bị động; 4. [Giao thức quá tải] - chuyển toàn bộ quả cầu nạp thành cộng thêm sát thương, mỗi quả cầu cung cấp 50% cộng thêm sát thương cho tới khi chiến đấu kết thúc; 5. [Khởi động lại] - đặt lại toàn bộ dữ liệu của trận chiến hiện tại và bắt đầu lại trận chiến."

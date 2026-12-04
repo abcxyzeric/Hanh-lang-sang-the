@@ -9,7 +9,7 @@
     "updatedAt": 1776657189299,
     "data": {
       "name": "Lao Đại",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 24,
       "race": "__custom__",
       "identity": "Kẻ bại trận vô danh",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo nổi Trung Ương · hẻm sau thành bang Bạch Thạch",
       "class": "Black Mamba",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Black Mamba",
       "customClassStyle": "Giỏi dùng đòn khuỷu, thân thủ nhanh nhẹn, bước chân như bóng ma, sức mạnh khổng lồ.",
       "customClassWeapon": "Khuỷu tay, thân pháp, tinh thần Mamba",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Xông Tới Hạ Vai",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hạ thấp trọng tâm, trượt nhanh về phía trước, dùng bờ vai và khuỷu tay cứng cáp hất văng kẻ địch.",
             "特殊效果": {
               "1": "Nhanh chóng xông tới 3 yard về phía trước, va chạm mục tiêu đầu tiên trên đường thẳng; sau khi trúng, sát thương cuối cùng của đòn này +5%.",
@@ -55,11 +55,11 @@
               "14": "Nhanh chóng xông tới 6 yard về phía trước, va chạm mọi mục tiêu trên đường thẳng; sau khi trúng, sát thương cuối cùng của đòn này +23%; với kẻ địch Thể chất thấp, gây đẩy lùi 3 yard.",
               "15": "Nhanh chóng xông tới 6 yard về phía trước, va chạm mọi mục tiêu trên đường thẳng; sau khi trúng, sát thương cuối cùng của đòn này +25%; với kẻ địch Thể chất thấp, gây đẩy lùi 3 yard; gây đẩy lùi 3 yard, đồng thời gắn trạng thái [mất thăng bằng] 1 hiệp (kiểm định Nhanh nhẹn có bất lợi)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Khuỷu Sắt Vòng Lại",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng động tác xoay người cực nhanh kéo khuỷu tay theo, quét ngang nặng nề vào kẻ địch xung quanh.",
             "特殊效果": {
               "1": "Sau khi trúng, nhận thêm sát thương cuối cùng +4%.",
@@ -78,11 +78,11 @@
               "14": "Sau khi trúng, nhận thêm sát thương cuối cùng +30%, bước kiểm định trúng đích +2, ngưỡng bạo kích giảm thêm 1.",
               "15": "Sau khi trúng, nhận thêm sát thương cuối cùng +35%, bước kiểm định trúng đích +3, ngưỡng bạo kích giảm thêm 2."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Động Tác Giả Bước Thăm Dò",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng động tác giả chân thật để lừa đối thủ, tạo cơ hội cho đòn đánh kế tiếp của bản thân.",
             "特殊效果": {
               "1": "Chủ động mở, kéo dài 1 hiệp; trong thời gian này, kỹ năng chủ động kế tiếp nhận +1 vào kiểm định trúng đích.",
@@ -101,22 +101,22 @@
               "14": "Chủ động mở, kéo dài 2 hiệp; trong thời gian này, kỹ năng chủ động kế tiếp nhận lợi thế kiểm định trúng đích, và sát thương cuối cùng của đòn đó +18%; khi kích hoạt, gắn thêm hiệu chỉnh AC -2 lên mục tiêu trong 1 hiệp.",
               "15": "Chủ động mở, kéo dài 2 hiệp; trong thời gian này, kỹ năng chủ động kế tiếp nhận lợi thế kiểm định trúng đích, và sát thương cuối cùng của đòn đó +20%; khi kích hoạt, gắn thêm hiệu chỉnh AC -2 lên mục tiêu trong 2 hiệp."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Nhịp Điệu Mamba",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Nắm giữ tiết tấu sinh tử của cận chiến; mỗi đòn đánh hiệu quả đều tích lũy tinh thần Mamba.",
             "特殊效果": {
               "1": "Không thể nâng cấp; nhận tài nguyên chuyên dụng [chấp niệm]. Mỗi lần kỹ năng chủ động đánh trúng mục tiêu sẽ tích lũy 1 tầng (tối đa 5 tầng). Khi phóng thích kỹ năng chủ động Tier 3 trở lên và đánh trúng, tự động tiêu hao toàn bộ [chấp niệm]; mỗi tầng khiến đòn đó tăng 5% sát thương cuối cùng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Bão Tố Ngả Người",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhanh nhẹn bật lùi về sau để kéo giãn khoảng cách, rồi mở đầu bằng nhiều đoạn tấn công nhanh vào mục tiêu khi đang ở trên không.",
             "特殊效果": {
               "1": "Nhảy lùi 2 yard đồng thời tấn công; sau khi trúng, gắn 1 tầng [dấu ấn Mamba] (kéo dài 2 hiệp); sát thương cuối cùng lên mục tiêu có dấu ấn +0%.",
@@ -135,11 +135,11 @@
               "14": "Nhảy lùi 5 yard đồng thời tấn công; sau khi trúng, gắn 1 tầng [dấu ấn Mamba]; sát thương cuối cùng lên mục tiêu có dấu ấn +20%; kiểm định trúng đích +2, phớt lờ 10 điểm giáp.",
               "15": "Nhảy lùi 5 yard đồng thời tấn công; sau khi trúng, gắn có 50% xác suất gắn 2 tầng [dấu ấn Mamba]; sát thương cuối cùng lên mục tiêu có dấu ấn +25%; kiểm định trúng đích +3; kiểm định trúng đích +3 và phớt lờ kháng vật lý của mục tiêu."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Tiếp Tế Trà Đá",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Uống một ngụm chất lỏng vàng thần bí mang theo bên người, tuyệt kỹ lập tức khôi phục trạng thái chiến đấu.",
             "特殊效果": {
               "1": "Chủ động mở, nhận sinh mệnh tạm thời bằng 5% sinh mệnh tối đa của bản thân, kéo dài 2 hiệp.",
@@ -158,13 +158,13 @@
               "14": "Chủ động mở, nhận sinh mệnh tạm thời bằng 19% sinh mệnh tối đa của bản thân, trong thời gian này kiểm định Sức mạnh +3, có thể lập tức loại bỏ 1 trạng thái xấu trên bản thân, kéo dài 3 hiệp.",
               "15": "Chủ động mở, nhận sinh mệnh tạm thời bằng 20% sinh mệnh tối đa của bản thân, trong thời gian này kiểm định Sức mạnh +3, kiểm định Nhanh nhẹn +3, có thể lập tức loại bỏ 2 trạng thái xấu trên bản thân, kéo dài 3 hiệp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Khuỷu Sắt Chí Mạng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đòn khuỷu cực kỳ bạo lực; nếu mục tiêu có dấu sơ hở tương ứng, sẽ kích nổ hoàn toàn để gây trọng thương.",
             "特殊效果": {
               "1": "Khi trúng thành công, kích nổ [dấu ấn Mamba] trên mục tiêu; mỗi tầng dấu ấn cung cấp thêm sát thương cuối cùng +5%.",
@@ -178,11 +178,11 @@
               "9": "Khi trúng thành công, kích nổ [dấu ấn Mamba] trên mục tiêu; mỗi tầng dấu ấn cung cấp thêm sát thương cuối cùng +25%; khi kích nổ từ 2 tầng dấu ấn trở lên, gắn [choáng] 1 hiệp (kiểm định miễn trừ Thể chất -2).",
               "10": "Khi trúng thành công, kích nổ [dấu ấn Mamba] trên mục tiêu; mỗi tầng dấu ấn cung cấp thêm sát thương cuối cùng +30%; kích nổ chắc chắn khiến mục tiêu [choáng] 1 hiệp (phớt lờ miễn trừ), đồng thời ngưỡng bạo kích của đòn này giảm thêm 2."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Tàn Ảnh Mamba",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Mượn vận động tốc độ cao và sức mạnh tinh thần sâu thẳm để ngưng tụ tàn ảnh bắt chước động tác bản thể, hỗ trợ chiến đấu trên sân.",
             "召唤物名称": "Tín Đồ Ảo Ảnh",
             "特殊效果": {
@@ -197,11 +197,11 @@
               "9": "Triệu hồi 2 tàn ảnh, kéo dài 4 hiệp; khi đòn mô phỏng của tàn ảnh trúng, có 40% xác suất gắn 1 tầng [dấu ấn Mamba] lên mục tiêu chính, sát thương cuối cùng bằng 25% bản thể.",
               "10": "Triệu hồi 3 tàn ảnh, kéo dài 4 hiệp; mỗi tàn ảnh mô phỏng đòn đánh gây 25% sát thương cuối cùng của bản thể, và chỉ cần tàn ảnh tồn tại, mọi kiểm định của bản thể nhận +2 cộng thêm môi trường."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Bước Ma Mê Tung",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thân tùy tâm động, hóa thành bóng đen khó nắm bắt trên sân, vừa xuyên toa vừa cắt chém kẻ địch xung quanh.",
             "特殊效果": {
               "1": "Dịch chuyển đến bất kỳ vị trí nào trong 4 yard và gây đòn đánh phạm vi; sát thương cuối cùng +5%.",
@@ -215,13 +215,13 @@
               "9": "Dịch chuyển đến bất kỳ vị trí nào trong 8 yard và gây đòn đánh phạm vi; sát thương cuối cùng +28%; xuyên thấu giáp mục tiêu và kích nổ lốc khí tại điểm đáp.",
               "10": "Dịch chuyển đến bất kỳ vị trí nào trong 8 yard và gây đòn đánh phạm vi; mỗi kẻ địch bị xuyên qua khiến sát thương cuối cùng lần này tăng thêm 5% (tối đa 25%), khi đáp đất tạo vòng [mù mắt] kéo dài 1 hiệp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Cú Rơi Cánh Quạt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhảy lên không rồi mang động năng khủng bố như trực thăng rơi đập xuống mặt đất, gây đả kích hủy diệt cho mọi sinh linh trong khu vực.",
             "特殊效果": {
               "1": "Khóa một khu vực trong 6 yard rồi nhảy vào trọng kích; tiêu hao tàn ảnh trên sân, mỗi tàn ảnh tiêu hao khiến sát thương cuối cùng lần này +10%.",
@@ -232,11 +232,11 @@
               "6": "Khóa một khu vực trong 8 yard rồi nhảy vào trọng kích; tiêu hao tàn ảnh trên sân, mỗi tàn ảnh tiêu hao khiến sát thương cuối cùng lần này +22%; đồng thời khiến mọi miễn trừ của kẻ địch trong khu vực ở hiệp sau -2.",
               "7": "Khóa một khu vực trong 10 yard rồi nhảy vào trọng kích; tiêu hao tàn ảnh trên sân, mỗi tàn ảnh tiêu hao khiến sát thương cuối cùng lần này +25%; với đơn vị đang [choáng] hoặc có [dấu ấn Mamba], phạm vi trọng kích nâng thành 15-20."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Xuyên Toa Phá Bình Minh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tuyệt học đánh chớp nhoáng xuyên thủng vòng vây, xé rách phòng tuyến địch và gom chúng về một chỗ để nhận chế tài bằng khuỷu tay.",
             "特殊效果": {
               "1": "Đột tiến xuyên qua kẻ địch theo đường thẳng trong 7 yard phía trước; gom kẻ địch trên đường về điểm cuối đột tiến; sát thương cuối cùng +10%.",
@@ -247,11 +247,11 @@
               "6": "Đột tiến xuyên qua kẻ địch theo đường thẳng trong 10 yard phía trước; gom kẻ địch trên đường về điểm cuối đột tiến; sát thương cuối cùng +30%; sau khi gom địch thành công, cưỡng chế gắn 1 tầng [dấu ấn Mamba] lên mọi mục tiêu.",
               "7": "Đột tiến xuyên qua kẻ địch theo đường thẳng trong 10 yard phía trước; gom kẻ địch trên đường về điểm cuối đột tiến; sát thương cuối cùng +35%; cưỡng chế phớt lờ thể hình để gom lại và khiến miễn trừ Nhanh nhẹn của chúng ở hiệp sau -3, đồng thời gắn [phá giáp] quần thể (AC-2) trong 2 hiệp."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Lĩnh Vực Bốn Giờ Sáng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Triển khai lĩnh vực dành riêng cho kẻ khổ luyện, che khuất nguồn sáng xung quanh, tạo môi trường đen tối cực kỳ thích hợp cho bản thân săn giết.",
             "特殊效果": {
               "1": "Triển khai địa hình lĩnh vực bóng tối bán kính 5 yard, kéo dài 3 hiệp; trong lĩnh vực, bản thân nhận trạng thái ẩn nấp, kiểm định trúng đích với địch +2.",
@@ -262,13 +262,13 @@
               "6": "Triển khai địa hình lĩnh vực bóng tối bán kính 8 yard, kéo dài 4 hiệp; trong lĩnh vực, bản thân nhận trạng thái tốc độ di chuyển của kẻ địch bước vào giảm còn 50%, trượt ngắn của bản thân tăng lên 4 yard, sát thương cuối cùng kèm theo nâng lên 15%.",
               "7": "Triển khai địa hình lĩnh vực bóng tối bán kính 10 yard, kéo dài 5 hiệp; trong lĩnh vực, bản thân nhận trạng thái kẻ địch trong lĩnh vực bị gắn mù mắt vô điều kiện; chỉ cần bản thân tấn công trong lĩnh vực, ngưỡng bạo kích giảm 2, bước vào tư thế chúa tể."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Áp Bức Tuyệt Sát",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Một đòn tuyệt sát chí mạng bộc phát vào thời khắc then chốt, khóa cổ họng hoặc tử huyệt của mục tiêu, nghiền nát hi vọng phản kháng.",
             "特殊效果": {
               "1": "Gây sát thương cực lớn lên đơn mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 30%, sát thương cuối cùng của đòn này tăng thêm 15%.",
@@ -277,11 +277,11 @@
               "4": "Gây sát thương cực lớn lên đơn mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 40%, sát thương cuối cùng của đòn này tăng thêm 35%; nếu phóng thích trong [Lĩnh Vực Bốn Giờ Sáng], đòn trúng chắc chắn bạo kích.",
               "5": "Gây sát thương cực lớn lên đơn mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 50%, sát thương cuối cùng của đòn này tăng thêm 50%; sau khi hạ gục mục tiêu thành công, lập tức hồi về đầy máu."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Trận Trực Thăng Bão Tố",
-            "类型": "Chủ động",
+            "类型": "召唤",
             "描述": "Triệu gọi trận thể bão trực thăng hội tụ từ luồng khí khủng bố và tinh thần lực, nghiền nát mọi sinh mệnh bị cuốn vào trong đó.",
             "召唤物名称": "Trận Thể Bão Tố",
             "特殊效果": {
@@ -291,11 +291,11 @@
               "4": "Tạo một trận thể xoáy bán kính 5 yard tại khu vực mục tiêu, kéo dài 4 hiệp; kéo 2 yard; sát thương cuối cùng của trận thể +15%, và chỉ cần kẻ địch còn trong trận, không thể giải trừ trạng thái [dấu ấn Mamba].",
               "5": "Tạo một trận thể xoáy bán kính 6 yard tại khu vực mục tiêu, kéo dài 5 hiệp; dung hợp hoàn mỹ với [Lĩnh Vực Bốn Giờ Sáng], khóa chặt mọi kẻ địch trong bão và bóng tối (kéo 3 yard, kèm bất lợi kép Thể chất/Nhanh nhẹn), tần suất cắt xoáy tăng gấp đôi."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Liên Hoàn Khuỷu Đoạt Mệnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hóa thân thành cực ảnh thu hoạch sinh mệnh, tung những đòn khuỷu sắt dày đặc như mưa bão vào phạm vi trước mặt.",
             "特殊效果": {
               "1": "Thực hiện 5 lần phán định liên tục lên kẻ địch trong vùng hình quạt phía trước; mỗi lần trúng kèm sát thương cuối cùng +5%.",
@@ -304,14 +304,14 @@
               "4": "Thực hiện 7 lần phán định liên tục lên kẻ địch trong vùng hình quạt phía trước; mỗi lần trúng kèm sát thương cuối cùng +15%; đánh trúng liên tục làm suy yếu kháng vật lý của mục tiêu (xuyên kháng tối đa 10 điểm); nếu có [tín đồ ảo ảnh] trên sân, ảo ảnh cũng đồng thời phóng thích khuỷu liên hoàn cỡ nhỏ để tham gia áp chế.",
               "5": "Thực hiện 9 lần phán định liên tục lên kẻ địch trong vùng hình quạt phía trước; mỗi lần trúng kèm sát thương cuối cùng +20%; nếu mục tiêu có đầy tầng [dấu ấn Mamba], lần phán định cuối sẽ tạo bộc phá khủng bố gây đánh bay và phá nát giáp hoàn toàn (AC giảm 5 điểm đến khi chiến đấu kết thúc)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Tiếng Gầm Black Mamba",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Một tiếng gầm thần hồn chấn nhiếp tâm trí cùng trọng kích tuyệt mệnh, tuyên cáo ai mới là chúa tể thật sự của chiến khu này.",
             "特殊效果": {
               "1": "Phóng uy áp lên mọi mục tiêu địch trong 10 yard quanh bản thân, cưỡng chế [gom lại] trước mặt mình, sau đó vung trọng khuỷu kèm ánh đen vàng; sát thương cuối cùng +30%, cưỡng chế quỳ xuống (xem như trạng thái ngã) 1 hiệp.",
@@ -323,8 +323,8 @@
         "觉醒二": [
           {
             "名称": "Cú Nhảy Huyền Thoại Bất Hủ",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Nhảy lên độ cao phàm nhân khó với tới, dồn toàn bộ tín ngưỡng với tinh thần Mamba vào một khuỷu tay, mang bão trời rực liệt từ thiên không xuống để phá hủy chiến trường.",
             "特殊效果": {
               "1": "Rời khỏi chiến trường, vào trạng thái trệ không vô địch nửa hiệp rồi chỉ định khu vực tối đa trong 20 yard để hủy diệt áp sát. Bao phủ bán kính 10 yard, sát thương cuối cùng +60%; mục tiêu trong 5 yard trung tâm chắc chắn bạo kích, mục tiêu ngoại vi chịu xé rách cực lớn. Đồng thời cưỡng chế kích nổ toàn bộ [dấu ấn Mamba] và [trận thể bão tố] trên sân, kết toán mọi sát thương tiềm tàng.",
@@ -335,8 +335,8 @@
         "觉醒三": [
           {
             "名称": "Lao Đại · Huyền Thoại Không Bao Giờ Tắt",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Áo nghĩa vượt qua chiều sinh tử. Huyễn hóa bóng lưng vĩnh hằng bất diệt ấy, cùng luồng trực thăng cuồng bạo xuyên thời không và tiếng sắt thép vang tận mây xanh, xóa bỏ mục tiêu khỏi thế gian.",
             "特殊效果": {
               "1": "Ném đơn mục tiêu chính được chỉ định vào không gian tinh thần (không chịu bất kỳ can thiệp ngoài sân nào). Bản thể cùng vô số tàn ảnh quá khứ và tương lai đồng thời phát động cơn khuỷu cuồng bạo kéo dài 3 giây lên mục tiêu, cuối cùng dùng tư thế ném bóng ngả lưng vang dội trời đất để dẫn nổ toàn vực. Trong quá trình phóng thích, phớt lờ mọi cơ giáp vô địch, cơ chế khóa máu và trạng thái miễn nhiễm. Đòn này trực tiếp kèm 1 vòng phán định [ngưng đọng thời gian], toàn bộ khuếch đại sát thương cuối cùng cộng dồn đạt +200%. Nếu áo nghĩa này cuối cùng không hoàn thành hạ gục, Lao Đại sẽ vì chấp niệm mà hồi quang phản chiếu lần nữa, ban cho bản thân trạng thái “thần thoại Mamba” trong 5 hiệp: mọi đòn tấn công chắc chắn phá giáp và chắc chắn trúng."
@@ -668,7 +668,7 @@
       "customTeammate": {
         "enabled": true,
         "name": "Zobayan",
-        "gender": "Khác",
+        "gender": "其他",
         "race": "Chủng Cơ Khải",
         "affinity": 100,
         "oath": false,
@@ -686,9 +686,9 @@
         "equipment": [
           {
             "name": "Súng máy Gatling",
-            "type": "Vũ khí",
-            "slot": "Tay chính",
-            "quality": "Thần thoại",
+            "type": "武器",
+            "slot": "主手",
+            "quality": "神话",
             "effect": "Bắn dày đặc một lượng lớn đạn.",
             "desc": "Nỗi sợ bắt nguồn từ hỏa lực không đủ.",
             "bonuses": {
@@ -709,21 +709,21 @@
         "skills": [
           {
             "name": "Niết Bàn",
-            "type": "Đặc biệt",
+            "type": "特殊",
             "effect": "Sau khi chịu sát thương chí mạng sẽ rơi máy bay, rồi tái sinh từ lửa.",
             "desc": "Các con, ta lại quay về rồi!"
           }
         ],
         "combo": {
           "name": "",
-          "type": "Sát thương",
+          "type": "伤害",
           "effect": "",
           "desc": ""
         }
       },
       "selectedTraits": [
         "Cuồng Đồ Huyết Chiến",
-        "Ra Tay Trước Tất Sát",
+        "Tiên Thủ Tất Sát",
         "Trực Giác Chiến Trường"
       ],
       "customTraits": [],

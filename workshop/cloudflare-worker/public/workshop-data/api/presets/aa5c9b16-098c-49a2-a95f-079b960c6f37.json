@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "aa5c9b16-098c-49a2-a95f-079b960c6f37",
+    "ownerId": "1505298180064149717",
+    "ownerName": "Lnnzm0760",
+    "author": "Lnnzm0760",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1505298180064149717/0285369b1c263d620d4cced7b49ca884.png?size=128",
+    "name": "Gì mà gọi là tôi cày cuốc quá đà bị chèn ép sang thế giới Đại Minh chứ? Thực ra là Quỷ Sai đi nghỉ dưỡng đó~",
+    "title": "Gì mà gọi là tôi cày cuốc quá đà bị chèn ép sang thế giới Đại Minh chứ? Thực ra là Quỷ Sai đi nghỉ dưỡng đó~",
+    "intro": "Một chữ thôi: đánh nhau đã, nghỉ dưỡng cũng đã",
+    "coverUrl": "/api/presets/aa5c9b16-098c-49a2-a95f-079b960c6f37/cover",
+    "className": "Quỷ Sai",
+    "race": "Quỷ Sai",
+    "tags": [
+      "Bộc phát",
+      "Khống chế",
+      "Triệu hồi",
+      "Chơi ý tưởng",
+      "Quỷ Sai"
+    ],
+    "likes": 1,
+    "liked": false,
+    "downloads": 49,
+    "status": "published",
+    "createdAt": "2026-08-30 15:38:33",
+    "updatedAt": "2026-08-30 15:38:33",
+    "lastLikedAt": "2026-09-20 11:41:42",
+    "lastDownloadedAt": "2026-11-24 11:53:31",
+    "activityAt": "2026-11-24 11:53:31",
+    "presetData": {
+      "name": "Thẩm Vô Thường",
+      "class": "Quỷ Sai",
+      "customClassName": "Quỷ Sai",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Quỷ Sai"
+      },
+      "customClassStyle": "Câu Hồn Tác đánh đơn mục tiêu rồi hút linh hồn vào Trấn Hồn Phiên, hoặc dùng Trấn Hồn Phiên trấn áp rồi dùng Câu Hồn Tác xử từng tên một",
+      "backstory": "",
+      "selectedCustomLevel": 40
+    },
+    "downloadUrl": "/api/presets/aa5c9b16-098c-49a2-a95f-079b960c6f37/file"
+  }
+}

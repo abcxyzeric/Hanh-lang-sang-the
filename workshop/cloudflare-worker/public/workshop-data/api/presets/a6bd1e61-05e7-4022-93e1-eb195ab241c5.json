@@ -3,8 +3,8 @@
   "preset": {
     "id": "a6bd1e61-05e7-4022-93e1-eb195ab241c5",
     "ownerId": "1466649975227154432",
-    "ownerName": "lianka",
-    "author": "lianka",
+    "ownerName": "Lianka",
+    "author": "Lianka",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1466649975227154432/353c96e5e420daa07dff605dae22ad29.png?size=128",
     "name": "Công Chúa Mặt Trăng · Ranni",
     "title": "Công Chúa Mặt Trăng · Ranni",
@@ -17,13 +17,13 @@
       "Pháp sư",
       "Dọn quái"
     ],
-    "likes": 6,
+    "likes": 10,
     "liked": false,
-    "downloads": 100,
+    "downloads": 161,
     "status": "published",
     "createdAt": "2026-03-20 04:50:39",
-    "updatedAt": "2026-05-24 16:24:13",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-11 08:09:11",
+    "lastLikedAt": "2026-10-12 10:27:37",
     "presetData": {
       "name": "Ranni",
       "class": "Ma thuật sứ",
@@ -36,6 +36,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/a6bd1e61-05e7-4022-93e1-eb195ab241c5/file"
+    "downloadUrl": "/api/presets/a6bd1e61-05e7-4022-93e1-eb195ab241c5/file",
+    "lastDownloadedAt": "2026-11-27 14:08:09",
+    "activityAt": "2026-11-27 14:08:09"
   }
 }

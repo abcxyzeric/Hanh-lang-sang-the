@@ -17,11 +17,11 @@
     ],
     "likes": 1,
     "liked": false,
-    "downloads": 8,
+    "downloads": 18,
     "status": "published",
     "createdAt": "2026-03-26 11:47:24",
-    "updatedAt": "2026-05-04 17:57:20",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-06 15:21:51",
+    "lastLikedAt": "2026-03-26 14:25:24",
     "presetData": {
       "name": "Thiên Mệnh Nhân",
       "class": "Thiên Mệnh Nhân",
@@ -34,6 +34,8 @@
       "backstory": "Một khối đá ngoan trên Hoa Quả Sơn, nhận linh tú của trời đất, tinh hoa mặt trời mặt trăng, bên trong thai nghén tiên thai. Một ngày nứt vỡ, sinh ra một thạch hầu. Nhưng thiên mệnh vô thường, Phật đạo tranh nhau, chư thiên thần Phật bày ra tầng tầng kiếp nạn. Con đường bạn bước lên không phải đường thành Phật, mà là hành trình phá xiềng xích, tìm lại chân ngã. Lục căn chưa sạch, thất tình chưa diệt; quy củ giữa trời đất này vốn không nên do kẻ khác định đoạt.",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/2af54775-4010-42ef-a505-688f65fd99e6/file"
+    "downloadUrl": "/api/presets/2af54775-4010-42ef-a505-688f65fd99e6/file",
+    "lastDownloadedAt": "2026-10-20 14:55:46",
+    "activityAt": "2026-10-20 14:55:46"
   }
 }

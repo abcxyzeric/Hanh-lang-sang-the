@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "08b943d0-0e14-4f03-bafa-1f016483a38b",
+    "ownerId": "1381996901716463727",
+    "ownerName": "zgm",
+    "author": "zgm",
+    "authorAvatar": "",
+    "name": "Touhou Băng Chi Dũng Giả Ký - Cirno",
+    "title": "Touhou Băng Chi Dũng Giả Ký - Cirno",
+    "intro": "Mình vừa cập nhật lại worldbook, giờ đã lên tới 51 mục rồi, có \"tối ưu\" một chút nhưng cân bằng vẫn tệ lắm: đầu game đánh không lại cả quái cấp 1, cuối game thì bạn có thể one-shot quái gốc của Hành Lang Sáng Thế. Mình đã làm cả nhân vật lẫn worldbook đi kèm, nhân vật không thể tách rời worldbook; có thêm một vũ khí có thể trưởng thành (dải ruy-băng) cùng đủ loại trang sức và vũ khí trang bị có năng lực độc đáo. Nhân vật có thể tích lũy điểm Đóng băng để khiến kẻ địch không thể hành động và chịu tăng sát thương, đồng thời bản thân có tỷ lệ né tránh cực cao nhưng cần tích tầng. Worldbook viết thuần khiết như baka, không có nsfw và cũng không khuyến khích nsfw; đã sửa lớn cách nhận toàn bộ quân cờ và thêm bối cảnh lớn (biến toàn bộ Hành Lang Sáng Thế thành giấc mơ của Cirno) cùng rất nhiều nhân vật Touhou, phá đảo trở nên rất dễ, chỉ cần gắn link worldbook là được. Tranh minh họa chưa xong nên chưa mở, link worldbook: https://github.com/zgm233/cirno/tree/main",
+    "coverUrl": "/api/presets/08b943d0-0e14-4f03-bafa-1f016483a38b/cover",
+    "className": "Dũng Giả Băng Giá",
+    "race": "Yêu Tinh Băng",
+    "tags": [
+      "Chơi ý tưởng",
+      "Bộc phát",
+      "Khống chế",
+      "baka！baka！"
+    ],
+    "likes": 3,
+    "liked": false,
+    "downloads": 13,
+    "status": "published",
+    "createdAt": "2026-09-27 16:19:59",
+    "updatedAt": "2026-11-22 05:29:11",
+    "lastLikedAt": "2026-10-19 14:51:29",
+    "lastDownloadedAt": "2026-11-23 16:55:16",
+    "activityAt": "2026-11-23 16:55:16",
+    "presetData": {
+      "name": "Cirno",
+      "class": "Dũng Giả Băng Giá",
+      "customClassName": "Dũng Giả Băng Giá",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Yêu Tinh Băng"
+      },
+      "customClassStyle": "Đặc điểm cốt lõi nghề nghiệp:\n - Lối gây sát thương: Kỹ năng tích lũy điểm Đóng băng ở nhiều mức độ khác nhau, sau khi đóng băng kẻ địch sẽ gây lượng lớn sát thương\n - Phong cách chiến đấu: Chiến đấu theo trực giác, không phụ thuộc vào bài bản cố định\n    - Logic tấn công: Cận chiến thì tiện tay ngưng tụ kiếm băng, tầm xa thì bắn thẳng gai băng\n    - Cách đối phó kẻ địch: Ưu tiên đóng băng khả năng hành động của đối thủ, sau đó tìm cơ hội kết liễu\n    - Cách phòng ngự: Dựa vào né tránh chứ không chịu đòn trực diện, sở hữu cơ chế né tránh riêng\n    - Hướng trưởng thành: Sẽ không trở nên thông minh hơn, nhưng sẽ ngày càng \"tin tưởng vào phán đoán của bản thân\"\n    - Nguyên tắc hành động: Cô ấy sẽ không nghi ngờ hướng mục tiêu của mình. Một khi đã xác nhận \"mình sẽ đi con đường này\", quá trình suy nghĩ của cô ấy liền kết thúc\n    - Logic cửa miệng: \"Ta là dũng giả, dũng giả rất mạnh, ta làm được rồi, nên ta là dũng giả.\" — Rút gọn thành lập luận vòng tròn, nhưng với cô ấy thì hoàn toàn hợp lý\n\n  Hành vi điển hình khi chiến đấu:\n    - Cận chiến: Tiện tay ngưng tụ kiếm băng, quỹ đạo vung kiếm thường theo kiểu \"cảm giác nên chém về phía này\"\n    - Tầm xa: Giơ tay chỉ về phía mục tiêu, gai băng ngưng tụ ngay trước đầu ngón tay rồi bắn ra với tốc độ khá nhanh\n    - Lao tới: Baka Xung Phong — cúi đầu lao thẳng về phía trước, không cần xác nhận xem phía trước có ai không\n    - Khi bị áp sát: Không lùi lại, sẽ chọn trực tiếp nghênh chiến\n    - Khi bị bao vây: Chọn một hướng để xông ra, không cân nhắc xem \"hướng này có an toàn hơn không\"",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/08b943d0-0e14-4f03-bafa-1f016483a38b/file"
+  }
+}

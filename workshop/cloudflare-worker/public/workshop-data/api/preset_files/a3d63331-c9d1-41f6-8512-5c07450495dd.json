@@ -1,0 +1,457 @@
+{
+  "exportedAt": "2026-07-30T05:34:12.916Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1785389651322",
+    "name": "Chúa Giê-su",
+    "timestamp": 1785389651322,
+    "createdAt": 1785389651322,
+    "updatedAt": 1785389651322,
+    "data": {
+      "name": "Chúa Giê-su",
+      "gender": "男性",
+      "age": 18,
+      "race": "__custom__",
+      "identity": "__custom__",
+      "avatar": "",
+      "attributes": {
+        "strength": 10,
+        "dexterity": 11,
+        "constitution": 13,
+        "intelligence": 13,
+        "wisdom": 13,
+        "charisma": 15
+      },
+      "backstory": "",
+      "selectedLevelMode": "custom",
+      "selectedCustomLevel": 1,
+      "selectedSpawnPoint": "Tầng dưới chợ vách cảng Hoàn Uyên · bờ biển ngoại vi",
+      "selectedAmberSpawn": null,
+      "selectedJiuzhouSpawn": null,
+      "selectedDragonSpawn": null,
+      "selectedJiuzhouSect": "",
+      "class": "Đấng Cứu Thế",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Đấng Cứu Thế",
+      "customClassStyle": "",
+      "customClassWeapon": "Trượng",
+      "customClassCombatStyle": "Triệu hồi/Hỗ trợ",
+      "skillTree": {
+        "基础": [
+          {
+            "名称": "Thụ Thai Đồng Trinh",
+            "类型": "特殊",
+            "描述": "Bởi Thánh Linh mà thụ thai, khởi điểm của Ngôi Lời nhập thể. Ấn ký thiêng liêng này giúp Đấng Messiah được chúc phước ngay từ trước khi giáng lâm, và bày tỏ thân phận Con Đức Chúa Trời độc nhất trong chiến đấu.",
+            "特殊效果": {
+              "1": "Bạn bày tỏ ấn ký thụ thai bởi Thánh Linh, duy trì 1 phút. Trong thời gian này, khi kỹ năng chủ động và vật triệu hồi của bạn gây [Thuận Phục], kẻ địch đó nhận thêm 1 tầng [Thuận Phục].",
+              "2": "Ấn ký duy trì 2 phút, gây thêm 1 tầng [Thuận Phục].",
+              "3": "Ấn ký duy trì 2 phút, gây thêm 2 tầng [Thuận Phục].",
+              "4": "Ấn ký duy trì 5 phút, gây thêm 2 tầng [Thuận Phục].",
+              "5": "Ấn ký duy trì 10 phút, gây thêm 2 tầng [Thuận Phục].",
+              "6": "Ấn ký duy trì 10 phút, gây thêm 2 tầng [Thuận Phục]; mỗi khi gây [Thuận Phục], mục tiêu phải kiểm tra miễn nhiễm Cảm nhận thêm một lần nữa, thất bại nhận thêm 1 tầng [Thuận Phục].",
+              "7": "Ấn ký duy trì 10 phút, gây thêm 2 tầng [Thuận Phục]; khi kích hoạt miễn nhiễm bổ sung, kiểm tra miễn nhiễm Cảm nhận của mục tiêu -2.",
+              "8": "Ấn ký duy trì 10 phút, gây thêm 3 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -2.",
+              "9": "Ấn ký duy trì 10 phút, gây thêm 3 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -4.",
+              "10": "Ấn ký duy trì 1 giờ, gây thêm 3 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -4.",
+              "11": "Ấn ký duy trì 1 giờ, gây thêm 4 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -4.",
+              "12": "Ấn ký duy trì 1 giờ, gây thêm 4 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -6.",
+              "13": "Ấn ký duy trì 1 giờ, gây thêm 5 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -6.",
+              "14": "Ấn ký duy trì 1 giờ, gây thêm 5 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -6, và khi thất bại miễn nhiễm bổ sung đổi thành nhận 2 tầng [Thuận Phục].",
+              "15": "Ấn ký duy trì 1 giờ, gây thêm 5 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -8, thất bại nhận 2 tầng [Thuận Phục]."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Nhà Tiên Tri",
+            "类型": "召唤",
+            "描述": "Trước khi Đấng Messiah giáng sinh, Đức Chúa Trời đã cảm động các nhà tiên tri dự ngôn sự đến của Ngài. Triệu hồi một Nhà Tiên Tri, rao truyền Đấng Cứu Rỗi sắp đến, làm lung lay lòng vô tín của kẻ địch. Nhà Tiên Tri sẽ dùng lời tiên tri chuyển hướng thù hận của địch để bảo vệ Đấng Messiah.",
+            "召唤物名称": "Nhà Tiên Tri",
+            "特殊效果": {
+              "1": "Triệu hồi một Nhà Tiên Tri duy trì 3 lượt. Mỗi lượt có thể chọn một kẻ địch trong 30 bộ, kẻ đó phải vượt qua kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 1 tầng [Thuận Phục]. Ngoài ra, khi Nhà Tiên Tri lần đầu xuất hiện, bạn có thể chọn một kẻ địch trong 15 bộ, đòn tấn công kế tiếp của kẻ đó bắt buộc nhắm vào Nhà Tiên Tri (nếu với tới), bằng không chịu bất lợi tấn công.",
+              "2": "Nhà Tiên Tri duy trì 4 lượt, gây 1 tầng [Thuận Phục]; cự ly chuyển hướng thù hận tăng lên 20 bộ.",
+              "3": "Nhà Tiên Tri duy trì 4 lượt, gây 2 tầng [Thuận Phục]; cự ly chuyển hướng thù hận tăng lên 20 bộ.",
+              "4": "Nhà Tiên Tri duy trì 5 lượt, gây 2 tầng [Thuận Phục]; cự ly chuyển hướng thù hận tăng lên 25 bộ.",
+              "5": "Nhà Tiên Tri mỗi lượt chọn tối đa 2 kẻ địch, mỗi kẻ gây 2 tầng [Thuận Phục]; cự ly chuyển hướng thù hận 25 bộ, ảnh hưởng 2 kẻ địch. (Duy trì 5 lượt)",
+              "6": "Nhà Tiên Tri mỗi lượt gây 2 tầng [Thuận Phục] lên 2 kẻ địch, kiểm tra miễn nhiễm Cảm nhận mục tiêu -2; cự ly chuyển hướng thù hận 30 bộ, ảnh hưởng 2 kẻ địch.",
+              "7": "Nhà Tiên Tri mỗi lượt gây 2 tầng [Thuận Phục] lên 3 kẻ địch, miễn nhiễm -2; cự ly chuyển hướng thù hận 30 bộ, ảnh hưởng 3 kẻ địch.",
+              "8": "Nhà Tiên Tri mỗi lượt gây 3 tầng [Thuận Phục] lên 3 kẻ địch, miễn nhiễm -2; cự ly chuyển hướng thù hận 30 bộ, ảnh hưởng 3 kẻ địch.",
+              "9": "Nhà Tiên Tri mỗi lượt gây 3 tầng [Thuận Phục] lên 3 kẻ địch, miễn nhiễm -4; cự ly chuyển hướng thù hận 35 bộ, ảnh hưởng 3 kẻ địch.",
+              "10": "Nhà Tiên Tri duy trì 6 lượt, gây 3 tầng [Thuận Phục] lên 3 kẻ địch, miễn nhiễm -4; cự ly chuyển hướng thù hận 35 bộ, ảnh hưởng 4 kẻ địch.",
+              "11": "Nhà Tiên Tri mỗi lượt gây 3 tầng [Thuận Phục] lên 4 kẻ địch, miễn nhiễm -4; cự ly chuyển hướng thù hận 40 bộ, ảnh hưởng 4 kẻ địch.",
+              "12": "Nhà Tiên Tri mỗi lượt gây 4 tầng [Thuận Phục] lên 4 kẻ địch, miễn nhiễm -4; cự ly chuyển hướng thù hận 40 bộ, ảnh hưởng 4 kẻ địch, và kẻ địch bị chuyển hướng thù hận chịu bất lợi khi tấn công Nhà Tiên Tri.",
+              "13": "Nhà Tiên Tri mỗi lượt gây 4 tầng [Thuận Phục] lên 4 kẻ địch, miễn nhiễm -6; cự ly chuyển hướng thù hận 40 bộ, ảnh hưởng 5 kẻ địch, kẻ địch tấn công Nhà Tiên Tri chịu bất lợi.",
+              "14": "Nhà Tiên Tri mỗi lượt gây 4 tầng [Thuận Phục] lên 5 kẻ địch, miễn nhiễm -6; cự ly chuyển hướng thù hận 45 bộ, ảnh hưởng 5 kẻ địch, chịu bất lợi tấn công.",
+              "15": "Nhà Tiên Tri duy trì 6 lượt, mỗi lượt gây 5 tầng [Thuận Phục] lên 5 kẻ địch, miễn nhiễm -6; cự ly chuyển hướng thù hận 50 bộ, ảnh hưởng 6 kẻ địch, chịu bất lợi tấn công."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Truyền Đạo",
+            "类型": "主动",
+            "描述": "Rao giảng Phúc Âm của Nước Trời, khiến người nghe cúi đầu thuận phục. Dùng lời nói chạm đến tâm linh, gieo hạt giống thuận phục vào lòng kẻ địch.",
+            "特殊效果": {
+              "1": "Chọn một điểm trong 30 bộ, toàn bộ kẻ địch trong bán kính 15 bộ phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 1 tầng [Thuận Phục].",
+              "2": "Phạm vi mở rộng thành bán kính 20 bộ, thất bại nhận 1 tầng [Thuận Phục].",
+              "3": "Phạm vi bán kính 20 bộ, thất bại nhận 2 tầng [Thuận Phục].",
+              "4": "Phạm vi bán kính 20 bộ, thất bại nhận 2 tầng [Thuận Phục]; thành công nhận 1 tầng [Thuận Phục].",
+              "5": "Phạm vi bán kính 25 bộ, thất bại nhận 2 tầng [Thuận Phục]; thành công nhận 1 tầng [Thuận Phục].",
+              "6": "Phạm vi bán kính 25 bộ, thất bại nhận 3 tầng [Thuận Phục]; thành công nhận 1 tầng [Thuận Phục].",
+              "7": "Phạm vi bán kính 30 bộ, thất bại nhận 3 tầng [Thuận Phục]; thành công nhận 1 tầng [Thuận Phục].",
+              "8": "Phạm vi bán kính 30 bộ, thất bại nhận 3 tầng [Thuận Phục]; thành công nhận 2 tầng [Thuận Phục].",
+              "9": "Phạm vi bán kính 30 bộ, thất bại nhận 4 tầng [Thuận Phục]; thành công nhận 2 tầng [Thuận Phục].",
+              "10": "Phạm vi bán kính 40 bộ, thất bại nhận 4 tầng [Thuận Phục]; thành công nhận 2 tầng [Thuận Phục].",
+              "11": "Phạm vi bán kính 40 bộ, thất bại nhận 5 tầng [Thuận Phục]; thành công nhận 2 tầng [Thuận Phục].",
+              "12": "Phạm vi bán kính 40 bộ, thất bại nhận 5 tầng [Thuận Phục]; thành công nhận 3 tầng [Thuận Phục].",
+              "13": "Phạm vi bán kính 50 bộ, thất bại nhận 5 tầng [Thuận Phục]; thành công nhận 3 tầng [Thuận Phục].",
+              "14": "Phạm vi bán kính 50 bộ, thất bại nhận 6 tầng [Thuận Phục]; thành công nhận 3 tầng [Thuận Phục].",
+              "15": "Phạm vi bán kính 60 bộ, thất bại nhận 6 tầng [Thuận Phục]; thành công nhận 4 tầng [Thuận Phục]."
+            },
+            "阶位": "基础"
+          }
+        ],
+        "转职": [
+          {
+            "名称": "Chịu Phép Rửa",
+            "类型": "主动",
+            "描述": "\"Bây giờ cứ làm đi, vì chúng ta nên làm trọn mọi việc công chính như vậy.\" Chịu phép rửa tại Sông Jordan, Thánh Linh như chim bồ câu giáng xuống. Hành động thuận phục này khai mở sứ mệnh và để quyền năng Thánh Linh che phủ bạn; trong tình huống phi chiến đấu, ấn ký Thánh Linh này cũng mở ra con đường hòa bình cho bạn và đồng đội.",
+            "特殊效果": {
+              "1": "Thánh Linh giáng xuống, thánh quang bao phủ bán kính 20 bộ quanh bạn trong 1 phút. Kẻ địch trong phạm vi nhận 1 tầng [Thuận Phục] vào đầu mỗi lượt; đồng minh trong phạm vi nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực của bạn +1 vào đầu mỗi lượt. Ngoài ra, khi bạn và đồng minh thực hiện kiểm tra Mị lực (Thuyết phục) trong vùng thánh quang, nhận +2 điểm cộng.",
+              "2": "Thánh quang bán kính 25 bộ, kẻ địch nhận 1 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +2; kiểm tra Thuyết phục +2.",
+              "3": "Bán kính 25 bộ, kẻ địch nhận 2 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +2; kiểm tra Thuyết phục +3.",
+              "4": "Bán kính 30 bộ, kẻ địch nhận 2 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +3; kiểm tra Thuyết phục +3.",
+              "5": "Bán kính 30 bộ, kẻ địch nhận 2 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +4, kẻ địch lần đầu bước vào vùng thánh quang lập tức nhận thêm 1 tầng [Thuận Phục]; kiểm tra Thuyết phục +4.",
+              "6": "Bán kính 35 bộ, kẻ địch nhận 3 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +4, lần đầu bước vào thêm 1 tầng; kiểm tra Thuyết phục +4.",
+              "7": "Bán kính 35 bộ, kẻ địch nhận 3 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +5, lần đầu bước vào thêm 1 tầng; kiểm tra Thuyết phục +5.",
+              "8": "Bán kính 40 bộ, kẻ địch nhận 3 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +5, lần đầu bước vào thêm 2 tầng; kiểm tra Thuyết phục +5.",
+              "9": "Bán kính 40 bộ, kẻ địch nhận 4 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +6, lần đầu bước vào thêm 2 tầng; kiểm tra Thuyết phục +6.",
+              "10": "Bán kính 50 bộ, kẻ địch nhận 4 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +6, lần đầu bước vào thêm 2 tầng; kiểm tra Thuyết phục +6; trong vùng thánh quang, bạn có thể thử dùng kiểm tra Mị lực (Thuyết phục) thay thế một lần phán định thái độ mở màn của cuộc đụng độ chiến đấu.",
+              "11": "Bán kính 50 bộ, kẻ địch nhận 5 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +7, lần đầu bước vào thêm 2 tầng; kiểm tra Thuyết phục +7; có thể thay thế phán định thái độ mở màn.",
+              "12": "Bán kính 60 bộ, kẻ địch nhận 5 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +7, lần đầu bước vào thêm 3 tầng; kiểm tra Thuyết phục +7; có thể thay thế phán định thái độ mở màn.",
+              "13": "Bán kính 60 bộ, kẻ địch nhận 6 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +8, lần đầu bước vào thêm 3 tầng; kiểm tra Thuyết phục +8; có thể thay thế phán định thái độ mở màn.",
+              "14": "Bán kính 70 bộ, kẻ địch nhận 6 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +8, lần đầu bước vào thêm 3 tầng; kiểm tra Thuyết phục +8; có thể thay thế phán định thái độ mở màn.",
+              "15": "Bán kính 80 bộ, kẻ địch nhận 6 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +10, lần đầu bước vào thêm 3 tầng; kiểm tra Thuyết phục +10; có thể thay thế phán định thái độ mở màn và lần thay thế này có lợi thế. Ngoài ra, trong thời gian duy trì thánh quang, bạn có thể dùng một hành động thực hiện kiểm tra Mị lực (Thuyết phục) (DC bằng 15 + cấp độ thử thách của kẻ địch cao nhất), nếu thành công toàn bộ sinh vật thù địch trong cuộc đụng độ hiện tại chuyển sang thái độ không thù địch và rút lui, kết thúc chiến đấu."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Mười Hai Môn Đồ",
+            "类型": "召唤",
+            "描述": "Chúa Giê-su lên núi cầu nguyện suốt đêm, chọn mười hai người trong số các môn đồ và gọi họ là sứ đồ. Triệu hồi Mười Hai Sứ Đồ, đồng công với họ để truyền bá thông điệp Nước Trời.",
+            "召唤物名称": "Mười Hai Sứ Đồ",
+            "特殊效果": {
+              "1": "Triệu hồi đoàn Mười Hai Sứ Đồ duy trì 3 lượt. Mỗi lượt gây 1 tầng [Thuận Phục] lên tối đa 3 kẻ địch trong 40 bộ quanh bạn, đồng thời chữa trị một sinh vật bị thương trong 20 bộ quanh bạn, hồi phục 5% giới hạn sinh lực.",
+              "2": "Duy trì 4 lượt, gây 1 tầng [Thuận Phục], hồi phục 5% giới hạn sinh lực.",
+              "3": "Duy trì 4 lượt, gây 2 tầng [Thuận Phục], hồi phục 5% giới hạn sinh lực.",
+              "4": "Duy trì 5 lượt, gây 2 tầng [Thuận Phục], hồi phục 10% giới hạn sinh lực.",
+              "5": "Mỗi lượt gây 2 tầng [Thuận Phục] lên tối đa 4 kẻ địch, hồi phục 10% giới hạn sinh lực. (Duy trì 5 lượt)",
+              "6": "Mỗi lượt gây 2 tầng [Thuận Phục] lên 4 kẻ địch, hồi phục 10% giới hạn sinh lực, và kiểm tra miễn nhiễm Cảm nhận của mục tiêu -2.",
+              "7": "Mỗi lượt gây 3 tầng [Thuận Phục] lên 4 kẻ địch, hồi phục 10% giới hạn sinh lực, miễn nhiễm -2.",
+              "8": "Mỗi lượt gây 3 tầng [Thuận Phục] lên 5 kẻ địch, hồi phục 15% giới hạn sinh lực, miễn nhiễm -2.",
+              "9": "Mỗi lượt gây 3 tầng [Thuận Phục] lên 5 kẻ địch, hồi phục 15% giới hạn sinh lực, miễn nhiễm -4.",
+              "10": "Duy trì 6 lượt, gây 4 tầng [Thuận Phục] lên 5 kẻ địch, hồi phục 15% giới hạn sinh lực, miễn nhiễm -4.",
+              "11": "Mỗi lượt gây 4 tầng [Thuận Phục] lên 6 kẻ địch, hồi phục 15% giới hạn sinh lực, miễn nhiễm -4.",
+              "12": "Mỗi lượt gây 4 tầng [Thuận Phục] lên 6 kẻ địch, hồi phục 20% giới hạn sinh lực, miễn nhiễm -4.",
+              "13": "Mỗi lượt gây 5 tầng [Thuận Phục] lên 6 kẻ địch, hồi phục 20% giới hạn sinh lực, miễn nhiễm -6.",
+              "14": "Mỗi lượt gây 5 tầng [Thuận Phục] lên 7 kẻ địch, hồi phục 20% giới hạn sinh lực, miễn nhiễm -6.",
+              "15": "Duy trì 6 lượt, mỗi lượt gây 5 tầng [Thuận Phục] lên 7 kẻ địch, hồi phục 25% giới hạn sinh lực, miễn nhiễm -6."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Ngôi Lời Nhập Thể",
+            "类型": "职业特殊",
+            "描述": "Ngôi Lời đã trở nên xác thịt, ở giữa chúng ta, đầy ơn và lẽ thật. Bạn là Đức Chúa Trời trọn vẹn, cũng là con người trọn vẹn, từ đây bày tỏ vinh quang của Con Một đến từ Cha.",
+            "特殊效果": {
+              "1": "DC miễn nhiễm Mị lực của bạn nhận +4 điểm cộng; mỗi khi bạn chịu sát thương hoặc trạng thái bất lợi, bạn có thể buộc kẻ địch gây hiệu ứng đó kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 3 tầng [Thuận Phục] (tối đa kích hoạt một lần mỗi lượt)."
+            },
+            "阶位": "转职"
+          }
+        ],
+        "进阶": [
+          {
+            "名称": "Được Nghỉ An",
+            "类型": "主动",
+            "描述": "\"Hỡi những ai mệt mỏi và gánh nặng, hãy đến cùng ta, ta sẽ cho các ngươi được yên nghỉ.\" Lời nói của bạn trút bỏ mọi gánh nặng tranh đấu, đưa những tâm hồn cuồng loạn trở về bình yên.",
+            "特殊效果": {
+              "1": "Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi] và [Mê Hoặc], hồi phục 5% giới hạn sinh lực và nhận 5% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 2 tầng [Thuận Phục].",
+              "2": "Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi] và [Mê Hoặc], hồi phục 10% giới hạn sinh lực và nhận 5% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 2 tầng [Thuận Phục].",
+              "3": "Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi] và [Mê Hoặc], hồi phục 10% giới hạn sinh lực và nhận 10% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 3 tầng [Thuận Phục].",
+              "4": "Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 10% giới hạn sinh lực và nhận 10% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 3 tầng [Thuận Phục].",
+              "5": "Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 15% giới hạn sinh lực và nhận 10% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 3 tầng [Thuận Phục], và nếu thất bại thì kiểm tra tấn công kế tiếp lên bất kỳ sinh vật nào -5.",
+              "6": "Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 15% giới hạn sinh lực và nhận 15% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 4 tầng [Thuận Phục] và kiểm tra tấn công kế tiếp -5.",
+              "7": "Toàn bộ sinh vật trong 80 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 15% giới hạn sinh lực và nhận 15% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 4 tầng [Thuận Phục] và kiểm tra tấn công kế tiếp -5.",
+              "8": "Toàn bộ sinh vật trong 80 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 20% giới hạn sinh lực và nhận 15% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 5 tầng [Thuận Phục] và kiểm tra tấn công kế tiếp -5.",
+              "9": "Toàn bộ sinh vật trong 100 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 20% giới hạn sinh lực và nhận 20% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 5 tầng [Thuận Phục] và kiểm tra tấn công kế tiếp -5.",
+              "10": "Toàn bộ sinh vật trong 100 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 25% giới hạn sinh lực và nhận 20% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 6 tầng [Thuận Phục] và kiểm tra tấn công kế tiếp -5, hiệu ứng giảm này duy trì 2 lượt."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Năm Chiếc Bánh Và Hai Con Cá",
+            "类型": "召唤",
+            "描述": "Ngài cầm lấy năm chiếc bánh và hai con cá, ngước mắt lên trời tạ ơn, bẻ ra trao cho các môn đồ, mọi người đều ăn no nê. Triệu gọi nguồn chu cấp từ thiên thượng, khiến những kẻ đói khát vây quanh bạn được no đủ.",
+            "召唤物名称": "Năm Bánh Hai Cá",
+            "特殊效果": {
+              "1": "Triệu hồi thánh yến tại một điểm bạn chọn, bán kính 20 bộ duy trì 3 lượt. Toàn bộ sinh vật trong phạm vi mỗi lượt hồi phục 5% giới hạn sinh lực; kẻ địch trong phạm vi mỗi lượt còn phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 1 tầng [Thuận Phục].",
+              "2": "Thánh yến duy trì 4 lượt, hồi phục 5% sinh lực, thất bại nhận 1 tầng [Thuận Phục].",
+              "3": "Thánh yến duy trì 4 lượt, hồi phục 10% sinh lực, thất bại nhận 1 tầng [Thuận Phục].",
+              "4": "Thánh yến bán kính 25 bộ, hồi phục 10% sinh lực, thất bại nhận 2 tầng [Thuận Phục].",
+              "5": "Thánh yến bán kính 25 bộ duy trì 5 lượt, hồi phục 10% sinh lực, thất bại nhận 2 tầng [Thuận Phục].",
+              "6": "Thánh yến bán kính 30 bộ, hồi phục 15% sinh lực, thất bại nhận 2 tầng [Thuận Phục].",
+              "7": "Thánh yến bán kính 30 bộ, hồi phục 15% sinh lực, thất bại nhận 3 tầng [Thuận Phục].",
+              "8": "Thánh yến duy trì 5 lượt bán kính 30 bộ, hồi phục 15% sinh lực, thất bại nhận 3 tầng [Thuận Phục]; thành công nhận 1 tầng.",
+              "9": "Thánh yến bán kính 40 bộ, hồi phục 20% sinh lực, thất bại nhận 3 tầng [Thuận Phục]; thành công nhận 1 tầng.",
+              "10": "Thánh yến bán kính 40 bộ duy trì 5 lượt, hồi phục 20% sinh lực, thất bại nhận 4 tầng [Thuận Phục]; thành công nhận 2 tầng."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Phép Lạ · Đi Trên Mặt Biển",
+            "类型": "主动",
+            "描述": "\"Hãy đến.\" Phi-e-rơ bước xuống thuyền, đi trên mặt nước. Bạn tạm thời ban cho người khác đức tin vượt trên lẽ thường, bước qua chốn bất khả thi, tiếp cận và làm chấn động những linh hồn đang đứng nhìn từ xa.",
+            "特殊效果": {
+              "1": "Chạm vào một sinh vật tự nguyện, sinh vật đó nhận khả năng đi trên mặt nước và tăng 10 bộ tốc độ di chuyển trong 10 phút. Sau khi sinh vật đó di chuyển ở lượt kế tiếp, nếu cách bất kỳ kẻ địch nào trong vòng 10 bộ, kẻ địch đó phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 2 tầng [Thuận Phục].",
+              "2": "Tốc độ cộng thêm +15 bộ, kẻ địch thất bại nhận 2 tầng [Thuận Phục].",
+              "3": "Tốc độ cộng thêm +15 bộ, có thể gây 2 tầng [Thuận Phục] lên tối đa 2 kẻ địch (khi tiếp cận trong phạm vi từng kẻ địch).",
+              "4": "Tốc độ cộng thêm +20 bộ, gây 2 tầng [Thuận Phục] lên tối đa 2 kẻ địch.",
+              "5": "Tốc độ cộng thêm +20 bộ, gây 3 tầng [Thuận Phục] lên tối đa 2 kẻ địch.",
+              "6": "Tốc độ cộng thêm +25 bộ, gây 3 tầng [Thuận Phục] lên tối đa 2 kẻ địch, và kiểm tra miễn nhiễm Cảm nhận của kẻ địch -2.",
+              "7": "Tốc độ cộng thêm +25 bộ, gây 3 tầng [Thuận Phục] lên tối đa 3 kẻ địch, miễn nhiễm -2.",
+              "8": "Tốc độ cộng thêm +30 bộ, gây 3 tầng [Thuận Phục] lên tối đa 3 kẻ địch, miễn nhiễm -2.",
+              "9": "Có thể chạm đồng thời 2 sinh vật, mỗi sinh vật nhận hiệu ứng tương tự (tốc độ +30 bộ, gây 3 tầng [Thuận Phục] lên tối đa 3 kẻ địch, miễn nhiễm -2).",
+              "10": "Có thể chạm 3 sinh vật, tốc độ +30 bộ, mỗi sinh vật gây 4 tầng [Thuận Phục] lên tối đa 3 kẻ địch, miễn nhiễm -2."
+            },
+            "阶位": "进阶"
+          }
+        ],
+        "必杀": [
+          {
+            "名称": "Chân Lý Dẫn Lối",
+            "类型": "主动",
+            "描述": "\"Ta là đường đi, chân lý và sự sống; chẳng bởi ta thì không ai được đến cùng Cha.\" Bạn cất lên lời tuyên bố không thể nghi ngờ, chỉ ra con đường cứu rỗi duy nhất cho kẻ lạc lối.",
+            "特殊效果": {
+              "1": "Bạn tuyên bố chân lý, toàn bộ kẻ địch trong 100 bộ nghe thấy đều phải kiểm tra miễn nhiễm Cảm nhận. Thất bại nhận 8 tầng [Thuận Phục] và bị [Mê Hoặc] (coi như thuận phục bạn) trong 2 lượt; thành công nhận 4 tầng [Thuận Phục].",
+              "2": "Thất bại nhận 10 tầng [Thuận Phục], [Mê Hoặc] trong 2 lượt; thành công nhận 5 tầng.",
+              "3": "Thất bại nhận 10 tầng [Thuận Phục], [Mê Hoặc] trong 3 lượt; thành công nhận 5 tầng.",
+              "4": "Thất bại nhận 12 tầng [Thuận Phục], [Mê Hoặc] trong 3 lượt; thành công nhận 6 tầng.",
+              "5": "Thất bại nhận 14 tầng [Thuận Phục], [Mê Hoặc] trong 4 lượt; thành công nhận 7 tầng.",
+              "6": "Phạm vi mở rộng thành 150 bộ, thất bại nhận 16 tầng [Thuận Phục], [Mê Hoặc] trong 4 lượt; thành công nhận 8 tầng.",
+              "7": "Phạm vi 150 bộ, thất bại nhận 18 tầng [Thuận Phục], [Mê Hoặc] trong 5 lượt; thành công nhận 9 tầng; đồng thời trong thời gian bị [Mê Hoặc], kẻ địch đó không thể tấn công bạn hoặc đồng minh."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Tiệc Thánh",
+            "类型": "特殊",
+            "描述": "\"Bánh này là thân thể ta, phó cho các ngươi; chén này là giao ước mới lập bằng huyết ta.\" Thiết lập Tiệc Thánh, lấy thân thể và huyết ban xuống sự tha thứ và mối liên kết sự sống.",
+            "特殊效果": {
+              "1": "Bạn bẻ bánh, nâng chén; toàn bộ sinh vật trong 60 bộ quanh bạn hồi phục 15% giới hạn sinh lực và nhận sinh lực tạm thời bằng 10% giới hạn sinh lực trong 1 phút; kẻ địch trong phạm vi còn phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 5 tầng [Thuận Phục].",
+              "2": "Toàn bộ sinh vật trong 60 bộ quanh bạn hồi phục 20% giới hạn sinh lực, sinh lực tạm thời 10%; kẻ địch thất bại nhận 5 tầng [Thuận Phục].",
+              "3": "Toàn bộ sinh vật trong 60 bộ quanh bạn hồi phục 20% giới hạn sinh lực, sinh lực tạm thời 15%; kẻ địch thất bại nhận 6 tầng [Thuận Phục].",
+              "4": "Toàn bộ sinh vật trong 60 bộ quanh bạn hồi phục 25% giới hạn sinh lực, sinh lực tạm thời 15%; kẻ địch thất bại nhận 6 tầng [Thuận Phục].",
+              "5": "Toàn bộ sinh vật trong 60 bộ quanh bạn hồi phục 25% giới hạn sinh lực, sinh lực tạm thời 20%; kẻ địch thất bại nhận 7 tầng [Thuận Phục].",
+              "6": "Phạm vi mở rộng thành 80 bộ, toàn bộ sinh vật hồi phục 25% giới hạn sinh lực, sinh lực tạm thời 20%; kẻ địch thất bại nhận 8 tầng [Thuận Phục].",
+              "7": "Phạm vi 80 bộ, toàn bộ sinh vật hồi phục 30% giới hạn sinh lực, sinh lực tạm thời 25%; kẻ địch thất bại nhận 9 tầng [Thuận Phục]; đồng thời toàn bộ sinh vật chịu ảnh hưởng nhận một lần lợi thế miễn nhiễm Mị lực, giữ được tới kỳ nghỉ dài kế tiếp."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Phép Lạ · Dẹp Yên Sóng Gió",
+            "类型": "主动",
+            "描述": "Các môn đồ đánh thức Ngài giữa bão tố: \"Lạy Chúa, chúng tôi chết mất!\" Ngài đứng dậy quở gió và biển, sóng gió liền lặng yên hoàn toàn. Mệnh lệnh của bạn có thể chấm dứt sự hỗn loạn cuồng bạo nhất và khiến người chứng kiến run sợ thuận phục.",
+            "特殊效果": {
+              "1": "Toàn bộ địa hình bất lợi duy trì và hiệu ứng phép thời tiết trên sân lập tức chấm dứt. Toàn bộ kẻ địch bị [Định Thân] trong 1 lượt (không miễn nhiễm) và lập tức nhận 6 tầng [Thuận Phục].",
+              "2": "Kẻ địch nhận 7 tầng [Thuận Phục], [Định Thân] trong 1 lượt.",
+              "3": "Kẻ địch nhận 7 tầng [Thuận Phục], [Định Thân] trong 2 lượt.",
+              "4": "Kẻ địch nhận 8 tầng [Thuận Phục], [Định Thân] trong 2 lượt.",
+              "5": "Kẻ địch nhận 9 tầng [Thuận Phục], [Định Thân] trong 2 lượt; đồng thời kẻ địch bị [Định Thân] đầu lượt sau phải kiểm tra miễn nhiễm Cảm nhận thêm một lần nữa, thất bại nhận thêm 3 tầng [Thuận Phục].",
+              "6": "Kẻ địch nhận 10 tầng [Thuận Phục], [Định Thân] trong 2 lượt; thất bại miễn nhiễm tiếp theo nhận thêm 4 tầng [Thuận Phục].",
+              "7": "Kẻ địch nhận 12 tầng [Thuận Phục], [Định Thân] trong 3 lượt; thất bại miễn nhiễm tiếp theo nhận thêm 5 tầng [Thuận Phục]; khi sóng gió lặng yên, toàn bộ kẻ địch trong 120 bộ quanh bạn đều chịu ảnh hưởng."
+            },
+            "阶位": "必杀"
+          }
+        ],
+        "奥义": [
+          {
+            "名称": "Đức Chúa Trời Yêu Thương Thế Gian",
+            "类型": "主动",
+            "描述": "\"Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con Một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.\" Tình yêu tối thượng này được bày tỏ tại đây, làm tan chảy những trái tim cứng cỏi nhất.",
+            "特殊效果": {
+              "1": "Bày tỏ tình yêu của Đức Chúa Trời, toàn bộ kẻ địch trong 120 bộ có thể cảm nhận bạn đều phải kiểm tra miễn nhiễm Cảm nhận. Thất bại nhận 12 tầng [Thuận Phục] và bị [Mê Hoặc] (thái độ thân thiện) trong 2 lượt; thành công nhận 6 tầng. Toàn bộ kẻ địch chịu bất lợi kiểm tra tấn công lên bạn và đồng minh trong 1 phút.",
+              "2": "Thất bại nhận 14 tầng [Thuận Phục], [Mê Hoặc] trong 2 lượt; thành công nhận 7 tầng; bất lợi tấn công duy trì 1 phút.",
+              "3": "Thất bại nhận 16 tầng [Thuận Phục], [Mê Hoặc] trong 3 lượt; thành công nhận 8 tầng; bất lợi tấn công duy trì 2 phút.",
+              "4": "Thất bại nhận 18 tầng [Thuận Phục], [Mê Hoặc] trong 3 lượt; thành công nhận 9 tầng; bất lợi tấn công duy trì 2 phút và kẻ địch không thể chủ động tung đòn chí tử lên bạn.",
+              "5": "Thất bại nhận 20 tầng [Thuận Phục], [Mê Hoặc] trong 4 lượt; thành công nhận 10 tầng; bất lợi tấn công duy trì 5 phút; sau khi hết [Mê Hoặc], kẻ địch chịu ảnh hưởng vẫn giữ thái độ không thù địch với bạn cho đến kỳ nghỉ dài kế tiếp."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Bữa Tiệc Ly",
+            "类型": "特殊",
+            "描述": "Đêm ấy, cùng các môn đồ dự bữa tiệc Lễ Vượt Qua cuối cùng, lập giao ước mới và rửa chân như người đầy tớ để dạy họ yêu thương nhau. Khoảnh khắc giao hòa này hội tụ trọn vẹn sự phó thác và lòng thuận phục, nhưng lời cầu nguyện giữa bàn tiệc đòi hỏi sự tập trung và hy sinh bản thân.",
+            "特殊效果": {
+              "1": "Bạn cùng tối đa 12 đồng minh tự nguyện dùng bữa tối trong 10 phút. Người tham gia miễn nhiễm [Sợ Hãi] và [Mê Hoặc], nhận lợi thế miễn nhiễm Mị lực. Bất kỳ kẻ địch nào nhìn thấy cảnh này đều nhận 2 tầng [Thuận Phục] mỗi lượt. Ngoài ra, vào cuối mỗi lượt của bạn, bạn có thể từ bỏ di chuyển và hành động để cầu nguyện; nếu làm vậy, cho đến đầu lượt kế tiếp của bạn, mọi sát thương người tham gia phải chịu đều giảm một nửa; khi cầu nguyện bạn cần duy trì tập trung như duy trì phép thuật.",
+              "2": "Giảm sát thương từ lời cầu nguyện trở thành giảm 50% sát thương (vẫn cần từ bỏ di chuyển và hành động); kẻ địch mỗi lượt nhận 3 tầng [Thuận Phục].",
+              "3": "Người tham gia nhận thêm sinh lực tạm thời bằng 10% giới hạn sinh lực; kẻ địch mỗi lượt nhận 3 tầng [Thuận Phục]; cầu nguyện có thể kích hoạt thêm bằng hành động phụ, nhưng vẫn cần từ bỏ hành động chính.",
+              "4": "Sinh lực tạm thời của người tham gia tăng lên 20% giới hạn sinh lực; kẻ địch mỗi lượt nhận 3 tầng [Thuận Phục]; khi cầu nguyện bạn có thể chỉ từ bỏ hành động chính, giữ lại di chuyển.",
+              "5": "Người tham gia nhận lợi thế miễn nhiễm Mị lực và có thể dùng nó cho một lần kiểm tra miễn nhiễm thuộc tính bất kỳ (giữ tới kỳ nghỉ dài kế tiếp); kẻ địch mỗi lượt nhận 4 tầng [Thuận Phục]; khi cầu nguyện chỉ cần từ bỏ hành động chính, giữ lại di chuyển và hành động phụ."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Phép Lạ · Phục Sinh",
+            "类型": "主动",
+            "描述": "\"Ta là sự sống lại và sự sống. Kẻ nào tin ta thì sẽ sống, mặc dầu đã chết rồi.\" Bạn bày tỏ quyền năng chiến thắng sự chết, khiến người chết sống lại, biến tuyệt vọng thành hy vọng.",
+            "特殊效果": {
+              "1": "Chạm vào một sinh vật đã chết trong trận chiến này, hồi sinh nó với 30% giới hạn sinh lực và nhận lượng sinh lực tạm thời tương đương. Toàn bộ kẻ địch nhìn thấy phép lạ này phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 15 tầng [Thuận Phục] và [Sợ Hãi] trong 2 lượt; thành công nhận 8 tầng.",
+              "2": "Hồi sinh khôi phục 50% giới hạn sinh lực, sinh lực tạm thời bằng lượng hồi phục; kẻ địch thất bại nhận 18 tầng [Thuận Phục] và [Sợ Hãi] trong 2 lượt; thành công nhận 9 tầng.",
+              "3": "Hồi sinh khôi phục 60% giới hạn sinh lực, sinh lực tạm thời bằng lượng hồi phục; kẻ địch thất bại nhận 20 tầng [Thuận Phục] và [Sợ Hãi] trong 3 lượt; thành công nhận 10 tầng.",
+              "4": "Hồi sinh khôi phục 70% giới hạn sinh lực, sinh lực tạm thời bằng lượng hồi phục; kẻ địch thất bại nhận 22 tầng [Thuận Phục] và [Sợ Hãi] trong 3 lượt; thành công nhận 11 tầng.",
+              "5": "Hồi sinh khôi phục 75% giới hạn sinh lực, sinh lực tạm thời bằng lượng hồi phục; gỡ bỏ toàn bộ trạng thái bất lợi; kẻ địch thất bại nhận 25 tầng [Thuận Phục] và [Sợ Hãi] trong 4 lượt; thành công nhận 12 tầng."
+            },
+            "阶位": "奥义"
+          }
+        ],
+        "觉醒一": [
+          {
+            "名称": "Thương Khó Trên Thập Tự Giá",
+            "类型": "主动",
+            "阶位": "觉醒一",
+            "描述": "Đến thế gian, chịu đóng đinh trên thập tự giá vì nhân loại, gánh lấy tội lỗi trần gian, thánh hóa thế giới, tẩy sạch mọi điều bất nghĩa. Nhờ Ngài, mọi người đều có thể được cứu rỗi. Tình yêu hy sinh này cần sự dâng hiến bản thân liên tục để duy trì.",
+            "特殊效果": {
+              "1": "Bước vào trạng thái Thương Khó trong 3 lượt. Bạn không thể hành động. Đầu mỗi lượt, bạn phải chủ động từ bỏ di chuyển, hành động chính và hành động phụ lượt đó để duy trì Thương Khó; nếu làm vậy, bạn miễn nhiễm mọi sát thương và trạng thái, đồng thời kẻ địch nhìn thấy bạn phải kiểm tra miễn nhiễm Cảm nhận (DC = 8 + thông thạo + Mị lực), thất bại nhận (Cấp độ × 2) tầng [Thuận Phục] và không thể hành động trong 1 lượt. Nếu không từ bỏ hành động lượt đó, trạng thái Thương Khó kết thúc sớm. Sau 3 lượt sinh lực của bạn về 0 nhưng ở trạng thái ổn định. Sau khi dùng sẽ mở khóa Chúa Giê-su Phục Sinh.",
+              "2": "DC miễn nhiễm +2; kẻ địch thất bại nhận (Cấp độ × 3) tầng [Thuận Phục] và không thể hành động trong 1 lượt; duy trì Thương Khó cần từ bỏ di chuyển và hành động chính.",
+              "3": "Toàn bộ kẻ địch có thể cảm nhận sự hiện diện của bạn (kể cả ngoài tầm nhìn) đều chịu ảnh hưởng, DC miễn nhiễm +2, thất bại nhận (Cấp độ × 3) tầng [Thuận Phục] và không thể hành động trong 1 lượt; duy trì Thương Khó chỉ cần từ bỏ hành động chính."
+            }
+          }
+        ],
+        "觉醒二": [
+          {
+            "名称": "Chúa Giê-su Phục Sinh",
+            "类型": "特殊",
+            "阶位": "觉醒二",
+            "描述": "Con Người phải bị nộp vào tay kẻ có tội, bị đóng đinh trên thập tự giá, và đến ngày thứ ba sẽ sống lại. Sự chết không thể cầm giữ Ngài, Ngài đã chiến thắng quyền lực âm phủ.",
+            "特殊效果": {
+              "1": "(Cần đã sử dụng Thương Khó Trên Thập Tự Giá) Bạn sống lại và hồi đầy toàn bộ sinh lực, gỡ bỏ mọi trạng thái bất lợi. Bạn bùng phát ánh sáng thánh khiết, toàn bộ kẻ địch trong 100 bộ phải kiểm tra miễn nhiễm Cảm nhận, thất bại chịu [Sợ Hãi] trong 3 lượt và nhận (Cấp độ × 4) tầng [Thuận Phục]; thành công giảm một nửa số tầng. Bạn nhận tư thế Chúa Phục Sinh trong 10 phút: đòn tấn công gây thêm 2 tầng [Thuận Phục], miễn nhiễm cái chết. Sau khi dùng sẽ mở khóa Thăng Thiên Tại Núi Ô-liu.",
+              "2": "Kẻ địch thất bại miễn nhiễm chịu [Sợ Hãi] trong 5 lượt và nhận (Cấp độ × 5) tầng [Thuận Phục]; thành công giảm một nửa. Tư thế Chúa Phục Sinh như trên."
+            }
+          }
+        ],
+        "觉醒三": [
+          {
+            "名称": "Thăng Thiên Tại Núi Ô-liu",
+            "类型": "特殊",
+            "阶位": "觉醒三",
+            "描述": "Nói xong những lời ấy, đang khi họ nhìn xem thì Ngài được cất lên, có một đám mây tiếp Ngài khuất mắt họ. Ngài ngự bên hữu Đức Chúa Cha, mọi đầu gối đều sẽ quỳ xuống trước Ngài.",
+            "特殊效果": {
+              "1": "(Cần đã sử dụng Chúa Giê-su Phục Sinh) Bạn được đám mây rước lên trời, rời khỏi trận chiến. Toàn bộ kẻ địch còn sống lập tức nhận số tầng [Thuận Phục] bằng đúng phần còn thiếu của điều kiện chiến thắng, trận chiến lập tức thắng lợi."
+            }
+          }
+        ]
+      },
+      "skillTreeForClass": "Đấng Cứu Thế",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "Hãy tối ưu cục bộ cây kỹ năng hiện có dựa trên đánh giá lối xây dựng dưới đây. Giữ nguyên định vị nghề nghiệp, mộng tưởng cốt lõi, điểm sáng sẵn có và toàn bộ kỹ năng không bị nhắc tên; chỉ sửa những kỹ năng thực sự cần điều chỉnh, không thiết kế lại toàn bộ cây kỹ năng, không ép thêm vòng lặp tài nguyên, cái giá bổ sung hay chức năng đội nhóm.\n\n[Nhân vật & Nghề nghiệp]\nThánh Tử / Đấng Cứu Thế / Lv.1\n\n[Đánh giá tổng thể]\nChiến thắng bằng cách cộng dồn Thuận Phục với 0 sát thương, tái hiện trọn vẹn tự sự Phúc Âm, chỉ cần thu gọn một vài ranh giới.\n\n[Phản hồi 5 chiều]\n- Quy tắc & Chỉ số (22/25): Hồi phục và sinh lực tạm thời khớp cấp bậc, mọi hiệu ứng đều có DC và miễn nhiễm, số tầng cộng dồn rõ ràng dễ tính toán, không có bội suất sát thương hay cộng thuộc tính sai quy định.\n- Ranh giới & Khắc chế (10/15): Ngôi Lời Nhập Thể khi chịu thương tổn cộng dồn vô hạn không qua miễn nhiễm thiếu giới hạn; Thức tỉnh I tự khóa vô địch kèm toàn sân không thể hành động gần như không có cửa sổ tương tác, cần giảm bớt tính tuyệt đối.\n- Lối chơi & Liên kết (17/20): Lựa chọn thắng bằng thuần cộng dồn phong phú mà không dư thừa; triệu hồi, hào quang, khống chế và thăng hoa cuối trận tạo nhịp giao tranh rõ ràng, tập trung và đáng chơi.\n- Tự sự & Nhập vai (19/20): Hành trình Kinh Thánh từ thụ thai đến thăng thiên khép kín cực tốt; xuất thân, đặc chất và tên kỹ năng hòa quyện sâu sắc với chủ đề, khí chất nhân vật và không gian lựa chọn cực kỳ sắc nét.\n- Trưởng thành & Định vị (17/20): Kỹ năng từng cấp bậc phù hợp; đầu trận truyền đạo gọi môn đồ, giữa trận làm phép lạ, cuối trận chịu nạn thăng thiên, kết trận thắng trực tiếp khớp định vị Thần thoại, không vượt quyền sớm.\n\n[Điểm trừ bổ sung]\n- Quá bá & Vượt cấp -2: Phản đòn cộng dồn không miễn nhiễm của Ngôi Lời Nhập Thể hơi vượt cấp; tổ hợp vô địch và khống chế diện rộng của Thức tỉnh I thiếu cách khắc chế trong giao tranh thường; mức giảm sát thương 75% của Bữa Tiệc Ly hơi cao.\n\n[Bắt buộc giữ lại]\n- Chiến thắng 0 sát thương, viết lại kết cục chiến đấu bằng Thuận Phục\n- Cây kỹ năng tái hiện trọn vẹn cuộc đời Chúa Giê-su, tự sự khép kín\n- Hào quang, triệu hồi, khống chế tạo nên hệ thống chiến thuật phi bạo lực rõ ràng\n\n[Cần xử lý]\n- Phản đòn không giới hạn của Ngôi Lời Nhập Thể lấp đầy tiến độ thắng quá nhanh trong trận kéo dài\n\n[Hướng chỉnh sửa]\n1. Thêm giới hạn tối đa kích hoạt một lần mỗi lượt hoặc đổi thành kiểm tra miễn nhiễm Cảm nhận cho Ngôi Lời Nhập Thể, tránh phản đòn cộng đầy tầng một cách máy móc.\n2. Bổ sung khả năng giải quyết hòa bình để thoát giao tranh hoặc cộng điểm đàm phán ở T2 hoặc T3, nhấn mạnh chủ đề không sát sinh trong bối cảnh phi chiến đấu.\n3. Điều chỉnh mức giảm sát thương tối đa của Bữa Tiệc Ly xuống khoảng 50%, giữ sức mạnh đồng thời bảo lưu cái giá duy trì tập trung.",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [
+        "Mềm Lòng"
+      ],
+      "customTraits": [],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Thánh Tử",
+        "desc": "Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con Một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.",
+        "cardExpanded": true,
+        "tierIndex": 0
+      },
+      "starterShopSelection": [],
+      "selectedWorldview": "corridor",
+      "selectedOpening": "traverse",
+      "customOpeningText": "",
+      "selectedCombatValueMode": "new",
+      "selectedDifficulty": "normal",
+      "customRace": {
+        "enabled": true,
+        "name": "Thánh Tử",
+        "trait1": {
+          "name": "Messiah",
+          "detail": "Bạn có thể bỏ qua kháng tâm linh và miễn nhiễm tâm linh. Điều kiện thắng chiến đấu đổi thành khiến đối phương nhận (Cấp độ × 10) tầng [Thuận Phục], tinh nhuệ cần số tầng ×2, lãnh chúa ×10, huyền thoại ×50. Khi kẻ địch chết trong chiến đấu mà bạn không thể hồi sinh chúng thì coi như thua trận. Sau khi thắng trận, kẻ địch nhận trạng thái \"Đi Theo\" vĩnh viễn: \"Độ hảo cảm với bạn cố định ở mức 100\". Ngoài ra, bạn không thể thực hiện bất kỳ hành vi bất nghĩa nào như giết người, thờ thần tượng, tham lam tiền bạc... (phán định cụ thể tham khảo \"Kinh Thánh\").",
+          "negative": false
+        },
+        "trait2": {
+          "name": "Phép Lạ",
+          "detail": "Bạn nhận thêm một ô kỹ năng Thức tỉnh. Ngoài ra, 1 lần mỗi ngày, bạn có thể cầu nguyện với Đức Chúa Trời để bày tỏ phép lạ, khiến một lần kiểm tra trực tiếp vượt qua và được tính là đại thành công.",
+          "negative": false
+        }
+      },
+      "buildReview": {
+        "version": 11,
+        "result": {
+          "Tổng điểm": 76,
+          "Điểm cơ sở": 76,
+          "Điểm trừ bổ sung": {
+            "Diễn giải dài và dư thừa": {
+              "Điểm trừ": 0,
+              "Thuyết minh": "Các kỹ năng độc lập hoàn chỉnh, không có cơ chế đồng nghĩa dư thừa, gánh nặng theo dõi trên bàn chơi hợp lý."
+            },
+            "Lạm cường và vượt cấp": {
+              "Điểm trừ": 0,
+              "Thuyết minh": "Không tạo thành vòng lặp gian lận như hành động vô hạn hay vô địch vĩnh viễn; các điểm vượt ranh giới chính đã xử lý ở từng chiều, không trừ điểm cộng dồn thêm."
+            },
+            "Tổng điểm trừ": 0
+          },
+          "Kết luận": "Thánh Tử cứu thế, con đường thuận phục",
+          "Đánh giá một câu": "Vòng khép kín tự sự Kinh Thánh thắng 0 sát thương cực kỳ xuất sắc, cần thu gọn chỉ số hồi máu và khống chế tuyệt đối.",
+          "Chấm điểm theo chiều": {
+            "Quy tắc và chỉ số": {
+              "Điểm": 20,
+              "Tối đa": 25,
+              "Thuyết minh": "Số tầng, DC và miễn nhiễm hợp lý, nhưng lượng hồi máu của Mười Hai Môn Đồ, Tiệc Thánh, Phục Sinh nhiều chỗ vượt trần cấp bậc; Dẹp Yên Sóng Gió kéo dài định thân không cho miễn nhiễm."
+            },
+            "Ranh giới và phản chế": {
+              "Điểm": 8,
+              "Tối đa": 15,
+              "Thuyết minh": "Ngôi Lời Nhập Thể đã giới hạn mỗi lượt một lần; Thức tỉnh I khiến toàn sân không thể hành động + vô địch gần như không có cửa sổ tương tác; Dẹp Yên Sóng Gió kéo dài khống chế không miễn nhiễm bị vượt ranh giới."
+            },
+            "Lối chơi và liên động": {
+              "Điểm": 16,
+              "Tối đa": 20,
+              "Thuyết minh": "Hào quang đa tầng, triệu hồi, khống chế và thăng hoa cuối trận tạo nhịp thắng cộng dồn rõ ràng, lựa chọn tập trung không dư thừa, trải nghiệm chín muồi xuất sắc."
+            },
+            "Tự sự và nhập vai": {
+              "Điểm": 19,
+              "Tối đa": 20,
+              "Thuyết minh": "Khép kín cực cao từ thụ thai đến thăng thiên, khí chất thân phận, không gian lựa chọn hòa quyện sâu sắc với tự sự Phúc Âm, mang giá trị chuẩn mực không thể thay thế."
+            },
+            "Trưởng thành và định vị": {
+              "Điểm": 13,
+              "Tối đa": 20,
+              "Thuyết minh": "Cấp bậc cây kỹ năng phù hợp, nhưng đặc chất chủng tộc \"Phép Lạ\" tự động đại thành công mỗi ngày khiến cấp 1 đã có can thiệp cấp Thần thoại, vượt cấp nghiêm trọng, làm rỗng giai đoạn trưởng thành đầu trận."
+            }
+          },
+          "Nhận xét": "Lối xây dựng này viết lại kết cục chiến đấu bằng cách cộng dồn \"Thuận Phục\" với 0 sát thương, tái hiện trọn vẹn cuộc đời Chúa Giê-su; hào quang, triệu hồi cùng thương khó thăng thiên tạo thành vòng khép kín chiến thuật phi bạo lực cực kỳ cuốn hút, tự sự hiếm có và khí chất sắc nét. Nhược điểm chính nằm ở ranh giới chỉ số: lượng hồi máu lớn 25% ở bậc chuyển chức của Mười Hai Môn Đồ, 30% của Tiệc Thánh và 75% của Phục Sinh đều vượt trần cấp bậc; Dẹp Yên Sóng Gió kéo dài định thân không chừa cửa sổ miễn nhiễm; Thức tỉnh I khóa hành động toàn sân thiếu lối thoát tương tác. Ngoài ra, đặc chất chủng tộc \"Phép Lạ\" cho phép tự động đại thành công một lần kiểm tra mỗi ngày vượt cấp nghiêm trọng, khiến nhân vật cấp 1 nhận can thiệp cấp Thần thoại quá sớm, nén chặt đường cong trưởng thành. Tổng thể chín muồi đáng chơi, chỉ cần chuẩn hóa ranh giới hồi máu cùng khống chế và thu gọn can thiệp phép lạ đầu trận là có thể vận hành ổn định.",
+          "Điểm sáng": [
+            "Chiến thắng 0 sát thương viết lại logic đụng độ",
+            "Tự sự cuộc đời Kinh Thánh khép kín mức độ cao",
+            "Hệ thống hào quang, triệu hồi và khống chế rõ ràng tập trung"
+          ],
+          "Rủi ro": [
+            "Tỷ lệ hồi máu vượt trần làm giảm áp lực giao tranh",
+            "Thức tỉnh I khóa hành động diện rộng thiếu cách khắc chế",
+            "Đặc chất Phép Lạ tự động đại thành công ở cấp 1 bị vượt cấp"
+          ],
+          "Hướng đề xuất": [
+            "Giảm lượng hồi máu của Mười Hai Môn Đồ, Tiệc Thánh, Phục Sinh về trong mức trần cấp bậc, chẳng hạn Phục Sinh hồi phục không quá 40%.",
+            "Dẹp Yên Sóng Gió khi kéo dài định thân phải cho kẻ địch kiểm tra miễn nhiễm Cảm nhận mỗi lượt; Thức tỉnh I có thể đổi thành kẻ địch được kiểm tra miễn nhiễm mỗi lượt để thoát trạng thái không thể hành động.",
+            "Đổi hiệu ứng tự động đại thành công của \"Phép Lạ\" thành nhận lợi thế, hoặc lùi sang cấp độ cao hơn mới mở khóa."
+          ]
+        },
+        "fingerprint": "{\"rubricVersion\":11,\"level\":1,\"worldview\":\"corridor\",\"race\":\"__custom__\",\"customRace\":{\"enabled\":true,\"name\":\"Thánh Tử\",\"trait1\":{\"name\":\"Messiah\",\"detail\":\"你能够无视心灵抗性和心灵免疫。战斗胜利条件改为使对方得到（等级×10）层[顺服]，精英所需层数×2，领主×10，传奇×50。敌人在战斗中死亡且你无法将其复活时视作战斗失败。此外，你无法进行任何不义的行为，例如凶杀、拜偶像，贪恋钱财等（具体判定参考《圣经》）。\",\"negative\":false},\"trait2\":{\"name\":\"Phép Lạ\",\"detail\":\"Bạn nhận thêm một ô kỹ năng Thức tỉnh. Ngoài ra, 1 lần mỗi ngày, bạn có thể cầu nguyện với Đức Chúa Trời để bày tỏ phép lạ, khiến một lần kiểm tra trực tiếp vượt qua và được tính là đại thành công.\",\"negative\":false}},\"identity\":\"__custom__\",\"customIdentity\":{\"enabled\":true,\"name\":\"Thánh Tử\",\"desc\":\"Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con Một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.\",\"cardExpanded\":true,\"tierIndex\":0},\"className\":\"Đấng Cứu Thế\",\"classSettings\":[\"Nghề tùy chỉnh\",\"Đấng Cứu Thế\",\"Triệu hồi/Hỗ trợ\",\"Trượng\",\"\",\"Hãy tối ưu cục bộ cây kỹ năng hiện có dựa trên đánh giá lối xây dựng dưới đây. Giữ nguyên định vị nghề nghiệp, mộng tưởng cốt lõi, điểm sáng sẵn có và toàn bộ kỹ năng không bị nhắc tên; chỉ sửa những kỹ năng thực sự cần điều chỉnh, không thiết kế lại toàn bộ cây kỹ năng, không ép thêm vòng lặp tài nguyên, cái giá bổ sung hay chức năng đội nhóm.\\n\\n[Nhân vật & Nghề nghiệp]\\nThánh Tử / Đấng Cứu Thế / Lv.1\\n\\n[Đánh giá tổng thể]\\nChiến thắng bằng cách cộng dồn Thuận Phục với 0 sát thương, tái hiện trọn vẹn tự sự Phúc Âm, chỉ cần thu gọn một vài ranh giới.\\n\\n[Phản hồi 5 chiều]\\n- Quy tắc & Chỉ số (22/25): Hồi phục và sinh lực tạm thời khớp cấp bậc, mọi hiệu ứng đều có DC và miễn nhiễm, số tầng cộng dồn rõ ràng dễ tính toán, không có bội suất sát thương hay cộng thuộc tính sai quy định.\\n- Ranh giới & Khắc chế (10/15): Ngôi Lời Nhập Thể khi chịu thương tổn cộng dồn vô hạn không qua miễn nhiễm thiếu giới hạn; Thức tỉnh I tự khóa vô địch kèm toàn sân không thể hành động gần như không có cửa sổ tương tác, cần giảm bớt tính tuyệt đối.\\n- Lối chơi & Liên kết (17/20): Lựa chọn thắng bằng thuần cộng dồn phong phú mà không dư thừa; triệu hồi, hào quang, khống chế và thăng hoa cuối trận tạo nhịp giao tranh rõ ràng, tập trung và đáng chơi.\\n- Tự sự & Nhập vai (19/20): Hành trình Kinh Thánh từ thụ thai đến thăng thiên khép kín cực tốt; xuất thân, đặc chất và tên kỹ năng hòa quyện sâu sắc với chủ đề, khí chất nhân vật và không gian lựa chọn cực kỳ sắc nét.\\n- Trưởng thành & Định vị (17/20): Kỹ năng từng cấp bậc phù hợp; đầu trận truyền đạo gọi môn đồ, giữa trận làm phép lạ, cuối trận chịu nạn thăng thiên, kết trận thắng trực tiếp khớp định vị Thần thoại, không vượt quyền sớm.\\n\\n[Điểm trừ bổ sung]\\n- Quá bá & Vượt cấp -2: Phản đòn cộng dồn không miễn nhiễm của Ngôi Lời Nhập Thể hơi vượt cấp; tổ hợp vô địch và khống chế diện rộng của Thức tỉnh I thiếu cách khắc chế trong giao tranh thường; mức giảm sát thương 75% của Bữa Tiệc Ly hơi cao.\\n\\n[Bắt buộc giữ lại]\\n- Chiến thắng 0 sát thương, viết lại kết cục chiến đấu bằng Thuận Phục\\n- Cây kỹ năng tái hiện trọn vẹn cuộc đời Chúa Giê-su, tự sự khép kín\\n- Hào quang, triệu hồi, khống chế tạo nên hệ thống chiến thuật phi bạo lực rõ ràng\\n\\n[Cần xử lý]\\n- Phản đòn không giới hạn của Ngôi Lời Nhập Thể lấp đầy tiến độ thắng quá nhanh trong trận kéo dài\\n\\n[Hướng chỉnh sửa]\\n1. Thêm giới hạn tối đa kích hoạt một lần mỗi lượt hoặc đổi thành kiểm tra miễn nhiễm Cảm nhận cho Ngôi Lời Nhập Thể, tránh phản đòn cộng đầy tầng một cách máy móc.\\n2. Bổ sung khả năng giải quyết hòa bình để thoát giao tranh hoặc cộng điểm đàm phán ở T2 hoặc T3, nhấn mạnh chủ đề không sát sinh trong bối cảnh phi chiến đấu.\\n3. Điều chỉnh mức giảm sát thương tối đa của Bữa Tiệc Ly xuống khoảng 50%, giữ sức mạnh đồng thời bảo lưu cái giá duy trì tập trung.\"],\"traits\":[{\"name\":\"Mềm Lòng\",\"cost\":-6,\"category\":\"negative\",\"type\":\"flaw\",\"icon\":\"ri-heart-line\",\"desc\":\"你见不得别人受苦。\",\"effect\":\"哪怕是敌人的眼泪也能让你动摇，对求饶者的命中检定劣势。\",\"flavor\":\"「...算了，放你走吧。」\"}],\"customTraits\":[],\"customExpertise\":[],\"skillTree\":{\"基础\":[{\"名称\":\"Thụ Thai Đồng Trinh\",\"类型\":\"Đặc biệt\",\"描述\":\"Bởi Thánh Linh mà thụ thai, khởi điểm của Ngôi Lời nhập thể. Ấn ký thiêng liêng này giúp Đấng Messiah được chúc phước ngay từ trước khi giáng lâm, và bày tỏ thân phận Con Đức Chúa Trời độc nhất trong chiến đấu.\",\"特殊效果\":{\"1\":\"Bạn bày tỏ ấn ký thụ thai bởi Thánh Linh, duy trì 1 phút. Trong thời gian này, khi kỹ năng chủ động và vật triệu hồi của bạn gây [Thuận Phục], kẻ địch đó nhận thêm 1 tầng [Thuận Phục].\",\"2\":\"Ấn ký duy trì 2 phút, gây thêm 1 tầng [Thuận Phục].\",\"3\":\"Ấn ký duy trì 2 phút, gây thêm 2 tầng [Thuận Phục].\",\"4\":\"Ấn ký duy trì 5 phút, gây thêm 2 tầng [Thuận Phục].\",\"5\":\"Ấn ký duy trì 10 phút, gây thêm 2 tầng [Thuận Phục].\",\"6\":\"Ấn ký duy trì 10 phút, gây thêm 2 tầng [Thuận Phục]; mỗi khi gây [Thuận Phục], mục tiêu phải kiểm tra miễn nhiễm Cảm nhận thêm một lần nữa, thất bại nhận thêm 1 tầng [Thuận Phục].\",\"7\":\"Ấn ký duy trì 10 phút, gây thêm 2 tầng [Thuận Phục]; khi kích hoạt miễn nhiễm bổ sung, kiểm tra miễn nhiễm Cảm nhận của mục tiêu -2.\",\"8\":\"Ấn ký duy trì 10 phút, gây thêm 3 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -2.\",\"9\":\"Ấn ký duy trì 10 phút, gây thêm 3 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -4.\",\"10\":\"Ấn ký duy trì 1 giờ, gây thêm 3 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -4.\",\"11\":\"Ấn ký duy trì 1 giờ, gây thêm 4 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -4.\",\"12\":\"Ấn ký duy trì 1 giờ, gây thêm 4 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -6.\",\"13\":\"Ấn ký duy trì 1 giờ, gây thêm 5 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -6.\",\"14\":\"Ấn ký duy trì 1 giờ, gây thêm 5 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -6, và khi thất bại miễn nhiễm bổ sung đổi thành nhận 2 tầng [Thuận Phục].\",\"15\":\"Ấn ký duy trì 1 giờ, gây thêm 5 tầng [Thuận Phục]; miễn nhiễm Cảm nhận bổ sung -8, thất bại nhận 2 tầng [Thuận Phục].\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Nhà Tiên Tri\",\"类型\":\"Triệu hồi\",\"描述\":\"Trước khi Đấng Messiah giáng sinh, Đức Chúa Trời đã cảm động các nhà tiên tri dự ngôn sự đến của Ngài. Triệu hồi một Nhà Tiên Tri, rao truyền Đấng Cứu Rỗi sắp đến, làm lung lay lòng vô tín của kẻ địch. Nhà Tiên Tri sẽ dùng lời tiên tri chuyển hướng thù hận của địch để bảo vệ Đấng Messiah.\",\"召唤物名称\":\"Nhà Tiên Tri\",\"特殊效果\":{\"1\":\"Triệu hồi một Nhà Tiên Tri duy trì 3 lượt. Mỗi lượt có thể chọn một kẻ địch trong 30 bộ, kẻ đó phải vượt qua kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 1 tầng [Thuận Phục]. Ngoài ra, khi Nhà Tiên Tri lần đầu xuất hiện, bạn có thể chọn một kẻ địch trong 15 bộ, đòn tấn công kế tiếp của kẻ đó bắt buộc nhắm vào Nhà Tiên Tri (nếu với tới), bằng không chịu bất lợi tấn công.\",\"2\":\"Nhà Tiên Tri duy trì 4 lượt, gây 1 tầng [Thuận Phục]; cự ly chuyển hướng thù hận tăng lên 20 bộ.\",\"3\":\"Nhà Tiên Tri duy trì 4 lượt, gây 2 tầng [Thuận Phục]; cự ly chuyển hướng thù hận tăng lên 20 bộ.\",\"4\":\"Nhà Tiên Tri duy trì 5 lượt, gây 2 tầng [Thuận Phục]; cự ly chuyển hướng thù hận tăng lên 25 bộ.\",\"5\":\"Nhà Tiên Tri mỗi lượt chọn tối đa 2 kẻ địch, mỗi kẻ gây 2 tầng [Thuận Phục]; cự ly chuyển hướng thù hận 25 bộ, ảnh hưởng 2 kẻ địch. (Duy trì 5 lượt)\",\"6\":\"Nhà Tiên Tri mỗi lượt gây 2 tầng [Thuận Phục] lên 2 kẻ địch, kiểm tra miễn nhiễm Cảm nhận mục tiêu -2; cự ly chuyển hướng thù hận 30 bộ, ảnh hưởng 2 kẻ địch.\",\"7\":\"Nhà Tiên Tri mỗi lượt gây 2 tầng [Thuận Phục] lên 3 kẻ địch, miễn nhiễm -2; cự ly chuyển hướng thù hận 30 bộ, ảnh hưởng 3 kẻ địch.\",\"8\":\"Nhà Tiên Tri mỗi lượt gây 3 tầng [Thuận Phục] lên 3 kẻ địch, miễn nhiễm -2; cự ly chuyển hướng thù hận 30 bộ, ảnh hưởng 3 kẻ địch.\",\"9\":\"Nhà Tiên Tri mỗi lượt gây 3 tầng [Thuận Phục] lên 3 kẻ địch, miễn nhiễm -4; cự ly chuyển hướng thù hận 35 bộ, ảnh hưởng 3 kẻ địch.\",\"10\":\"Nhà Tiên Tri duy trì 6 lượt, gây 3 tầng [Thuận Phục] lên 3 kẻ địch, miễn nhiễm -4; cự ly chuyển hướng thù hận 35 bộ, ảnh hưởng 4 kẻ địch.\",\"11\":\"Nhà Tiên Tri mỗi lượt gây 3 tầng [Thuận Phục] lên 4 kẻ địch, miễn nhiễm -4; cự ly chuyển hướng thù hận 40 bộ, ảnh hưởng 4 kẻ địch.\",\"12\":\"Nhà Tiên Tri mỗi lượt gây 4 tầng [Thuận Phục] lên 4 kẻ địch, miễn nhiễm -4; cự ly chuyển hướng thù hận 40 bộ, ảnh hưởng 4 kẻ địch, và kẻ địch bị chuyển hướng thù hận chịu bất lợi khi tấn công Nhà Tiên Tri.\",\"13\":\"Nhà Tiên Tri mỗi lượt gây 4 tầng [Thuận Phục] lên 4 kẻ địch, miễn nhiễm -6; cự ly chuyển hướng thù hận 40 bộ, ảnh hưởng 5 kẻ địch, kẻ địch tấn công Nhà Tiên Tri chịu bất lợi.\",\"14\":\"Nhà Tiên Tri mỗi lượt gây 4 tầng [Thuận Phục] lên 5 kẻ địch, miễn nhiễm -6; cự ly chuyển hướng thù hận 45 bộ, ảnh hưởng 5 kẻ địch, chịu bất lợi tấn công.\",\"15\":\"Nhà Tiên Tri duy trì 6 lượt, mỗi lượt gây 5 tầng [Thuận Phục] lên 5 kẻ địch, miễn nhiễm -6; cự ly chuyển hướng thù hận 50 bộ, ảnh hưởng 6 kẻ địch, chịu bất lợi tấn công.\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Truyền Đạo\",\"类型\":\"Chủ động\",\"描述\":\"Rao giảng Phúc Âm của Nước Trời, khiến người nghe cúi đầu thuận phục. Dùng lời nói chạm đến tâm linh, gieo hạt giống thuận phục vào lòng kẻ địch.\",\"特殊效果\":{\"1\":\"Chọn một điểm trong 30 bộ, toàn bộ kẻ địch trong bán kính 15 bộ phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 1 tầng [Thuận Phục].\",\"2\":\"Phạm vi mở rộng thành bán kính 20 bộ, thất bại nhận 1 tầng [Thuận Phục].\",\"3\":\"Phạm vi bán kính 20 bộ, thất bại nhận 2 tầng [Thuận Phục].\",\"4\":\"Phạm vi bán kính 20 bộ, thất bại nhận 2 tầng [Thuận Phục]; thành công nhận 1 tầng [Thuận Phục].\",\"5\":\"Phạm vi bán kính 25 bộ, thất bại nhận 2 tầng [Thuận Phục]; thành công nhận 1 tầng [Thuận Phục].\",\"6\":\"Phạm vi bán kính 25 bộ, thất bại nhận 3 tầng [Thuận Phục]; thành công nhận 1 tầng [Thuận Phục].\",\"7\":\"Phạm vi bán kính 30 bộ, thất bại nhận 3 tầng [Thuận Phục]; thành công nhận 1 tầng [Thuận Phục].\",\"8\":\"Phạm vi bán kính 30 bộ, thất bại nhận 3 tầng [Thuận Phục]; thành công nhận 2 tầng [Thuận Phục].\",\"9\":\"Phạm vi bán kính 30 bộ, thất bại nhận 4 tầng [Thuận Phục]; thành công nhận 2 tầng [Thuận Phục].\",\"10\":\"Phạm vi bán kính 40 bộ, thất bại nhận 4 tầng [Thuận Phục]; thành công nhận 2 tầng [Thuận Phục].\",\"11\":\"Phạm vi bán kính 40 bộ, thất bại nhận 5 tầng [Thuận Phục]; thành công nhận 2 tầng [Thuận Phục].\",\"12\":\"Phạm vi bán kính 40 bộ, thất bại nhận 5 tầng [Thuận Phục]; thành công nhận 3 tầng [Thuận Phục].\",\"13\":\"Phạm vi bán kính 50 bộ, thất bại nhận 5 tầng [Thuận Phục]; thành công nhận 3 tầng [Thuận Phục].\",\"14\":\"Phạm vi bán kính 50 bộ, thất bại nhận 6 tầng [Thuận Phục]; thành công nhận 3 tầng [Thuận Phục].\",\"15\":\"Phạm vi bán kính 60 bộ, thất bại nhận 6 tầng [Thuận Phục]; thành công nhận 4 tầng [Thuận Phục].\"},\"阶位\":\"Cơ bản\"}],\"转职\":[{\"名称\":\"Chịu Phép Rửa\",\"类型\":\"Chủ động\",\"描述\":\"\\\"Bây giờ cứ làm đi, vì chúng ta nên làm trọn mọi việc công chính như vậy.\\\" Chịu phép rửa tại Sông Jordan, Thánh Linh như chim bồ câu giáng xuống. Hành động thuận phục này khai mở sứ mệnh và để quyền năng Thánh Linh che phủ bạn; trong tình huống phi chiến đấu, ấn ký Thánh Linh này cũng mở ra con đường hòa bình cho bạn và đồng đội.\",\"特殊效果\":{\"1\":\"Thánh Linh giáng xuống, thánh quang bao phủ bán kính 20 bộ quanh bạn trong 1 phút. Kẻ địch trong phạm vi nhận 1 tầng [Thuận Phục] vào đầu mỗi lượt; đồng minh trong phạm vi nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực của bạn +1 vào đầu mỗi lượt. Ngoài ra, khi bạn và đồng minh thực hiện kiểm tra Mị lực (Thuyết phục) trong vùng thánh quang, nhận +2 điểm cộng.\",\"2\":\"Thánh quang bán kính 25 bộ, kẻ địch nhận 1 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +2; kiểm tra Thuyết phục +2.\",\"3\":\"Bán kính 25 bộ, kẻ địch nhận 2 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +2; kiểm tra Thuyết phục +3.\",\"4\":\"Bán kính 30 bộ, kẻ địch nhận 2 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +3; kiểm tra Thuyết phục +3.\",\"5\":\"Bán kính 30 bộ, kẻ địch nhận 2 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +4, kẻ địch lần đầu bước vào vùng thánh quang lập tức nhận thêm 1 tầng [Thuận Phục]; kiểm tra Thuyết phục +4.\",\"6\":\"Bán kính 35 bộ, kẻ địch nhận 3 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +4, lần đầu bước vào thêm 1 tầng; kiểm tra Thuyết phục +4.\",\"7\":\"Bán kính 35 bộ, kẻ địch nhận 3 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +5, lần đầu bước vào thêm 1 tầng; kiểm tra Thuyết phục +5.\",\"8\":\"Bán kính 40 bộ, kẻ địch nhận 3 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +5, lần đầu bước vào thêm 2 tầng; kiểm tra Thuyết phục +5.\",\"9\":\"Bán kính 40 bộ, kẻ địch nhận 4 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +6, lần đầu bước vào thêm 2 tầng; kiểm tra Thuyết phục +6.\",\"10\":\"Bán kính 50 bộ, kẻ địch nhận 4 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +6, lần đầu bước vào thêm 2 tầng; kiểm tra Thuyết phục +6; trong vùng thánh quang, bạn có thể thử dùng kiểm tra Mị lực (Thuyết phục) thay thế một lần phán định thái độ mở màn của cuộc đụng độ chiến đấu.\",\"11\":\"Bán kính 50 bộ, kẻ địch nhận 5 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +7, lần đầu bước vào thêm 2 tầng; kiểm tra Thuyết phục +7; có thể thay thế phán định thái độ mở màn.\",\"12\":\"Bán kính 60 bộ, kẻ địch nhận 5 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +7, lần đầu bước vào thêm 3 tầng; kiểm tra Thuyết phục +7; có thể thay thế phán định thái độ mở màn.\",\"13\":\"Bán kính 60 bộ, kẻ địch nhận 6 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +8, lần đầu bước vào thêm 3 tầng; kiểm tra Thuyết phục +8; có thể thay thế phán định thái độ mở màn.\",\"14\":\"Bán kính 70 bộ, kẻ địch nhận 6 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +8, lần đầu bước vào thêm 3 tầng; kiểm tra Thuyết phục +8; có thể thay thế phán định thái độ mở màn.\",\"15\":\"Bán kính 80 bộ, kẻ địch nhận 6 tầng [Thuận Phục], đồng minh nhận sinh lực tạm thời bằng điểm điều chỉnh Mị lực +10, lần đầu bước vào thêm 3 tầng; kiểm tra Thuyết phục +10; có thể thay thế phán định thái độ mở màn và lần thay thế này có lợi thế. Ngoài ra, trong thời gian duy trì thánh quang, bạn có thể dùng một hành động thực hiện kiểm tra Mị lực (Thuyết phục) (DC bằng 15 + cấp độ thử thách của kẻ địch cao nhất), nếu thành công toàn bộ sinh vật thù địch trong cuộc đụng độ hiện tại chuyển sang thái độ không thù địch và rút lui, kết thúc chiến đấu.\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Mười Hai Môn Đồ\",\"类型\":\"Triệu hồi\",\"描述\":\"Chúa Giê-su lên núi cầu nguyện suốt đêm, chọn mười hai người trong số các môn đồ và gọi họ là sứ đồ. Triệu hồi Mười Hai Sứ Đồ, đồng công với họ để truyền bá thông điệp Nước Trời.\",\"召唤物名称\":\"Mười Hai Sứ Đồ\",\"特殊效果\":{\"1\":\"Triệu hồi đoàn Mười Hai Sứ Đồ duy trì 3 lượt. Mỗi lượt gây 1 tầng [Thuận Phục] lên tối đa 3 kẻ địch trong 40 bộ quanh bạn, đồng thời chữa trị một sinh vật bị thương trong 20 bộ quanh bạn, hồi phục 5% giới hạn sinh lực.\",\"2\":\"Duy trì 4 lượt, gây 1 tầng [Thuận Phục], hồi phục 5% giới hạn sinh lực.\",\"3\":\"Duy trì 4 lượt, gây 2 tầng [Thuận Phục], hồi phục 5% giới hạn sinh lực.\",\"4\":\"Duy trì 5 lượt, gây 2 tầng [Thuận Phục], hồi phục 10% giới hạn sinh lực.\",\"5\":\"Mỗi lượt gây 2 tầng [Thuận Phục] lên tối đa 4 kẻ địch, hồi phục 10% giới hạn sinh lực. (Duy trì 5 lượt)\",\"6\":\"Mỗi lượt gây 2 tầng [Thuận Phục] lên 4 kẻ địch, hồi phục 10% giới hạn sinh lực, và kiểm tra miễn nhiễm Cảm nhận của mục tiêu -2.\",\"7\":\"Mỗi lượt gây 3 tầng [Thuận Phục] lên 4 kẻ địch, hồi phục 10% giới hạn sinh lực, miễn nhiễm -2.\",\"8\":\"Mỗi lượt gây 3 tầng [Thuận Phục] lên 5 kẻ địch, hồi phục 15% giới hạn sinh lực, miễn nhiễm -2.\",\"9\":\"Mỗi lượt gây 3 tầng [Thuận Phục] lên 5 kẻ địch, hồi phục 15% giới hạn sinh lực, miễn nhiễm -4.\",\"10\":\"Duy trì 6 lượt, gây 4 tầng [Thuận Phục] lên 5 kẻ địch, hồi phục 15% giới hạn sinh lực, miễn nhiễm -4.\",\"11\":\"Mỗi lượt gây 4 tầng [Thuận Phục] lên 6 kẻ địch, hồi phục 15% giới hạn sinh lực, miễn nhiễm -4.\",\"12\":\"Mỗi lượt gây 4 tầng [Thuận Phục] lên 6 kẻ địch, hồi phục 20% giới hạn sinh lực, miễn nhiễm -4.\",\"13\":\"Mỗi lượt gây 5 tầng [Thuận Phục] lên 6 kẻ địch, hồi phục 20% giới hạn sinh lực, miễn nhiễm -6.\",\"14\":\"Mỗi lượt gây 5 tầng [Thuận Phục] lên 7 kẻ địch, hồi phục 20% giới hạn sinh lực, miễn nhiễm -6.\",\"15\":\"Duy trì 6 lượt, mỗi lượt gây 5 tầng [Thuận Phục] lên 7 kẻ địch, hồi phục 25% giới hạn sinh lực, miễn nhiễm -6.\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Ngôi Lời Nhập Thể\",\"类型\":\"Đặc biệt nghề nghiệp\",\"描述\":\"Ngôi Lời đã trở nên xác thịt, ở giữa chúng ta, đầy ơn và lẽ thật. Bạn là Đức Chúa Trời trọn vẹn, cũng là con người trọn vẹn, từ đây bày tỏ vinh quang của Con Một đến từ Cha.\",\"特殊效果\":{\"1\":\"DC miễn nhiễm Mị lực của bạn nhận +4 điểm cộng; mỗi khi bạn chịu sát thương hoặc trạng thái bất lợi, bạn có thể buộc kẻ địch gây hiệu ứng đó kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 3 tầng [Thuận Phục] (tối đa kích hoạt một lần mỗi lượt).\"},\"阶位\":\"Chuyển chức\"}],\"进阶\":[{\"名称\":\"Được Nghỉ An\",\"类型\":\"Chủ động\",\"描述\":\"\\\"Hỡi những ai mệt mỏi và gánh nặng, hãy đến cùng ta, ta sẽ cho các ngươi được yên nghỉ.\\\" Lời nói của bạn trút bỏ mọi gánh nặng tranh đấu, đưa những tâm hồn cuồng loạn trở về bình yên.\",\"特殊效果\":{\"1\":\"Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi] và [Mê Hoặc], hồi phục 5% giới hạn sinh lực và nhận 5% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 2 tầng [Thuận Phục].\",\"2\":\"Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi] và [Mê Hoặc], hồi phục 10% giới hạn sinh lực và nhận 5% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 2 tầng [Thuận Phục].\",\"3\":\"Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi] và [Mê Hoặc], hồi phục 10% giới hạn sinh lực và nhận 10% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 3 tầng [Thuận Phục].\",\"4\":\"Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 10% giới hạn sinh lực và nhận 10% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 3 tầng [Thuận Phục].\",\"5\":\"Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 15% giới hạn sinh lực và nhận 10% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 3 tầng [Thuận Phục], và nếu thất bại thì kiểm tra tấn công kế tiếp lên bất kỳ sinh vật nào -5.\",\"6\":\"Toàn bộ sinh vật trong 60 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 15% giới hạn sinh lực và nhận 15% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 4 tầng [Thuận Phục] và kiểm tra tấn công kế tiếp -5.\",\"7\":\"Toàn bộ sinh vật trong 80 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 15% giới hạn sinh lực và nhận 15% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 4 tầng [Thuận Phục] và kiểm tra tấn công kế tiếp -5.\",\"8\":\"Toàn bộ sinh vật trong 80 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 20% giới hạn sinh lực và nhận 15% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 5 tầng [Thuận Phục] và kiểm tra tấn công kế tiếp -5.\",\"9\":\"Toàn bộ sinh vật trong 100 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 20% giới hạn sinh lực và nhận 20% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 5 tầng [Thuận Phục] và kiểm tra tấn công kế tiếp -5.\",\"10\":\"Toàn bộ sinh vật trong 100 bộ quanh bạn (tự chọn địch/đồng minh) được gỡ bỏ [Sợ Hãi], [Mê Hoặc] và [Cuồng Bạo], hồi phục 25% giới hạn sinh lực và nhận 20% sinh lực tạm thời; nếu mục tiêu là kẻ địch, chúng phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 6 tầng [Thuận Phục] và kiểm tra tấn công kế tiếp -5, hiệu ứng giảm này duy trì 2 lượt.\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Năm Chiếc Bánh Và Hai Con Cá\",\"类型\":\"Triệu hồi\",\"描述\":\"Ngài cầm lấy năm chiếc bánh và hai con cá, ngước mắt lên trời tạ ơn, bẻ ra trao cho các môn đồ, mọi người đều ăn no nê. Triệu gọi nguồn chu cấp từ thiên thượng, khiến những kẻ đói khát vây quanh bạn được no đủ.\",\"召唤物名称\":\"Năm Bánh Hai Cá\",\"特殊效果\":{\"1\":\"Triệu hồi thánh yến tại một điểm bạn chọn, bán kính 20 bộ duy trì 3 lượt. Toàn bộ sinh vật trong phạm vi mỗi lượt hồi phục 5% giới hạn sinh lực; kẻ địch trong phạm vi mỗi lượt còn phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 1 tầng [Thuận Phục].\",\"2\":\"Thánh yến duy trì 4 lượt, hồi phục 5% sinh lực, thất bại nhận 1 tầng [Thuận Phục].\",\"3\":\"Thánh yến duy trì 4 lượt, hồi phục 10% sinh lực, thất bại nhận 1 tầng [Thuận Phục].\",\"4\":\"Thánh yến bán kính 25 bộ, hồi phục 10% sinh lực, thất bại nhận 2 tầng [Thuận Phục].\",\"5\":\"Thánh yến bán kính 25 bộ duy trì 5 lượt, hồi phục 10% sinh lực, thất bại nhận 2 tầng [Thuận Phục].\",\"6\":\"Thánh yến bán kính 30 bộ, hồi phục 15% sinh lực, thất bại nhận 2 tầng [Thuận Phục].\",\"7\":\"Thánh yến bán kính 30 bộ, hồi phục 15% sinh lực, thất bại nhận 3 tầng [Thuận Phục].\",\"8\":\"Thánh yến duy trì 5 lượt bán kính 30 bộ, hồi phục 15% sinh lực, thất bại nhận 3 tầng [Thuận Phục]; thành công nhận 1 tầng.\",\"9\":\"Thánh yến bán kính 40 bộ, hồi phục 20% sinh lực, thất bại nhận 3 tầng [Thuận Phục]; thành công nhận 1 tầng.\",\"10\":\"Thánh yến bán kính 40 bộ duy trì 5 lượt, hồi phục 20% sinh lực, thất bại nhận 4 tầng [Thuận Phục]; thành công nhận 2 tầng.\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Phép Lạ · Đi Trên Mặt Biển\",\"类型\":\"Chủ động\",\"描述\":\"\\\"Hãy đến.\\\" Phi-e-rơ bước xuống thuyền, đi trên mặt nước. Bạn tạm thời ban cho người khác đức tin vượt trên lẽ thường, bước qua chốn bất khả thi, tiếp cận và làm chấn động những linh hồn đang đứng nhìn từ xa.\",\"特殊效果\":{\"1\":\"Chạm vào một sinh vật tự nguyện, sinh vật đó nhận khả năng đi trên mặt nước và tăng 10 bộ tốc độ di chuyển trong 10 phút. Sau khi sinh vật đó di chuyển ở lượt kế tiếp, nếu cách bất kỳ kẻ địch nào trong vòng 10 bộ, kẻ địch đó phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 2 tầng [Thuận Phục].\",\"2\":\"Tốc độ cộng thêm +15 bộ, kẻ địch thất bại nhận 2 tầng [Thuận Phục].\",\"3\":\"Tốc độ cộng thêm +15 bộ, có thể gây 2 tầng [Thuận Phục] lên tối đa 2 kẻ địch (khi tiếp cận trong phạm vi từng kẻ địch).\",\"4\":\"Tốc độ cộng thêm +20 bộ, gây 2 tầng [Thuận Phục] lên tối đa 2 kẻ địch.\",\"5\":\"Tốc độ cộng thêm +20 bộ, gây 3 tầng [Thuận Phục] lên tối đa 2 kẻ địch.\",\"6\":\"Tốc độ cộng thêm +25 bộ, gây 3 tầng [Thuận Phục] lên tối đa 2 kẻ địch, và kiểm tra miễn nhiễm Cảm nhận của kẻ địch -2.\",\"7\":\"Tốc độ cộng thêm +25 bộ, gây 3 tầng [Thuận Phục] lên tối đa 3 kẻ địch, miễn nhiễm -2.\",\"8\":\"Tốc độ cộng thêm +30 bộ, gây 3 tầng [Thuận Phục] lên tối đa 3 kẻ địch, miễn nhiễm -2.\",\"9\":\"Có thể chạm đồng thời 2 sinh vật, mỗi sinh vật nhận hiệu ứng tương tự (tốc độ +30 bộ, gây 3 tầng [Thuận Phục] lên tối đa 3 kẻ địch, miễn nhiễm -2).\",\"10\":\"Có thể chạm 3 sinh vật, tốc độ +30 bộ, mỗi sinh vật gây 4 tầng [Thuận Phục] lên tối đa 3 kẻ địch, miễn nhiễm -2.\"},\"阶位\":\"Nâng cao\"}],\"必杀\":[{\"名称\":\"Chân Lý Dẫn Lối\",\"类型\":\"Chủ động\",\"描述\":\"\\\"Ta là đường đi, chân lý và sự sống; chẳng bởi ta thì không ai được đến cùng Cha.\\\" Bạn cất lên lời tuyên bố không thể nghi ngờ, chỉ ra con đường cứu rỗi duy nhất cho kẻ lạc lối.\",\"特殊效果\":{\"1\":\"Bạn tuyên bố chân lý, toàn bộ kẻ địch trong 100 bộ nghe thấy đều phải kiểm tra miễn nhiễm Cảm nhận. Thất bại nhận 8 tầng [Thuận Phục] và bị [Mê Hoặc] (coi như thuận phục bạn) trong 2 lượt; thành công nhận 4 tầng [Thuận Phục].\",\"2\":\"Thất bại nhận 10 tầng [Thuận Phục], [Mê Hoặc] trong 2 lượt; thành công nhận 5 tầng.\",\"3\":\"Thất bại nhận 10 tầng [Thuận Phục], [Mê Hoặc] trong 3 lượt; thành công nhận 5 tầng.\",\"4\":\"Thất bại nhận 12 tầng [Thuận Phục], [Mê Hoặc] trong 3 lượt; thành công nhận 6 tầng.\",\"5\":\"Thất bại nhận 14 tầng [Thuận Phục], [Mê Hoặc] trong 4 lượt; thành công nhận 7 tầng.\",\"6\":\"Phạm vi mở rộng thành 150 bộ, thất bại nhận 16 tầng [Thuận Phục], [Mê Hoặc] trong 4 lượt; thành công nhận 8 tầng.\",\"7\":\"Phạm vi 150 bộ, thất bại nhận 18 tầng [Thuận Phục], [Mê Hoặc] trong 5 lượt; thành công nhận 9 tầng; đồng thời trong thời gian bị [Mê Hoặc], kẻ địch đó không thể tấn công bạn hoặc đồng minh.\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Tiệc Thánh\",\"类型\":\"Đặc biệt\",\"描述\":\"\\\"Bánh này là thân thể ta, phó cho các ngươi; chén này là giao ước mới lập bằng huyết ta.\\\" Thiết lập Tiệc Thánh, lấy thân thể và huyết ban xuống sự tha thứ và mối liên kết sự sống.\",\"特殊效果\":{\"1\":\"Bạn bẻ bánh, nâng chén; toàn bộ sinh vật trong 60 bộ quanh bạn hồi phục 15% giới hạn sinh lực và nhận sinh lực tạm thời bằng 10% giới hạn sinh lực trong 1 phút; kẻ địch trong phạm vi còn phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 5 tầng [Thuận Phục].\",\"2\":\"Toàn bộ sinh vật trong 60 bộ quanh bạn hồi phục 20% giới hạn sinh lực, sinh lực tạm thời 10%; kẻ địch thất bại nhận 5 tầng [Thuận Phục].\",\"3\":\"Toàn bộ sinh vật trong 60 bộ quanh bạn hồi phục 20% giới hạn sinh lực, sinh lực tạm thời 15%; kẻ địch thất bại nhận 6 tầng [Thuận Phục].\",\"4\":\"Toàn bộ sinh vật trong 60 bộ quanh bạn hồi phục 25% giới hạn sinh lực, sinh lực tạm thời 15%; kẻ địch thất bại nhận 6 tầng [Thuận Phục].\",\"5\":\"Toàn bộ sinh vật trong 60 bộ quanh bạn hồi phục 25% giới hạn sinh lực, sinh lực tạm thời 20%; kẻ địch thất bại nhận 7 tầng [Thuận Phục].\",\"6\":\"Phạm vi mở rộng thành 80 bộ, toàn bộ sinh vật hồi phục 25% giới hạn sinh lực, sinh lực tạm thời 20%; kẻ địch thất bại nhận 8 tầng [Thuận Phục].\",\"7\":\"Phạm vi 80 bộ, toàn bộ sinh vật hồi phục 30% giới hạn sinh lực, sinh lực tạm thời 25%; kẻ địch thất bại nhận 9 tầng [Thuận Phục]; đồng thời toàn bộ sinh vật chịu ảnh hưởng nhận một lần lợi thế miễn nhiễm Mị lực, giữ được tới kỳ nghỉ dài kế tiếp.\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Phép Lạ · Dẹp Yên Sóng Gió\",\"类型\":\"Chủ động\",\"描述\":\"Các môn đồ đánh thức Ngài giữa bão tố: \\\"Lạy Chúa, chúng tôi chết mất!\\\" Ngài đứng dậy quở gió và biển, sóng gió liền lặng yên hoàn toàn. Mệnh lệnh của bạn có thể chấm dứt sự hỗn loạn cuồng bạo nhất và khiến người chứng kiến run sợ thuận phục.\",\"特殊效果\":{\"1\":\"Toàn bộ địa hình bất lợi duy trì và hiệu ứng phép thời tiết trên sân lập tức chấm dứt. Toàn bộ kẻ địch bị [Định Thân] trong 1 lượt (không miễn nhiễm) và lập tức nhận 6 tầng [Thuận Phục].\",\"2\":\"Kẻ địch nhận 7 tầng [Thuận Phục], [Định Thân] trong 1 lượt.\",\"3\":\"Kẻ địch nhận 7 tầng [Thuận Phục], [Định Thân] trong 2 lượt.\",\"4\":\"Kẻ địch nhận 8 tầng [Thuận Phục], [Định Thân] trong 2 lượt.\",\"5\":\"Kẻ địch nhận 9 tầng [Thuận Phục], [Định Thân] trong 2 lượt; đồng thời kẻ địch bị [Định Thân] đầu lượt sau phải kiểm tra miễn nhiễm Cảm nhận thêm một lần nữa, thất bại nhận thêm 3 tầng [Thuận Phục].\",\"6\":\"Kẻ địch nhận 10 tầng [Thuận Phục], [Định Thân] trong 2 lượt; thất bại miễn nhiễm tiếp theo nhận thêm 4 tầng [Thuận Phục].\",\"7\":\"Kẻ địch nhận 12 tầng [Thuận Phục], [Định Thân] trong 3 lượt; thất bại miễn nhiễm tiếp theo nhận thêm 5 tầng [Thuận Phục]; khi sóng gió lặng yên, toàn bộ kẻ địch trong 120 bộ quanh bạn đều chịu ảnh hưởng.\"},\"阶位\":\"Tuyệt sát\"}],\"奥义\":[{\"名称\":\"Đức Chúa Trời Yêu Thương Thế Gian\",\"类型\":\"Chủ động\",\"描述\":\"\\\"Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con Một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.\\\" Tình yêu tối thượng này được bày tỏ tại đây, làm tan chảy những trái tim cứng cỏi nhất.\",\"特殊效果\":{\"1\":\"Bày tỏ tình yêu của Đức Chúa Trời, toàn bộ kẻ địch trong 120 bộ có thể cảm nhận bạn đều phải kiểm tra miễn nhiễm Cảm nhận. Thất bại nhận 12 tầng [Thuận Phục] và bị [Mê Hoặc] (thái độ thân thiện) trong 2 lượt; thành công nhận 6 tầng. Toàn bộ kẻ địch chịu bất lợi kiểm tra tấn công lên bạn và đồng minh trong 1 phút.\",\"2\":\"Thất bại nhận 14 tầng [Thuận Phục], [Mê Hoặc] trong 2 lượt; thành công nhận 7 tầng; bất lợi tấn công duy trì 1 phút.\",\"3\":\"Thất bại nhận 16 tầng [Thuận Phục], [Mê Hoặc] trong 3 lượt; thành công nhận 8 tầng; bất lợi tấn công duy trì 2 phút.\",\"4\":\"Thất bại nhận 18 tầng [Thuận Phục], [Mê Hoặc] trong 3 lượt; thành công nhận 9 tầng; bất lợi tấn công duy trì 2 phút và kẻ địch không thể chủ động tung đòn chí tử lên bạn.\",\"5\":\"Thất bại nhận 20 tầng [Thuận Phục], [Mê Hoặc] trong 4 lượt; thành công nhận 10 tầng; bất lợi tấn công duy trì 5 phút; sau khi hết [Mê Hoặc], kẻ địch chịu ảnh hưởng vẫn giữ thái độ không thù địch với bạn cho đến kỳ nghỉ dài kế tiếp.\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Bữa Tiệc Ly\",\"类型\":\"Đặc biệt\",\"描述\":\"Đêm ấy, cùng các môn đồ dự bữa tiệc Lễ Vượt Qua cuối cùng, lập giao ước mới và rửa chân như người đầy tớ để dạy họ yêu thương nhau. Khoảnh khắc giao hòa này hội tụ trọn vẹn sự phó thác và lòng thuận phục, nhưng lời cầu nguyện giữa bàn tiệc đòi hỏi sự tập trung và hy sinh bản thân.\",\"特殊效果\":{\"1\":\"Bạn cùng tối đa 12 đồng minh tự nguyện dùng bữa tối trong 10 phút. Người tham gia miễn nhiễm [Sợ Hãi] và [Mê Hoặc], nhận lợi thế miễn nhiễm Mị lực. Bất kỳ kẻ địch nào nhìn thấy cảnh này đều nhận 2 tầng [Thuận Phục] mỗi lượt. Ngoài ra, vào cuối mỗi lượt của bạn, bạn có thể từ bỏ di chuyển và hành động để cầu nguyện; nếu làm vậy, cho đến đầu lượt kế tiếp của bạn, mọi sát thương người tham gia phải chịu đều giảm một nửa; khi cầu nguyện bạn cần duy trì tập trung như duy trì phép thuật.\",\"2\":\"Giảm sát thương từ lời cầu nguyện trở thành giảm 50% sát thương (vẫn cần từ bỏ di chuyển và hành động); kẻ địch mỗi lượt nhận 3 tầng [Thuận Phục].\",\"3\":\"Người tham gia nhận thêm sinh lực tạm thời bằng 10% giới hạn sinh lực; kẻ địch mỗi lượt nhận 3 tầng [Thuận Phục]; cầu nguyện có thể kích hoạt thêm bằng hành động phụ, nhưng vẫn cần từ bỏ hành động chính.\",\"4\":\"Sinh lực tạm thời của người tham gia tăng lên 20% giới hạn sinh lực; kẻ địch mỗi lượt nhận 3 tầng [Thuận Phục]; khi cầu nguyện bạn có thể chỉ từ bỏ hành động chính, giữ lại di chuyển.\",\"5\":\"Người tham gia nhận lợi thế miễn nhiễm Mị lực và có thể dùng nó cho một lần kiểm tra miễn nhiễm thuộc tính bất kỳ (giữ tới kỳ nghỉ dài kế tiếp); kẻ địch mỗi lượt nhận 4 tầng [Thuận Phục]; khi cầu nguyện chỉ cần từ bỏ hành động chính, giữ lại di chuyển và hành động phụ.\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Phép Lạ · Phục Sinh\",\"类型\":\"Chủ động\",\"描述\":\"\\\"Ta là sự sống lại và sự sống. Kẻ nào tin ta thì sẽ sống, mặc dầu đã chết rồi.\\\" Bạn bày tỏ quyền năng chiến thắng sự chết, khiến người chết sống lại, biến tuyệt vọng thành hy vọng.\",\"特殊效果\":{\"1\":\"Chạm vào một sinh vật đã chết trong trận chiến này, hồi sinh nó với 30% giới hạn sinh lực và nhận lượng sinh lực tạm thời tương đương. Toàn bộ kẻ địch nhìn thấy phép lạ này phải kiểm tra miễn nhiễm Cảm nhận, thất bại nhận 15 tầng [Thuận Phục] và [Sợ Hãi] trong 2 lượt; thành công nhận 8 tầng.\",\"2\":\"Hồi sinh khôi phục 50% giới hạn sinh lực, sinh lực tạm thời bằng lượng hồi phục; kẻ địch thất bại nhận 18 tầng [Thuận Phục] và [Sợ Hãi] trong 2 lượt; thành công nhận 9 tầng.\",\"3\":\"Hồi sinh khôi phục 60% giới hạn sinh lực, sinh lực tạm thời bằng lượng hồi phục; kẻ địch thất bại nhận 20 tầng [Thuận Phục] và [Sợ Hãi] trong 3 lượt; thành công nhận 10 tầng.\",\"4\":\"Hồi sinh khôi phục 70% giới hạn sinh lực, sinh lực tạm thời bằng lượng hồi phục; kẻ địch thất bại nhận 22 tầng [Thuận Phục] và [Sợ Hãi] trong 3 lượt; thành công nhận 11 tầng.\",\"5\":\"Hồi sinh khôi phục 75% giới hạn sinh lực, sinh lực tạm thời bằng lượng hồi phục; gỡ bỏ toàn bộ trạng thái bất lợi; kẻ địch thất bại nhận 25 tầng [Thuận Phục] và [Sợ Hãi] trong 4 lượt; thành công nhận 12 tầng.\"},\"阶位\":\"Áo nghĩa\"}],\"觉醒一\":[{\"名称\":\"Thương Khó Trên Thập Tự Giá\",\"类型\":\"Chủ động\",\"阶位\":\"Thức tỉnh I\",\"描述\":\"Đến thế gian, chịu đóng đinh trên thập tự giá vì nhân loại, gánh lấy tội lỗi trần gian, thánh hóa thế giới, tẩy sạch mọi điều bất nghĩa. Nhờ Ngài, mọi người đều có thể được cứu rỗi. Tình yêu hy sinh này cần sự dâng hiến bản thân liên tục để duy trì.\",\"特殊效果\":{\"1\":\"Bước vào trạng thái Thương Khó trong 3 lượt. Bạn không thể hành động. Đầu mỗi lượt, bạn phải chủ động từ bỏ di chuyển, hành động chính và hành động phụ lượt đó để duy trì Thương Khó; nếu làm vậy, bạn miễn nhiễm mọi sát thương và trạng thái, đồng thời kẻ địch nhìn thấy bạn phải kiểm tra miễn nhiễm Cảm nhận (DC = 8 + thông thạo + Mị lực), thất bại nhận (Cấp độ × 2) tầng [Thuận Phục] và không thể hành động trong 1 lượt. Nếu không từ bỏ hành động lượt đó, trạng thái Thương Khó kết thúc sớm. Sau 3 lượt sinh lực của bạn về 0 nhưng ở trạng thái ổn định. Sau khi dùng sẽ mở khóa Chúa Giê-su Phục Sinh.\",\"2\":\"DC miễn nhiễm +2; kẻ địch thất bại nhận (Cấp độ × 3) tầng [Thuận Phục] và không thể hành động trong 1 lượt; duy trì Thương Khó cần từ bỏ di chuyển và hành động chính.\",\"3\":\"Toàn bộ kẻ địch có thể cảm nhận sự hiện diện của bạn (kể cả ngoài tầm nhìn) đều chịu ảnh hưởng, DC miễn nhiễm +2, thất bại nhận (Cấp độ × 3) tầng [Thuận Phục] và không thể hành động trong 1 lượt; duy trì Thương Khó chỉ cần từ bỏ hành động chính.\"}}],\"觉醒二\":[{\"名称\":\"Chúa Giê-su Phục Sinh\",\"类型\":\"Đặc biệt\",\"阶位\":\"Thức tỉnh II\",\"描述\":\"Con Người phải bị nộp vào tay kẻ có tội, bị đóng đinh trên thập tự giá, và đến ngày thứ ba sẽ sống lại. Sự chết không thể cầm giữ Ngài, Ngài đã chiến thắng quyền lực âm phủ.\",\"特殊效果\":{\"1\":\"(Cần đã sử dụng Thương Khó Trên Thập Tự Giá) Bạn sống lại và hồi đầy toàn bộ sinh lực, gỡ bỏ mọi trạng thái bất lợi. Bạn bùng phát ánh sáng thánh khiết, toàn bộ kẻ địch trong 100 bộ phải kiểm tra miễn nhiễm Cảm nhận, thất bại chịu [Sợ Hãi] trong 3 lượt và nhận (Cấp độ × 4) tầng [Thuận Phục]; thành công giảm một nửa số tầng. Bạn nhận tư thế Chúa Phục Sinh trong 10 phút: đòn tấn công gây thêm 2 tầng [Thuận Phục], miễn nhiễm cái chết. Sau khi dùng sẽ mở khóa Thăng Thiên Tại Núi Ô-liu.\",\"2\":\"Kẻ địch thất bại miễn nhiễm chịu [Sợ Hãi] trong 5 lượt và nhận (Cấp độ × 5) tầng [Thuận Phục]; thành công giảm một nửa. Tư thế Chúa Phục Sinh như trên.\"}}],\"觉醒三\":[{\"名称\":\"Thăng Thiên Tại Núi Ô-liu\",\"类型\":\"Đặc biệt\",\"阶位\":\"Thức tỉnh III\",\"描述\":\"Nói xong những lời ấy, đang khi họ nhìn xem thì Ngài được cất lên, có một đám mây tiếp Ngài khuất mắt họ. Ngài ngự bên hữu Đức Chúa Cha, mọi đầu gối đều sẽ quỳ xuống trước Ngài.\",\"特殊效果\":{\"1\":\"(Cần đã sử dụng Chúa Giê-su Phục Sinh) Bạn được đám mây rước lên trời, rời khỏi trận chiến. Toàn bộ kẻ địch còn sống lập tức nhận số tầng [Thuận Phục] bằng đúng phần còn thiếu của điều kiện chiến thắng, trận chiến lập tức thắng lợi.\"}}]}}",
+        "bonusRP": 10,
+        "bonusAttributePoints": 2
+      }
+    }
+  }
+}

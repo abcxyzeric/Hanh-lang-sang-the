@@ -20,11 +20,11 @@
     ],
     "likes": 2,
     "liked": false,
-    "downloads": 6,
+    "downloads": 17,
     "status": "published",
     "createdAt": "2026-05-29 13:49:00",
-    "updatedAt": "2026-06-07 20:56:43",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 08:17:44",
+    "lastLikedAt": "2026-06-24 16:07:04",
     "presetData": {
       "name": "Sanitäter",
       "class": "Quân y Đức",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/db32f163-d727-4d88-98dd-3acfcd6cb561/file"
+    "downloadUrl": "/api/presets/db32f163-d727-4d88-98dd-3acfcd6cb561/file",
+    "lastDownloadedAt": "2026-10-20 09:06:17",
+    "activityAt": "2026-10-20 09:06:17"
   }
 }

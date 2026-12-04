@@ -3,8 +3,8 @@
   "preset": {
     "id": "44a19da9-85b8-4a14-bb38-512bf0713e6f",
     "ownerId": "1463439454080467131",
-    "ownerName": "Bọ Rùa Bảy Sao",
-    "author": "Bọ Rùa Bảy Sao",
+    "ownerName": "七星瓢虫",
+    "author": "七星瓢虫",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1463439454080467131/3b0fa57f9a76fd88e399c0bfbab93ee9.png?size=128",
     "name": "Võ sĩ Jedi cuối cùng",
     "title": "Võ sĩ Jedi cuối cùng",
@@ -18,11 +18,11 @@
     ],
     "likes": 3,
     "liked": false,
-    "downloads": 31,
+    "downloads": 58,
     "status": "published",
     "createdAt": "2026-03-26 19:25:04",
-    "updatedAt": "2026-05-23 19:04:10",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-09 08:42:58",
+    "lastLikedAt": "2026-04-11 07:46:23",
     "presetData": {
       "name": "Peter Witzel",
       "class": "Võ sĩ Jedi",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/44a19da9-85b8-4a14-bb38-512bf0713e6f/file"
+    "downloadUrl": "/api/presets/44a19da9-85b8-4a14-bb38-512bf0713e6f/file",
+    "lastDownloadedAt": "2026-10-24 16:19:10",
+    "activityAt": "2026-10-24 16:19:10"
   }
 }

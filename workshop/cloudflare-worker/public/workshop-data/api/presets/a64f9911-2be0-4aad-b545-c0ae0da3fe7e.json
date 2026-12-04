@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "a64f9911-2be0-4aad-b545-c0ae0da3fe7e",
+    "ownerId": "820834422475456563",
+    "ownerName": "AAA四脚萝卜怪",
+    "author": "AAA四脚萝卜怪",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/820834422475456563/822f53148cd617d3df11dc53e92e476d.png?size=128",
+    "name": "Preset Không Cây Kỹ Năng (Chắc Thế)",
+    "title": "Preset Không Cây Kỹ Năng (Chắc Thế)",
+    "intro": "Không có cây kỹ năng (đại khái là không), lối chơi thuần Kỹ năng tài nguyên",
+    "coverUrl": "/api/presets/a64f9911-2be0-4aad-b545-c0ae0da3fe7e/cover",
+    "className": "1",
+    "race": "Chủng tộc tùy chỉnh",
+    "tags": [
+      "Hồi máu"
+    ],
+    "likes": 5,
+    "liked": false,
+    "downloads": 100,
+    "status": "published",
+    "createdAt": "2026-09-16 08:54:59",
+    "updatedAt": "2026-09-16 08:56:17",
+    "lastLikedAt": "2026-11-05 17:31:29",
+    "lastDownloadedAt": "2026-11-22 16:08:53",
+    "activityAt": "2026-11-22 16:08:53",
+    "presetData": {
+      "name": "Hồi máu",
+      "class": "1",
+      "customClassName": "1",
+      "race": "__custom__",
+      "customRace": {
+        "name": ""
+      },
+      "customClassStyle": "Không",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/a64f9911-2be0-4aad-b545-c0ae0da3fe7e/file"
+  }
+}

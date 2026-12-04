@@ -9,7 +9,7 @@
     "updatedAt": 1780652863911,
     "data": {
       "name": "Aisun",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": null,
       "race": "__custom__",
       "identity": "__custom__",
@@ -30,7 +30,7 @@
       "selectedJiuzhouSpawn": null,
       "selectedJiuzhouSect": "",
       "class": "Quan trắc giả Singularity",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Quan trắc giả Singularity",
       "customClassStyle": "Điều khiển nhân quả và thời không, dùng Hồng Trần làm môi giới để đánh hạ chiều",
       "customClassWeapon": "Cấu trúc khung xương chưa biết/Hồng Trần",
@@ -39,7 +39,7 @@
         "基础": [
           {
             "名称": "Hồng Trần Xâm Thực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Điều khiển Hồng Trần trong không gian xung quanh để oanh kích hình nón vào kẻ địch phía trước; sau khi trúng sẽ gắn dấu đặc hữu, làm tiền đề cho mọi đòn đánh nhân quả.",
             "特殊效果": {
               "1": "sau khi trúng, gắn dấu [Hồng Trần] 1 hiệp, khiếnmục tiêumiễn trừ Thể chấtkiểm định -1; một đòn tấn côngsát thương cuối +5%.",
@@ -58,11 +58,11 @@
               "14": "sau khi trúng, gắn dấu [Hồng Trần] 4 hiệp, khiếnmục tiêumiễn trừ Thể chấtkiểm định -4; một đòn tấn côngsát thương cuối +26%.",
               "15": "sau khi trúng, gắn dấu [Hồng Trần] 5 hiệp, khiếnmục tiêumiễn trừ Thể chấtkiểm định -5; một đòn tấn côngsát thương cuối +30%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Trích trước tương lai",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Mượn năng lực quan trắc để biết trước quỹ đạo tấn công và điểm yếu của địch, từ đó hiệu chỉnh nhân quả của bản thân.",
             "特殊效果": {
               "1": "sau khi mởnhận 5 điểm sinh mệnh tạm thời, kéo dài 1 hiệp.",
@@ -81,11 +81,11 @@
               "14": "sau khi mởnhận 38 điểm sinh mệnh tạm thời, và khiếnkiểm định tấn công kế tiếpcó ưu thế, ngưỡng bạo kíchgiảm 3, vànhậnAC +2, kéo dài 3 hiệp.",
               "15": "sau khi mởnhận 40 điểm sinh mệnh tạm thời, tất cảkiểm định tấn côngđều cóưu thế, ngưỡng bạo kíchgiảm 3, vànhậnAC +2, kéo dài 4 hiệp."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Ảo ảnh phái sinh: Rodan",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Ngưng tụ sức mạnh bản thân để gọi ra bầy Rodan phái sinh Singularity bay lượn phía trên, dùng bụi phấn xâm kích kẻ địch xung quanh.",
             "召唤物名称": "Bầy Rodan phái sinh",
             "特殊效果": {
@@ -105,22 +105,22 @@
               "14": "Rodantồn tại 5 hiệp, lênbản thânxung quanhtrong 35 yard kẻ địchmỗi hiệpgâysát thương cuối +35% gắncộng hưởng, vàởrời sânkhikhiếnkẻ địchkiểm định Nhanh nhẹn -4, vàgiảmnótốc độ di chuyển 15 yard.",
               "15": "Rodantồn tại 5 hiệp, lênbản thânxung quanhtrong 40 yard kẻ địchmỗi hiệpgâysát thương cuối +40% gắncộng hưởng, vàởrời sânkhikhiếnkẻ địchkiểm định Nhanh nhẹn -5, vàgiảmnótốc độ di chuyển 20 yard."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Mạng quái thú · Nút",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Là chủ của vũ trụ, bản thân bạn chính là dòng chính của mạng lưới; mọi Singularity và Hồng Trần đều do bạn nắm giữ.",
             "特殊效果": {
               "1": "bị động thay đổi khung chiến đấu: bạnở trên sânkhi, tất cảbịgắn[Hồng Trần]trạng thái kẻ địchsẽlẫn nhauliên kết, bất kỳmộtchịuliên kếtkẻ địchchịusát thươngkhi, sẽsẽnógiữa 10% làmlàxuyên phéptăng íchphản hồi chobạn kế tiếpmột lầnkỹ năng chủ độngphán định, kéo dàitrận chiến này."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Triển khai nguyên mẫu: Xiochun",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phô bày nội thời tính của nguyên mẫu, đảo ngược nhân quả để đòn tấn công đã trúng ngay trước khi ra tay.",
             "特殊效果": {
               "1": "phát động một đòn tấn công không thể bị phản ứng thông thường né tránh, khi trúngsát thương cuối +10%.",
@@ -139,11 +139,11 @@
               "14": "phát động một đòn tấn công không thể bị phản ứng thông thường né tránh, khi trúngsát thương cuối +46%, vàgắn [Chậm chạp] 3 hiệp, khiếnmục tiêu ởkiểm định phản ứnggiữa -4, đồng thờikhiếnnókhông thểthi hànhtấn công cơ hội, nếumục tiêu có[Hồng Trần]thìtruy thêmsát thương cuối +10%.",
               "15": "phát động một đòn tấn công không thể bị phản ứng thông thường né tránh, khi trúngsát thương cuối +50%, vàgắn [Chậm chạp] 4 hiệp, khiếnmục tiêu ởkiểm định phản ứnggiữa -5, đồng thờikhiếnnókhông thểthi hànhtấn công cơ hội, nếumục tiêu có[Hồng Trần]thìtruy thêmsát thương cuối +15%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Trật khớp nhân quả",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bóp méo sự thật đang bị đánh trúng hiện tại, cưỡng ép rút tách nhân quả rằng 'bản thân bị trúng đòn và có thể bị thương'.",
             "特殊效果": {
               "1": "sau khi mở, nếuchịutấn công, sẽACtăng 2 điểm , kéo dài 1 hiệp.",
@@ -162,13 +162,13 @@
               "14": "sau khi mở, nếuchịutấn công, sẽACtăng 7 điểm , vàởchịuđótấn côngkhinhậnkháng tính sát thương toàn thuộc tínhtăng 25%, kéo dài 4 hiệp.",
               "15": "sau khi mở, cưỡng épkhiếntrong hiệp hiện tại lần đầunhắm vàobản thântrúng kiểm định tấn côngcưỡng chếxem làkhông trúng, đồng thờitiếp sautất cảkháng tínhtăng 30%, kéo dài 4 hiệp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Phái sinh giáng lâm: Manda",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Gọi dáng hình Manda quấn quanh khu vực trong sân, hạn chế hành động của đối phương và tiến hành siết giết.",
             "召唤物名称": "Singularity phái sinh · Manda",
             "特殊效果": {
@@ -183,11 +183,11 @@
               "9": "triệu hồiMandatiến vào 40 yardkhu vực, tồn tại 5 hiệp, lêntiến vàođókhu vực kẻ địchmỗi hiệptiến hànhđối kháng Sức mạnh (bạnởhạng mục nàyđối khánggiữanhận +5 trị hiệu chỉnh), thất bạithìbị[Định thân]vàxem làrơi vào[Kìm giữ]trạng thái, nóchịubạn sát thương cuối +45%.",
               "10": "triệu hồiMandatiến vào 40 yardkhu vực, tồn tại 5 hiệp, tất cảtrong khu vực kẻ địchởđối kháng Sức mạnhgiữabất kể thành bạiđềutrực tiếpbịxem lànăng lực di chuyểnquy về 0; đối khángngười thất bạichịu[Định thân]và[Kìm giữ], chịubạn sát thương cuối +75%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Đường cong khép kín thời gian",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng CTC để chồng cùng một nhát chém ở các thời điểm khác nhau, hình thành bạo kích căn chỉnh pha không thể ngăn cản.",
             "特殊效果": {
               "1": "lênmục tiêu đơn thểgâyđòn đánh, sau khi trúngsát thương cuối +15%, vàlàmục tiêuthêmcộng dồn 1 tầng [Hồng Trần].",
@@ -201,11 +201,11 @@
               "9": "lênmục tiêu đơn thểgâyđòn đánh, sau khi trúngsát thương cuối +50%, vàlàmục tiêuthêmcộng dồn 3 tầng [Hồng Trần], khiếnmục tiêukế tiếpmột lầnmiễn trừ Trí lựckiểm định -5, vàkhông thểtiến hànhbất kỳđộng tác chuyển tư thái 2 hiệp.",
               "10": "lênmục tiêu đơn thểgâyđòn đánh, khi trúngcưỡng chếbỏ qualá chắnphân cực, sát thương cuối +75%, vàlàmục tiêuthêmcộng dồn 4 tầng [Hồng Trần], vàkhóa địnhnókhông giankhiếnnó 2 hiệptrongkhông thểtruyền tốnghoặcđổi hình thái."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Xóa sổ nghịch lý",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kích nổ dấu Hồng Trần đã tích lũy, biến mọi phòng thủ thành nghịch lý hư vô và giáng xóa sổ xuống kẻ bị ảnh hưởng.",
             "特殊效果": {
               "1": "khóa địnhtrong 30 yard mộtmục tiêu, căn cứ theonótrên người[Hồng Trần]số tầngkết toángắnsát thương, mỗi 1 tầngcung cấpsát thương cuối +5%.",
@@ -219,13 +219,13 @@
               "9": "khóa địnhtrong 50 yard tất cảcó[Hồng Trần] mục tiêu, căn cứ theonótrên người[Hồng Trần]số tầngkết toángắnsát thương, mỗi 1 tầngcung cấpsát thương cuối +23%, nếusố tầngvượt quá 5 tầng, gây thêmlần đósát thương 50% lần haiphán định, vàkèm theo[Choáng váng]2 hiệp.",
               "10": "khóa địnhvàxóa sổtrong 60 yard tất cảcó[Hồng Trần] mục tiêu, mỗi 1 tầngcung cấpsát thương cuối +28%; lênsở hữu 5 tầngtrở lên[Hồng Trần] mục tiêugắnkhông thểmiễn trừ [kiểm định xử quyết tức tử]bất lợi, không thểxử quyếtcũnggâythêm 50% chân thậttruyền dẫnsát thương."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Vòng ánh sáng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Sự chồng lớp phân tử siêu nhiệt phóng ra vòng ánh sáng mãnh liệt, cắt qua lại trong phạm vi rộng.",
             "特殊效果": {
               "1": "phóng thíchraphủ lênphía trước 30 yard vòng ánh sáng, bịlan tớimục tiêucấp phòng ngự (AC)tạm thờixem làgiảm xuống 1 điểm kết toánđòn này, sát thương cuối +20%.",
@@ -236,11 +236,11 @@
               "6": "phóng thíchraphủ lênphía trước 60 yard vòng ánh sáng, vàvòng ánh sángsẽnảy bậtvàởmục tiêukhu vựcđể lạiquỹ tích nhiệt caokéo dài 2 hiệptiến vàoquỹ tích kẻ địchchịusát thương cuối +50% thiêu quấn, kỹ năngbản thểphán địnhACxem làgiảm xuống 4 điểm , vàkiểm định miễn trừở trạng tháibất lợi.",
               "7": "phóng thíchraxuyên thấutoàn cục 100 yardkhoảng cách vòng ánh sáng, cưỡng chếtước đoạtđường điphe địchxuyên thấu kháng tính, kỹ năngbản thểphán địnhkhibỏ quanóAC khiênvàcộng thêm giáptrực tiếpkiểm định, cơ sởtrúngtức làkết toántổng lượngsát thương cuối +75%, vàphá hủyđi qua cấp thấpkhông phảima pháptrận thể."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Hình chiếu phái sinh: Anguirus",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Giáng hình chiếu Anguirus phái sinh Singularity xuống, cấu thành trận gai phản kích kiên cố không thể phá.",
             "召唤物名称": "Singularity phái sinh · Anguirus",
             "特殊效果": {
@@ -252,11 +252,11 @@
               "6": "triệu hồiAnguirushình chiếutiến vàotrong sân, tồn tại 5 hiệp.nócó thểche chắntrong 25 yard phe tavàcung cấpAC +2 hào quang, khi bị đánhkhiphản hồilần nàysát thương 40% xung động động năngvà khiếnkẻ tấn côngrơi vào[Chấn nhiếp]trạng thái 1 hiệp.",
               "7": "triệu hồiAnguirushình chiếutiến vàotrong sân, tồn tại 5 hiệp.nócó thểche chắntrong 30 yard phe tavàcung cấpAC +3 tuyệt đốiche chởhào quang, khi bị đánhkhiphản hồilần nàysát thương 50% bạo kíchxung động động năng, sẽmục tiêucưỡng chếđẩy lùi 10 yardvà[Chấn nhiếp]1 hiệp."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Trận địa bóp méo sự thật",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trải ra một không gian chiều đã sửa đổi định luật vật lý; tất yếu của bạn chính là tất yếu của thế giới.",
             "特殊效果": {
               "1": "tạo rabán kính 30 yard trận địa, kéo dài 2 hiệp, trận địatrongmọi phe địch kiểm định miễn trừ Cảm nhận và Trí lựcchịu -1 giảm trị.",
@@ -267,13 +267,13 @@
               "6": "tạo rabán kính 50 yard trận địa, kéo dài 4 hiệp, trận địatrongmọi phe địch miễn trừ toàn thuộc tínhkiểm địnhchịu -4 giảm trị, phe taởtrận địatrongtấn côngcó[Hồng Trần] đơn vịkhikiểm định tấn côngcóthường trúưu thế, vàtrận địakhiếnmọi phe địchnăng lực di chuyểngiảm một nửa.",
               "7": "tạo rabán kính 60 yard kết giới tuyệt đốitầng, kéo dài 4 hiệp, trận địatrongphe địchtất cảkiểm định miễn trừcưỡng chếrơi vàobất lợivàbịgiảm 5 điểm kiểm địnhtrị, phe mìnhmọi đòn tấn côngmặc địnhtheokhoảng đại thành công tốt nhấtlấy giá trị, trận địatrongtất cả[Hồng Trần]sẽkhông thể bịxua tan."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Điểm tới hạn Omega",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Bản thân bạn hóa thành nguồn gốc và kết cục của mọi sự vật, giáng điềm báo phá cục xuống kẻ địch.",
             "特殊效果": {
               "1": "chủ động mởngưỡng máutư thái áp chếphóng thíchđòn này, trừbản thânhiện tại 10% sinh mệnh tạm thời hoặc sinh mệnh thật, chuyển hóa thànhsát thương cuối +30% một đòn trọng chùy.",
@@ -282,11 +282,11 @@
               "4": "trừbản thânhiện tại 25% sinh mệnh, chuyển hóa thànhsát thương cuối +100% bão tuyệt diệt, về phíaxung quanhbộc phát racưỡng chế[Lôi kéo]50 yardvàkhóa địnhnótư thái sụp đổ trọng lực, trúng mục tiêu đang ở[Định thân]hoặc[Choáng váng] kẻ địchcó thểkhiếnsát thương cuốilạithêmtăng 80%.",
               "5": "ép xuống chỉ còn giữ 1 điểm sinh mệnh đập nồi dìm thuyềntrạng thái, các trị số còn lạitoàn bộ chuyển hóa thànhlá chắnsinh mệnh tạm thời, sẽmột lầnkhông thể gọi tên đòn đánh Omegagiáng xuốngtrung tâm sân: lêntoàn bản đồphóng thíchtuyệt đốisát thương cuối +200% thu hoạch siêu vị, bất kỳHPthấp hơn 20% sinh vật không phải lãnh chúaởsau khi trúngtrực tiếp[Xóa bỏ]."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Mạng quái thú · Cây vô hạn",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Khiến những 'cành cây' mạng lưới cấu thành thời không vũ trụ hiện hình, tuôn vào hiện thực vô cùng vô tận và cắm rễ.",
             "召唤物名称": "Hình chiếu Cây vô hạn",
             "特殊效果": {
@@ -296,11 +296,11 @@
               "4": "ở trên sântrung tâmtriệu hồimột câytồn tại 5 hiệp mạch cây, mỗi hiệpvươn ra ngoàivàbỏ quangăn cảnxuyên thấumục tiêu, Cấm cốtrong 60 yard kẻ địch (miễn trừ Nhanh nhẹnở trạng tháibất lợivàthất bạichịuĐịnh thân 1 hiệp), vàởtrong lĩnh vựccòn sống tất cảkhácvật triệu hồiđều sẽnhậnmột lầnmiễn phí thêmphản kíchchỉ lệnh.",
               "5": "khiếntoàn bộkhông gianphủ kínmạng quái thú thân cây, cố định hóatồn tại 5 hiệp.nótrở thànhchiến trườngtuyệt đối dòng chính, trong phạm vimọi phe địch tahành độngđều ở trongbạn sự giám sát: phe địchtất cảẩn hình、bay、thủ đoạn né tránhmất hiệu lực; mỗi hiệplênmọi phe địchtự độnggắn 4 tầng [Hồng Trần]; vàcó thểtheobạn chỉ lệnhsẽbất kỳkhácvật triệu hồitruyền tống tớibất kỳ nút nào trong mạngthi hànhbộc phát liên kết."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Suy biến chân không",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thông qua kích nổ cộng hưởng Singularity và cấu trúc Hồng Trần, khiến một vùng vũ trụ nhỏ xảy ra suy biến chân không, triệt để xé rách tồn tại.",
             "特殊效果": {
               "1": "đốt cháymục tiêu đơn thể trục nhân quả, gâyvụ nổ khổng lồ, sát thương cuối +60%.",
@@ -309,14 +309,14 @@
               "4": "đốt cháybán kính 30 yardtrong cầu hấp dẫn chân không cao chiều: kích nổ[Hồng Trần], mỗitầngkhiếnsát thương cuối tăng thêm +100%, vàkhông cònxóa sạchsố tầngmà làsẽnóchuyển đổi thànhcùng số hiệp [Suy yếu] (kiểm định toàn thuộc tính -3); trên sân bất kỳvật triệu hồisẽvàvụ nổcộng hưởng, khiếnở trạng tháivật triệu hồitrong 10 yard phe địchchịuđòn xuyên thấu hai đoạn.",
               "5": "kích nổchân thật phá diệt mồi lửa, xé ráchtoàn bộkhu vực chiến đấu môi trường chân không: triệt đểxóa bỏtất cảmiễn trừkhả năng, lêntất cảbị quan trắc đơn vịkết toánsát thương cuối +200%; đồng thờihút lấytrên sântất cảmạng quái thúvàvật triệu hồicòn lạihiệp năng lượng, cưỡng éptước đoạtphe địch hồi sinh/hồi máu/loại thoát thâncơ chếhiệu quả tăng ích, hoàn thànhhoàn toànxóa sổ."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Tia nguyên tử",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Chồng vô tận thời gian và pha lên một điểm, phóng ra một chùm laser xanh thẳm sôi trào vô số bọt nguồn gốc vũ trụ khả năng.",
             "特殊效果": {
               "1": "phun bắncócực mạnhsức xuyên thấu tia nguyên tử, tiến hànhcấp toàn bản đồ xuyên thấutấn công.gâysát thương cuối +150% sát thương, vàcưỡng éptriệt tiêubất kỳbởithườngpháp thuậtcấu thành phòng ngựlá chắncơ chế.",
@@ -328,8 +328,8 @@
         "觉醒二": [
           {
             "名称": "Mộng trong mộng vô hạn",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "Kéo đối thủ vào giấc mộng trong mộng không bao giờ kết thúc. Hiện thực chính là mộng, mọi chiến thắng đều bị lật đổ trước giấc mộng.",
             "特殊效果": {
               "1": "triển khaitoàn sânlĩnh vực, cưỡng chếsẽmọi phe địchđơn vịkéo vào[Ngụy thái trầm luân].phe địchởnàytrạng tháikế tiếpphóng thích kỹ năng chủ độngđềucần tiến hànhđộ khó cực cao Cảm nhậnđại thất bạikiểm định, nếukhông thểnhìn thấu giấc mộngthìhiệp đótrực tiếpbỏ lượtvàchịubản thânphản phệ phản hồi lực công kích; kéo dài 3 hiệp.",
@@ -340,8 +340,8 @@
         "觉醒三": [
           {
             "名称": "Phá cục đa nguyên · Trứng Shiva",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Đột phá tới trạng thái đỉnh Omega không thể đảo ngược, hóa thân thành hiện thực tối cao chân chính, nghiền nát vũ trụ giai đoạn hiện tại như xé vỏ trứng, sáng tạo luân hồi chung cục.",
             "特殊效果": {
               "1": "không thể ngăn cản tuyên cáo tái tạo cấp vũ trụ.sau khi thi triển, cưỡng chếkết thúchiện tạitrên sântất cảbởikhông do phe bạn phát động hiệu quả trì hoãn、trận địa、sát thương kéo dàivàvật triệu hồi.sau đó, lêntoàn màn hìnhmỗikẻ địchtiến hànhsáu chiềutoàn thuộc tính tối hậukiểm địnhnghiền ép (bạnởhạng mục nàykiểm địnhgiữatự động lấygiá trị tối đa của xúc xắc hai mươi mặt).lênngười thua kiểm địnhgắnsát thương cuối +1000% trực tiếphạ chiềuxử quyết, nàysát thươngbỏ quacấp giáp、bỏ quakháng tính sát thương toàn thuộc tínhvớivàbất kỳtrạng tháimiễn nhiễmdòng hiệu quả, làtuyệt đốichân thật xé rách vũ trụ.nếuđókỹ năngchưa kết thúcchiến đấu, toàn thểphe tasẽởmới sáng tạo “vũ trụ hạ vị”giữađầy trànlá chắnHP tạm thờitái sinhvàtái lậpmọi kỹ năng hồi chiêu sử dụng."

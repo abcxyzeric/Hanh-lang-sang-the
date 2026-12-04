@@ -9,7 +9,7 @@
     "updatedAt": 1774078931797,
     "data": {
       "name": "Ryomen Sukuna",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "Kẻ bại trận vô danh",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới thành phố vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Vua Nguyền Hồn",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Vua Nguyền Hồn",
       "customClassStyle": "Ryomen Sukuna là Vua Nguyền Hồn, một chiến binh toàn năng cấp quy tắc. Phong cách chiến đấu là áp chế cuồng bạo, vừa mạnh cận chiến vừa có hỏa lực diện rộng, sinh tồn và khống chế đều đạt cực hạn. Kỹ năng lấy tiêu hao thể lực thấp, sát thương chuẩn theo phần trăm, quy tắc không gian và linh hồn làm cốt lõi; từ trảm kích cơ bản đến áo nghĩa diệt thế đều vượt chuẩn từng tầng. Hắn đồng thời sở hữu hỏa lực cực hạn, phòng ngự tuyệt đối, tái sinh bất tử, chi phối lĩnh vực và hợp thể triệu hồi; là tồn tại cấp trần áp đảo toàn trình, gần như không có sơ hở.",
       "customClassWeapon": "Găng tay",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Trảm Kích · Giải",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng một lượng chú lực rất nhỏ để phát động trảm kích thường trực. Vừa có thể giải cấu chính xác một cường địch đơn lẻ, vừa có thể quét sạch đám lính thường ùa tới như bão.",
             "特殊效果": {
               "1": "Có thể chọn hai chế độ: ① Trảm kích chuẩn xác gây sát thương vật lý lên 1 mục tiêu trong 30 ft, đồng thời gây thêm sát thương vật lý bằng 10% sinh mệnh tối đa của mục tiêu; ② Trảm kích dọn sân gây sát thương vật lý lên tối đa 3 mục tiêu trong vùng nón 15 ft, kèm 1 tầng [Cắt rách] (kéo dài 2 hiệp).",
@@ -55,11 +55,11 @@
               "14": "Có thể chọn hai chế độ: ① Trảm kích chuẩn xác gây sát thương vật lý lên 1 mục tiêu trong 30 ft, đồng thời gây thêm sát thương vật lý bằng 24% sinh mệnh tối đa của mục tiêu; ② Trảm kích dọn sân gây sát thương vật lý lên tối đa 5 mục tiêu trong vùng nón 30 ft và sát thương cuối cùng +25%, kèm 1 tầng [Cắt rách] (kéo dài 3 hiệp).",
               "15": "Có thể chọn hai chế độ: ① Trảm kích chuẩn xác gây sát thương vật lý lên 1 mục tiêu trong 30 ft, đồng thời gây thêm sát thương vật lý bằng 25% sinh mệnh tối đa của mục tiêu; ② Trảm kích dọn sân gây sát thương vật lý lên toàn bộ mục tiêu trong vùng nón 30 ft và sát thương cuối cùng +30%, kèm 2 tầng [Cắt rách] (kéo dài 3 hiệp); mục tiêu ở chế độ chuẩn xác không thể dùng đỡ đòn để giảm sát thương trong lần công kích này."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Trảm Kích · Bát",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trảm kích xóa sổ ở cự ly cực gần, phát động khi tiếp xúc mục tiêu. Chú lực tự động điều chỉnh theo độ kiên cố của mục tiêu, là lưỡi dao chí mạng xé toạc phòng tuyến kẻ địch.",
             "特殊效果": {
               "1": "Tiếp xúc cận chiến gây sát thương vật lý, Bỏ qua 10% phòng ngự vật lý của mục tiêu; với chủng tộc không phải người, sát thương cuối cùng +5%.",
@@ -78,11 +78,11 @@
               "14": "Bỏ qua 37% phòng ngự vật lý của mục tiêu; với chủng tộc không phải người, sát thương cuối cùng +46%; khi đánh trúng mục tiêu mang [Cắt rách], sát thương cuối cùng của lần công kích này tăng thêm +15%.",
               "15": "Bỏ qua 40% phòng ngự vật lý của mục tiêu; với chủng tộc không phải người, sát thương cuối cùng +50%; nếu mục tiêu mang [Cắt rách], trực tiếp kích nổ toàn bộ tầng, mỗi tầng khiến sát thương cuối cùng của lần công kích này tăng thêm +15%, đồng thời khiến kiểm định Sức mạnh của mục tiêu bất lợi 1 hiệp."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Thuật Tự Chữa Lành Phản Chuyển Cơ Bản",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nhân chú lực âm để chuyển thành nguồn sinh mệnh dương, lập tức lan khắp cơ thể và sửa chữa thân xác tàn tổn. Kỹ năng này đem lại khả năng kéo giãn giao tranh và tác chiến bền bỉ cực mạnh.",
             "特殊效果": {
               "1": "Có hiệu lực tức thời, hồi phục 8% sinh mệnh tối đa của bản thân, đồng thời giải trừ 1 trạng thái trúng độc hoặc chảy máu thường.",
@@ -101,13 +101,13 @@
               "14": "Có hiệu lực tức thời, hồi phục 28% sinh mệnh tối đa của bản thân, đồng thời giải trừ tối đa 2 trạng thái dị thường thường; nhận kháng chảy máu và trúng độc trong 2 hiệp.",
               "15": "Có hiệu lực tức thời, hồi phục 30% sinh mệnh tối đa của bản thân, giải trừ toàn bộ dị thường thường và giảm ích thuộc tính trên người; trong 2 hiệp tiếp theo, mỗi hiệp hồi thêm 5% sinh mệnh tối đa, đồng thời miễn dịch hoàn toàn hiệu quả kịch độc và chảy máu."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Hỏa Thuật · Khai",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ngưng tụ chú lực mật độ cực cao thành ngọn lửa hủy diệt. Có thể hóa thành mũi tên xuyên thấu tất cả để bắn tỉa chuẩn xác, hoặc thành vụ nổ lửa diện rộng thiêu rụi vạn vật. Khi phối hợp với lĩnh vực hoặc thủ đoạn áp chế, nó có thể bốc hơi con mồi trong chớp mắt.",
             "特殊效果": {
               "1": "Có thể chọn hai chế độ: ① Bắn tỉa đơn thể gây sát thương ma pháp lửa lên 1 mục tiêu trong 60 ft, kèm 3 hiệp [Thiêu đốt] (mỗi hiệp chịu sát thương lửa bằng 3% sinh mệnh tối đa); ② Oanh kích diện rộng gây sát thương lửa trong vùng nón 30 ft, sát thương cuối cùng lên sinh vật bất tử, thực vật và ma vật nhiều lông +5%.",
@@ -126,11 +126,11 @@
               "14": "Có thể chọn hai chế độ: ① Bắn tỉa đơn thể gây sát thương ma pháp lửa lên 1 mục tiêu trong 60 ft, kèm 3 hiệp [Thiêu đốt] (mỗi hiệp chịu sát thương lửa bằng 15% sinh mệnh tối đa); ② Oanh kích diện rộng gây sát thương lửa trong vùng nón 30 ft, sát thương cuối cùng lên sinh vật bất tử, thực vật và ma vật nhiều lông +65%.",
               "15": "Có thể chọn hai chế độ: ① Bắn tỉa đơn thể gây sát thương ma pháp lửa lên 1 mục tiêu trong 60 ft, kèm 3 hiệp [Thiêu đốt] (mỗi hiệp chịu sát thương lửa bằng 16% sinh mệnh tối đa); ② Oanh kích diện rộng gây sát thương lửa trong vùng nón 30 ft, sát thương cuối cùng lên sinh vật bất tử, thực vật và ma vật nhiều lông +70%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Bình Chướng Chú Lực Tuyệt Đối",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Phóng chú lực nồng đặc ra ngoài để hình thành bức tường tuyệt đối không thể xâm phạm, dùng tư thái bạo quân cưỡng ép hóa giải thế công mãnh liệt của kẻ địch.",
             "特殊效果": {
               "1": "Có hiệu lực tức thời (có thể kích hoạt trong lượt kẻ địch), tạo cho bản thân khiên bằng 10% sinh mệnh tối đa, kéo dài 2 hiệp; trong thời gian đó giảm 10% sát thương pháp thuật phải chịu, giảm 5% sát thương vật lý.",
@@ -149,22 +149,22 @@
               "14": "Có hiệu lực tức thời (có thể kích hoạt trong lượt kẻ địch), tạo cho bản thân khiên bằng 24% sinh mệnh tối đa, kéo dài 2 hiệp; trong thời gian đó giảm 29% sát thương pháp thuật phải chịu, giảm 19% sát thương vật lý. Miễn dịch cưỡng chế dịch chuyển.",
               "15": "Có hiệu lực tức thời (có thể kích hoạt trong lượt kẻ địch), tạo cho bản thân khiên kiên giáp bằng 25% sinh mệnh tối đa, kéo dài 2 hiệp; trong thời gian đó giảm 30% sát thương pháp thuật phải chịu, giảm 20% sát thương vật lý, miễn dịch mọi giảm ích môi trường và cưỡng chế dịch chuyển; khi khiên bị đánh vỡ, luồng khí tản ra sẽ ép kẻ địch trong phạm vi 10 ft xung quanh lùi lại 1 ô."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Xung Kích Linh Hồn",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Dồn sức nặng của linh hồn vào đôi mắt; chỉ cần ánh nhìn giao nhau cũng đủ nghiền nát ý chí kẻ yếu. Kỹ năng này tạo ra khoảng trống khiến trảm kích không thể né tránh.",
             "特殊效果": {
               "1": "Tiêu hao thể lực nhỏ, phát động áp lực tinh thần lên tối đa 2 mục tiêu trong 30 ft. Mục tiêu phải thực hiện miễn trừ kép Thể chất/Tinh thần; nếu thất bại sẽ rơi vào trạng thái [Choáng] 1 hiệp, không thể hành động, đồng thời mọi phán định công kích nhắm vào mục tiêu trong thời gian đó đều có lợi thế. Không thể nâng cấp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Trảm Kích · Thạch",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Liên trảm thần tốc không thể nhìn thấy; không chỉ cắt thân thể mà còn tước đi phản ứng phòng ngự của con mồi. Đây là thủ pháp hành hình tàn bạo đến cực điểm.",
             "特殊效果": {
               "1": "Gây một lần sát thương vật lý lên toàn bộ kẻ địch trong khu vực, bỏ qua 10% phòng ngự vật lý của mục tiêu; nếu lần công kích này hạ sát bất kỳ mục tiêu nào, có thể lập tức miễn phí phóng thích thêm một lần trong hiệp này (mỗi hiệp tối đa kích hoạt 1 lần).",
@@ -178,11 +178,11 @@
               "9": "Gây một lần sát thương vật lý lên toàn bộ kẻ địch trong khu vực, bỏ qua 32% phòng ngự vật lý của mục tiêu, mức giảm sát thương phòng ngự của mục tiêu giảm một nửa; nếu lần công kích này hạ sát bất kỳ mục tiêu nào, có thể lập tức miễn phí phóng thích thêm một lần trong hiệp này (mỗi hiệp tối đa kích hoạt 2 lần).",
               "10": "Gây một lần sát thương vật lý lên toàn bộ kẻ địch trong khu vực, bỏ qua 35% phòng ngự vật lý của mục tiêu, đồng thời mục tiêu tuyệt đối không thể dùng phản ứng để kích hoạt bất kỳ hiệu quả phòng ngự hoặc né tránh nào trước đòn công kích này; nếu lần công kích này hạ sát bất kỳ mục tiêu nào, có thể lập tức miễn phí phóng thích thêm một lần trong hiệp này (mỗi hiệp tối đa kích hoạt 2 lần)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Lồng Mây Hư Không",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dựng lên một tiểu không gian độc lập chỉ thuộc về bản thân để trung hòa quy tắc tất trúng của pháp thuật bên ngoài, xác lập đặc quyền đơn đấu tuyệt đối.",
             "特殊效果": {
               "1": "Triển khai khí trường kéo dài 2 hiệp; trong thời gian đó, mọi kiểm định công kích pháp thuật nhắm vào bản thân đều bất lợi, sát thương cuối cùng từ kỹ năng của bản thân tăng 5%.",
@@ -196,11 +196,11 @@
               "9": "Triển khai khí trường kéo dài 3 hiệp; trong thời gian đó, mọi kiểm định công kích pháp thuật nhắm vào bản thân đều bất lợi, bỏ qua 20% cộng thêm pháp tắc từ kỹ năng của địch, sát thương cuối cùng từ kỹ năng của bản thân tăng 18%.",
               "10": "Triển khai khí trường kéo dài 3 hiệp; trong thời gian đó, mọi kiểm định công kích pháp thuật nhắm vào bản thân đều bất lợi, sát thương cuối cùng từ kỹ năng của bản thân tăng 20%; trong thời gian đó bản thân miễn dịch hoàn toàn hiệu quả từ khóa [Tất trúng] trong kỹ năng và kết giới của kẻ địch, mọi kiểm định phòng ngự pháp thuật tự có lợi thế."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Hỏa Thuật · Diệt Ma",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phóng thích bão lửa vô sai biệt như địa ngục giáng lâm, thiêu khu vực chỉ định thành tro. Nếu thi triển trong lãnh địa của bản thân, đây là đòn tuyệt sát không nơi trốn chạy.",
             "特殊效果": {
               "1": "Gây sát thương ma pháp lửa vô sai biệt lên khu vực bán kính 40 ft trong phạm vi 60 ft, kèm 3 hiệp [Thiêu đốt mạnh] (mỗi hiệp mất 6% sinh mệnh tối đa, tốc độ di chuyển -10%). Nếu phát động trong [Lĩnh vực] của bản thân, lần công kích này tất trúng và không có miễn trừ.",
@@ -214,13 +214,13 @@
               "9": "Gây sát thương ma pháp lửa vô sai biệt lên khu vực bán kính 40 ft trong phạm vi 60 ft, kèm 3 hiệp [Thiêu đốt mạnh] (mỗi hiệp mất 50% sinh mệnh tối đa, tốc độ di chuyển -55%). Nếu phát động trong [Lĩnh vực] của bản thân, lần công kích này tất trúng và không có miễn trừ.",
               "10": "Gây sát thương ma pháp lửa vô sai biệt lên khu vực bán kính 40 ft trong phạm vi 60 ft, kèm 3 hiệp [Thiêu đốt mạnh] (mỗi hiệp mất 55% sinh mệnh tối đa, tốc độ di chuyển -60%). Nếu phát động trong lĩnh vực của bản thân, đòn công kích này bỏ qua mọi khiên ma pháp và nhận pháp tắc tất trúng cực hiệu; mục tiêu đang mang [Thiêu đốt mạnh] chịu mọi sát thương trảm kích với phán định cuối cùng +15%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Trảm Kích · Không Gian Trảm · Giải",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Không còn nhắm vào vật thể tồn tại trong không gian, mà chém đứt cả thế giới và chính không gian của tồn tại. Đây là sát chiêu vô giải vượt qua nhân quả.",
             "特殊效果": {
               "1": "Công kích mọi mục tiêu được chọn trong phạm vi 100 ft, gây sát thương chuẩn và bỏ qua 20% hiệu quả giảm sát thương từ bình chướng pháp thuật của mục tiêu.",
@@ -231,11 +231,11 @@
               "6": "Tước bỏ triệt để hiệu quả giáp vật lý, gây sát thương chuẩn, mức bỏ qua khiên và từ khóa giảm sát thương đạt 60%; sau khi trúng đòn, mục tiêu rơi vào trạng thái [Không thể trị liệu] trong 1 hiệp (mọi hiệu quả chữa trị đều vô hiệu).",
               "7": "Tước bỏ triệt để hiệu quả giáp vật lý, gây sát thương chuẩn, mức bỏ qua khiên và từ khóa giảm sát thương đạt 70%; sau khi trúng đòn, mục tiêu rơi vào trạng thái [Không thể trị liệu] trong 1 hiệp (mọi hiệu quả chữa trị đều vô hiệu)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Ràng Buộc Thuật Thức · Khế Khoát",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Khế ước linh hồn tuyệt đối cưỡng ép ký kết với con mồi. Dùng quy tắc không thể trái nghịch để trói buộc mục tiêu; một khi vượt lằn ranh, mục tiêu sẽ chịu cực hình linh hồn tan rã.",
             "特殊效果": {
               "1": "Ký kết khế ước cưỡng chế với 1 mục tiêu trong 10 ft, có thể đặt 1 quy tắc không thể vi phạm (như cấm công kích hoặc cấm thi pháp). Nếu vi phạm, mục tiêu chịu phản phệ khắc nghiệt và rơi vào [Tê liệt] 1 hiệp; khế ước kéo dài 3 hiệp, trong thời gian đó nếu sinh mệnh mục tiêu thấp hơn 4% thì có thể trực tiếp xóa sổ. Mỗi trận chiến dùng 2 lần.",
@@ -246,11 +246,11 @@
               "6": "Ký kết khế ước cưỡng chế với 1 mục tiêu trong 10 ft, có thể đặt 1 quy tắc không thể vi phạm (như cấm công kích hoặc cấm thi pháp). Nếu vi phạm, mục tiêu chịu phản phệ khắc nghiệt và rơi vào [Tê liệt] 1 hiệp; khế ước kéo dài 3 hiệp, trong thời gian đó nếu sinh mệnh mục tiêu thấp hơn 14% thì có thể trực tiếp xóa sổ. Mỗi trận chiến dùng 2 lần.",
               "7": "Ký kết khế ước cưỡng chế với 1 mục tiêu trong 10 ft, có thể đặt 1 quy tắc không thể vi phạm (như cấm công kích hoặc cấm thi pháp). Nếu vi phạm, mục tiêu chịu phản phệ khắc nghiệt và rơi vào [Tê liệt] 2 hiệp; khế ước kéo dài 3 hiệp, trong thời gian đó nếu sinh mệnh mục tiêu thấp hơn 16% thì có thể trực tiếp xóa sổ. Mỗi trận chiến dùng 2 lần."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Thuật Phân Cắt Linh Hồn Nhập Xác",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Gieo sẵn mồi lửa tái sinh. Xem thân xác phàm tục là vật chứa có thể vứt bỏ bất cứ lúc nào; chỉ cần linh hồn còn sót lại dù chỉ một ngón, nguyền rủa vẫn trường sinh.",
             "特殊效果": {
               "1": "Chủ động rót ấn ký vào mục tiêu hoặc vật phẩm từng tiếp xúc trong trận chiến này. Nếu sinh mệnh của bạn trong trận này giảm xuống 0, chuyển sang trạng thái giả chết; sau 1 hiệp, nhập xác hồi sinh và hồi phục 20% sinh mệnh tối đa. Mỗi trận chiến 1 lần.",
@@ -261,13 +261,13 @@
               "6": "Chủ động rót ấn ký vào mục tiêu hoặc vật phẩm từng tiếp xúc trong trận chiến này. Nếu sinh mệnh của bạn trong trận này giảm xuống 0, chuyển sang trạng thái giả chết; sau 1 hiệp, nhập xác hồi sinh và hồi phục 55% sinh mệnh tối đa. Mỗi trận chiến 1 lần.",
               "7": "Chủ động rót ấn ký vào mục tiêu hoặc vật phẩm từng tiếp xúc trong trận chiến này. Nếu sinh mệnh của bạn trong trận này giảm xuống 0, chuyển sang trạng thái giả chết; sau 1 hiệp, nhập xác hồi sinh và hồi phục 60% sinh mệnh tối đa. Mỗi trận chiến 1 lần."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Triệu Hồi Thức Thần · Bát Ác Kiếm Dị Giới Thần Tướng Mahoraga",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Gọi ra thức thần truyền kỳ có năng lực thích ứng khiến cả thần linh cũng phải kiêng sợ. Đó là lá bài cuối cùng có thể chém đứt bình chướng vạn pháp và phá giải tuyệt cảnh chết chắc.",
             "召唤物名称": "Mahoraga",
             "特殊效果": {
@@ -277,11 +277,11 @@
               "4": "Triệu hồi Mahoraga, kế thừa 80% sinh mệnh, công kích và phòng ngự, kéo dài 5 hiệp; tự có [Tái sinh cực hạn], mỗi hiệp hồi phục 13% sinh mệnh, [Thích ứng công kích] khiến sau khi chịu 1 lần công kích sẽ vĩnh viễn giảm 35% sát thương tiếp theo của loại đó, công kích của nó kèm hiệu quả phá khiên hệ pháp thuật.",
               "5": "Triệu hồi Mahoraga, kế thừa 90% sinh mệnh, công kích và phòng ngự, kéo dài 6 hiệp; tự có [Tái sinh cực hạn], mỗi hiệp hồi phục 16% sinh mệnh, [Thích ứng công kích] khiến sau khi chịu 1 lần công kích sẽ vĩnh viễn giảm 40% sát thương tiếp theo của loại đó, công kích của nó kèm hiệu quả phá khiên hệ pháp thuật."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Lãnh Địa Triển Khai Thường Quy · Phục Ma Ngự Trù Tử",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Không dùng kết giới để phân cắt không gian, mà trực tiếp vẽ lên tấm toan của thế giới hiện thực. Lãnh địa như một kiệt tác thần thánh tuyên án tử hình đơn phương.",
             "特殊效果": {
               "1": "Triển khai lĩnh vực bán kính 50 ft, kéo dài 3 hiệp; kẻ địch trong lĩnh vực giảm 10% toàn bộ phòng ngự, sát thương trảm kích của bạn trong lĩnh vực +10%.",
@@ -290,11 +290,11 @@
               "4": "Triển khai lĩnh vực bán kính 100 ft, kéo dài 4 hiệp; kẻ địch trong lĩnh vực giảm 15% toàn bộ phòng ngự, sát thương trảm kích +20%, sát thương hỏa thuật +5%.",
               "5": "Lĩnh vực mở rộng tới 120 ft, kéo dài 4 hiệp; kẻ địch trong lĩnh vực giảm 20% toàn bộ phòng ngự, tốc độ giảm 10%, đầu mỗi hiệp của phe địch phải chịu trảm kích nhẹ tất trúng; sát thương trảm kích của bạn +25%, hỏa thuật +10%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Thuật Trị Liệu Phản Chuyển Cấp Linh Hồn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Không chỉ sửa chữa thân thể, mà còn tái tạo bản chất linh hồn. Đây là thần kỹ tuyệt thế đủ để đảo ngược âm dương sinh tử.",
             "特殊效果": {
               "1": "Có hiệu lực tức thời, hồi phục cho bản thân hoặc đồng đội 20% sinh mệnh tối đa, giải trừ 1 trạng thái bất lợi mạnh.",
@@ -303,14 +303,14 @@
               "4": "Có hiệu lực tức thời, hồi phục cho bản thân hoặc đồng đội 40% sinh mệnh tối đa, giải trừ 2 trạng thái bất lợi mạnh.",
               "5": "Có hiệu lực tức thời, hồi phục cho bản thân hoặc đồng đội 50% sinh mệnh tối đa, giải trừ 2 trạng thái bất lợi mạnh, có thể sửa chữa tổn thương ở tầng linh hồn; đồng thời thêm cho bản thân trạng thái miễn dịch cận tử 3 hiệp (có thể miễn dịch 1 lần công kích đủ để giết bạn)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Trảm Kích · Không Gian Trảm · Thiên Địa Khai",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Chém vỡ vòm trời, xé toạc địa tầng; đây là phán quyết tối cực phủ định hình thức tồn tại của thế giới.",
             "特殊效果": {
               "1": "Tiêu hao thể lực biên độ trung bình, phát động 8 đường không gian trảm tối cực chồng lên nhau trên đường thẳng phía trước dài 120 ft, rộng 10 ft. Đòn công kích này mang tính chân lý, triệt để bỏ qua giáp, bình chướng, mọi từ khóa miễn dịch và các pháp tắc bảo hộ như thần linh che chở. Nếu sau khi kết toán sát thương, sinh mệnh con mồi thấp hơn 0, mục tiêu sẽ bị trực tiếp \"xóa bỏ\" trong khe nứt không gian (bị tước quyền hồi sinh thông thường); nếu may mắn sống sót, mục tiêu bị đày vào trạng thái [Không gian xé rách] 3 hiệp, mỗi hiệp chịu đau đớn sắc bén và bị tuyệt đối giam cầm, không thể di chuyển. Sau khi dùng, do tiêu hao quá độ, trong hiệp này và hiệp kế tiếp bạn không thể phóng thích bất kỳ kỹ năng nào khác. Mỗi trận chiến một lần.",
@@ -322,8 +322,8 @@
         "觉醒二": [
           {
             "名称": "Đồng Điệu Mahoraga · Bát Ác Kiếm Diệt Giới",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Vứt bỏ hình thái tự ngã, quy nhất với Mahoraga ở tầng linh hồn và khái niệm. Dùng thân thể thích ứng vạn vật để vung ra thanh kiếm phá sạch vạn pháp.",
             "特殊效果": {
               "1": "Điều kiện tiên quyết: Mahoraga đang ở trên sân. Sau khi phát động, bạn nuốt lấy Mahoraga để đồng điệu, kéo dài 5 hiệp. Trong thời gian đó bạn khoác khiên trắng khái niệm bằng 100% sinh mệnh tối đa, mọi sát thương đều bành trướng bá đạo (+50%). Nhận đặc quyền nhân quả của Mahoraga: sau khi chịu bất kỳ loại công kích nào, vĩnh viễn miễn dịch 50% sát thương tiếp theo của loại đó. Mỗi hiệp tối đa 1 lần có thể vô tình vung [Bát Ác Kiếm Diệt Giới Trảm], gây đòn hỗn hợp hủy diệt ba pha [vật lý sắc bén + ma pháp lửa + ma pháp linh hồn] trong bán kính 30 ft thuộc phạm vi 60 ft, đồng thời khiến kẻ sống sót bị cuốn vào tê liệt toàn thuộc tính 2 hiệp (tước hành động, câm lặng, thi pháp và miễn trừ đều về 0). Sau khi đồng điệu kết thúc, bạn rơi vào 2 hiệp suy yếu, kỹ năng bị phong ấn, chỉ có thể công kích thường và di chuyển. Mỗi trận chiến một lần.",
@@ -334,8 +334,8 @@
         "觉醒三": [
           {
             "名称": "Lãnh Địa Toàn Khai · Phục Ma Ngự Trù Tử",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Thần khám không còn che giấu, ác quỷ hiện hết giữa nhân gian. Đây là cuồng hoan cuối cùng biến cả trời đất thành thớt chặt trong tay Sukuna.",
             "特殊效果": {
               "1": "Đốt cạn thể lực biên độ lớn, điên cuồng mở rộng phạm vi [Phục Ma Ngự Trù Tử] tới 1000 ft chấn động thế gian, bao phủ toàn bộ chiến trường mênh mông và hoành hành suốt 8 hiệp. Mọi sinh vật sống bên trong lĩnh vực đều bắt buộc chịu vạn đao lăng trì vào đầu mỗi hiệp (trảm kích vật lý tất trúng, tuyệt đối không thể miễn trừ hoặc tránh né). Kẻ địch trong kết giới bị hàn chết pháp tắc không gian (nghiêm cấm mọi truyền tống và dịch chuyển), toàn bộ thuộc tính phòng ngự bị nghiền nát sụp đổ (giảm mạnh 60%), động tác thi pháp bị cắt ngang cưỡng chế 100% (cấm ma toàn diện). Là chúa tể của lĩnh vực, bạn bước vào cảnh giới \"thể lực vô hạn\", mọi kỹ năng phóng thích không còn tiêu hao thể lực. Trong 3 hiệp sau khi yến tiệc kết thúc, do phản phệ, sát thương kỹ năng cá nhân của bạn giảm 50%. Thần linh giáng chiều, mỗi trận chiến một lần."

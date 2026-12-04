@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "2d7ff63c-ea8b-44af-90df-c423c15a977b",
+    "ownerId": "1433677272367366166",
+    "ownerName": "Sachiraito",
+    "author": "Sachiraito",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1433677272367366166/e919177e5f90fff212e6c06a1136b8be.png?size=128",
+    "name": "Long Kỵ Sĩ Thương Thiên",
+    "title": "Long Kỵ Sĩ Thương Thiên",
+    "intro": "Tái hiện cực mượt Long Kỵ Sĩ trong FF14\nCảnh báo: bd này đã giới hạn cường độ và uy lực của Đạo lộ, nếu không thích xin hãy đổi chủng tộc khác, đừng chọn chủng tộc tùy chỉnh do tôi thiết lập",
+    "coverUrl": "/api/presets/2d7ff63c-ea8b-44af-90df-c423c15a977b/cover",
+    "className": "Long Kỵ Sĩ",
+    "race": "Nhân loại",
+    "tags": [
+      "Đơn mục tiêu",
+      "Bộc phát",
+      "Long Kỵ Sĩ"
+    ],
+    "likes": 1,
+    "liked": false,
+    "downloads": 3,
+    "status": "published",
+    "createdAt": "2026-10-27 21:35:23",
+    "updatedAt": "2026-10-27 22:21:05",
+    "lastLikedAt": "2026-10-28 12:36:18",
+    "lastDownloadedAt": "2026-11-23 08:48:37",
+    "activityAt": "2026-11-23 08:48:37",
+    "presetData": {
+      "name": "",
+      "class": "Long Kỵ Sĩ",
+      "customClassName": "Long Kỵ Sĩ",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Nhân loại"
+      },
+      "customClassStyle": "",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/2d7ff63c-ea8b-44af-90df-c423c15a977b/file"
+  }
+}

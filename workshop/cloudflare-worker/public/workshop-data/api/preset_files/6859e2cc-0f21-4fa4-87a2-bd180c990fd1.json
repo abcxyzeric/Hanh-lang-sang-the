@@ -9,7 +9,7 @@
     "updatedAt": 1777468503261,
     "data": {
       "name": "Rubick~",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -28,7 +28,7 @@
       "selectedSpawnPoint": "Tầng dưới thành phố vách cảng Hoàn Uyên - bờ biển ngoại vi",
       "selectedAmberSpawn": null,
       "class": "Đại Ma Đạo Sư",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Đại Ma Đạo Sư",
       "customClassStyle": "Bạn là Rubick đến từ thế giới DOTA2, mọi loại kỹ năng đều đã nằm lòng.",
       "customClassWeapon": "Pháp trượng",
@@ -37,7 +37,7 @@
         "基础": [
           {
             "名称": "Lấy Vật Từ Xa",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng niệm lực nhấc một kẻ địch lên giữa không trung rồi nện xuống mặt đất. Dù tên là lấy vật từ xa, nó không dùng để móc túi lấy tiền được.",
             "特殊效果": {
               "1": "Sau khi trúng đòn, khiến mục tiêu rơi vào trạng thái [lơ lửng] 1 lượt; trong thời gian đó không thể di chuyển hoặc thực hiện hành động; khi rơi xuống, sát thương cuối cùng +5%.",
@@ -56,11 +56,11 @@
               "14": "Sau khi trúng đòn, khiến mục tiêu rơi vào trạng thái [lơ lửng] 4 lượt; có thể ném mục tiêu tới vị trí bất kỳ trong phạm vi 7 yard; sát thương cuối cùng lên bản thể khi rơi xuống +60%, sát thương cuối cùng lan +35%, kèm [choáng] 1 lượt.",
               "15": "Sau khi trúng đòn, khiến mục tiêu rơi vào trạng thái [lơ lửng] 4 lượt; có thể ném mục tiêu tới vị trí bất kỳ trong phạm vi 8 yard; sát thương cuối cùng lên bản thể khi rơi xuống +75%, sát thương cuối cùng lan +45%, mọi kẻ địch trong khu vực bị kiểm định miễn trừ Sức mạnh và Nhanh nhẹn -4, kéo dài 2 lượt."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Dòng Năng Lượng Suy Yếu",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phóng ra một dòng năng lượng nhảy qua giữa các kẻ địch, làm giảm sức tấn công và cường độ pháp thuật của chúng.",
             "特殊效果": {
               "1": "Sau khi trúng mục tiêu, kèm trạng thái [suy yếu] 1 lượt, kiểm định tấn công của mục tiêu -1; kỹ năng này sẽ nảy sang một kẻ địch khác trong phạm vi 3 yard 1 lần, sát thương cuối cùng +5%.",
@@ -79,11 +79,11 @@
               "14": "Sau khi trúng mục tiêu, kèm trạng thái [suy yếu] 4 lượt, kiểm định tấn công của mục tiêu -4; kỹ năng này sẽ nảy sang một kẻ địch khác trong phạm vi 7 yard 6 lần, sát thương cuối cùng +60%; mỗi lần nảy trúng đòn gây thêm sát thương cuối cùng +20%.",
               "15": "Sau khi trúng mục tiêu, kèm trạng thái [suy yếu] 5 lượt, kiểm định tấn công của mục tiêu -5; kỹ năng này sẽ nảy sang một kẻ địch khác trong phạm vi 8 yard 6 lần, sát thương cuối cùng +70%; mỗi lần nảy trúng đòn gây thêm sát thương cuối cùng +20%, đồng thời những kẻ bị trúng đòn chịu bất lợi khi kiểm định miễn trừ Nhanh nhẹn."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Meat Hook",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ném chiếc móc thịt đẫm máu vào khu vực mục tiêu, kéo đơn vị đầu tiên chạm phải về bên cạnh mình. Vì mười Pudge thì chín người tệ, Meat Hook cấp một thật sự quá cơ bản nên Rubick học luôn làm kỹ năng nền.",
             "特殊效果": {
               "1": "Sau khi trúng mục tiêu, kéo mục tiêu về phía bản thân 3 yard, gây sát thương cuối cùng +10%.",
@@ -102,11 +102,11 @@
               "14": "Sau khi trúng mục tiêu, kéo mục tiêu về phía bản thân 9 yard, gây sát thương cuối cùng +80%; trong quá trình kéo, gây nửa lượng sát thương vật lý phụ lên kẻ địch trên đường, đồng thời kèm [giảm tốc] 1 lượt.",
               "15": "Sau khi trúng mục tiêu, kéo mục tiêu về phía bản thân 10 yard, gây sát thương cuối cùng +100%; mọi kẻ địch chạm phải trong quá trình kéo đều phải thực hiện miễn trừ Nhanh nhẹn, nếu thất bại thì bị gom lại cùng lúc và bị kèm [chảy máu] cùng [phá giáp] 3 lượt."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Cú Đá Chim Cánh Cụt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vừa phát ra tiếng hey vừa phi cước vào kẻ địch. Rubick lĩnh ngộ từ video trên Bilibili; ai bảo đại chiêu nhất định phải hủy thiên diệt địa? Đôi khi cú phi cước gây cười mới là nơi linh hồn thuộc về. Có thể dùng đại chiêu để chạy đường, kỹ năng Tetto tặng cho đủ số.",
             "特殊效果": {
               "1": "Đâm cực tốc về phía trước 3 yard, gây sát thương cuối cùng +5% lên kẻ địch đầu tiên trên đường.",
@@ -125,22 +125,22 @@
               "14": "Đâm cực tốc về phía trước 9 yard, gây sát thương cuối cùng +75% lên mọi kẻ địch trên đường; nếu kẻ địch đang ở trạng thái [suy yếu], ngưỡng bạo kích giảm 2.",
               "15": "Đâm cực tốc về phía trước 10 yard xuyên suốt toàn sân, và sau khi phi cước kết thúc phát ra tiếng gầm “gu gu ga ga” chấn động thế giới, gây lượng sát thương bổ sung siêu lớn."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Trộm Kỹ Năng",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Giải mở bí mật của kỹ năng cuối cùng phe địch vừa thi triển, khiến bản thân có thể thi triển kỹ năng đó. Bạn tưởng đây là kỹ năng của bạn à? Giờ nó là của ta.",
             "特殊效果": {
               "1": "Trộm một kỹ năng bạn từng chứng kiến và lập tức phóng thích, cường độ do D20 quyết định."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Gai Đất",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phóng ra một dải gai đá trên mặt đất, hất kẻ địch lên không. Cái gai này vừa thô vừa lớn, đâm thủng mọi kẻ không phục.",
             "特殊效果": {
               "1": "Gây sát thương cuối cùng +10% trên đường thẳng 3 yard phía trước, mục tiêu trúng đòn bị kèm [hất bay] 1 lượt.",
@@ -159,11 +159,11 @@
               "14": "Gây sát thương cuối cùng +75% trên đường thẳng 9 yard phía trước; nếu mục tiêu đang chịu bất kỳ trạng thái xấu nào, gây thêm sát thương cuối cùng +15%, đồng thời ngưỡng bạo kích giảm 1.",
               "15": "Gây sát thương cuối cùng +90% trên đường thẳng 10 yard phía trước; gai đá có hiệu ứng xuyên thấu, bỏ qua 20% kháng tính của mục tiêu; khi hất bay kết thúc, kèm [choáng] 1 lượt, ngưỡng bạo kích giảm thêm 2."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Tường Gió",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tạo thành một luồng khí chặn toàn bộ vật phóng bay của phe địch. Đừng hỏi Rubick quen Yasuo kiểu gì; có lẽ thông qua một thương nhân họ Ma nào đó cùng sư môn với Rubick.",
             "特殊效果": {
               "1": "Mở một bức tường gió rộng 3 yard ở phía trước, kéo dài 1 lượt; trong thời gian đó chặn mọi vật phóng của đòn tấn công tầm xa xuyên qua tường gió.",
@@ -182,11 +182,11 @@
               "14": "Mở một bức tường gió rộng 8 yard ở phía trước, kéo dài 4 lượt; đồng minh phía sau tường gió được kiểm định miễn trừ mọi thuộc tính +3; khoảnh khắc mở tường sẽ đẩy kẻ địch ra và kèm trạng thái [phong thực] làm giảm kháng tính.",
               "15": "Mở một bức tường gió rộng 10 yard ở phía trước, kéo dài 5 lượt; tuyệt đối chặn mọi vật phóng tầm xa và vật phóng pháp thuật; đơn vị đồng minh được tường gió che chở có ngưỡng bạo kích giảm 1; kẻ địch vượt qua tường gió lập tức rơi vào [mù] và [giảm tốc] 2 lượt."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Trận Quang Kích",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi một cột lửa đánh vào kẻ địch trong phạm vi nhất định. Vì phạm vi thật sự quá nhỏ, nếu không có khống chế mở đầu thì Rubick chỉ có thể dùng nó để nướng khoai lang.",
             "特殊效果": {
               "1": "Gây sát thương cuối cùng +15% trong khu vực bán kính 2 yard, mục tiêu trúng đòn bị kèm [choáng] 1 lượt.",
@@ -205,13 +205,13 @@
               "14": "Gây sát thương cuối cùng +85% trong khu vực bán kính 5 yard, mục tiêu trúng đòn bị kèm [choáng] 3 lượt; vụ nổ lửa lưu lại địa hình [biển lửa] trong khu vực 1 lượt.",
               "15": "Gây sát thương cuối cùng +100% trong khu vực bán kính 6 yard, mục tiêu trúng đòn bị kèm [choáng sâu] 3 lượt (bỏ qua miễn trừ Thể chất); nếu mục tiêu đã ở bất kỳ trạng thái khống chế nào, Trận Quang Kích lần này chắc chắn bạo kích (ngưỡng bạo kích được xem là giá trị xúc xắc hiện tại)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Bão Lửa",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Triệu hồi nhiều đợt lửa tấn công toàn bộ đơn vị trong khu vực mục tiêu. Mưa lửa của Underlord; đây không phải trời mưa, đây là trời đổ lửa, đồng đội đứng trong đó cũng thấy bỏng chân.",
             "特殊效果": {
               "1": "Tạo trận mưa lửa kéo dài 3 lượt trong khu vực chỉ định 4 yard; kẻ địch trong trận mỗi lượt chịu đòn lửa duy trì với sát thương cuối cùng +10%.",
@@ -225,11 +225,11 @@
               "9": "Tạo trận mưa lửa kéo dài 5 lượt trong khu vực chỉ định 7 yard; kẻ địch trong trận mỗi lượt chịu đòn lửa duy trì với sát thương cuối cùng +55%; đồng minh trong phạm vi trận mưa lửa được kháng toàn bộ sát thương +10%.",
               "10": "Tạo trận mưa lửa kéo dài 6 lượt trong khu vực chỉ định 8 yard; mỗi lượt gây đòn đánh với sát thương cuối cùng +70%; nếu kẻ địch trong trận mang [choáng] hoặc [lơ lửng], sát thương lửa nhận vào sẽ bỏ qua kháng lửa."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Mười Vạn Volt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phóng ra dòng điện mạnh mười vạn volt, xuyên thủng thần kinh đối thủ. Rubick xem hoạt hình không ít, học được thì sao? Không chỉ biết phóng điện, thậm chí còn biết hét Pika!",
             "特殊效果": {
               "1": "Gây sát thương cuối cùng +20% lên đơn mục tiêu, có 30% xác suất kèm [tê liệt] 1 lượt (kiểm định Sức mạnh và Nhanh nhẹn chịu bất lợi).",
@@ -243,11 +243,11 @@
               "9": "Gây sát thương cuối cùng +65% lên đơn mục tiêu, chắc chắn kèm [tê liệt] 3 lượt, truyền sang 3 kẻ địch trong phạm vi 5 yard xung quanh; nếu mục tiêu đang ở vùng nước hoặc đang [lơ lửng], sát thương truyền dẫn chuyển thành toàn phần.",
               "10": "Gây sát thương cuối cùng +80% lên đơn mục tiêu; điện kích hình thành lưới lôi bạo bao phủ mục tiêu và phạm vi 5 yard quanh nó, toàn bộ kẻ địch trong phạm vi rơi vào [tê liệt sâu] 2 lượt (không thể hành động); kiểm định điện kích lần này có ưu thế và sát thương cuối cùng thêm +30%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Ân Tứ Giải Thoát",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bồi dưỡng năng lực nhìn thấu điểm yếu của kẻ địch, đòn đánh có xác suất gây bạo kích vật lý hủy diệt. Để cho vị pháp sư này có khả năng vật lý, Rubick đã cầm trượng cận chiến gõ đầu.",
             "特殊效果": {
               "1": "Sau khi mở, đi vào tư thế [giải thoát] kéo dài 3 lượt; trong thời gian đó đòn tấn công cận chiến vật lý có ngưỡng bạo kích giảm 1, khi bạo kích thì sát thương cuối cùng +20%.",
@@ -261,11 +261,11 @@
               "9": "Sau khi mở, đi vào tư thế [giải thoát] kéo dài 6 lượt; trong thời gian đó đòn tấn công cận chiến vật lý có ngưỡng bạo kích giảm 4, khi bạo kích thì sát thương cuối cùng +100%; nếu đánh giết mục tiêu thì làm mới thời lượng tư thế và nhận thêm một lần di chuyển.",
               "10": "Sau khi mở, đi vào tư thế [giải thoát] kéo dài 6 lượt; trong thời gian đó mọi đòn cận chiến và pháp thuật có ngưỡng bạo kích giảm 5, khi bạo kích thì sát thương cuối cùng +150%; đồng thời chắc chắn trúng kẻ địch đang [hất bay] hoặc [choáng], trực tiếp chém rơi chúng xuống."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Đứt Hồn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cắt đứt liên hệ linh hồn giữa bản thân và kẻ địch mục tiêu, trao đổi sinh lực của đôi bên. Pháp sư bị áp sát sắp chết thì làm sao? Tìm một gã đầy máu đổi một cái là xong.",
             "特殊效果": {
               "1": "Chỉ định một kẻ địch trong phạm vi 5 yard, cưỡng chế hút năng lượng sinh mệnh của nó, khiến bản thân nhận sinh mệnh tạm thời bằng 10% tỷ lệ sinh mệnh hiện tại của mục tiêu, kéo dài 2 lượt; mục tiêu miễn trừ Thể chất -1.",
@@ -279,13 +279,13 @@
               "9": "Chỉ định một kẻ địch trong phạm vi 10 yard, tạo liên kết linh hồn, trộm 50% tỷ lệ sinh mệnh của mục tiêu chuyển thành sinh mệnh tạm thời, kèm hiệu ứng áp chế cực mạnh; mục tiêu rơi vào trạng thái [hư nhược] 3 lượt, mọi sát thương cuối cùng đầu ra giảm 30%.",
               "10": "Bỏ qua khoảng cách, chỉ định một kẻ địch trong tầm nhìn để cưỡng ép trao đổi dấu ấn linh hồn; tước đoạt 60% sinh lực của nó chuyển thành lá chắn cực hiệu của bản thân (sinh mệnh tạm thời), cướp sạch toàn bộ hiệu ứng có lợi mà nó đang mang và chuyển sang bản thân; kẻ bị tước đoạt chịu bất lợi cưỡng chế trong kiểm định mọi thuộc tính, kéo dài 2 lượt."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Thiên Thạch Hỗn Độn",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Triệu hồi một thiên thạch rực cháy từ chân trời, lăn về phía trước và nghiền nát mọi thứ. Không chỉ lớn, mà còn nóng bỏng. Đừng hỏi thiên thạch từ đâu ra, hỏi thì là dùng nguyên lực vo lại.",
             "特殊效果": {
               "1": "Nện một thiên thạch xuống phía trước rồi lăn 5 yard về trước; kẻ địch trên đường chịu sát thương cuối cùng +30%, đồng thời kèm [cháy] 1 lượt.",
@@ -296,11 +296,11 @@
               "6": "Nện một thiên thạch xuống phía trước rồi lăn 12 yard về trước; kẻ địch trên đường chịu sát thương cuối cùng +90%, đồng thời bị đẩy dồn tới điểm cuối đường lăn; địa hình đất cháy kéo dài 3 lượt, kẻ địch trong đất cháy AC-2.",
               "7": "Triệu hồi hai thiên thạch khổng lồ song song lăn về phía trước 15 yard, gây sát thương cuối cùng +120%, nghiền nát mọi vật cản và phá hủy địa hình; gây đả kích hủy diệt lên kẻ địch đang [lơ lửng], [choáng] hoặc [định thân], bỏ qua kháng lửa của chúng và ngưỡng bạo kích giảm 2."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Sinh Trưởng Điên Cuồng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi dây leo và cành cây thô lớn quanh bản thân, quấn chặt kẻ địch. Cơn giận của nhà bảo vệ môi trường! Dù là Rubick cũng biết tầm quan trọng của việc trồng cây gây rừng.",
             "特殊效果": {
               "1": "Gây sát thương cuối cùng +20% lên mọi kẻ địch trong phạm vi 4 yard xung quanh, đồng thời kèm trạng thái [quấn rễ] 1 lượt; trong thời gian đó không thể di chuyển.",
@@ -311,11 +311,11 @@
               "6": "Gây sát thương cuối cùng +80% lên mọi kẻ địch trong phạm vi 9 yard xung quanh, đồng thời kèm trạng thái [quấn rễ] 3 lượt; dây leo sẽ hấp thu dưỡng chất của kẻ địch, khiến đồng minh trong phạm vi nhận sinh mệnh tạm thời bằng 20% lượng sát thương.",
               "7": "Gây sát thương cuối cùng +100% lên mọi kẻ địch trong phạm vi 10 yard xung quanh, kèm [quấn rễ sâu] không thể xua tan trong 3 lượt; kẻ bị quấn trở thành bia ngắm cực tốt cho pháp thuật sau đó (toàn đội có ưu thế kiểm định tấn công lên nó, kiểm định miễn trừ cưỡng chế thất bại một lần), đồng thời phủ sẵn địa hình tự nhiên để nối kỹ năng tiếp theo."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Hình Thái Cổ Long",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Hóa thân thành một cổ long trong truyền thuyết, thay đổi phương thức tấn công. Thân thể nhân loại quá mong manh, vẫn là biến thành rồng phun lửa thì đã hơn.",
             "特殊效果": {
               "1": "Sau khi mở, biến thân thành rồng xanh kéo dài 3 lượt; đòn đánh thường chuyển thành tầm xa và kèm [độc tố] kéo dài 1 lượt (sát thương cuối cùng +10%), bản thân AC+2.",
@@ -326,11 +326,11 @@
               "6": "Sau khi mở, biến thân thành rồng băng kéo dài 6 lượt; đòn đánh thường kèm hiệu ứng [cực hàn] (giảm tốc và làm phòng thủ bạo kích của mục tiêu giảm), hơi thở băng sương gây sát thương xuyên thấu lên kẻ địch trên đường thẳng 4 yard, sát thương cuối cùng +65%.",
               "7": "Sau khi mở, có thể tự do chuyển đổi giữa ba hình thái rồng độc, lửa và băng, kéo dài 7 lượt. Đòn đánh không chỉ kèm sát thương phạm vi khổng lồ (sát thương cuối cùng +85%) và trạng thái bất thường cực mạnh, thân thể cự long còn cung cấp bể sinh mệnh tạm thời bằng 50% sinh mệnh tối đa, bỏ qua mọi giới hạn địa hình (nhận tốc độ bay)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Phân Ly Nguyên Tố",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tách bản thân thành ba chiến sĩ nguyên tố đất, bão và lửa, kế thừa tinh túy cốt lõi của Brewmaster! Rubick thấy chiêu này có thể giúp hắn một mình đánh mạt chược còn thiếu một người, đánh Đấu Địa Chủ thì vừa đủ.",
             "特殊效果": {
               "1": "Chủ động mở, bản thể ẩn nấp và triệu hồi một chiến sĩ đất (miễn nhiễm ma pháp) kéo dài 2 lượt. Trong thời gian đó bản thể miễn nhiễm sát thương, chiến sĩ đất thay mặt hành động.",
@@ -341,13 +341,13 @@
               "6": "Chủ động mở, triệu hồi chiến sĩ nguyên tố ba hệ kéo dài 4 lượt. Sát thương cuối cùng từ đòn đánh của chiến sĩ lửa tăng tới +40%, chiến sĩ bão có thể mở tường gió cỡ nhỏ trong phạm vi, khi phân ly kết thúc có thể hồi cho bản thể sinh mệnh tạm thời bằng 10% tỷ lệ sinh mệnh nhân với số chiến sĩ nguyên tố còn lại.",
               "7": "Chủ tể nguyên tố hoàn mỹ, ba chiến sĩ nguyên tố kéo dài 5 lượt và kế thừa toàn bộ xuyên kháng của Rubick. Trong trạng thái phân ly nguyên tố, mỗi chiến sĩ đều có bể hỏa lực độc lập của riêng mình, và khi phối hợp tấn công cùng một mục tiêu có thể bỏ qua AC của mục tiêu khi tính giáp."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Hố Đen",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Triệu hồi một hố đen nuốt chửng mọi thứ, hút kẻ địch xung quanh vào trung tâm. Hy vọng của cả làng, chỉ cần kéo được năm tên thì pha giao tranh này thắng! Kéo hụt thì cứ chờ bị Tetto cười nhạo đi.",
             "特殊效果": {
               "1": "Tạo hố đen ở điểm chỉ định, kéo dài 2 lượt; kẻ địch trong phạm vi 5 yard mỗi lượt buộc phải thực hiện miễn trừ Sức mạnh, thất bại thì bị kéo về trung tâm và chịu sát thương nghiền ép bằng sát thương cuối cùng +25%.",
@@ -356,11 +356,11 @@
               "4": "Hố đen kéo dài 3 lượt; trọng lực cực lớn trong phạm vi 8 yard sẽ phá hủy mọi chỗ che chắn và địa hình; sát thương tại trung tâm chuyển thành [xé rách chân thực] (bỏ qua kháng vật lý và ma pháp), mỗi lượt gây sát thương cuối cùng +85%; kẻ địch ở rìa bị cưỡng chế đưa tốc độ di chuyển về 0.",
               "5": "Hố đen kéo dài 4 lượt; phạm vi hấp phụ mở rộng tới 12 yard, hình thành lĩnh vực tuyệt đối cấm bay và tuyệt đối cấm ma. Kẻ địch ở trung tâm không chỉ mỗi lượt chịu đả kích hủy diệt với sát thương cuối cùng +120%, mà nếu tỷ lệ sinh mệnh của chúng thấp hơn 15% khi hố đen kết thúc, sẽ trực tiếp bị xem là bị kỳ điểm nuốt chửng và kích hoạt phán định chết tức thì."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Kết Giới Thời Gian",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tạo ra một kết giới xé rách trong thời không, nhốt toàn bộ đơn vị bên trong ra ngoài dòng chảy thời gian. Thần kỹ thật sự là khống chế cả đồng đội, rồi bản thân vẫn có thể nhảy múa bên trong.",
             "特殊效果": {
               "1": "Mở kết giới bán kính 4 yard tại vị trí chỉ định, kéo dài 1 lượt. Tất cả đơn vị trong kết giới (bao gồm cả địch và ta) hoàn toàn dừng hành động, không thể thực hiện bất kỳ hành động hoặc phản ứng nào, đồng thời không thể bị đòn tấn công từ ngoài kết giới đánh trúng. Bản thân Rubick có thể tự do hành động trong kết giới, và khi tấn công trong kết giới thì ngưỡng bạo kích giảm 1.",
@@ -369,11 +369,11 @@
               "4": "Bán kính kết giới tăng tới 7 yard, kéo dài 3 lượt. Bạn được tôn làm chúa tể thời gian trong kết giới; AC của mọi đơn vị phe địch bị nhốt trong kết giới được xem là trạng thái không giáp cơ bản (bỏ qua mọi giáp ma pháp), mọi sát thương bạn gây ra trong kết giới tự động được xem là đã xuyên kháng, ngưỡng bạo kích giảm 3.",
               "5": "Bán kính kết giới tăng tới 10 yard, kéo dài 3 lượt. Bạn thậm chí có thể chỉ định tối đa hai đơn vị đồng minh không chịu ảnh hưởng của Kết Giới Thời Gian, cùng bạn tàn sát kẻ địch đang tĩnh chỉ trong kết giới. Bất kỳ tuyệt kỹ liên kết kết liễu nào phát động trong kết giới đều bị cưỡng chế nhận sát thương cuối cùng thêm +100%, đồng thời khóa định vận mệnh kẻ địch (kẻ bị đánh giết không thể được hồi sinh)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Siêu Tân Tinh",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Hóa thân thành một hằng tinh rực cháy; nếu không bị phá hủy thì niết bàn tái sinh. Đập quả trứng! Mau đập quả trứng đi! Chỉ cần trứng vỡ là hắn chết!",
             "特殊效果": {
               "1": "Rubick bao bọc bản thân trong một Siêu Tân Tinh có 30 sinh mệnh, kéo dài 2 lượt. Trong thời gian đó không thể hành động; Siêu Tân Tinh mỗi lượt gây thiêu đốt bằng sát thương cuối cùng +30% lên kẻ địch trong phạm vi 5 yard xung quanh. Nếu sau 2 lượt chưa bị phá hủy, Rubick hồi sinh trong trạng thái đầy đủ.",
@@ -382,11 +382,11 @@
               "4": "Sinh mệnh của Siêu Tân Tinh tăng tới 100 (và chỉ phán định bằng số lần tấn công hiệu quả, phải bị trúng 5 đòn tấn công độc lập mới tính là bị phá hủy), kéo dài 3 lượt. Phạm vi thiêu đốt 10 yard, mỗi lượt gây sát thương cuối cùng +85% và làm mù kẻ địch; khi bộc liệt gây [choáng] diện rộng 2 lượt, đồng thời sau khi Rubick tái sinh, mọi đòn tấn công trong ba lượt kế tiếp có ngưỡng bạo kích giảm 2. Có thể phóng thích Nướng Cháy Dưới Nắng trong trạng thái Siêu Tân Tinh.",
               "5": "Hóa thành hằng tinh chân chính! Siêu Tân Tinh cần chịu 8 lần tấn công độc lập mới vỡ, kéo dài 3 lượt. Không chỉ mỗi lượt gây sát thương nhiệt độ cực hạn hủy diệt lên kẻ địch trong phạm vi 15 yard (sát thương cuối cùng +120%, cưỡng chế bỏ qua kháng lửa), chỉ cần niết bàn thành công, Rubick sẽ mang uy thiên hỏa tái sinh, không chỉ hồi phục toàn bộ sinh mệnh, mà còn khiến mọi đơn vị đồng minh trên sân nhận một lần Gió Phục Sinh miễn phí, đồng thời khi bộc liệt cưỡng ép hóa toàn bộ đơn vị phe địch trong phạm vi thành tro bụi (máu dưới 20% trực tiếp xử quyết). Có thể phóng thích Nướng Cháy Dưới Nắng trong trạng thái Siêu Tân Tinh."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Lời Nguyền Mùa Đông",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đóng băng một mục tiêu phe địch, đồng thời ép đồng minh quanh mục tiêu đó điên cuồng tấn công nó. Không có gì khiến pháp sư phản diện vui sướng cả thân lẫn tâm hơn cảnh nhìn kẻ địch tự giết lẫn nhau.",
             "特殊效果": {
               "1": "Nguyền rủa một kẻ địch, khiến nó [đóng băng] 1 lượt (vô địch và không thể hành động), ép một đồng đội phe địch trong phạm vi 3 yard quanh nó phát động một đòn đánh thường lên nó.",
@@ -395,43 +395,43 @@
               "4": "Nguyền rủa một kẻ địch, khiến nó [đóng băng] 3 lượt; phạm vi nguyền rủa mở rộng tới 6 yard. Đồng đội phe địch bị cuốn vào lời nguyền mất sạch lý trí; khi tấn công mục tiêu bị đóng băng, ngưỡng bạo kích giảm 2; mục tiêu bị đóng băng tuy miễn nhiễm sát thương phe ta, nhưng chịu toàn bộ sát thương và cộng dồn hiệu ứng đặc biệt từ đồng đội của nó.",
               "5": "Châm ngòi ly gián tới cực hạn! Đóng băng mục tiêu chính 3 lượt; mọi quân địch trong phạm vi 8 yard xung quanh không thể miễn trừ và rơi vào [cuồng loạn vực sâu], chúng sẽ trút toàn bộ kỹ năng khả dụng cùng sát thương cao nhất vào mục tiêu chính bị đóng băng; nếu mục tiêu chính bị đồng đội của nó đánh giết trong thời gian nguyền rủa, lời nguyền sẽ lập tức lan như ôn dịch sang kẻ địch đã giết nó, đặt lại thời lượng và dẫn phát vòng tự giết lẫn nhau mới."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Trộm Kỹ Năng Vĩnh Cửu",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Rubick hoàn toàn nắm giữ căn nguyên của ma pháp, biến kỹ năng đã trộm thành của mình. Của người khác là của ta, của ta vẫn là của ta.",
             "特殊效果": {
               "1": "Kỹ năng được Rubick sử dụng thành công thông qua [Trộm Kỹ Năng] sau khi thi triển có 30% xác suất trực tiếp khắc sâu vào linh hồn Rubick, chuyển hóa thành một kỹ năng khả dụng bổ sung vĩnh viễn (tối đa lưu trữ 1 kỹ năng vĩnh viễn, khi thay thế sẽ ghi đè).",
               "2": "Xác suất khắc ấn tăng tới 60%, tối đa có thể đồng thời lưu trữ 2 kỹ năng trộm vĩnh viễn. Khi dùng các kỹ năng vĩnh viễn này, mọi miễn trừ thuộc tính của Rubick nhận ưu thế, đồng thời không tiêu hao tài nguyên hành động thông thường (mỗi trận chiến giới hạn 1 lần thi pháp cực tốc).",
               "3": "Đạo văn hoàn mỹ! Một trăm phần trăm đưa kỹ năng đã trộm vào kho kỹ năng tài nguyên, có thể vĩnh viễn lưu trữ và tự do tổ hợp 3 kỹ năng tối thượng đến từ kẻ địch. Khi Rubick phóng thích các kỹ năng này, không chỉ tước đoạt hoàn toàn uy năng kỹ năng của chủ cũ, mà còn kèm [ấn Đại Ma Đạo Sư] chuyên thuộc của Rubick (sát thương cuối cùng cưỡng chế tăng gấp đôi và miễn nhiễm mọi hiệu ứng phản phệ vốn có của kỹ năng đó)."
             },
-            "阶位": "Thức tỉnh một"
+            "阶位": "觉醒一"
           }
         ],
         "觉醒二": [
           {
             "名称": "Áo Thuật Chí Tôn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nhìn thấu bản chất của mọi ma pháp; không chỉ có thể cường hóa pháp thuật của mình, mà còn làm suy yếu kháng tính của kẻ địch xung quanh. Kẻ địch đứng cạnh Rubick mà thi pháp sẽ cảm thấy mình như kẻ mù chữ.",
             "特殊效果": {
               "1": "Trong phạm vi 100 yard quanh Rubick hình thành lĩnh vực áo thuật giáng lâm vĩnh hằng. Mọi đơn vị phe địch trong lĩnh vực này bị cưỡng chế giảm 15% kháng ma pháp toàn hệ; bất kỳ kỹ năng pháp thuật nào Rubick phát động cũng có khoảng cách thi pháp cơ bản tăng thêm 3 yard, kiểm định trúng đòn pháp thuật +3.",
               "2": "Phạm vi lĩnh vực áo thuật mở rộng tới bao phủ toàn bộ tầm nhìn (trên 30 yard). Dưới sự chi phối tuyệt đối của Rubick, mọi đơn vị phe địch khi thi pháp phải vượt qua một lần miễn trừ Trí lực cực khó trước; thất bại thì pháp thuật trực tiếp phản phệ chính nó; đồng thời mọi kỹ năng pháp thuật của Rubick đều được xem là tự động xuyên qua bất kỳ lá chắn và trạng thái miễn nhiễm ma pháp nào, ngưỡng bạo kích vĩnh viễn giảm 3."
             },
-            "阶位": "Thức tỉnh hai"
+            "阶位": "觉醒二"
           }
         ],
         "觉醒三": [
           {
             "名称": "Trận Thiên Thang",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cưỡng ép kéo toàn bộ mọi người trên sân vào một trận DOTA2 tù túng. Ván cha con, áp lực cực lớn.",
             "特殊效果": {
               "1": "Rubick mở khe nứt chiều không gian, cưỡng chế hút toàn bộ đồng minh và quân địch trong bán kính 50 yard vào dị không gian tên là [Defense of the Ancients 2] và tiến hành một trận DOTA2. Trong không gian này không cần tuân theo Mười Minh Ước, mọi quy tắc DND thông thường bị pháp tắc DOTA2 bao phủ. Khi trận đấu kết thúc và Rubick chiến thắng (phe Rubick phá sập Ancient phe địch), kẻ địch sẽ vì lời hứa của ván cha con mà thừa nhận Rubick là cha của mình."
             },
-            "阶位": "Thức tỉnh ba"
+            "阶位": "觉醒三"
           }
         ]
       },
@@ -821,7 +821,7 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Học rộng nhớ kỹ",
+        "Bác Văn Cường Thức",
         "Kẻ giữ của"
       ],
       "customTraits": [

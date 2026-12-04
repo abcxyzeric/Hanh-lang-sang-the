@@ -3,8 +3,8 @@
   "preset": {
     "id": "9d1040af-2c98-4590-a74b-6b52858128b4",
     "ownerId": "1023099334650237018",
-    "ownerName": "Dư Tẫn Phong Trần",
-    "author": "Dư Tẫn Phong Trần",
+    "ownerName": "余烬封尘",
+    "author": "余烬封尘",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1023099334650237018/36a4e405218d0bac2f4cf6f9ed9c5114.png?size=128",
     "name": "Điều tra viên huyền thoại",
     "title": "Điều tra viên huyền thoại",
@@ -15,13 +15,13 @@
     "tags": [
       "Chỉ số"
     ],
-    "likes": 3,
+    "likes": 8,
     "liked": false,
-    "downloads": 81,
+    "downloads": 163,
     "status": "published",
     "createdAt": "2026-03-16 03:12:52",
-    "updatedAt": "2026-05-22 15:40:45",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-12 20:25:57",
+    "lastLikedAt": "2026-10-21 06:56:49",
     "presetData": {
       "name": "",
       "class": "Điều tra viên huyền thoại",
@@ -32,6 +32,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/9d1040af-2c98-4590-a74b-6b52858128b4/file"
+    "downloadUrl": "/api/presets/9d1040af-2c98-4590-a74b-6b52858128b4/file",
+    "lastDownloadedAt": "2026-12-03 04:54:55",
+    "activityAt": "2026-12-03 04:54:55"
   }
 }

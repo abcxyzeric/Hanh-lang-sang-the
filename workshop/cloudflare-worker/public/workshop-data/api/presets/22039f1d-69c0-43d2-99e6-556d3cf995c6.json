@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "22039f1d-69c0-43d2-99e6-556d3cf995c6",
+    "ownerId": "645603336548122624",
+    "ownerName": "戰鬥直升貂",
+    "author": "戰鬥直升貂",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/645603336548122624/ea3d723fc93282b68608d1ddb8cbd77a.png?size=128",
+    "name": "Ninh Ninh Triệu Hồi ~ Các Sứ Đồ Giúp Bé Chồn Với Chíp",
+    "title": "Ninh Ninh Triệu Hồi ~ Các Sứ Đồ Giúp Bé Chồn Với Chíp",
+    "intro": "Vui lòng dùng kèm nhân vật DLC Ninh Ninh Triệu Hồi ~ Các Sứ Đồ Đến Từ Rừng Tĩnh Mịch để đạt trải nghiệm tốt nhất\n\nNinh Ninh là một chú ngân điêu nhỏ tuổi đến từ Rừng Đêm Vĩnh Hằng, có thể tự do biến hóa giữa hình dạng chồn nhỏ và thiếu nữ, đồng thời thông qua tín tiêu gọi về tiếng vọng anh linh của các đời sứ đồ, cụ hiện hóa vũ trang và chiến kỹ của từng người lên bản thân. Cô bé có thể tùy theo chiến cục mà chuyển đổi giữa tấn công tầm xa, đòn đánh nguyên tố, cường kích cận chiến, khống chế chiến trường, phòng hộ, trị liệu và cứu viện nguy cấp — là một người kế thừa tác chiến hỗn hợp cực kỳ đa năng. Thế nhưng, cô bé vẫn chưa hiểu hết những gì mình đang kế thừa. Những vị sứ đồ từng chơi đùa cùng cô bé, dạy cô bé học hỏi năm xưa, nay đã trở thành người dẫn đường trong mỗi trận chiến; còn thảm họa quê hương và sứ mệnh chưa hoàn thành mà cô bé gánh trên vai vẫn ẩn giấu trong quá khứ mà cô bé chưa thể thấu hiểu.",
+    "coverUrl": "/api/presets/22039f1d-69c0-43d2-99e6-556d3cf995c6/cover",
+    "className": "Sứ Đồ Truyền Thừa",
+    "race": "Ngân Điêu",
+    "tags": [
+      "Triệu hồi",
+      "Biến thân",
+      "Đa năng",
+      "Điêu Điêu",
+      "Thiếu nữ"
+    ],
+    "likes": 3,
+    "liked": false,
+    "downloads": 7,
+    "status": "published",
+    "createdAt": "2026-10-24 05:50:49",
+    "updatedAt": "2026-10-24 05:50:49",
+    "lastLikedAt": "2026-11-30 10:10:33",
+    "lastDownloadedAt": "2026-11-25 08:10:11",
+    "activityAt": "2026-11-30 10:10:33",
+    "presetData": {
+      "name": "Ninh Ninh",
+      "class": "Sứ Đồ Truyền Thừa",
+      "customClassName": "Sứ Đồ Truyền Thừa",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Ngân Điêu"
+      },
+      "customClassStyle": "Kết hợp thế giới quan kỳ ảo Trung Hoa “Long Tộc”, Sứ Đồ Truyền Thừa là chức giai đặc thù của Sứ Đồ Tĩnh Mịch, đồng nguyên dị đồ với Ngôn Linh Thuật của hỗn huyết chủng mang long huyết; nhưng thay vì tìm kiếm sức mạnh bằng cách dị hóa nguyên chất bản thân, họ gửi đi tín tiêu tâm thức về Rừng Tĩnh Mịch thông qua Ngọc Tín Tiêu và nhận lại tiếng vọng anh linh của các đời sứ đồ, từ đó cụ hiện hóa phụ thể lên người Sứ Đồ Truyền Thừa — tựa như “Kỵ Sĩ Biến Thân”, “ban tặng” trọn vẹn chiến kỹ và kỹ xảo mình nắm giữ để vô tư giúp đỡ Sứ Đồ Truyền Thừa.\n\nMọi sứ đồ đều mang trong tâm tướng một chấp niệm tối cao: dù là khát vọng sống hay quyết ý căm thù, là sự theo đuổi hạnh phúc hay chỉ đơn thuần là ước nguyện tìm kiếm niềm vui; bất kể Sứ Đồ Truyền Thừa là con người hay động vật, trong mắt các sứ đồ đều là bạn đồng hành, là hậu bối được công nhận, luôn dặn dò và chỉ dạy trong chiến đấu, hiện hình vào thời khắc then chốt để kề vai sát cánh cùng Sứ Đồ Truyền Thừa.\n\nNguồn gốc và trải nghiệm:\n      Quê hương:\n        Tên: Rừng Tĩnh Mịch\n        Đặc trưng:\n          - Đêm vĩnh hằng bao phủ, ánh trăng bạc trắng soi sáng khu rừng\n          - Ninh Ninh từng sống vui vẻ trong rừng cùng những chú chồn khác\n      Sứ Đồ Tĩnh Mịch:\n        - Trong rừng có một nhóm người được Ninh Ninh gọi là “Sứ Đồ Tĩnh Mịch”\n        - Ninh Ninh không hiểu rõ ngôn ngữ của họ, chỉ nhớ được những âm đọc gần giống\n      -   Lúc rảnh rỗi các sứ đồ hay chơi cùng Ninh Ninh, dạy cô bé vài cách phát âm, tập quán xã hội cùng cách dùng công cụ và “tín tiêu”\n      -   Các sứ đồ không ép Ninh Ninh phải hiểu hay phục tùng, mà để cô bé tự do bắt chước và học hỏi\n      “Tín tiêu”:\n        - Ninh Ninh từng bắt chước các sứ đồ và học được cách dùng tín tiêu\n        - Cô bé không hiểu vì sao mình biết dùng, nhưng lại có cảm giác thân thuộc với nó\n      Thảm họa quê hương:\n        - Một ngày nọ, Rừng Tĩnh Mịch gặp biến cố, rất nhiều cây cối bốc cháy\n        - Ninh Ninh không hiểu nguyên nhân thảm họa, chỉ biết khu rừng đã cháy rồi\n        - Các Sứ Đồ Tĩnh Mịch cầm vũ khí lao về phía làn sóng bóng tối ập tới, từ đó không bao giờ trở về nữa\n        - Vị sứ đồ cuối cùng đã đưa Ninh Ninh rời khỏi Rừng Tĩnh Mịch\n        - Lúc chia tay, vị sứ đồ để lại một giọt nước mắt, lời chúc phúc và tín tiêu dành riêng cho Ninh Ninh\n        - Vị sứ đồ dặn Ninh Ninh nhắn lại với những người cô bé gặp: \"Thâm Viễn Chi Long đã thức tỉnh, hãy chuẩn bị chiến đấu\"\n      Trạng thái hiện tại:\n        - Ninh Ninh mới chỉ ba tuổi, vẫn chưa thể hiểu hết mọi chuyện xảy ra ở quê hương\n        - Lời dặn dò lúc chia tay tạm thời bị cô bé quên mất\n        - Cô bé đang hăm hở khám phá thế giới mới\n\nNăng lực chiến đấu:\n      Phong cách chiến đấu:\n        - Triệu hồi sứ đồ và hợp nhất làm một\n        - Dựa vào sở trường của vị sứ đồ đáp lại lời gọi\n        - Mỗi sứ đồ đều có nét riêng và lối tác chiến quen thuộc của mình\n      Vũ khí:\n        - Ngọc Tín Tiêu\n        - Cảm giác quen thuộc với vũ khí mạnh hơn sự hiểu biết của bản thân\n      Xu hướng chiến đấu:\n        - Không chủ động tìm kiếm chiến đấu\n        - Thiên về thoát khỏi nguy hiểm hơn\n        - Chưa hiểu ý nghĩa thật sự của thảm họa quê hương, cũng tạm thời quên lời dặn của sứ đồ",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/22039f1d-69c0-43d2-99e6-556d3cf995c6/file"
+  }
+}

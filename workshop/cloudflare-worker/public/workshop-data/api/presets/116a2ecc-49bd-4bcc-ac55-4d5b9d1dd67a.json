@@ -3,8 +3,8 @@
   "preset": {
     "id": "116a2ecc-49bd-4bcc-ac55-4d5b9d1dd67a",
     "ownerId": "1463439454080467131",
-    "ownerName": "Qixing Piaochong",
-    "author": "Qixing Piaochong",
+    "ownerName": "七星瓢虫",
+    "author": "七星瓢虫",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1463439454080467131/3b0fa57f9a76fd88e399c0bfbab93ee9.png?size=128",
     "name": "Doctor Strange",
     "title": "Doctor Strange",
@@ -18,13 +18,13 @@
       "Dọn quái",
       "Bộc phát"
     ],
-    "likes": 4,
+    "likes": 7,
     "liked": false,
-    "downloads": 29,
+    "downloads": 94,
     "status": "published",
     "createdAt": "2026-03-19 22:31:25",
-    "updatedAt": "2026-05-24 08:12:48",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-05 03:22:17",
+    "lastLikedAt": "2026-11-24 01:30:06",
     "presetData": {
       "name": "Stephen Cumberbatch",
       "class": "Pháp Sư Tối Thượng",
@@ -37,6 +37,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/116a2ecc-49bd-4bcc-ac55-4d5b9d1dd67a/file"
+    "downloadUrl": "/api/presets/116a2ecc-49bd-4bcc-ac55-4d5b9d1dd67a/file",
+    "lastDownloadedAt": "2026-11-25 11:06:11",
+    "activityAt": "2026-11-25 11:06:11"
   }
 }

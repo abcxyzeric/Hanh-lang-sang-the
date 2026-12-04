@@ -1,0 +1,479 @@
+{
+  "exportedAt": "2026-07-26T07:15:38.913Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1785050137291",
+    "name": "Ma Pháp Thiếu Nữ / Ma Nữ",
+    "timestamp": 1785050137291,
+    "createdAt": 1785050137291,
+    "updatedAt": 1785050137291,
+    "data": {
+      "name": "Tennoji Roi",
+      "gender": "女性",
+      "age": 14,
+      "race": "__custom__",
+      "identity": "__custom__",
+      "avatar": "",
+      "attributes": {
+        "strength": 8,
+        "dexterity": 11,
+        "constitution": 13,
+        "intelligence": 15,
+        "wisdom": 14,
+        "charisma": 13
+      },
+      "backstory": "",
+      "selectedLevelMode": "custom",
+      "selectedCustomLevel": 5,
+      "selectedSpawnPoint": "Tokyo",
+      "selectedAmberSpawn": null,
+      "selectedJiuzhouSpawn": null,
+      "selectedDragonSpawn": {
+        "名称": "Tokyo",
+        "大陆": "Thế giới hiện đại",
+        "区域": "Tokyo",
+        "场所": "Tokyo",
+        "层级": "Nội địa Xà Kỳ Bát Gia / Tiền tuyến Đông Á của Học viện",
+        "地区等级": "★★★★☆",
+        "危险等级": "★★★★☆",
+        "地貌特征": "Tuyến Yamanote ôm trọn trung tâm thành phố, những tòa cao ốc Marunouchi soi bóng xuống hào nước Hoàng cung, còn ánh đèn neon Shinjuku trong đêm mưa nhuộm mặt đường thành muôn sắc màu. Khu nhà gỗ Shitamachi, phố sách cũ Kanda, biển hiệu điện tử Akihabara, dòng người Shibuya và cầu cạn ven vịnh ghép nên một đô thị nhiều tầng lớp. Hơi ẩm mùa mưa bám sát cửa tàu điện ngầm, còn ngày nắng từ đài quan sát trên cao có thể trông thấy Núi Fuji cùng bóng tàu trên vịnh Tokyo.",
+        "聚落描述": "Nhân viên văn phòng chen chúc giờ cao điểm buổi sáng, nhân viên nhà ga giơ găng tay trắng giữ trật tự, học sinh mua cơm nắm ở cửa hàng tiện lợi, shipper len lỏi qua ngõ hẹp, ông chủ quán ăn đêm nhớ rõ chỗ ngồi của khách quen. Khu ngoài chợ Tsukiji chia cá từ tờ mờ sáng, nhà xuất bản thức đêm sửa bản in thử, xưởng anime chạy tiến độ giao hàng, còn tiền thuê nhà và đi lại đè nặng lên vai người trẻ. Chuyến tàu cuối, máy bán hàng tự động, cà phê trăm yên và khách sạn con nhộng chống đỡ nhịp sống mệt mỏi của thành phố.",
+        "周边威胁": "",
+        "地点类型": "Thành phố lớn",
+        "节点ID": "city_tokyo",
+        "地图层级": 0
+      },
+      "selectedJiuzhouSect": "",
+      "class": "Ma Pháp Thiếu Nữ",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Ma Pháp Thiếu Nữ",
+      "customClassStyle": "Hệ thống lấy chủ đề Ma Pháp Thiếu Nữ. Kỹ năng tham khảo hệ thống ma pháp gắn kết điều ước với ma pháp của \"Ma Pháp Thiếu Nữ Madoka\", cây kỹ năng hai chế độ (Ma Pháp Thiếu Nữ / Ma Nữ), mỗi kỹ năng đều có hai chế độ (Ma Pháp Thiếu Nữ / Ma Nữ), kích hoạt kỹ năng của chế độ tương ứng dựa theo trạng thái của nhân vật (Ma Pháp Thiếu Nữ / Ma Nữ).",
+      "customClassWeapon": "Pháp trượng",
+      "customClassCombatStyle": "Sát thương phép",
+      "skillTree": {
+        "基础": [
+          {
+            "名称": "Đạn Mưa Bụi Sao",
+            "类型": "主动",
+            "描述": "Phóng ra làn đạn ánh sao truy đuổi kẻ địch. Ở hình thái Ma Pháp Thiếu Nữ, làn đạn ấm áp gây sát thương quang diệu và gắn [Mù Lòa]; ở hình thái Ma Nữ, làn đạn lạnh giá gây sát thương ám thực và gắn [Sợ Hãi].",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Mục tiêu cần thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị [Mù Lòa] 1 vòng; Ma Nữ: Mục tiêu cần thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị [Sợ Hãi] 1 vòng.",
+              "2": "Làn đạn có thể ngắm thêm một mục tiêu (tổng cộng 2 mục tiêu).",
+              "3": "Có thể ngắm 3 mục tiêu.",
+              "4": "Thời gian duy trì trạng thái đổi thành 2 vòng. Mục tiêu có thể thực hiện một lần miễn giảm Cảm nhận vào cuối mỗi lượt (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thành công sẽ kết thúc trạng thái sớm.",
+              "5": "Có thể ngắm 4 mục tiêu.",
+              "6": "Mục tiêu trúng đòn giảm 10 thước tốc độ di chuyển, duy trì 1 vòng.",
+              "7": "Mức giảm tốc độ tăng lên -15 thước.",
+              "8": "Có thể ngắm 5 mục tiêu.",
+              "9": "Nếu trúng ít nhất một kẻ địch, bạn nhận 1 tầng [Hy Vọng] (ở hình thái Ma Nữ nhận 1 tầng [Tuyệt Vọng]).",
+              "10": "Trạng thái duy trì 3 vòng. Mục tiêu có thể thực hiện một lần miễn giảm Cảm nhận vào cuối mỗi lượt (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thành công sẽ kết thúc sớm.",
+              "11": "Lần tung xúc xắc tấn công tiếp theo của mục tiêu trúng đòn chịu bất lợi.",
+              "12": "Mức giảm tốc độ tăng lên -20 thước.",
+              "13": "Có thể ngắm 6 mục tiêu.",
+              "14": "DC miễn giảm trạng thái +2.",
+              "15": "Ma Pháp Thiếu Nữ: Mục tiêu bị [Mù Lòa] chịu AC -2; Ma Nữ: Mục tiêu bị [Sợ Hãi] chịu kiểm định miễn giảm -2."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Chuông Tịnh Hóa",
+            "类型": "特殊",
+            "描述": "Rung chiếc chuông linh hồn để tịnh hóa diện rộng. Ở hình thái Ma Pháp Thiếu Nữ, hồi máu cho đồng minh gần đó và gỡ bỏ một trạng thái bất lợi; ở hình thái Ma Nữ, bóc tách trạng thái bất lợi khỏi đồng minh rồi hóa thành lời nguyền phóng sang kẻ địch.",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Toàn bộ đồng minh trong phạm vi 15 thước hồi 4% giới hạn sinh lực và gỡ bỏ một trạng thái bất lợi. Ma Nữ: Gỡ bỏ một trạng thái bất lợi trên một đồng minh trong phạm vi 15 thước, rồi chọn một kẻ địch trong phạm vi 30 thước; kẻ đó phải thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ chịu trạng thái đó trong 1 phút (mỗi lượt có thể thực hiện một lần miễn giảm Cảm nhận, thành công sẽ kết thúc sớm).",
+              "2": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 5%.",
+              "3": "Phạm vi tăng lên 20 thước.",
+              "4": "Tầm phóng của Ma Nữ tăng lên 60 thước.",
+              "5": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 6%.",
+              "6": "Trạng thái được gỡ bỏ có thể bao gồm Tê Liệt, Hoảng Loạn, Mê Hoặc.",
+              "7": "Ma Nữ có thể đồng thời bóc tách và phóng hai trạng thái bất lợi (cần lấy từ cùng một đồng minh).",
+              "8": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 7%.",
+              "9": "Phạm vi tăng lên 25 thước.",
+              "10": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 8%, đồng thời cung cấp thêm cho mỗi đồng minh được hồi máu lượng sinh lực tạm thời bằng 2% giới hạn sinh lực.",
+              "11": "Mục tiêu bị Ma Nữ phóng nguyền chịu kiểm định miễn giảm -2.",
+              "12": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 9%.",
+              "13": "Phạm vi tăng lên 30 thước.",
+              "14": "Ma Pháp Thiếu Nữ có thể đồng thời gỡ bỏ ba trạng thái bất lợi; Ma Nữ có thể chọn thêm một mục tiêu chịu cùng lời nguyền.",
+              "15": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 10%, sinh lực tạm thời tăng lên 5% giới hạn sinh lực; ở dạng Ma Nữ nếu kẻ địch miễn giảm thất bại, bạn nhận 1 tầng [Tuyệt Vọng] (mỗi vòng một lần)."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Ngọn Giáo Bi Thán",
+            "类型": "主动",
+            "描述": "Ngưng tụ nỗi bi thán ném ra ngọn giáo xuyên phá. Ở hình thái Ma Pháp Thiếu Nữ, ngọn giáo xuyên qua kẻ địch và để lại [Lĩnh Vực Cầu Nguyện] ngắn ngủi giúp liên tục hồi máu cho đồng minh trong vùng; ở hình thái Ma Nữ, ngọn giáo cắm rễ vào mục tiêu gây sát thương ám thực duy trì và gắn [Quấn Chặt].",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Sau khi trúng mặt đất hoặc mục tiêu, tạo ra [Lĩnh Vực Cầu Nguyện] bán kính 5 thước trong 1 vòng, đồng minh bắt đầu lượt trong khu vực này hồi 3% giới hạn sinh lực. Ma Nữ: Trúng mục tiêu gắn [Quấn Chặt] 1 vòng, đồng thời bạn nhận 1 tầng [Tuyệt Vọng] (mỗi vòng một lần).",
+              "2": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 4%.",
+              "3": "Bán kính [Lĩnh Vực Cầu Nguyện] tăng lên 10 thước.",
+              "4": "Ma Nữ: Mục tiêu bị [Quấn Chặt] giảm thêm 10 thước tốc độ di chuyển.",
+              "5": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 5%.",
+              "6": "[Lĩnh Vực Cầu Nguyện] duy trì 2 vòng.",
+              "7": "Ma Nữ: Mục tiêu bị [Quấn Chặt] chịu bất lợi khi tung xúc xắc tấn công; khi bạn gây sát thương ám thực lên mục tiêu đang bị [Quấn Chặt], bạn nhận 1 tầng [Tuyệt Vọng] (mỗi vòng một lần).",
+              "8": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 6%.",
+              "9": "Bán kính [Lĩnh Vực Cầu Nguyện] tăng lên 15 thước.",
+              "10": "Ma Nữ: Đòn tấn công tiếp theo nhắm vào mục tiêu bị [Quấn Chặt] nhận lợi thế.",
+              "11": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 7%, đồng minh trong lĩnh vực nhận 1d4 sinh lực tạm thời.",
+              "12": "[Lĩnh Vực Cầu Nguyện] duy trì 3 vòng.",
+              "13": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 8%.",
+              "14": "Ma Nữ: [Quấn Chặt] duy trì 2 vòng, mục tiêu có thể thực hiện một lần miễn giảm Sức mạnh vào cuối mỗi lượt (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thành công sẽ giải trừ sớm. Mỗi vòng khi mục tiêu chịu sát thương ám thực, bạn hồi lượng sinh lực bằng giá trị điều chỉnh Mị lực.",
+              "15": "Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 10%, bán kính lĩnh vực 20 thước; mục tiêu bị [Quấn Chặt] của Ma Nữ chịu kiểm định miễn giảm -2."
+            },
+            "阶位": "基础"
+          }
+        ],
+        "转职": [
+          {
+            "名称": "Đá Linh Hồn",
+            "类型": "职业特殊",
+            "描述": "Cơ chế cốt lõi của Ma Pháp Thiếu Nữ. Ở hình thái Ma Pháp Thiếu Nữ, viên đá tỏa sáng rực rỡ giúp sát thương quang diệu kèm thêm sát thương quang diệu phụ trội; ở hình thái Ma Nữ, viên đá vẩn đục mang lại sinh lực tạm thời dựa trên số tầng [Tuyệt Vọng], nhưng khi bị thương sẽ tích lũy thêm tầng [Tuyệt Vọng].",
+            "特殊效果": {
+              "1": "Hình thái Ma Pháp Thiếu Nữ: Khi gây sát thương quang diệu, bạn nhận 1 tầng [Hy Vọng] (tối đa 3). Mỗi tầng [Hy Vọng] giúp hiệu quả hồi máu của bạn hồi thêm 5% giới hạn sinh lực của mục tiêu. Khi chịu sát thương, bạn có thể tiêu hao 1 tầng [Hy Vọng] để giảm lượng sát thương đó đi một trị số bằng giá trị điều chỉnh Mị lực của bạn. Hình thái Ma Nữ: Khi chịu sát thương, bạn nhận 1 tầng [Tuyệt Vọng] (tối đa 3). Mỗi tầng [Tuyệt Vọng] giúp sát thương cuối cùng của sát thương ám thực bạn gây ra +5%. Khi gây sát thương ám thực, bạn có thể tiêu hao 1 tầng [Tuyệt Vọng] khiến kiểm định miễn giảm kế tiếp của mục tiêu -2. Nếu số tầng [Tuyệt Vọng] đạt 3, vào đầu lượt của bạn, bạn chịu sát thương ám thực bằng một nửa cấp độ của bạn. Nếu số tầng [Tuyệt Vọng] đạt 3, trong lượt của mình bạn có thể dùng một hành động phụ, tiêu hao toàn bộ tầng [Tuyệt Vọng] để phóng ra Tuyệt Vọng Băng Giải vào một kẻ địch trong phạm vi 30 thước: mục tiêu phải vượt qua miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại chịu sát thương ám thực bằng số tầng [Tuyệt Vọng] đã tiêu hao x 5 và bị [Sợ Hãi] 1 vòng (mục tiêu có thể lặp lại miễn giảm vào cuối mỗi lượt), thành công thì sát thương giảm nửa và không bị [Sợ Hãi]. Sau khi sử dụng, bạn lập tức gỡ bỏ hạn chế do đạt 3 tầng [Tuyệt Vọng], số tầng [Tuyệt Vọng] về 0; cơ chế chuyển hóa nguy cơ này chỉ được dùng một lần mỗi trận chiến."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Đôi Cánh Hy Vọng",
+            "类型": "主动",
+            "描述": "Tung cánh xung phong lướt qua chiến trường. Ở hình thái Ma Pháp Thiếu Nữ, để lại [Con Đường Hy Vọng] dọc lối đi giúp đồng minh tăng tốc độ; ở hình thái Ma Nữ, đôi cánh hóa thành bóng tối, cú xung phong gây sợ hãi và để lại địa hình [Vết Nứt Nguyền Rủa].",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Lối xung phong biến thành [Con Đường Hy Vọng] 1 vòng, đồng minh bước vào nhận +10 thước tốc độ di chuyển trong 1 vòng. Ma Nữ: Lối đi biến thành [Vết Nứt Nguyền Rủa] 1 vòng, tính là địa hình khó đi, kẻ địch lần đầu bước vào phải thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị [Sợ Hãi] 1 vòng.",
+              "2": "Gia thành tốc độ tăng lên +15 thước.",
+              "3": "Lối đi duy trì tới cuối lượt tiếp theo của bạn.",
+              "4": "DC miễn giảm sợ hãi từ vết nứt của Ma Nữ +1.",
+              "5": "Gia thành tốc độ tăng lên +20 thước.",
+              "6": "Đồng minh khi đứng trên Con Đường Hy Vọng nhận +1 xúc xắc tấn công.",
+              "7": "Kẻ địch trong vết nứt chịu -1 xúc xắc tấn công.",
+              "8": "Lối đi duy trì 2 vòng.",
+              "9": "Gia thành tốc độ +25 thước, DC miễn giảm vết nứt +2.",
+              "10": "Đồng minh trên Con Đường Hy Vọng nhận +1 kiểm định miễn giảm; kẻ địch trong vết nứt bị giảm nửa tốc độ di chuyển.",
+              "11": "Gia thành tốc độ +30 thước.",
+              "12": "Lối đi duy trì 3 vòng.",
+              "13": "Hiệu ứng sợ hãi từ vết nứt của Ma Nữ duy trì 2 vòng. Mục tiêu có thể thực hiện một lần miễn giảm Cảm nhận vào cuối mỗi lượt (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thành công sẽ kết thúc sợ hãi sớm.",
+              "14": "Con Đường Hy Vọng mang lại lợi thế cho lần tung xúc xắc tấn công tiếp theo của đồng minh.",
+              "15": "Ma Pháp Thiếu Nữ: Có thể tiêu hao 1 tầng [Hy Vọng] để nhân đôi tốc độ và gia thành do lối đi cung cấp; Ma Nữ: Có thể tiêu hao 1 tầng [Tuyệt Vọng] khiến kẻ địch đầu tiên trong vết nứt tự động thất bại lần miễn giảm này."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Triệu Hồi Sứ Ma",
+            "类型": "召唤",
+            "描述": "Triệu hồi sứ ma hỗ trợ chiến đấu. Ở hình thái Ma Pháp Thiếu Nữ, triệu hồi Sứ Ma Ánh Sáng giúp hồi máu cho đồng minh gần đó và quấy nhiễu kẻ địch; ở hình thái Ma Nữ, triệu hồi Sứ Ma Bóng Tối tấn công hung dữ và gắn [Chảy Máu].",
+            "召唤物名称": "Sứ Ma",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Sứ Ma Ánh Sáng mỗi lượt hồi 3% giới hạn sinh lực cho một đồng minh trong phạm vi 10 thước. Ma Nữ: Sứ Ma Bóng Tối khi đánh trúng gắn [Chảy Máu] 1 vòng, khiến mục tiêu khi chịu sát thương ám thực tăng +5% sát thương cuối cùng. Chỉ số cơ bản của sứ ma: Sinh lực = cấp độ Ma Pháp Thiếu Nữ của bạn x 5 + giá trị điều chỉnh Mị lực, AC = 13 + giá trị thuần thục, gia thành tấn công = giá trị thuần thục + giá trị điều chỉnh Mị lực, Sứ Ma Ánh Sáng gây 1d8 sát thương quang diệu, Sứ Ma Bóng Tối gây 1d8 sát thương ám thực.",
+              "2": "Lượng hồi máu của Sứ Ma Ánh Sáng tăng lên 4%.",
+              "3": "Mức tăng sát thương của [Chảy Máu] tăng lên 7%.",
+              "4": "Sứ ma nhận sinh lực tạm thời bằng giá trị điều chỉnh Mị lực của bạn x 2, AC +1.",
+              "5": "Lượng hồi máu của Sứ Ma Ánh Sáng tăng lên 5%.",
+              "6": "Mức tăng sát thương của [Chảy Máu] tăng lên 10%.",
+              "7": "Sứ Ma Ánh Sáng mỗi lượt có thể hồi máu cho hai đồng minh.",
+              "8": "Sứ Ma Bóng Tối mỗi lượt có thể tung thêm một đòn tấn công.",
+              "9": "Lượng hồi máu tăng lên 6%.",
+              "10": "Mức tăng sát thương của [Chảy Máu] tăng lên 12%.",
+              "11": "Khi triệu hồi sứ ma, bạn nhận 1 tầng [Hy Vọng] (Ma Pháp Thiếu Nữ) hoặc 1 tầng [Tuyệt Vọng] (Ma Nữ).",
+              "12": "Sứ Ma Ánh Sáng khi hồi máu sẽ kèm gỡ bỏ một trạng thái bất lợi.",
+              "13": "Mức tăng sát thương của [Chảy Máu] tăng lên 15%, đồng thời mỗi lượt mục tiêu chịu sát thương ám thực sẽ giảm 10 thước tốc độ di chuyển.",
+              "14": "Phạm vi hành động hiệu lực của sứ ma tăng lên 15 thước.",
+              "15": "Vầng sáng của Sứ Ma Ánh Sáng cung cấp giảm 2 toàn bộ sát thương; [Chảy Máu] của Sứ Ma Bóng Tối biến thành [Chảy Máu Nặng], mục tiêu khi nhận hồi máu cần thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị giảm nửa lượng hồi máu."
+            },
+            "阶位": "转职"
+          }
+        ],
+        "进阶": [
+          {
+            "名称": "Ánh Sáng Cứu Rỗi",
+            "类型": "主动",
+            "描述": "Phóng ra luồng sáng hình nón quét sạch phía trước. Ở hình thái Ma Pháp Thiếu Nữ, vừa gây sát thương kẻ địch vừa hồi máu cho đồng minh trên đường đi; ở hình thái Ma Nữ, luồng sáng chuyển thành sóng chấn động tâm linh gây sát thương tinh thần và gắn trạng thái [Hỗn Loạn].",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Hình nón 20 thước, gây sát thương quang diệu cho kẻ địch, đồng minh trên đường đi hồi 5% giới hạn sinh lực. Ma Nữ: Hình nón 20 thước gây sát thương tâm linh, kẻ địch miễn giảm Cảm nhận thất bại (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực) sẽ bị [Hỗn Loạn] 1 vòng.",
+              "2": "Lượng hồi máu tăng lên 6%.",
+              "3": "Phạm vi hình nón tăng lên 25 thước.",
+              "4": "[Hỗn Loạn] duy trì 2 vòng. Mục tiêu có thể thực hiện miễn giảm Cảm nhận vào cuối mỗi lượt, thành công sẽ kết thúc sớm.",
+              "5": "Lượng hồi máu tăng lên 7%.",
+              "6": "Ma Pháp Thiếu Nữ đồng thời cung cấp 1d8 sinh lực tạm thời cho đồng minh; Ma Nữ gắn thêm [Sợ Hãi] 1 vòng (miễn giảm Cảm nhận, DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực).",
+              "7": "Lượng hồi máu tăng lên 8%.",
+              "8": "Phạm vi hình nón tăng lên 30 thước.",
+              "9": "Lượng hồi máu tăng lên 9%, đồng thời kèm gỡ bỏ một trạng thái bất lợi.",
+              "10": "Ma Pháp Thiếu Nữ có thể tiêu hao 1 tầng [Hy Vọng] để tăng thêm +5% lượng hồi máu; Ma Nữ có thể tiêu hao 1 tầng [Tuyệt Vọng] để khi mục tiêu bị [Hỗn Loạn] tấn công đồng minh, bạn có thể phản ứng khiến nó tấn công một kẻ địch khác."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Vực Sâu Tuyệt Vọng",
+            "类型": "主动",
+            "描述": "Xé toạc một khe nứt dẫn tới vực sâu. Ở hình thái Ma Pháp Thiếu Nữ, khe nứt tạo ra trường trọng lực kéo kẻ địch về tâm và trói buộc; ở hình thái Ma Nữ, khe nứt phun trào năng lượng hắc ám gây sát thương ám thực diện rộng và tạo ra [Vùng Đất Tuyệt Vọng].",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Chỉ định một điểm tạo trường trọng lực bán kính 10 thước, kẻ địch trong phạm vi phải thực hiện một lần miễn giảm Sức mạnh (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị kéo về tâm 15 thước và bị [Trói Buộc] cho đến đầu lượt sau của bạn. Ma Nữ: Gây sát thương ám thực bán kính 10 thước và tạo ra [Vùng Đất Tuyệt Vọng] cho đến đầu lượt sau của bạn; kẻ địch bước vào hoặc bắt đầu lượt trong vùng phải thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ chịu bất lợi khi tấn công ở vòng sau.",
+              "2": "Cự ly kéo của trọng lực tăng lên 20 thước.",
+              "3": "Phạm vi tăng lên 15 thước.",
+              "4": "[Trói Buộc] duy trì 1 vòng.",
+              "5": "Ma Nữ: Khi kẻ địch trong [Vùng Đất Tuyệt Vọng] chịu sát thương ám thực, bạn hồi lượng sinh lực bằng giá trị điều chỉnh Mị lực.",
+              "6": "[Vùng Đất Tuyệt Vọng] duy trì 2 vòng.",
+              "7": "Trường trọng lực có thể tác động lên đơn vị bay và khiến chúng rơi xuống.",
+              "8": "Phạm vi tăng lên 20 thước.",
+              "9": "Ma Pháp Thiếu Nữ có thể tiêu hao 1 tầng [Hy Vọng] khiến kẻ địch trong trường trọng lực chịu bất lợi khi tấn công; Ma Nữ có thể tiêu hao 1 tầng [Tuyệt Vọng] khiến kẻ địch trong [Vùng Đất Tuyệt Vọng] bị giảm nửa tốc độ di chuyển.",
+              "10": "[Trói Buộc] của Ma Pháp Thiếu Nữ kéo dài lên 2 vòng, mục tiêu có thể thực hiện một lần miễn giảm Sức mạnh vào cuối mỗi lượt (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thành công sẽ giải trừ sớm. Khi Ma Nữ bộc phát, cứ thêm một kẻ địch trong phạm vi bạn nhận 2 điểm sinh lực tạm thời."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Vũ Khúc Vòng Tròn",
+            "类型": "特殊",
+            "描述": "Bước vào trạng thái khiêu vũ, mang kỳ tích tới xung quanh. Ở hình thái Ma Pháp Thiếu Nữ, đồng minh nhận gia thành cho kiểm định miễn giảm và xúc xắc tấn công; ở hình thái Ma Nữ, âm điệu ma mị làm suy yếu kẻ địch khiến xúc xắc tấn công và AC của chúng chịu phạt.",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Đồng minh trong phạm vi 15 thước nhận +1 kiểm định miễn giảm, +1 xúc xắc tấn công (cần tập trung, tối đa 1 phút). Ma Nữ: Kẻ địch trong phạm vi 15 thước chịu -1 xúc xắc tấn công, AC -1.",
+              "2": "Phạm vi tăng lên 20 thước.",
+              "3": "Gia thành và mức phạt tăng lên +2 / -2.",
+              "4": "Phạm vi tăng lên 25 thước.",
+              "5": "Đồng minh chịu ảnh hưởng của Ma Pháp Thiếu Nữ lần đầu gây sát thương mỗi vòng nhận 1d4 sinh lực tạm thời; kẻ địch chịu ảnh hưởng của Ma Nữ lần đầu nhận sát thương mỗi vòng bị giảm 10 thước tốc độ di chuyển.",
+              "6": "Mức phạt bổ sung của Ma Nữ: kiểm định miễn giảm -1.",
+              "7": "Phạm vi tăng lên 30 thước.",
+              "8": "Gia thành và mức phạt tăng lên +3 / -3.",
+              "9": "Ma Pháp Thiếu Nữ mỗi vòng có thể cho một đồng minh tung lại một lần miễn giảm; Ma Nữ mỗi vòng có thể khiến một kẻ địch chịu bất lợi khi tấn công.",
+              "10": "Ma Pháp Thiếu Nữ có thể tiêu hao toàn bộ tầng [Hy Vọng], mỗi tầng tăng thêm +1 gia thành (tối đa +6); Ma Nữ có thể tiêu hao toàn bộ tầng [Tuyệt Vọng], mỗi tầng tăng thêm -1 mức phạt (tối đa -6)."
+            },
+            "阶位": "进阶"
+          }
+        ],
+        "必杀": [
+          {
+            "名称": "Giai Điệu Diệt Thế",
+            "类型": "主动",
+            "描述": "Cất lên nhạc chương chung mạt. Ở hình thái Ma Pháp Thiếu Nữ, triệu hồi nốt nhạc ánh sáng nổ liên tiếp gây sát thương quang diệu và để lại dư âm hồi máu; ở hình thái Ma Nữ, nốt nhạc hóa thành đàn ong bi thán cắn xé kẻ địch và gieo rắc [Ấn Ký Tuyệt Vọng].",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Gây sát thương quang diệu bán kính 20 thước, dư âm duy trì 1 vòng, đồng minh kết thúc lượt trong khu vực hồi 5% giới hạn sinh lực. Ma Nữ: Gây sát thương ám thực bán kính 20 thước, mục tiêu nhận [Ấn Ký Tuyệt Vọng] 1 vòng, sát thương cuối cùng của bạn lên mục tiêu mang ấn ký +5%.",
+              "2": "Lượng hồi máu tăng lên 6%, tăng sát thương ấn ký +7%.",
+              "3": "Dư âm và ấn ký duy trì 2 vòng.",
+              "4": "Lượng hồi máu tăng lên 7%, tăng sát thương ấn ký +10%.",
+              "5": "Phạm vi tăng lên 25 thước.",
+              "6": "Lượng hồi máu tăng lên 8%, tăng sát thương ấn ký +12%; có thể tiêu hao 1 tầng [Tuyệt Vọng] khiến sát thương ấn ký gắn thêm [Sợ Hãi] 1 vòng (mục tiêu cần thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị [Sợ Hãi], cuối mỗi lượt có thể lặp lại lần miễn giảm này).",
+              "7": "Dư âm hồi máu đồng thời gỡ bỏ một trạng thái bất lợi; khi mục tiêu mang [Ấn Ký Tuyệt Vọng] tử vong, ấn ký lan sang một kẻ địch gần đó."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Đêm Ma Nữ",
+            "类型": "召唤",
+            "描述": "Triệu hồi huyễn ảnh của Đêm Ma Nữ trong truyền thuyết. Ở hình thái Ma Pháp Thiếu Nữ, huyễn ảnh hóa thành kết giới bảo hộ, phản sát thương và che chở cho đồng minh; ở hình thái Ma Nữ, huyễn ảnh biến thành Ma Nữ khổng lồ tung đòn tấn công điên cuồng không phân biệt.",
+            "召唤物名称": "Huyễn Ảnh Đêm Ma Nữ",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Kết giới bán kính 10 thước duy trì tới đầu lượt tiếp theo của bạn, cung cấp kháng toàn bộ sát thương (trừ tâm linh và ám thực), kẻ tấn công phải thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị [Mù Lòa] 1 vòng. Ma Nữ: Huyễn ảnh mỗi vòng tung 2 đòn tấn công vào kẻ địch ngẫu nhiên trong phạm vi 15 thước. Chỉ số huyễn ảnh: Sinh lực = cấp độ Ma Pháp Thiếu Nữ của bạn x 8 + giá trị điều chỉnh Mị lực x 3, AC = 15 + giá trị thuần thục, gia thành tấn công = giá trị thuần thục + giá trị điều chỉnh Mị lực, sát thương 2d6 + giá trị điều chỉnh Mị lực ám thực.",
+              "2": "Phạm vi kết giới tăng lên 15 thước, kháng tính đồng thời giảm sát thương tâm linh.",
+              "3": "Số lần tấn công của huyễn ảnh tăng lên 3 lần.",
+              "4": "Đồng minh trong kết giới nhận +1 kiểm định miễn giảm.",
+              "5": "Huyễn ảnh khi đánh trúng gắn thêm [Sợ Hãi] 1 vòng.",
+              "6": "Phạm vi tấn công của huyễn ảnh tăng lên 20 thước và không đánh nhầm đồng minh.",
+              "7": "Trong thời gian kết giới Ma Pháp Thiếu Nữ duy trì, có thể tiêu hao 1 tầng [Hy Vọng] để giúp một đồng minh hồi 10% giới hạn sinh lực; đòn tấn công của huyễn ảnh Ma Nữ có thể bỏ qua kháng tính mục tiêu."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Mũi Tên Nhân Quả",
+            "类型": "主动",
+            "描述": "Bắn ra một mũi tên đảo ngược nhân quả. Ở hình thái Ma Pháp Thiếu Nữ, mũi tên này tất trúng một đồng minh, hồi lượng lớn sinh lực và gỡ bỏ [Hấp Hối]; ở hình thái Ma Nữ, mũi tên xuyên thấu nhân quả gây sát thương tất trúng lên kẻ địch, nếu mục tiêu chết vì đòn này linh hồn sẽ bị lưu đày.",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Tầm bắn 15 thước, tất trúng một đồng minh có sinh lực bằng 0, hồi 25% giới hạn sinh lực và ổn định trạng thái, gỡ bỏ [Hấp Hối]. Ma Nữ: Tầm bắn 15 thước, tất trúng một kẻ địch, bỏ qua AC và vật che chắn; mục tiêu cần thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực). Nếu chết vì đòn này và miễn giảm thất bại, linh hồn của nó bị lưu đày trong 24 giờ, trong thời gian đó không thể hồi sinh bằng bất kỳ cách nào, chỉ có Thuật Ước Nguyện hoặc Thuật Thần Tích mới có thể cưỡng chế triệu hồi về.",
+              "2": "Lượng hồi máu tăng lên 30%.",
+              "3": "Tầm bắn tăng lên 30 thước.",
+              "4": "Lượng hồi máu tăng lên 35%.",
+              "5": "Mũi tên Ma Nữ gắn thêm hiệu ứng khiến lần miễn giảm tử vong tiếp theo của mục tiêu tự động thất bại.",
+              "6": "Lượng hồi máu tăng lên 40%, lượng hồi máu dư chuyển hóa thành sinh lực tạm thời.",
+              "7": "Ma Pháp Thiếu Nữ có thể sử dụng lên đồng minh có sinh lực dưới một nửa mà hiệu quả không giảm; sau khi Ma Nữ hạ gục mục tiêu, bạn có thể hồi phục một ô phép bậc thấp nhất đã tiêu hao."
+            },
+            "阶位": "必杀"
+          }
+        ],
+        "奥义": [
+          {
+            "名称": "Quy Luật Vòng Tròn · Cứu Rỗi",
+            "类型": "主动",
+            "描述": "Bước đầu khai mở một góc của Quy Luật Vòng Tròn. Ở hình thái Ma Pháp Thiếu Nữ, tạo ra lĩnh vực cứu rỗi giúp giảm mạnh sát thương đồng minh phải chịu, khi hấp hối sẽ được hút vào vòng tròn thoát chết; ở hình thái Ma Nữ, lĩnh vực hóa thành vết nứt hư vô liên tục hút sinh lực kẻ địch và gây sát thương ám thực.",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Lĩnh vực 30 thước duy trì 1 vòng, sát thương đồng minh chịu giảm một nửa, khi sinh lực giảm về 0 tự động dịch chuyển vào trong lĩnh vực và ổn định (mỗi vòng một lần). Ma Nữ: Vết nứt 30 thước duy trì 1 vòng, kẻ địch trong lĩnh vực vào đầu mỗi lượt chịu sát thương ám thực bằng 5% sinh lực tối đa, bạn hồi lượng sinh lực bằng 20% tổng sát thương.",
+              "2": "Lĩnh vực duy trì 2 vòng.",
+              "3": "Giảm sát thương của Ma Pháp Thiếu Nữ nâng lên chỉ chịu 1/4 sát thương; sát thương Ma Nữ tăng lên 8% sinh lực tối đa, bạn hồi 30%.",
+              "4": "Bán kính lĩnh vực tăng lên 40 thước.",
+              "5": "Đồng minh trong lĩnh vực Ma Pháp Thiếu Nữ miễn nhiễm tử vong, và dịch chuyển cứu hấp hối có thể kích hoạt hai lần mỗi vòng; khi vết nứt Ma Nữ hút sinh lực bạn có thể nhận thêm 1 tầng [Tuyệt Vọng]."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Lòng Thương Xót Của Ác Ma",
+            "类型": "主动",
+            "描述": "Ôm lấy sức mạnh ác ma để giáng xuống sự cứu rỗi méo mó. Ở hình thái Ma Pháp Thiếu Nữ, một lời chúc phúc giúp đòn đánh của đồng minh kèm hiệu ứng hút máu hồi phục; ở hình thái Ma Nữ, giáng lên kẻ địch [Lời Nguyền Tuyệt Vọng] không thể gỡ bỏ, liên tục gây sát thương tinh thần và giảm miễn giảm.",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Chạm vào một đồng minh, đòn tấn công đánh trúng tiếp theo của họ hồi 20% giới hạn sinh lực. Ma Nữ: Chọn một kẻ địch, kẻ đó phải thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ chịu [Lời Nguyền Tuyệt Vọng] trong 1 phút, đầu mỗi lượt chịu sát thương ám thực bằng 6% sinh lực tối đa và kiểm định miễn giảm -2; lời nguyền chỉ có thể giải trừ bằng pháp thuật bậc cao.",
+              "2": "Lượng hồi máu của lời chúc phúc tăng lên 25%.",
+              "3": "Sát thương lời nguyền tăng lên 8% sinh lực tối đa.",
+              "4": "Lượng hồi máu của lời chúc phúc tăng lên 30% và gỡ bỏ một trạng thái bất lợi; sát thương lời nguyền 10%, miễn giảm -3.",
+              "5": "Lời chúc phúc có thể đồng thời tác động lên hai đồng minh; lời nguyền không thể bị gỡ bỏ bằng phương pháp thông thường, và mỗi vòng khi gây sát thương bạn nhận 1 điểm sinh lực tạm thời."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Điều Ước Cuối Cùng",
+            "类型": "特殊",
+            "描述": "Thiêu đốt Đá Linh Hồn để thực hiện một kỳ tích. Ở hình thái Ma Pháp Thiếu Nữ, tái định hình địa hình chiến trường, hồi phục toàn bộ đồng minh và gỡ bỏ mọi trạng thái bất lợi; ở hình thái Ma Nữ, kích hoạt vụ nổ hủy diệt, đặt lại tài nguyên bản thân và xóa sạch mọi hiệu ứng ngoài [Vùng Đất Tuyệt Vọng] trong phạm vi.",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Tái định hình địa hình bán kính 30 thước quanh bạn thành Vườn Quang Diệu, toàn bộ đồng minh hồi 35% giới hạn sinh lực và gỡ bỏ mọi trạng thái bất lợi cùng lời nguyền, mỗi 1 tầng [Hy Vọng] bạn tiêu hao hồi thêm 5%, đồng thời tạo vật che chắn nửa thân. Ma Nữ: Bạn chịu sát thương ám thực không thể giảm miễn bằng 25% giới hạn sinh lực, xóa sạch toàn bộ hiệu ứng pháp thuật, môi trường và địa hình trong 60 thước (giữ lại [Vùng Đất Tuyệt Vọng]), đặt lại số tầng [Tuyệt Vọng] và tịnh hóa uế khí của Đá Linh Hồn.",
+              "2": "Lượng hồi phục của Ma Pháp Thiếu Nữ tăng lên 40%, mỗi tầng hồi thêm 8%.",
+              "3": "Phạm vi tăng lên 45 thước; tự sát thương của Ma Nữ giảm xuống 20% và hồi phục một ô phép bậc thấp nhất.",
+              "4": "Ma Pháp Thiếu Nữ hồi phục 50%, mỗi tầng thêm 10%.",
+              "5": "Địa hình của Ma Pháp Thiếu Nữ cung cấp vật che chắn toàn thân và duy trì 1 phút; tự sát thương của Ma Nữ giảm xuống 10%, sau khi xóa sạch có thể hồi phục một ô phép bậc cao đã tiêu hao."
+            },
+            "阶位": "奥义"
+          }
+        ],
+        "觉醒一": [
+          {
+            "名称": "Sự Cứu Rỗi Của Vòng Tròn",
+            "类型": "主动",
+            "阶位": "觉醒一",
+            "描述": "Giải phóng tư thái cuối cùng của Ma Pháp Thiếu Nữ, tự thân hóa thành quy luật cứu rỗi. Ở hình thái Ma Pháp Thiếu Nữ, thu nạp toàn bộ đồng minh vào vòng tròn giúp họ miễn nhiễm sát thương và tử vong; ở hình thái Ma Nữ, cưỡng chế lưu đày toàn bộ kẻ địch trong phạm vi, giam cầm chúng trong hư vô vĩnh hằng.",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Triển khai Quy Luật Vòng Tròn 1 vòng, toàn bộ đồng minh miễn nhiễm sát thương và hấp hối, cuối mỗi vòng hồi 10% giới hạn sinh lực. Ma Nữ: Lưu đày toàn bộ kẻ địch trong 60 thước trong 1 vòng, khi trở về nếu miễn giảm Cảm nhận thất bại thì sinh lực tụt xuống 1 điểm và bị [Sợ Hãi] 1 phút.",
+              "2": "Lượng hồi phục mỗi vòng cho đồng minh của Ma Pháp Thiếu Nữ tăng lên 20%; khi kẻ địch trở về từ lưu đày của Ma Nữ chịu miễn giảm -5.",
+              "3": "Thời gian lưu đày của Ma Pháp Thiếu Nữ kéo dài lên 2 vòng và đồng minh miễn nhiễm trạng thái bất lợi; Ma Nữ lưu đày 2 vòng, sinh vật bị tụt sinh lực xuống 1 khi trở về phải vượt qua miễn giảm Thể chất DC20 nếu không sẽ tử vong tức thì."
+            }
+          }
+        ],
+        "觉醒二": [
+          {
+            "名称": "Ma Nữ Phản Nghịch",
+            "类型": "主动",
+            "阶位": "觉醒二",
+            "描述": "Ôm trọn tuyệt vọng để trở thành Ma Nữ Chi Vương lật đổ trật tự. Ở hình thái Ma Pháp Thiếu Nữ, biến thân thành Thần Thánh Ma Nữ, mọi đòn tấn công gắn hiệu ứng [Xóa Sổ]; ở hình thái Ma Nữ, tiến vào hình thái Ma Nữ Chi Vương, thuộc tính tăng vọt và đòn đánh kèm ngưỡng [Tử Vong Tức Thì].",
+            "特殊效果": {
+              "1": "Ma Pháp Thiếu Nữ: Biến thân thành Thần Thánh Ma Nữ trong 1 phút, khi tấn công trúng đích mục tiêu miễn giảm Cảm nhận thất bại sẽ nhận 1 tầng [Xóa Sổ] (mỗi tầng AC -1 và miễn giảm -1, tối đa 3). Ma Nữ: Tiến vào hình thái Ma Nữ Chi Vương trong 1 phút, kiểm định Sức mạnh, Nhanh nhẹn, Thể chất nhận lợi thế, xúc xắc tấn công +3, khi chí mạng mục tiêu phải vượt qua miễn giảm Thể chất DC20 nếu không sẽ tử vong tức thì.",
+              "2": "Giới hạn [Xóa Sổ] của Ma Pháp Thiếu Nữ tăng lên 5 tầng, có thể tiêu hao toàn bộ tầng [Xóa Sổ] để gây một lần sát thương quang diệu bổ sung lên mục tiêu bằng số tầng [Xóa Sổ] tiêu hao x 10; xúc xắc tấn công của Ma Nữ +5, DC tử vong tức thì +2, mỗi lần hạ gục kéo dài hình thái thêm 1 vòng."
+            }
+          }
+        ],
+        "觉醒三": [
+          {
+            "名称": "Chương Cuối Của Tình Yêu Và Hy Vọng",
+            "类型": "主动",
+            "阶位": "觉醒三",
+            "描述": "Vượt lên ranh giới nhị nguyên, dung hợp hy vọng và tuyệt vọng làm một, viết nên quy luật vũ trụ mới. Giáng phán quyết tối thượng xuống toàn bộ đơn vị trên sân, quyết định vận mệnh cứu rỗi hay hủy diệt dựa theo tỷ lệ [Hy Vọng] và [Tuyệt Vọng] hiện tại.",
+            "特殊效果": {
+              "1": "So sánh tổng số tầng [Hy Vọng] và tổng số tầng [Tuyệt Vọng] bạn từng nhận trong trận chiến này. Nếu Hy Vọng ≥ Tuyệt Vọng: toàn bộ kẻ địch bị lưu đày tới Quy Luật Vòng Tròn, sinh lực về 0 và rơi vào ngủ đông (sau 3 lượt tỉnh lại và vô hại), toàn bộ đồng minh hồi đầy sinh lực cùng tài nguyên, nhận chúc phúc bất lão bất tử trong 1 phút. Nếu Tuyệt Vọng > Hy Vọng: toàn bộ kẻ địch tụt sinh lực về 1 điểm và chịu sát thương ám thực không thể cản phá (chết tức thì khi sinh lực bằng 1), đồng minh nhận Ác Ma Gia Hộ, lần tử vong kế tiếp lập tức hồi sinh đầy trạng thái. Sau khi dùng, bạn rơi vào suy yếu, mất toàn bộ tầng tích lũy và bị khóa chuyển đổi hình thái cho tới khi hoàn thành một lần nghỉ dài."
+            }
+          }
+        ]
+      },
+      "skillTreeForClass": "Ma Pháp Thiếu Nữ",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "Hãy tối ưu cục bộ cây kỹ năng hiện có theo phần đánh giá lối build dưới đây. Giữ nguyên định vị nghề nghiệp, tưởng tượng cốt lõi, các điểm sáng sẵn có cùng toàn bộ kỹ năng không bị góp ý chỉ đích danh; chỉ chỉnh sửa những kỹ năng thực sự cần điều chỉnh, không thiết kế lại toàn bộ cây kỹ năng, không cưỡng ép thêm vòng lặp tài nguyên, cái giá bổ sung hay chức năng đội nhóm.\n\n[Nhân vật và Nghề nghiệp]\nNữ sinh trung học cơ sở (Ma Pháp Thiếu Nữ) / Ma Pháp Thiếu Nữ / Lv.5\n\n[Đánh giá tổng thể]\nChủ đề hai hình thái rõ nét, liên kết tầng tích lũy mượt mà, có vài vấn đề nhỏ về chỉ số và cấp bậc.\n\n[Phản hồi năm chiều]\n- Quy tắc và chỉ số (20/25): Phần lớn kỹ năng tổng kết được, nhưng Tuyệt Vọng Băng Giải dùng sát thương Mị lực x cấp độ không hợp chuẩn, Thức tỉnh II thiếu lượng sát thương khi tiêu hao tầng Xóa Sổ nên không thể tổng kết bình thường.\n- Ranh giới và phản chế (14/15): Ranh giới rõ ràng, rất ít kích hoạt vô hạn; Chuông Tịnh Hóa nhận Tuyệt Vọng thiếu giới hạn mỗi vòng nhưng chưa gây mất cân bằng, nhìn chung phản chế đầy đủ.\n- Lối chơi và liên kết (17/20): Chuyển đổi hai hình thái và quản lý tầng mang lại lựa chọn chiến thuật sắc nét, chuyển đổi công thủ, hồi máu, khống chế mượt mà, trải nghiệm nổi bật.\n- Tự sự và nhập vai (19/20): Sự giằng co giữa dịu dàng của Ma Pháp Thiếu Nữ và tàn khốc của hóa Ma Nữ xuyên suốt từ đầu đến cuối, không gian lựa chọn phong phú, giàu hình ảnh, gần như chuẩn mực.\n- Trưởng thành và định vị (16/20): Phân bổ cấp bậc nhìn chung hợp lý, cảm giác sử thi cuối game tốt, nhưng Tuyệt Vọng Băng Giải bùng nổ quá sớm ở bậc Chuyển chức, Mũi Tên Nhân Quả lưu đày linh hồn bị vượt cấp ở bậc Tuyệt sát.\n\n[Trừ điểm bổ sung]\n- Không trừ điểm bổ sung\n\n[Bắt buộc giữ lại]\n- Cơ chế hai mặt của một thể tạo động lực nhập vai mạnh mẽ\n- Quản lý tầng Hy Vọng / Tuyệt Vọng mang lại trải nghiệm chuyển đổi công thủ rõ nét\n- Chủ đề Ma Pháp Thiếu Nữ Madoka ăn khớp cao độ với cây kỹ năng\n\n[Cần xử lý]\n- Sát thương giai đoạn giữa của Tuyệt Vọng Băng Giải quá cao có thể kết liễu trận đấu tức thì\n- Việc nhận Tuyệt Vọng từ Chuông Tịnh Hóa thiếu giới hạn mỗi vòng có thể cộng dồn tầng quá nhanh\n\n[Hướng chỉnh sửa]\n1. Đổi sát thương Tuyệt Vọng Băng Giải sang hệ số thấp hơn để tránh bùng nổ vượt chuẩn ở giai đoạn Chuyển chức.\n2. Bổ sung trị số rõ ràng cho sát thương cộng thêm khi tiêu hao tầng Xóa Sổ ở Thức tỉnh II để đảm bảo tổng kết bình thường.\n3. Thêm giới hạn \"mỗi vòng một lần\" cho các kỹ năng như Chuông Tịnh Hóa để tránh nhận quá nhiều tầng Tuyệt Vọng ngoài ý muốn.",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [
+        "Mềm Lòng"
+      ],
+      "customTraits": [
+        {
+          "name": "Đảo Ngược Hy Vọng Và Tuyệt Vọng",
+          "effect": "Giới hạn 1 lần mỗi trận chiến, khi hp về 0 và số tầng [Hạt Giống Ô Uế] bằng 0, căn cứ trạng thái của bạn ([Ma Pháp Thiếu Nữ] / [Ma Nữ]) để thực hiện [Kiểm định Tuyệt Vọng Tử Vong] / [Kiểm định Hy Vọng Tuyệt Cảnh] (d100, DM50). Vượt qua kiểm định sẽ hồi đầy hp và chuyển từ trạng thái [Ma Pháp Thiếu Nữ] / [Ma Nữ] sang trạng thái [Ma Nữ] / [Ma Pháp Thiếu Nữ]."
+        },
+        {
+          "name": "Điều Ước Của Ma Pháp Thiếu Nữ",
+          "effect": "Sau khi mở Đạo lộ, hành vi của bạn sẽ vô thức nghiêng về hướng Đạo lộ (ví dụ Đạo lộ [Bảo Vệ] sẽ có xu hướng bảo vệ người khác). Khi bạn ở trạng thái [Ma Pháp Thiếu Nữ], thực hiện hành vi phù hợp chủ đề Đạo lộ được +4 kiểm định và nhận lợi thế. Khi bạn ở trạng thái [Ma Nữ], ngoại hình xuất hiện đặc điểm phi nhân loại, tính cách cực đoan hóa, không tự chủ được mà theo đuổi chủ đề Đạo lộ bằng thủ đoạn cực đoan."
+        }
+      ],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Ma Pháp Thiếu Nữ: Thức Tỉnh",
+        "desc": "Bạn là một cô bé mắt xanh tóc đen dài chấm đất, tính tình vui vẻ, dịu dàng lương thiện, xuất thân từ một gia đình ba người bình thường. Cho đến trước đó không lâu bạn vẫn chỉ là một nữ sinh trung học cơ sở bình thường, nhưng vào đêm một ngày trước, bạn đã thức tỉnh sức mạnh của Ma Pháp Thiếu Nữ; mang theo nghi hoặc và băn khoăn, bạn vô thức bước sang mặt kia của thế giới này...",
+        "cardExpanded": true,
+        "tierIndex": 1
+      },
+      "starterShopSelection": [],
+      "selectedWorldview": "dragon",
+      "selectedOpening": "dragon_city_daily",
+      "customOpeningText": "",
+      "selectedCombatValueMode": "new",
+      "selectedDifficulty": "normal",
+      "customRace": {
+        "enabled": true,
+        "name": "Nữ sinh trung học cơ sở (Ma Pháp Thiếu Nữ)",
+        "trait1": {
+          "name": "Bản Chất Của Ma Pháp Thiếu Nữ",
+          "detail": "Vào khoảnh khắc trở thành Ma Pháp Thiếu Nữ, bản thân sự tồn tại của bạn đã hóa thành chính viên Đá Linh Hồn, cơ thể chỉ là cái vỏ rỗng.\nKhi chịu vết thương chí mạng khiến hp về 0, tiêu hao 1 tầng [Hạt Giống Ô Uế] để bản thân không tử vong / hấp hối / gục ngã. Nhận 1 tầng [Hạt Giống Ô Uế] khi đánh bại kẻ địch. Giới hạn [Hạt Giống Ô Uế] là 5 tầng.",
+          "negative": false
+        },
+        "trait2": {
+          "name": "Hai Mặt Một Thể",
+          "detail": "Ma Pháp Thiếu Nữ và Ma Nữ — họ là tồn tại hai mặt của cùng một thể.\nTrạng thái khởi đầu là trạng thái [Ma Pháp Thiếu Nữ]. Nếu khi ở trạng thái [Ma Pháp Thiếu Nữ] gặp phải tuyệt vọng (do GM phán định), thực hiện một lần kiểm định tuyệt vọng (d100), tăng độ khó kiểm định tùy mức độ tuyệt vọng. Nếu không vượt qua kiểm định, chuyển từ trạng thái [Ma Pháp Thiếu Nữ] sang trạng thái [Ma Nữ]. Ngược lại, nếu khi ở trạng thái [Ma Nữ] bắt gặp hy vọng (do GM phán định), thực hiện một lần kiểm định hy vọng (d100), giảm độ khó kiểm định tùy mức độ hy vọng. Nếu vượt qua kiểm định hy vọng, chuyển từ trạng thái [Ma Nữ] sang trạng thái [Ma Pháp Thiếu Nữ].",
+          "negative": false
+        }
+      },
+      "buildReview": {
+        "version": 11,
+        "result": {
+          "Tổng điểm": 86,
+          "Điểm cơ sở": 86,
+          "Điểm trừ bổ sung": {
+            "Diễn giải dài và dư thừa": {
+              "Điểm trừ": 0,
+              "Thuyết minh": "Mô tả hai hình thái tường tận nhưng cơ chế rõ ràng, không có trạng thái trùng lặp hay cơ chế đồng nghĩa, không tạo gánh nặng trên bàn chơi."
+            },
+            "Lạm cường và vượt cấp": {
+              "Điểm trừ": 0,
+              "Thuyết minh": "Cường độ và cấp bậc nhìn chung khớp nhau; tuy có chỉ số hồi máu hơi cao và thiếu tần suất Thức tỉnh, nhưng chưa hình thành vòng lặp kín hay áp chế mang tính hệ thống."
+            },
+            "Tổng điểm trừ": 0
+          },
+          "Kết luận": "Hai hình thái mượt mà, chủ đề sắc nét",
+          "Đánh giá một câu": "Ma Pháp Thiếu Nữ đan xen hy vọng và tuyệt vọng, liên kết kỹ năng xuất sắc, hồi máu hơi vượt chuẩn cấp bậc.",
+          "Chấm điểm theo chiều": {
+            "Quy tắc và chỉ số": {
+              "Điểm": 21,
+              "Tối đa": 25,
+              "Thuyết minh": "Phần lớn kỹ năng tổng kết được, nhưng hồi máu diện rộng bậc cơ bản lên tới 10% vượt mức tham chiếu bậc thấp, Mũi Tên Nhân Quả thiếu tầm bắn ban đầu ảnh hưởng tổng kết."
+            },
+            "Ranh giới và phản chế": {
+              "Điểm": 13,
+              "Tối đa": 15,
+              "Thuyết minh": "Việc nhận tầng phần lớn có giới hạn mỗi vòng, phản chế rõ ràng; Thức tỉnh I và II chưa ghi chú tần suất sử dụng nên có rủi ro dùng vô hạn."
+            },
+            "Lối chơi và liên động": {
+              "Điểm": 17,
+              "Tối đa": 20,
+              "Thuyết minh": "Chuyển đổi hai hình thái và quản lý tầng Hy Vọng / Tuyệt Vọng tạo lựa chọn công thủ rõ nét, chuyển đổi hồi máu, khống chế, sát thương mượt mà, trải nghiệm phong phú."
+            },
+            "Tự sự và nhập vai": {
+              "Điểm": 19,
+              "Tối đa": 20,
+              "Thuyết minh": "Sự giằng co giữa dịu dàng của Ma Pháp Thiếu Nữ và tàn khốc của hóa Ma Nữ xuyên suốt từ đầu đến cuối, các đặc chất như Mềm Lòng củng cố tính cách, giàu hình ảnh."
+            },
+            "Trưởng thành và định vị": {
+              "Điểm": 16,
+              "Tối đa": 20,
+              "Thuyết minh": "Phân bổ cấp bậc nhìn chung hợp lý, cảm giác sử thi cuối game tốt; lưu đày linh hồn của Mũi Tên Nhân Quả hơi sớm ở bậc Tuyệt sát nhưng có giới hạn nên vẫn chấp nhận được."
+            }
+          },
+          "Nhận xét": "Lối build Ma Pháp Thiếu Nữ của Tennoji Roi khắc họa trải nghiệm hai hình thái hy vọng và tuyệt vọng vô cùng rõ nét, chuyển đổi đời thường và chiến đấu tự nhiên, quản lý tầng mượt mà. Chỉ số hồi máu diện rộng của Chuông Tịnh Hóa và Ngọn Giáo Bi Thán hơi sớm ở bậc cơ bản, Mũi Tên Nhân Quả thiếu tầm bắn ban đầu, Thức tỉnh I và II chưa ghi chú tần suất sử dụng; những chi tiết này kéo điểm quy tắc và ranh giới xuống. Nhưng tổng thể không xảy ra vòng lặp vô hạn mang tính hệ thống hay vỡ cấp bậc, liên kết hồi máu, khống chế, bùng nổ và triệu hồi dưới hai hình thái phong phú, tưởng tượng nghề nghiệp và khí chất nhân vật cực kỳ cuốn hút. Sau khi bổ sung tầm bắn và số lần dùng, đây sẽ là bản mẫu Ma Pháp Thiếu Nữ rất chín muồi.",
+          "Điểm sáng": [
+            "Chuyển đổi hai hình thái mang lại lựa chọn chiến thuật phong phú cả công lẫn thủ",
+            "Quản lý tầng Hy Vọng và Tuyệt Vọng mang lại trải nghiệm chuyển đổi công thủ rõ nét",
+            "Tự sự chủ đề Madoka ăn khớp cao độ với cây kỹ năng, giàu hình ảnh"
+          ],
+          "Rủi ro": [
+            "Thức tỉnh I và II chưa ghi chú tần suất sử dụng có thể dẫn tới hiệu ứng cấp thần vô hạn lần",
+            "Hồi máu diện rộng bậc cơ bản 10% vượt chuẩn bậc thấp, có thể làm méo mó trận chạm trán",
+            "Mũi Tên Nhân Quả chưa cung cấp tầm bắn ban đầu, khó phán quyết ở một số tình huống"
+          ],
+          "Hướng đề xuất": [
+            "Thêm điều kiện cho hồi máu diện rộng cơ bản hoặc giảm xuống 5% để chỉ số bậc thấp khớp chuẩn cấp bậc;",
+            "Ghi chú giới hạn sử dụng như \"một lần mỗi lần nghỉ dài\" cho Thức tỉnh I và II để làm rõ tiêu hao tài nguyên;",
+            "Bổ sung tầm bắn cơ bản cho Mũi Tên Nhân Quả (ví dụ 15 thước) và làm rõ quy trình tổng kết sát thương tất trúng để tránh tranh cãi."
+          ]
+        },
+        "fingerprint": "{\"rubricVersion\":11,\"level\":5,\"worldview\":\"dragon\",\"race\":\"__custom__\",\"customRace\":{\"enabled\":true,\"name\":\"Nữ sinh trung học cơ sở (Ma Pháp Thiếu Nữ)\",\"trait1\":{\"name\":\"Bản Chất Của Ma Pháp Thiếu Nữ\",\"detail\":\"Vào khoảnh khắc trở thành Ma Pháp Thiếu Nữ, bản thân sự tồn tại của bạn đã hóa thành chính viên Đá Linh Hồn, cơ thể chỉ là cái vỏ rỗng.\\nKhi chịu vết thương chí mạng khiến hp về 0, tiêu hao 1 tầng [Hạt Giống Ô Uế] để bản thân không tử vong / hấp hối / gục ngã. Nhận 1 tầng [Hạt Giống Ô Uế] khi đánh bại kẻ địch. Giới hạn [Hạt Giống Ô Uế] là 5 tầng.\",\"negative\":false},\"trait2\":{\"name\":\"Hai Mặt Một Thể\",\"detail\":\"Ma Pháp Thiếu Nữ và Ma Nữ — họ là tồn tại hai mặt của cùng một thể.\\nTrạng thái khởi đầu là trạng thái [Ma Pháp Thiếu Nữ]. Nếu khi ở trạng thái [Ma Pháp Thiếu Nữ] gặp phải tuyệt vọng (do GM phán định), thực hiện một lần kiểm định tuyệt vọng (d100), tăng độ khó kiểm định tùy mức độ tuyệt vọng. Nếu không vượt qua kiểm định, chuyển từ trạng thái [Ma Pháp Thiếu Nữ] sang trạng thái [Ma Nữ]. Ngược lại, nếu khi ở trạng thái [Ma Nữ] bắt gặp hy vọng (do GM phán định), thực hiện một lần kiểm định hy vọng (d100), giảm độ khó kiểm định tùy mức độ hy vọng. Nếu vượt qua kiểm định hy vọng, chuyển từ trạng thái [Ma Nữ] sang trạng thái [Ma Pháp Thiếu Nữ].\",\"negative\":false}},\"identity\":\"__custom__\",\"customIdentity\":{\"enabled\":true,\"name\":\"Ma Pháp Thiếu Nữ: Thức Tỉnh\",\"desc\":\"Bạn là một cô bé mắt xanh tóc đen dài chấm đất, tính tình vui vẻ, dịu dàng lương thiện, xuất thân từ một gia đình ba người bình thường. Cho đến trước đó không lâu bạn vẫn chỉ là một nữ sinh trung học cơ sở bình thường, nhưng vào đêm một ngày trước, bạn đã thức tỉnh sức mạnh của Ma Pháp Thiếu Nữ; mang theo nghi hoặc và băn khoăn, bạn vô thức bước sang mặt kia của thế giới này...\",\"cardExpanded\":true,\"tierIndex\":1},\"className\":\"Ma Pháp Thiếu Nữ\",\"classSettings\":[\"Nghề tùy chỉnh\",\"Ma Pháp Thiếu Nữ\",\"Sát thương phép\",\"Pháp trượng\",\"Hệ thống lấy chủ đề Ma Pháp Thiếu Nữ. Kỹ năng tham khảo hệ thống ma pháp gắn kết điều ước với ma pháp của \\\"Ma Pháp Thiếu Nữ Madoka\\\", cây kỹ năng hai chế độ (Ma Pháp Thiếu Nữ / Ma Nữ), mỗi kỹ năng đều có hai chế độ (Ma Pháp Thiếu Nữ / Ma Nữ), kích hoạt kỹ năng của chế độ tương ứng dựa theo trạng thái của nhân vật (Ma Pháp Thiếu Nữ / Ma Nữ).\",\"Hãy tối ưu cục bộ cây kỹ năng hiện có theo phần đánh giá lối build dưới đây. Giữ nguyên định vị nghề nghiệp, tưởng tượng cốt lõi, các điểm sáng sẵn có cùng toàn bộ kỹ năng không bị góp ý chỉ đích danh; chỉ chỉnh sửa những kỹ năng thực sự cần điều chỉnh, không thiết kế lại toàn bộ cây kỹ năng, không cưỡng ép thêm vòng lặp tài nguyên, cái giá bổ sung hay chức năng đội nhóm.\\n\\n[Nhân vật và Nghề nghiệp]\\nNữ sinh trung học cơ sở (Ma Pháp Thiếu Nữ) / Ma Pháp Thiếu Nữ / Lv.5\\n\\n[Đánh giá tổng thể]\\nChủ đề hai hình thái rõ nét, liên kết tầng tích lũy mượt mà, có vài vấn đề nhỏ về chỉ số và cấp bậc.\\n\\n[Phản hồi năm chiều]\\n- Quy tắc và chỉ số (20/25): Phần lớn kỹ năng tổng kết được, nhưng Tuyệt Vọng Băng Giải dùng sát thương Mị lực x cấp độ không hợp chuẩn, Thức tỉnh II thiếu lượng sát thương khi tiêu hao tầng Xóa Sổ nên không thể tổng kết bình thường.\\n- Ranh giới và phản chế (14/15): Ranh giới rõ ràng, rất ít kích hoạt vô hạn; Chuông Tịnh Hóa nhận Tuyệt Vọng thiếu giới hạn mỗi vòng nhưng chưa gây mất cân bằng, nhìn chung phản chế đầy đủ.\\n- Lối chơi và liên kết (17/20): Chuyển đổi hai hình thái và quản lý tầng mang lại lựa chọn chiến thuật sắc nét, chuyển đổi công thủ, hồi máu, khống chế mượt mà, trải nghiệm nổi bật.\\n- Tự sự và nhập vai (19/20): Sự giằng co giữa dịu dàng của Ma Pháp Thiếu Nữ và tàn khốc của hóa Ma Nữ xuyên suốt từ đầu đến cuối, không gian lựa chọn phong phú, giàu hình ảnh, gần như chuẩn mực.\\n- Trưởng thành và định vị (16/20): Phân bổ cấp bậc nhìn chung hợp lý, cảm giác sử thi cuối game tốt, nhưng Tuyệt Vọng Băng Giải bùng nổ quá sớm ở bậc Chuyển chức, Mũi Tên Nhân Quả lưu đày linh hồn bị vượt cấp ở bậc Tuyệt sát.\\n\\n[Trừ điểm bổ sung]\\n- Không trừ điểm bổ sung\\n\\n[Bắt buộc giữ lại]\\n- Cơ chế hai mặt của một thể tạo động lực nhập vai mạnh mẽ\\n- Quản lý tầng Hy Vọng / Tuyệt Vọng mang lại trải nghiệm chuyển đổi công thủ rõ nét\\n- Chủ đề Ma Pháp Thiếu Nữ Madoka ăn khớp cao độ với cây kỹ năng\\n\\n[Cần xử lý]\\n- Sát thương giai đoạn giữa của Tuyệt Vọng Băng Giải quá cao có thể kết liễu trận đấu tức thì\\n- Việc nhận Tuyệt Vọng từ Chuông Tịnh Hóa thiếu giới hạn mỗi vòng có thể cộng dồn tầng quá nhanh\\n\\n[Hướng chỉnh sửa]\\n1. Đổi sát thương Tuyệt Vọng Băng Giải sang hệ số thấp hơn để tránh bùng nổ vượt chuẩn ở giai đoạn Chuyển chức.\\n2. Bổ sung trị số rõ ràng cho sát thương cộng thêm khi tiêu hao tầng Xóa Sổ ở Thức tỉnh II để đảm bảo tổng kết bình thường.\\n3. Thêm giới hạn \\\"mỗi vòng một lần\\\" cho các kỹ năng như Chuông Tịnh Hóa để tránh nhận quá nhiều tầng Tuyệt Vọng ngoài ý muốn.\"],\"traits\":[{\"name\":\"Mềm Lòng\",\"cost\":-6,\"category\":\"negative\",\"type\":\"flaw\",\"icon\":\"ri-heart-line\",\"desc\":\"你见不得别人受苦。\",\"effect\":\"哪怕是敌人的眼泪也能让你动摇，对求饶者的命中检定劣势。\",\"flavor\":\"「...算了，放你走吧。」\"}],\"customTraits\":[{\"name\":\"Đảo Ngược Hy Vọng Và Tuyệt Vọng\",\"effect\":\"Giới hạn 1 lần mỗi trận chiến, khi hp về 0 và số tầng [Hạt Giống Ô Uế] bằng 0, căn cứ trạng thái của bạn ([Ma Pháp Thiếu Nữ] / [Ma Nữ]) để thực hiện [Kiểm định Tuyệt Vọng Tử Vong] / [Kiểm định Hy Vọng Tuyệt Cảnh] (d100, DM50). Vượt qua kiểm định sẽ hồi đầy hp và chuyển từ trạng thái [Ma Pháp Thiếu Nữ] / [Ma Nữ] sang trạng thái [Ma Nữ] / [Ma Pháp Thiếu Nữ].\"},{\"name\":\"Điều Ước Của Ma Pháp Thiếu Nữ\",\"effect\":\"Sau khi mở Đạo lộ, hành vi của bạn sẽ vô thức nghiêng về hướng Đạo lộ (ví dụ Đạo lộ [Bảo Vệ] sẽ có xu hướng bảo vệ người khác). Khi bạn ở trạng thái [Ma Pháp Thiếu Nữ], thực hiện hành vi phù hợp chủ đề Đạo lộ được +4 kiểm định và nhận lợi thế. Khi bạn ở trạng thái [Ma Nữ], ngoại hình xuất hiện đặc điểm phi nhân loại, tính cách cực đoan hóa, không tự chủ được mà theo đuổi chủ đề Đạo lộ bằng thủ đoạn cực đoan.\"}],\"customExpertise\":[],\"skillTree\":{\"基础\":[{\"名称\":\"Đạn Mưa Bụi Sao\",\"类型\":\"Chủ động\",\"描述\":\"Phóng ra làn đạn ánh sao truy đuổi kẻ địch. Ở hình thái Ma Pháp Thiếu Nữ, làn đạn ấm áp gây sát thương quang diệu và gắn [Mù Lòa]; ở hình thái Ma Nữ, làn đạn lạnh giá gây sát thương ám thực và gắn [Sợ Hãi].\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Mục tiêu cần thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị [Mù Lòa] 1 vòng; Ma Nữ: Mục tiêu cần thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị [Sợ Hãi] 1 vòng.\",\"2\":\"Làn đạn có thể ngắm thêm một mục tiêu (tổng cộng 2 mục tiêu).\",\"3\":\"Có thể ngắm 3 mục tiêu.\",\"4\":\"Thời gian duy trì trạng thái đổi thành 2 vòng. Mục tiêu có thể thực hiện một lần miễn giảm Cảm nhận vào cuối mỗi lượt (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thành công sẽ kết thúc trạng thái sớm.\",\"5\":\"Có thể ngắm 4 mục tiêu.\",\"6\":\"Mục tiêu trúng đòn giảm 10 thước tốc độ di chuyển, duy trì 1 vòng.\",\"7\":\"Mức giảm tốc độ tăng lên -15 thước.\",\"8\":\"Có thể ngắm 5 mục tiêu.\",\"9\":\"Nếu trúng ít nhất một kẻ địch, bạn nhận 1 tầng [Hy Vọng] (ở hình thái Ma Nữ nhận 1 tầng [Tuyệt Vọng]).\",\"10\":\"Trạng thái duy trì 3 vòng. Mục tiêu có thể thực hiện một lần miễn giảm Cảm nhận vào cuối mỗi lượt (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thành công sẽ kết thúc sớm.\",\"11\":\"Lần tung xúc xắc tấn công tiếp theo của mục tiêu trúng đòn chịu bất lợi.\",\"12\":\"Mức giảm tốc độ tăng lên -20 thước.\",\"13\":\"Có thể ngắm 6 mục tiêu.\",\"14\":\"DC miễn giảm trạng thái +2.\",\"15\":\"Ma Pháp Thiếu Nữ: Mục tiêu bị [Mù Lòa] chịu AC -2; Ma Nữ: Mục tiêu bị [Sợ Hãi] chịu kiểm định miễn giảm -2.\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Chuông Tịnh Hóa\",\"类型\":\"Đặc biệt\",\"描述\":\"Rung chiếc chuông linh hồn để tịnh hóa diện rộng. Ở hình thái Ma Pháp Thiếu Nữ, hồi máu cho đồng minh gần đó và gỡ bỏ một trạng thái bất lợi; ở hình thái Ma Nữ, bóc tách trạng thái bất lợi khỏi đồng minh rồi hóa thành lời nguyền phóng sang kẻ địch.\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Toàn bộ đồng minh trong phạm vi 15 thước hồi 4% giới hạn sinh lực và gỡ bỏ một trạng thái bất lợi. Ma Nữ: Gỡ bỏ một trạng thái bất lợi trên một đồng minh trong phạm vi 15 thước, rồi chọn một kẻ địch trong phạm vi 30 thước; kẻ đó phải thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ chịu trạng thái đó trong 1 phút (mỗi lượt có thể thực hiện một lần miễn giảm Cảm nhận, thành công sẽ kết thúc sớm).\",\"2\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 5%.\",\"3\":\"Phạm vi tăng lên 20 thước.\",\"4\":\"Tầm phóng của Ma Nữ tăng lên 60 thước.\",\"5\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 6%.\",\"6\":\"Trạng thái được gỡ bỏ có thể bao gồm Tê Liệt, Hoảng Loạn, Mê Hoặc.\",\"7\":\"Ma Nữ có thể đồng thời bóc tách và phóng hai trạng thái bất lợi (cần lấy từ cùng một đồng minh).\",\"8\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 7%.\",\"9\":\"Phạm vi tăng lên 25 thước.\",\"10\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 8%, đồng thời cung cấp thêm cho mỗi đồng minh được hồi máu lượng sinh lực tạm thời bằng 2% giới hạn sinh lực.\",\"11\":\"Mục tiêu bị Ma Nữ phóng nguyền chịu kiểm định miễn giảm -2.\",\"12\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 9%.\",\"13\":\"Phạm vi tăng lên 30 thước.\",\"14\":\"Ma Pháp Thiếu Nữ có thể đồng thời gỡ bỏ ba trạng thái bất lợi; Ma Nữ có thể chọn thêm một mục tiêu chịu cùng lời nguyền.\",\"15\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 10%, sinh lực tạm thời tăng lên 5% giới hạn sinh lực; ở dạng Ma Nữ nếu kẻ địch miễn giảm thất bại, bạn nhận 1 tầng [Tuyệt Vọng] (mỗi vòng một lần).\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Ngọn Giáo Bi Thán\",\"类型\":\"Chủ động\",\"描述\":\"Ngưng tụ nỗi bi thán ném ra ngọn giáo xuyên phá. Ở hình thái Ma Pháp Thiếu Nữ, ngọn giáo xuyên qua kẻ địch và để lại [Lĩnh Vực Cầu Nguyện] ngắn ngủi giúp liên tục hồi máu cho đồng minh trong vùng; ở hình thái Ma Nữ, ngọn giáo cắm rễ vào mục tiêu gây sát thương ám thực duy trì và gắn [Quấn Chặt].\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Sau khi trúng mặt đất hoặc mục tiêu, tạo ra [Lĩnh Vực Cầu Nguyện] bán kính 5 thước trong 1 vòng, đồng minh bắt đầu lượt trong khu vực này hồi 3% giới hạn sinh lực. Ma Nữ: Trúng mục tiêu gắn [Quấn Chặt] 1 vòng, đồng thời bạn nhận 1 tầng [Tuyệt Vọng] (mỗi vòng một lần).\",\"2\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 4%.\",\"3\":\"Bán kính [Lĩnh Vực Cầu Nguyện] tăng lên 10 thước.\",\"4\":\"Ma Nữ: Mục tiêu bị [Quấn Chặt] giảm thêm 10 thước tốc độ di chuyển.\",\"5\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 5%.\",\"6\":\"[Lĩnh Vực Cầu Nguyện] duy trì 2 vòng.\",\"7\":\"Ma Nữ: Mục tiêu bị [Quấn Chặt] chịu bất lợi khi tung xúc xắc tấn công; khi bạn gây sát thương ám thực lên mục tiêu đang bị [Quấn Chặt], bạn nhận 1 tầng [Tuyệt Vọng] (mỗi vòng một lần).\",\"8\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 6%.\",\"9\":\"Bán kính [Lĩnh Vực Cầu Nguyện] tăng lên 15 thước.\",\"10\":\"Ma Nữ: Đòn tấn công tiếp theo nhắm vào mục tiêu bị [Quấn Chặt] nhận lợi thế.\",\"11\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 7%, đồng minh trong lĩnh vực nhận 1d4 sinh lực tạm thời.\",\"12\":\"[Lĩnh Vực Cầu Nguyện] duy trì 3 vòng.\",\"13\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 8%.\",\"14\":\"Ma Nữ: [Quấn Chặt] duy trì 2 vòng, mục tiêu có thể thực hiện một lần miễn giảm Sức mạnh vào cuối mỗi lượt (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thành công sẽ giải trừ sớm. Mỗi vòng khi mục tiêu chịu sát thương ám thực, bạn hồi lượng sinh lực bằng giá trị điều chỉnh Mị lực.\",\"15\":\"Lượng hồi máu của Ma Pháp Thiếu Nữ tăng lên 10%, bán kính lĩnh vực 20 thước; mục tiêu bị [Quấn Chặt] của Ma Nữ chịu kiểm định miễn giảm -2.\"},\"阶位\":\"Cơ bản\"}],\"转职\":[{\"名称\":\"Đá Linh Hồn\",\"类型\":\"Đặc biệt nghề nghiệp\",\"描述\":\"Cơ chế cốt lõi của Ma Pháp Thiếu Nữ. Ở hình thái Ma Pháp Thiếu Nữ, viên đá tỏa sáng rực rỡ giúp sát thương quang diệu kèm thêm sát thương quang diệu phụ trội; ở hình thái Ma Nữ, viên đá vẩn đục mang lại sinh lực tạm thời dựa trên số tầng [Tuyệt Vọng], nhưng khi bị thương sẽ tích lũy thêm tầng [Tuyệt Vọng].\",\"特殊效果\":{\"1\":\"Hình thái Ma Pháp Thiếu Nữ: Khi gây sát thương quang diệu, bạn nhận 1 tầng [Hy Vọng] (tối đa 3). Mỗi tầng [Hy Vọng] giúp hiệu quả hồi máu của bạn hồi thêm 5% giới hạn sinh lực của mục tiêu. Khi chịu sát thương, bạn có thể tiêu hao 1 tầng [Hy Vọng] để giảm lượng sát thương đó đi một trị số bằng giá trị điều chỉnh Mị lực của bạn. Hình thái Ma Nữ: Khi chịu sát thương, bạn nhận 1 tầng [Tuyệt Vọng] (tối đa 3). Mỗi tầng [Tuyệt Vọng] giúp sát thương cuối cùng của sát thương ám thực bạn gây ra +5%. Khi gây sát thương ám thực, bạn có thể tiêu hao 1 tầng [Tuyệt Vọng] khiến kiểm định miễn giảm kế tiếp của mục tiêu -2. Nếu số tầng [Tuyệt Vọng] đạt 3, vào đầu lượt của bạn, bạn chịu sát thương ám thực bằng một nửa cấp độ của bạn. Nếu số tầng [Tuyệt Vọng] đạt 3, trong lượt của mình bạn có thể dùng một hành động phụ, tiêu hao toàn bộ tầng [Tuyệt Vọng] để phóng ra Tuyệt Vọng Băng Giải vào một kẻ địch trong phạm vi 30 thước: mục tiêu phải vượt qua miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại chịu sát thương ám thực bằng số tầng [Tuyệt Vọng] đã tiêu hao x 5 và bị [Sợ Hãi] 1 vòng (mục tiêu có thể lặp lại miễn giảm vào cuối mỗi lượt), thành công thì sát thương giảm nửa và không bị [Sợ Hãi]. Sau khi sử dụng, bạn lập tức gỡ bỏ hạn chế do đạt 3 tầng [Tuyệt Vọng], số tầng [Tuyệt Vọng] về 0; cơ chế chuyển hóa nguy cơ này chỉ được dùng một lần mỗi trận chiến.\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Đôi Cánh Hy Vọng\",\"类型\":\"Chủ động\",\"描述\":\"Tung cánh xung phong lướt qua chiến trường. Ở hình thái Ma Pháp Thiếu Nữ, để lại [Con Đường Hy Vọng] dọc lối đi giúp đồng minh tăng tốc độ; ở hình thái Ma Nữ, đôi cánh hóa thành bóng tối, cú xung phong gây sợ hãi và để lại địa hình [Vết Nứt Nguyền Rủa].\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Lối xung phong biến thành [Con Đường Hy Vọng] 1 vòng, đồng minh bước vào nhận +10 thước tốc độ di chuyển trong 1 vòng. Ma Nữ: Lối đi biến thành [Vết Nứt Nguyền Rủa] 1 vòng, tính là địa hình khó đi, kẻ địch lần đầu bước vào phải thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị [Sợ Hãi] 1 vòng.\",\"2\":\"Gia thành tốc độ tăng lên +15 thước.\",\"3\":\"Lối đi duy trì tới cuối lượt tiếp theo của bạn.\",\"4\":\"DC miễn giảm sợ hãi từ vết nứt của Ma Nữ +1.\",\"5\":\"Gia thành tốc độ tăng lên +20 thước.\",\"6\":\"Đồng minh khi đứng trên Con Đường Hy Vọng nhận +1 xúc xắc tấn công.\",\"7\":\"Kẻ địch trong vết nứt chịu -1 xúc xắc tấn công.\",\"8\":\"Lối đi duy trì 2 vòng.\",\"9\":\"Gia thành tốc độ +25 thước, DC miễn giảm vết nứt +2.\",\"10\":\"Đồng minh trên Con Đường Hy Vọng nhận +1 kiểm định miễn giảm; kẻ địch trong vết nứt bị giảm nửa tốc độ di chuyển.\",\"11\":\"Gia thành tốc độ +30 thước.\",\"12\":\"Lối đi duy trì 3 vòng.\",\"13\":\"Hiệu ứng sợ hãi từ vết nứt của Ma Nữ duy trì 2 vòng. Mục tiêu có thể thực hiện một lần miễn giảm Cảm nhận vào cuối mỗi lượt (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thành công sẽ kết thúc sợ hãi sớm.\",\"14\":\"Con Đường Hy Vọng mang lại lợi thế cho lần tung xúc xắc tấn công tiếp theo của đồng minh.\",\"15\":\"Ma Pháp Thiếu Nữ: Có thể tiêu hao 1 tầng [Hy Vọng] để nhân đôi tốc độ và gia thành do lối đi cung cấp; Ma Nữ: Có thể tiêu hao 1 tầng [Tuyệt Vọng] khiến kẻ địch đầu tiên trong vết nứt tự động thất bại lần miễn giảm này.\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Triệu Hồi Sứ Ma\",\"类型\":\"Triệu hồi\",\"描述\":\"Triệu hồi sứ ma hỗ trợ chiến đấu. Ở hình thái Ma Pháp Thiếu Nữ, triệu hồi Sứ Ma Ánh Sáng giúp hồi máu cho đồng minh gần đó và quấy nhiễu kẻ địch; ở hình thái Ma Nữ, triệu hồi Sứ Ma Bóng Tối tấn công hung dữ và gắn [Chảy Máu].\",\"召唤物名称\":\"Sứ Ma\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Sứ Ma Ánh Sáng mỗi lượt hồi 3% giới hạn sinh lực cho một đồng minh trong phạm vi 10 thước. Ma Nữ: Sứ Ma Bóng Tối khi đánh trúng gắn [Chảy Máu] 1 vòng, khiến mục tiêu khi chịu sát thương ám thực tăng +5% sát thương cuối cùng. Chỉ số cơ bản của sứ ma: Sinh lực = cấp độ Ma Pháp Thiếu Nữ của bạn x 5 + giá trị điều chỉnh Mị lực, AC = 13 + giá trị thuần thục, gia thành tấn công = giá trị thuần thục + giá trị điều chỉnh Mị lực, Sứ Ma Ánh Sáng gây 1d8 sát thương quang diệu, Sứ Ma Bóng Tối gây 1d8 sát thương ám thực.\",\"2\":\"Lượng hồi máu của Sứ Ma Ánh Sáng tăng lên 4%.\",\"3\":\"Mức tăng sát thương của [Chảy Máu] tăng lên 7%.\",\"4\":\"Sứ ma nhận sinh lực tạm thời bằng giá trị điều chỉnh Mị lực của bạn x 2, AC +1.\",\"5\":\"Lượng hồi máu của Sứ Ma Ánh Sáng tăng lên 5%.\",\"6\":\"Mức tăng sát thương của [Chảy Máu] tăng lên 10%.\",\"7\":\"Sứ Ma Ánh Sáng mỗi lượt có thể hồi máu cho hai đồng minh.\",\"8\":\"Sứ Ma Bóng Tối mỗi lượt có thể tung thêm một đòn tấn công.\",\"9\":\"Lượng hồi máu tăng lên 6%.\",\"10\":\"Mức tăng sát thương của [Chảy Máu] tăng lên 12%.\",\"11\":\"Khi triệu hồi sứ ma, bạn nhận 1 tầng [Hy Vọng] (Ma Pháp Thiếu Nữ) hoặc 1 tầng [Tuyệt Vọng] (Ma Nữ).\",\"12\":\"Sứ Ma Ánh Sáng khi hồi máu sẽ kèm gỡ bỏ một trạng thái bất lợi.\",\"13\":\"Mức tăng sát thương của [Chảy Máu] tăng lên 15%, đồng thời mỗi lượt mục tiêu chịu sát thương ám thực sẽ giảm 10 thước tốc độ di chuyển.\",\"14\":\"Phạm vi hành động hiệu lực của sứ ma tăng lên 15 thước.\",\"15\":\"Vầng sáng của Sứ Ma Ánh Sáng cung cấp giảm 2 toàn bộ sát thương; [Chảy Máu] của Sứ Ma Bóng Tối biến thành [Chảy Máu Nặng], mục tiêu khi nhận hồi máu cần thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị giảm nửa lượng hồi máu.\"},\"阶位\":\"Chuyển chức\"}],\"进阶\":[{\"名称\":\"Ánh Sáng Cứu Rỗi\",\"类型\":\"Chủ động\",\"描述\":\"Phóng ra luồng sáng hình nón quét sạch phía trước. Ở hình thái Ma Pháp Thiếu Nữ, vừa gây sát thương kẻ địch vừa hồi máu cho đồng minh trên đường đi; ở hình thái Ma Nữ, luồng sáng chuyển thành sóng chấn động tâm linh gây sát thương tinh thần và gắn trạng thái [Hỗn Loạn].\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Hình nón 20 thước, gây sát thương quang diệu cho kẻ địch, đồng minh trên đường đi hồi 5% giới hạn sinh lực. Ma Nữ: Hình nón 20 thước gây sát thương tâm linh, kẻ địch miễn giảm Cảm nhận thất bại (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực) sẽ bị [Hỗn Loạn] 1 vòng.\",\"2\":\"Lượng hồi máu tăng lên 6%.\",\"3\":\"Phạm vi hình nón tăng lên 25 thước.\",\"4\":\"[Hỗn Loạn] duy trì 2 vòng. Mục tiêu có thể thực hiện miễn giảm Cảm nhận vào cuối mỗi lượt, thành công sẽ kết thúc sớm.\",\"5\":\"Lượng hồi máu tăng lên 7%.\",\"6\":\"Ma Pháp Thiếu Nữ đồng thời cung cấp 1d8 sinh lực tạm thời cho đồng minh; Ma Nữ gắn thêm [Sợ Hãi] 1 vòng (miễn giảm Cảm nhận, DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực).\",\"7\":\"Lượng hồi máu tăng lên 8%.\",\"8\":\"Phạm vi hình nón tăng lên 30 thước.\",\"9\":\"Lượng hồi máu tăng lên 9%, đồng thời kèm gỡ bỏ một trạng thái bất lợi.\",\"10\":\"Ma Pháp Thiếu Nữ có thể tiêu hao 1 tầng [Hy Vọng] để tăng thêm +5% lượng hồi máu; Ma Nữ có thể tiêu hao 1 tầng [Tuyệt Vọng] để khi mục tiêu bị [Hỗn Loạn] tấn công đồng minh, bạn có thể phản ứng khiến nó tấn công một kẻ địch khác.\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Vực Sâu Tuyệt Vọng\",\"类型\":\"Chủ động\",\"描述\":\"Xé toạc một khe nứt dẫn tới vực sâu. Ở hình thái Ma Pháp Thiếu Nữ, khe nứt tạo ra trường trọng lực kéo kẻ địch về tâm và trói buộc; ở hình thái Ma Nữ, khe nứt phun trào năng lượng hắc ám gây sát thương ám thực diện rộng và tạo ra [Vùng Đất Tuyệt Vọng].\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Chỉ định một điểm tạo trường trọng lực bán kính 10 thước, kẻ địch trong phạm vi phải thực hiện một lần miễn giảm Sức mạnh (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị kéo về tâm 15 thước và bị [Trói Buộc] cho đến đầu lượt sau của bạn. Ma Nữ: Gây sát thương ám thực bán kính 10 thước và tạo ra [Vùng Đất Tuyệt Vọng] cho đến đầu lượt sau của bạn; kẻ địch bước vào hoặc bắt đầu lượt trong vùng phải thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ chịu bất lợi khi tấn công ở vòng sau.\",\"2\":\"Cự ly kéo của trọng lực tăng lên 20 thước.\",\"3\":\"Phạm vi tăng lên 15 thước.\",\"4\":\"[Trói Buộc] duy trì 1 vòng.\",\"5\":\"Ma Nữ: Khi kẻ địch trong [Vùng Đất Tuyệt Vọng] chịu sát thương ám thực, bạn hồi lượng sinh lực bằng giá trị điều chỉnh Mị lực.\",\"6\":\"[Vùng Đất Tuyệt Vọng] duy trì 2 vòng.\",\"7\":\"Trường trọng lực có thể tác động lên đơn vị bay và khiến chúng rơi xuống.\",\"8\":\"Phạm vi tăng lên 20 thước.\",\"9\":\"Ma Pháp Thiếu Nữ có thể tiêu hao 1 tầng [Hy Vọng] khiến kẻ địch trong trường trọng lực chịu bất lợi khi tấn công; Ma Nữ có thể tiêu hao 1 tầng [Tuyệt Vọng] khiến kẻ địch trong [Vùng Đất Tuyệt Vọng] bị giảm nửa tốc độ di chuyển.\",\"10\":\"[Trói Buộc] của Ma Pháp Thiếu Nữ kéo dài lên 2 vòng, mục tiêu có thể thực hiện một lần miễn giảm Sức mạnh vào cuối mỗi lượt (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thành công sẽ giải trừ sớm. Khi Ma Nữ bộc phát, cứ thêm một kẻ địch trong phạm vi bạn nhận 2 điểm sinh lực tạm thời.\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Vũ Khúc Vòng Tròn\",\"类型\":\"Đặc biệt\",\"描述\":\"Bước vào trạng thái khiêu vũ, mang kỳ tích tới xung quanh. Ở hình thái Ma Pháp Thiếu Nữ, đồng minh nhận gia thành cho kiểm định miễn giảm và xúc xắc tấn công; ở hình thái Ma Nữ, âm điệu ma mị làm suy yếu kẻ địch khiến xúc xắc tấn công và AC của chúng chịu phạt.\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Đồng minh trong phạm vi 15 thước nhận +1 kiểm định miễn giảm, +1 xúc xắc tấn công (cần tập trung, tối đa 1 phút). Ma Nữ: Kẻ địch trong phạm vi 15 thước chịu -1 xúc xắc tấn công, AC -1.\",\"2\":\"Phạm vi tăng lên 20 thước.\",\"3\":\"Gia thành và mức phạt tăng lên +2 / -2.\",\"4\":\"Phạm vi tăng lên 25 thước.\",\"5\":\"Đồng minh chịu ảnh hưởng của Ma Pháp Thiếu Nữ lần đầu gây sát thương mỗi vòng nhận 1d4 sinh lực tạm thời; kẻ địch chịu ảnh hưởng của Ma Nữ lần đầu nhận sát thương mỗi vòng bị giảm 10 thước tốc độ di chuyển.\",\"6\":\"Mức phạt bổ sung của Ma Nữ: kiểm định miễn giảm -1.\",\"7\":\"Phạm vi tăng lên 30 thước.\",\"8\":\"Gia thành và mức phạt tăng lên +3 / -3.\",\"9\":\"Ma Pháp Thiếu Nữ mỗi vòng có thể cho một đồng minh tung lại một lần miễn giảm; Ma Nữ mỗi vòng có thể khiến một kẻ địch chịu bất lợi khi tấn công.\",\"10\":\"Ma Pháp Thiếu Nữ có thể tiêu hao toàn bộ tầng [Hy Vọng], mỗi tầng tăng thêm +1 gia thành (tối đa +6); Ma Nữ có thể tiêu hao toàn bộ tầng [Tuyệt Vọng], mỗi tầng tăng thêm -1 mức phạt (tối đa -6).\"},\"阶位\":\"Nâng cao\"}],\"必杀\":[{\"名称\":\"Giai Điệu Diệt Thế\",\"类型\":\"Chủ động\",\"描述\":\"Cất lên nhạc chương chung mạt. Ở hình thái Ma Pháp Thiếu Nữ, triệu hồi nốt nhạc ánh sáng nổ liên tiếp gây sát thương quang diệu và để lại dư âm hồi máu; ở hình thái Ma Nữ, nốt nhạc hóa thành đàn ong bi thán cắn xé kẻ địch và gieo rắc [Ấn Ký Tuyệt Vọng].\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Gây sát thương quang diệu bán kính 20 thước, dư âm duy trì 1 vòng, đồng minh kết thúc lượt trong khu vực hồi 5% giới hạn sinh lực. Ma Nữ: Gây sát thương ám thực bán kính 20 thước, mục tiêu nhận [Ấn Ký Tuyệt Vọng] 1 vòng, sát thương cuối cùng của bạn lên mục tiêu mang ấn ký +5%.\",\"2\":\"Lượng hồi máu tăng lên 6%, tăng sát thương ấn ký +7%.\",\"3\":\"Dư âm và ấn ký duy trì 2 vòng.\",\"4\":\"Lượng hồi máu tăng lên 7%, tăng sát thương ấn ký +10%.\",\"5\":\"Phạm vi tăng lên 25 thước.\",\"6\":\"Lượng hồi máu tăng lên 8%, tăng sát thương ấn ký +12%; có thể tiêu hao 1 tầng [Tuyệt Vọng] khiến sát thương ấn ký gắn thêm [Sợ Hãi] 1 vòng (mục tiêu cần thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị [Sợ Hãi], cuối mỗi lượt có thể lặp lại lần miễn giảm này).\",\"7\":\"Dư âm hồi máu đồng thời gỡ bỏ một trạng thái bất lợi; khi mục tiêu mang [Ấn Ký Tuyệt Vọng] tử vong, ấn ký lan sang một kẻ địch gần đó.\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Đêm Ma Nữ\",\"类型\":\"Triệu hồi\",\"描述\":\"Triệu hồi huyễn ảnh của Đêm Ma Nữ trong truyền thuyết. Ở hình thái Ma Pháp Thiếu Nữ, huyễn ảnh hóa thành kết giới bảo hộ, phản sát thương và che chở cho đồng minh; ở hình thái Ma Nữ, huyễn ảnh biến thành Ma Nữ khổng lồ tung đòn tấn công điên cuồng không phân biệt.\",\"召唤物名称\":\"Huyễn Ảnh Đêm Ma Nữ\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Kết giới bán kính 10 thước duy trì tới đầu lượt tiếp theo của bạn, cung cấp kháng toàn bộ sát thương (trừ tâm linh và ám thực), kẻ tấn công phải thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ bị [Mù Lòa] 1 vòng. Ma Nữ: Huyễn ảnh mỗi vòng tung 2 đòn tấn công vào kẻ địch ngẫu nhiên trong phạm vi 15 thước. Chỉ số huyễn ảnh: Sinh lực = cấp độ Ma Pháp Thiếu Nữ của bạn x 8 + giá trị điều chỉnh Mị lực x 3, AC = 15 + giá trị thuần thục, gia thành tấn công = giá trị thuần thục + giá trị điều chỉnh Mị lực, sát thương 2d6 + giá trị điều chỉnh Mị lực ám thực.\",\"2\":\"Phạm vi kết giới tăng lên 15 thước, kháng tính đồng thời giảm sát thương tâm linh.\",\"3\":\"Số lần tấn công của huyễn ảnh tăng lên 3 lần.\",\"4\":\"Đồng minh trong kết giới nhận +1 kiểm định miễn giảm.\",\"5\":\"Huyễn ảnh khi đánh trúng gắn thêm [Sợ Hãi] 1 vòng.\",\"6\":\"Phạm vi tấn công của huyễn ảnh tăng lên 20 thước và không đánh nhầm đồng minh.\",\"7\":\"Trong thời gian kết giới Ma Pháp Thiếu Nữ duy trì, có thể tiêu hao 1 tầng [Hy Vọng] để giúp một đồng minh hồi 10% giới hạn sinh lực; đòn tấn công của huyễn ảnh Ma Nữ có thể bỏ qua kháng tính mục tiêu.\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Mũi Tên Nhân Quả\",\"类型\":\"Chủ động\",\"描述\":\"Bắn ra một mũi tên đảo ngược nhân quả. Ở hình thái Ma Pháp Thiếu Nữ, mũi tên này tất trúng một đồng minh, hồi lượng lớn sinh lực và gỡ bỏ [Hấp Hối]; ở hình thái Ma Nữ, mũi tên xuyên thấu nhân quả gây sát thương tất trúng lên kẻ địch, nếu mục tiêu chết vì đòn này linh hồn sẽ bị lưu đày.\",\"特殊效果\":{\"1\":\"魔法少女：必中一名生命值0的盟友，恢复其生命值上限25%并稳定，移除[濒死]。魔女：必中一个敌人，无视AC与掩蔽；目标需进行一次感知豁免（DC=8+熟练加值+魅力调整值）。若因此死亡且豁免失败，其灵魂被放逐24小时，期间无法以任何方式复活，只有许愿术或神迹术可强制召回。\",\"2\":\"Lượng hồi máu tăng lên 30%.\",\"3\":\"Tầm bắn tăng lên 30 thước.\",\"4\":\"Lượng hồi máu tăng lên 35%.\",\"5\":\"Mũi tên Ma Nữ gắn thêm hiệu ứng khiến lần miễn giảm tử vong tiếp theo của mục tiêu tự động thất bại.\",\"6\":\"Lượng hồi máu tăng lên 40%, lượng hồi máu dư chuyển hóa thành sinh lực tạm thời.\",\"7\":\"Ma Pháp Thiếu Nữ có thể sử dụng lên đồng minh có sinh lực dưới một nửa mà hiệu quả không giảm; sau khi Ma Nữ hạ gục mục tiêu, bạn có thể hồi phục một ô phép bậc thấp nhất đã tiêu hao.\"},\"阶位\":\"Tuyệt sát\"}],\"奥义\":[{\"名称\":\"Quy Luật Vòng Tròn · Cứu Rỗi\",\"类型\":\"Chủ động\",\"描述\":\"Bước đầu khai mở một góc của Quy Luật Vòng Tròn. Ở hình thái Ma Pháp Thiếu Nữ, tạo ra lĩnh vực cứu rỗi giúp giảm mạnh sát thương đồng minh phải chịu, khi hấp hối sẽ được hút vào vòng tròn thoát chết; ở hình thái Ma Nữ, lĩnh vực hóa thành vết nứt hư vô liên tục hút sinh lực kẻ địch và gây sát thương ám thực.\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Lĩnh vực 30 thước duy trì 1 vòng, sát thương đồng minh chịu giảm một nửa, khi sinh lực giảm về 0 tự động dịch chuyển vào trong lĩnh vực và ổn định (mỗi vòng một lần). Ma Nữ: Vết nứt 30 thước duy trì 1 vòng, kẻ địch trong lĩnh vực vào đầu mỗi lượt chịu sát thương ám thực bằng 5% sinh lực tối đa, bạn hồi lượng sinh lực bằng 20% tổng sát thương.\",\"2\":\"Lĩnh vực duy trì 2 vòng.\",\"3\":\"Giảm sát thương của Ma Pháp Thiếu Nữ nâng lên chỉ chịu 1/4 sát thương; sát thương Ma Nữ tăng lên 8% sinh lực tối đa, bạn hồi 30%.\",\"4\":\"Bán kính lĩnh vực tăng lên 40 thước.\",\"5\":\"Đồng minh trong lĩnh vực Ma Pháp Thiếu Nữ miễn nhiễm tử vong, và dịch chuyển cứu hấp hối có thể kích hoạt hai lần mỗi vòng; khi vết nứt Ma Nữ hút sinh lực bạn có thể nhận thêm 1 tầng [Tuyệt Vọng].\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Lòng Thương Xót Của Ác Ma\",\"类型\":\"Chủ động\",\"描述\":\"Ôm lấy sức mạnh ác ma để giáng xuống sự cứu rỗi méo mó. Ở hình thái Ma Pháp Thiếu Nữ, một lời chúc phúc giúp đòn đánh của đồng minh kèm hiệu ứng hút máu hồi phục; ở hình thái Ma Nữ, giáng lên kẻ địch [Lời Nguyền Tuyệt Vọng] không thể gỡ bỏ, liên tục gây sát thương tinh thần và giảm miễn giảm.\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Chạm vào một đồng minh, đòn tấn công đánh trúng tiếp theo của họ hồi 20% giới hạn sinh lực. Ma Nữ: Chọn một kẻ địch, kẻ đó phải thực hiện một lần miễn giảm Cảm nhận (DC=8+giá trị thuần thục+giá trị điều chỉnh Mị lực), thất bại sẽ chịu [Lời Nguyền Tuyệt Vọng] trong 1 phút, đầu mỗi lượt chịu sát thương ám thực bằng 6% sinh lực tối đa và kiểm định miễn giảm -2; lời nguyền chỉ có thể giải trừ bằng pháp thuật bậc cao.\",\"2\":\"Lượng hồi máu của lời chúc phúc tăng lên 25%.\",\"3\":\"Sát thương lời nguyền tăng lên 8% sinh lực tối đa.\",\"4\":\"Lượng hồi máu của lời chúc phúc tăng lên 30% và gỡ bỏ một trạng thái bất lợi; sát thương lời nguyền 10%, miễn giảm -3.\",\"5\":\"Lời chúc phúc có thể đồng thời tác động lên hai đồng minh; lời nguyền không thể bị gỡ bỏ bằng phương pháp thông thường, và mỗi vòng khi gây sát thương bạn nhận 1 điểm sinh lực tạm thời.\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Điều Ước Cuối Cùng\",\"类型\":\"Đặc biệt\",\"描述\":\"Thiêu đốt Đá Linh Hồn để thực hiện một kỳ tích. Ở hình thái Ma Pháp Thiếu Nữ, tái định hình địa hình chiến trường, hồi phục toàn bộ đồng minh và gỡ bỏ mọi trạng thái bất lợi; ở hình thái Ma Nữ, kích hoạt vụ nổ hủy diệt, đặt lại tài nguyên bản thân và xóa sạch mọi hiệu ứng ngoài [Vùng Đất Tuyệt Vọng] trong phạm vi.\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Tái định hình địa hình bán kính 30 thước quanh bạn thành Vườn Quang Diệu, toàn bộ đồng minh hồi 35% giới hạn sinh lực và gỡ bỏ mọi trạng thái bất lợi cùng lời nguyền, mỗi 1 tầng [Hy Vọng] bạn tiêu hao hồi thêm 5%, đồng thời tạo vật che chắn nửa thân. Ma Nữ: Bạn chịu sát thương ám thực không thể giảm miễn bằng 25% giới hạn sinh lực, xóa sạch toàn bộ hiệu ứng pháp thuật, môi trường và địa hình trong 60 thước (giữ lại [Vùng Đất Tuyệt Vọng]), đặt lại số tầng [Tuyệt Vọng] và tịnh hóa uế khí của Đá Linh Hồn.\",\"2\":\"Lượng hồi phục của Ma Pháp Thiếu Nữ tăng lên 40%, mỗi tầng hồi thêm 8%.\",\"3\":\"Phạm vi tăng lên 45 thước; tự sát thương của Ma Nữ giảm xuống 20% và hồi phục một ô phép bậc thấp nhất.\",\"4\":\"Ma Pháp Thiếu Nữ hồi phục 50%, mỗi tầng thêm 10%.\",\"5\":\"Địa hình của Ma Pháp Thiếu Nữ cung cấp vật che chắn toàn thân và duy trì 1 phút; tự sát thương của Ma Nữ giảm xuống 10%, sau khi xóa sạch có thể hồi phục một ô phép bậc cao đã tiêu hao.\"},\"阶位\":\"Áo nghĩa\"}],\"觉醒一\":[{\"名称\":\"Sự Cứu Rỗi Của Vòng Tròn\",\"类型\":\"Chủ động\",\"阶位\":\"Thức tỉnh I\",\"描述\":\"Giải phóng tư thái cuối cùng của Ma Pháp Thiếu Nữ, tự thân hóa thành quy luật cứu rỗi. Ở hình thái Ma Pháp Thiếu Nữ, thu nạp toàn bộ đồng minh vào vòng tròn giúp họ miễn nhiễm sát thương và tử vong; ở hình thái Ma Nữ, cưỡng chế lưu đày toàn bộ kẻ địch trong phạm vi, giam cầm chúng trong hư vô vĩnh hằng.\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Triển khai Quy Luật Vòng Tròn 1 vòng, toàn bộ đồng minh miễn nhiễm sát thương và hấp hối, cuối mỗi vòng hồi 10% giới hạn sinh lực. Ma Nữ: Lưu đày toàn bộ kẻ địch trong 60 thước trong 1 vòng, khi trở về nếu miễn giảm Cảm nhận thất bại thì sinh lực tụt xuống 1 điểm và bị [Sợ Hãi] 1 phút.\",\"2\":\"Lượng hồi phục mỗi vòng cho đồng minh của Ma Pháp Thiếu Nữ tăng lên 20%; khi kẻ địch trở về từ lưu đày của Ma Nữ chịu miễn giảm -5.\",\"3\":\"Thời gian lưu đày của Ma Pháp Thiếu Nữ kéo dài lên 2 vòng và đồng minh miễn nhiễm trạng thái bất lợi; Ma Nữ lưu đày 2 vòng, sinh vật bị tụt sinh lực xuống 1 khi trở về phải vượt qua miễn giảm Thể chất DC20 nếu không sẽ tử vong tức thì.\"}}],\"觉醒二\":[{\"名称\":\"Ma Nữ Phản Nghịch\",\"类型\":\"Chủ động\",\"阶位\":\"Thức tỉnh II\",\"描述\":\"Ôm trọn tuyệt vọng để trở thành Ma Nữ Chi Vương lật đổ trật tự. Ở hình thái Ma Pháp Thiếu Nữ, biến thân thành Thần Thánh Ma Nữ, mọi đòn tấn công gắn hiệu ứng [Xóa Sổ]; ở hình thái Ma Nữ, tiến vào hình thái Ma Nữ Chi Vương, thuộc tính tăng vọt và đòn đánh kèm ngưỡng [Tử Vong Tức Thì].\",\"特殊效果\":{\"1\":\"Ma Pháp Thiếu Nữ: Biến thân thành Thần Thánh Ma Nữ trong 1 phút, khi tấn công trúng đích mục tiêu miễn giảm Cảm nhận thất bại sẽ nhận 1 tầng [Xóa Sổ] (mỗi tầng AC -1 và miễn giảm -1, tối đa 3). Ma Nữ: Tiến vào hình thái Ma Nữ Chi Vương trong 1 phút, kiểm định Sức mạnh, Nhanh nhẹn, Thể chất nhận lợi thế, xúc xắc tấn công +3, khi chí mạng mục tiêu phải vượt qua miễn giảm Thể chất DC20 nếu không sẽ tử vong tức thì.\",\"2\":\"Giới hạn [Xóa Sổ] của Ma Pháp Thiếu Nữ tăng lên 5 tầng, có thể tiêu hao toàn bộ tầng [Xóa Sổ] để gây một lần sát thương quang diệu bổ sung lên mục tiêu bằng số tầng [Xóa Sổ] tiêu hao x 10; xúc xắc tấn công của Ma Nữ +5, DC tử vong tức thì +2, mỗi lần hạ gục kéo dài hình thái thêm 1 vòng.\"}}],\"觉醒三\":[{\"名称\":\"Chương Cuối Của Tình Yêu Và Hy Vọng\",\"类型\":\"Chủ động\",\"阶位\":\"Thức tỉnh III\",\"描述\":\"Vượt lên ranh giới nhị nguyên, dung hợp hy vọng và tuyệt vọng làm một, viết nên quy luật vũ trụ mới. Giáng phán quyết tối thượng xuống toàn bộ đơn vị trên sân, quyết định vận mệnh cứu rỗi hay hủy diệt dựa theo tỷ lệ [Hy Vọng] và [Tuyệt Vọng] hiện tại.\",\"特殊效果\":{\"1\":\"So sánh tổng số tầng [Hy Vọng] và tổng số tầng [Tuyệt Vọng] bạn từng nhận trong trận chiến này. Nếu Hy Vọng ≥ Tuyệt Vọng: toàn bộ kẻ địch bị lưu đày tới Quy Luật Vòng Tròn, sinh lực về 0 và rơi vào ngủ đông (sau 3 lượt tỉnh lại và vô hại), toàn bộ đồng minh hồi đầy sinh lực cùng tài nguyên, nhận chúc phúc bất lão bất tử trong 1 phút. Nếu Tuyệt Vọng > Hy Vọng: toàn bộ kẻ địch tụt sinh lực về 1 điểm và chịu sát thương ám thực không thể cản phá (chết tức thì khi sinh lực bằng 1), đồng minh nhận Ác Ma Gia Hộ, lần tử vong kế tiếp lập tức hồi sinh đầy trạng thái. Sau khi dùng, bạn rơi vào suy yếu, mất toàn bộ tầng tích lũy và bị khóa chuyển đổi hình thái cho tới khi hoàn thành một lần nghỉ dài.\"}}]}}",
+        "bonusRP": 10,
+        "bonusAttributePoints": 2
+      }
+    }
+  }
+}

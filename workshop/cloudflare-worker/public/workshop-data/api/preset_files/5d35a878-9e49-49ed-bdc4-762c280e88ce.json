@@ -9,7 +9,7 @@
     "updatedAt": 1773947529616,
     "data": {
       "name": "Rimuru Tempest",
-      "gender": "Không",
+      "gender": "无",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới Thành Cảng Vách Hoàn Uyên · bờ biển ngoại vi",
       "class": "Ma Vương · Rimuru",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Ma Vương · Rimuru",
       "customClassStyle": "Rimuru, Ma Vương, kỹ năng tối thượng",
       "customClassWeapon": "Long Ma Đao / vũ khí mô phỏng / vũ khí khái niệm",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Biến hình cơ thể",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tận dụng đặc tính của slime để tự do thay đổi hình dạng cơ thể, né tránh sát thương hoặc xuyên qua địa hình.",
             "特殊效果": {
               "1": "Chủ động mở. Trong hiệp này AC+2, đồng thời có kháng tính lợi thế với sát thương cùn.",
@@ -55,11 +55,11 @@
               "14": "Chủ động mở. Trong hiệp này AC+6, miễn dịch trọng kích, miễn dịch bắt giữ; có thể xuyên qua địa hình hẹp.",
               "15": "Chủ động mở. Trong hiệp này AC+7, miễn dịch trọng kích, miễn dịch bắt giữ, sát thương vật lý phải chịu giảm một nửa."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Cảm nhận ma lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nhạy bén cảm nhận dòng chảy ma lực xung quanh. Đây là năng lực then chốt khi thăm dò và trinh sát.",
             "特殊效果": {
               "1": "Kiểm định Cảm nhận (Phát giác) +1, có thể cảm nhận phản ứng ma lực trong phạm vi 30 feet ngoài tầm nhìn.",
@@ -78,11 +78,11 @@
               "14": "Kiểm định Cảm nhận (Phát giác) +7, có thể cảm nhận phản ứng ma lực trong phạm vi 100 feet ngoài tầm nhìn; nhìn thấu vị trí cụ thể của đơn vị tàng hình.",
               "15": "Kiểm định Cảm nhận (Phát giác) +8, cảm nhận 360 độ toàn phương vị, miễn dịch đột kích."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Tự tái sinh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tiêu hao ma lực để tăng tốc phân bào và tu sửa vết thương. Đây là năng lực cốt lõi để duy trì chiến đấu.",
             "特殊效果": {
               "1": "Mỗi trận 1 lần, dùng hành động bổ sung để hồi phục sinh mệnh bằng 1d6 + hiệu chỉnh Thể chất.",
@@ -101,11 +101,11 @@
               "14": "Mỗi trận 5 lần, dùng hành động bổ sung để hồi phục sinh mệnh bằng 4d10 + hiệu chỉnh Thể chất và hồi phục 15% sinh mệnh tối đa; xóa hai trạng thái tiêu cực bất kỳ.",
               "15": "Mỗi trận 5 lần, dùng hành động bổ sung để hồi phục sinh mệnh bằng 4d10 + hiệu chỉnh Thể chất và hồi phục 20% sinh mệnh tối đa. Xóa toàn bộ trạng thái tiêu cực."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Hắc Lôi · Nhất Thiểm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Quấn hắc lôi quanh thân, hóa thành tia chớp đen lao tới. Dùng để mở đầu bằng xung phong và gây tê liệt.",
             "特殊效果": {
               "1": "Xung phong tới mục tiêu trong phạm vi 30 feet và tiến hành cận chiến. Sau khi trúng đòn, buộc mục tiêu miễn trừ Thể chất; nếu thất bại thì [Tê liệt] 1 hiệp.",
@@ -124,13 +124,13 @@
               "14": "Sau khi trúng đòn, gây 80% sát thương lan điện lên kẻ địch trong phạm vi 5 feet quanh mục tiêu; kiểm định sát thương +2, sát thương kế tiếp nhận tăng thêm 20%. Sau khi trúng đòn, buộc mục tiêu miễn trừ Thể chất; nếu thất bại thì [Tê liệt] 3 hiệp.",
               "15": "Sau khi trúng đòn, gây 100% sát thương lan điện lên kẻ địch trong phạm vi 5 feet quanh mục tiêu; kiểm định sát thương +2, sát thương kế tiếp nhận tăng thêm 20%. Sau khi trúng đòn, buộc mục tiêu miễn trừ Thể chất; nếu thất bại thì [Tê liệt] 3 hiệp."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Gia tốc tư duy",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nâng tốc độ tư duy lên gấp trăm lần, như thể thời gian chậm lại. Dùng để ứng phó với các đòn tấn công tốc độ cực cao.",
             "特殊效果": {
               "1": "Chủ động mở. Trong hiệp này, miễn trừ Nhanh nhẹn có lợi thế, đồng thời phản ứng tăng thêm 1 lần.",
@@ -149,20 +149,20 @@
               "14": "Chủ động mở. Trong hiệp này, miễn trừ Nhanh nhẹn có lợi thế, đồng thời phản ứng tăng thêm 4 lần; kiểm định Trí lực +8; miễn dịch khống chế tinh thần.",
               "15": "Chủ động mở, kéo dài 2 hiệp. Miễn trừ Nhanh nhẹn có lợi thế, phản ứng vô hạn; kiểm định Trí lực +10."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Đại Hiền Giả · Tự động diễn toán",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Giao việc diễn toán chiến đấu cho Đại Hiền Giả quản lý, cung cấp hỗ trợ chiến thuật.",
             "特殊效果": {
               "1": "Bị động: hiệu chỉnh Trí lực của bạn có thể cộng vào kiểm định tiên công. Mỗi trận 1 lần, khi tấn công trượt, có thể yêu cầu Đại Hiền Giả hiệu chỉnh và tung xúc xắc lại."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Ngục Hắc Viêm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dung hợp ngọn lửa ma pháp với hắc lôi, phóng thích vào khu vực chỉ định để tạo thành vùng hắc viêm. Có thể phối hợp với hơi thở của hình chiếu để phong tỏa khu vực.",
             "特殊效果": {
               "1": "Chọn một khu vực bán kính 10 feet để tạo [Ngục Hắc Viêm], kéo dài 2 hiệp. Kẻ địch trong khu vực bị bất lợi khi miễn trừ Nhanh nhẹn; đầu hiệp chịu sát thương lửa phụ tương đương hiệu chỉnh Trí lực của bạn.",
@@ -181,13 +181,13 @@
               "14": "Bán kính [Ngục Hắc Viêm] mở rộng tới 15 feet. Kẻ địch đi vào khu vực phải miễn trừ Thể chất; nếu thất bại thì tốc độ di chuyển giảm một nửa, sát thương phải chịu +40%.",
               "15": "Kẻ địch đi vào khu vực phải miễn trừ Thể chất; nếu thất bại thì tốc độ di chuyển giảm một nửa, sát thương phải chịu +40%. Khi phóng thích lên kẻ địch đang ở trạng thái [Tê liệt], lập tức kích nổ khu vực để gây một lần sát thương hỗn hợp lôi hỏa cực lớn (300%) và làm mới số hiệp của mọi trạng thái tiêu cực."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Vua Bạo Thực · Hấp thu",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Triển khai kết giới bạo thực, hấp thu các đòn tấn công ma lực xung quanh. Chuyển hóa sát thương ma pháp thành ma lực hoặc sinh mệnh của bản thân.",
             "特殊效果": {
               "1": "Phản ứng. Hấp thu 30% sát thương ma pháp đơn lẻ và hồi phục lượng sinh mệnh tương đương.",
@@ -201,11 +201,11 @@
               "9": "Phản ứng. Hấp thu 70% sát thương ma pháp đơn lẻ và hồi phục lượng sinh mệnh tương đương.",
               "10": "Phản ứng. Hấp thu 80% sát thương ma pháp đơn lẻ và hồi phục lượng sinh mệnh tương đương. Nếu bị tràn, phần tràn được lưu lại để tăng sát thương cho đòn tấn công kế tiếp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Long Ma Đao · Khai nhận",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Triệu hồi Long Ma Đao, bước vào tư thế cận chiến. Khiến đòn đánh thường chuyển thành tấn công thái đao và hưởng cộng thêm Nhanh nhẹn.",
             "特殊效果": {
               "1": "Triệu hồi Long Ma Đao kéo dài 3 hiệp. Trong thời gian này, xúc xắc sát thương đòn đánh thường trở thành 1d8 (chém), kiểm định trúng đòn +1. Có thể dùng kỹ năng hệ [Long Ma Đao].",
@@ -219,11 +219,11 @@
               "9": "Triệu hồi Long Ma Đao kéo dài 7 hiệp. Trong thời gian này, xúc xắc sát thương đòn đánh thường trở thành 3d12 (chém), kiểm định trúng đòn +5. Tỷ lệ bạo kích +15%.",
               "10": "Triệu hồi Long Ma Đao kéo dài 8 hiệp. Trong thời gian này, xúc xắc sát thương đòn đánh thường trở thành 4d12 (chém), kiểm định trúng đòn +5. Tỷ lệ bạo kích +15%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Long Ma Đao · Hắc viêm trảm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trong trạng thái khai nhận, phủ sức mạnh bạo thực và hắc viêm lên thân đao để xử quyết kẻ địch đang ở trong Ngục Hắc Viêm.",
             "特殊效果": {
               "1": "Cần dùng trong trạng thái [Long Ma Đao · Khai nhận]. Phát động một nhát chém dữ dội lên đơn thể; nếu mục tiêu đang ở trong địa hình [Ngục Hắc Viêm], sát thương tăng 10%.",
@@ -237,13 +237,13 @@
               "9": "Cần dùng trong trạng thái [Long Ma Đao · Khai nhận]. Phát động một nhát chém dữ dội lên đơn thể; nếu mục tiêu đang ở trong địa hình [Ngục Hắc Viêm], sát thương tăng 70%. Đồng thời tạo địa hình [Vực Hắc Viêm]. Sau khi trúng đòn, kèm thêm [Ma năng xé rách]: lần kế tiếp mục tiêu chịu sát thương ma pháp, sát thương cuối cùng của lần đó tăng 40%.",
               "10": "Cần dùng trong trạng thái [Long Ma Đao · Khai nhận]. Phát động một nhát chém dữ dội lên đơn thể; nếu mục tiêu đang ở trong địa hình [Ngục Hắc Viêm], sát thương tăng 70%. Đồng thời tạo địa hình [Vực Hắc Viêm]. Sau khi trúng đòn, kèm thêm [Ma năng xé rách]: lần kế tiếp mục tiêu chịu sát thương ma pháp, sát thương cuối cùng của lần đó tăng 60%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Cơn thịnh nộ của thần",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đòn đánh quang học vật lý lợi dụng giọt nước phản xạ ánh mặt trời. Một cuộc xử quyết không tiếng động.",
             "特殊效果": {
               "1": "Dẫn 1 hiệp. Khi hiệp kế tiếp bắt đầu, gây 5 đoạn sát thương quang huy/xuyên 6d10 lên kẻ địch trong tầm nhìn. Bỏ qua AC, chỉ có thể miễn trừ Nhanh nhẹn.",
@@ -254,11 +254,11 @@
               "6": "Gây 24 đoạn sát thương quang huy/xuyên 10d10 lên kẻ địch trong tầm nhìn. Bỏ qua AC, chỉ có thể miễn trừ Nhanh nhẹn. Nếu mục tiêu chưa phát giác bạn, chắc chắn trọng kích.",
               "7": "Gây 24 đoạn sát thương quang huy/xuyên 12d12 lên kẻ địch trong tầm nhìn. Bỏ qua AC, chỉ có thể miễn trừ Nhanh nhẹn. Nếu mục tiêu chưa phát giác bạn, chắc chắn trọng kích. Sau khi mỗi chùm sáng hạ sát kẻ địch, phần sát thương tràn của lần đó sẽ khúc xạ sang kẻ địch gần nhất khác."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Tạo thuốc hồi phục hoàn toàn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tạo ra thuốc hồi phục cấp cao nhất trong cơ thể. Phương thức tự cấp cứu tối thượng.",
             "特殊效果": {
               "1": "Tiêu hao toàn bộ ma lực còn lại, mỗi trận chiến giới hạn 1 lần. Hồi phục 50% sinh mệnh tối đa của bản thân, xóa toàn bộ trạng thái tiêu cực.",
@@ -269,11 +269,11 @@
               "6": "Tiêu hao toàn bộ ma lực còn lại, mỗi trận chiến giới hạn 2 lần. Hồi phục 100% sinh mệnh tối đa của bản thân, xóa toàn bộ trạng thái tiêu cực.",
               "7": "Tiêu hao một nửa ma lực còn lại, mỗi trận chiến giới hạn 3 lần. Hồi phục 100% sinh mệnh tối đa của bản thân, xóa toàn bộ trạng thái tiêu cực."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Vua Bão Tố · Triệu hồi hình chiếu Veldora",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Triệu hồi hình chiếu ma lực của người bạn thân Veldora để phối hợp chiến đấu.",
             "召唤物名称": "Hình chiếu Veldora",
             "特殊效果": {
@@ -285,13 +285,13 @@
               "6": "Triệu hồi hình chiếu Veldora, kéo dài 3 hiệp. Hình chiếu mỗi hiệp ngẫu nhiên phóng thích [Hơi thở Bão Tố] (4d8 sát thương sét).",
               "7": "Triệu hồi hình chiếu Veldora, kéo dài 3 hiệp. Hình chiếu mỗi hiệp ngẫu nhiên phóng thích [Hơi thở Bão Tố] (4d10 sát thương sét)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Bá khí Ma Vương",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phóng thích toàn công suất uy áp của Ma Vương, chấn vỡ không gian và áp chế toàn bộ kẻ địch trên chiến trường.",
             "特殊效果": {
               "1": "Toàn bộ kẻ địch trên sân tiến hành miễn trừ Thể chất; nếu thất bại thì [Chấn nhiếp] 1 hiệp, nếu thành công thì [Run sợ] 2 hiệp. Đồng thời gây 5d10 sát thương tinh thần.",
@@ -300,11 +300,11 @@
               "4": "Toàn bộ kẻ địch trên sân tiến hành miễn trừ Thể chất; nếu thất bại thì [Chấn nhiếp] 2 hiệp, nếu thành công thì [Run sợ] 3 hiệp. Đồng thời gây 8d10 sát thương tinh thần. DC miễn trừ +3.",
               "5": "Toàn bộ kẻ địch trên sân tiến hành miễn trừ Thể chất; nếu thất bại thì [Tê liệt] 2 hiệp, nếu thành công thì [Run sợ] 3 hiệp. Đồng thời gây 10d10 sát thương tinh thần. DC miễn trừ +4."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Vua Trí Tuệ · Giải phóng quyền năng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Phát huy năng lực diễn toán tới cực hạn, cường hóa toàn diện.",
             "特殊效果": {
               "1": "Toàn bộ kiểm định thuộc tính +2. DC miễn trừ của mọi kỹ năng +2.",
@@ -313,11 +313,11 @@
               "4": "Toàn bộ kiểm định thuộc tính +4. Mỗi hiệp tự động nhận hiệu ứng [Đại Hiền Giả · Tự động diễn toán] ở cấp này. DC miễn trừ của mọi kỹ năng +8.",
               "5": "Toàn bộ kiểm định thuộc tính +5. Bạn luôn ở trong trạng thái [Gia tốc tư duy]. DC miễn trừ của mọi kỹ năng +10."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Vua Thệ Ước · Uriel",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Sự chi phối và cách tuyệt không gian tuyệt đối. Phòng ngự vô địch.",
             "特殊效果": {
               "1": "Chủ động mở. Bạn và đồng minh trong phạm vi 10 feet quanh bạn miễn dịch mọi sát thương, kéo dài 1 hiệp. Mỗi kỳ nghỉ dài 1 lần.",
@@ -326,14 +326,14 @@
               "4": "Chủ động mở. Bạn và đồng minh trong phạm vi 10 feet quanh bạn miễn dịch mọi sát thương, kéo dài 2 hiệp. Khi kết thúc, hồi phục 20% sinh mệnh cho mọi người được hưởng hiệu ứng. Mỗi kỳ nghỉ dài 2 lần.",
               "5": "Chủ động mở. Bạn và đồng minh trong phạm vi 10 feet quanh bạn miễn dịch mọi sát thương, kéo dài 2 hiệp. Khi kết thúc, hồi phục 20% sinh mệnh cho mọi người được hưởng hiệu ứng. Mỗi kỳ nghỉ dài 3 lần."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Vua Bạo Thực · Kẻ Nuốt Chửng",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Đòn tối thượng nuốt chửng sạch mọi thứ. Phối hợp với kỹ năng khống chế để kết liễu.",
             "特殊效果": {
               "1": "Gây sát thương cực lớn lên mục tiêu đơn thể. Nếu sinh mệnh mục tiêu thấp hơn 20%, trực tiếp xử quyết (bỏ qua kháng tính và vô địch). Sau khi nuốt chửng thành công, hồi phục toàn bộ sinh mệnh và trạng thái của bản thân.",
@@ -345,8 +345,8 @@
         "觉醒二": [
           {
             "名称": "Giải phóng Long chủng",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "Giải phóng chân dạng của 'long ma niêm tính tinh thần thể'. Thể hình lớn hơn, thuộc tính tăng vọt và nhận long uy.",
             "特殊效果": {
               "1": "Biến thân thành hình thái long ma, kiểm định Sức mạnh và Thể chất +15, mỗi hiệp hồi phục 10% sinh mệnh. Đòn đánh thường kèm sát thương lan hắc lôi phạm vi lớn (tức cộng thêm toàn sát thương 500%); mỗi hiệp kẻ địch phải qua một lần kiểm định uy hiếp (Thể chất).",
@@ -357,8 +357,8 @@
         "觉醒三": [
           {
             "名称": "Thần Hư Không",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "Năng lực tối thượng [Azathoth]. Nắm giữ quyền năng thần thánh của hư vô và hỗn độn.",
             "特殊效果": {
               "1": "Mỗi trận 1 lần. Tiêu hao toàn bộ năng lượng. Chọn một mục: 1. xóa bỏ hoàn toàn một tồn tại phi thần tính trong tầm nhìn; 2. tái tạo môi trường xung quanh (thay đổi địa mạo, pháp tắc); 3. hồi phục hoàn toàn mọi trạng thái của bản thân và nhận tăng sát thương 1000%."

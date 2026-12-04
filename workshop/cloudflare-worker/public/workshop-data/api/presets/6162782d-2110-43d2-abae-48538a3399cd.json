@@ -17,13 +17,13 @@
       "Đơn mục tiêu",
       "Hỗ trợ"
     ],
-    "likes": 4,
+    "likes": 11,
     "liked": false,
-    "downloads": 38,
+    "downloads": 163,
     "status": "published",
     "createdAt": "2026-03-30 22:10:53",
-    "updatedAt": "2026-05-25 07:11:10",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-12 08:58:03",
+    "lastLikedAt": "2026-11-29 14:17:00",
     "presetData": {
       "name": "「Bậc Thầy Rối」",
       "class": "Bậc Thầy Rối",
@@ -34,6 +34,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/6162782d-2110-43d2-abae-48538a3399cd/file"
+    "downloadUrl": "/api/presets/6162782d-2110-43d2-abae-48538a3399cd/file",
+    "lastDownloadedAt": "2026-12-03 17:55:24",
+    "activityAt": "2026-12-03 17:55:24"
   }
 }

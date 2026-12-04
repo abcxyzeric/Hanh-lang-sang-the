@@ -18,13 +18,13 @@
       "Bộc phát",
       "Thao tác"
     ],
-    "likes": 7,
+    "likes": 10,
     "liked": false,
-    "downloads": 12,
+    "downloads": 32,
     "status": "published",
     "createdAt": "2026-03-30 11:58:32",
-    "updatedAt": "2026-05-12 04:24:10",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 09:55:55",
+    "lastLikedAt": "2026-06-30 12:01:26",
     "presetData": {
       "name": "Liệt Tiểu Long",
       "gender": "Nam",
@@ -485,6 +485,8 @@
         }
       }
     },
-    "downloadUrl": "/api/presets/8e5dffd0-7c2b-4798-af37-31ce1190091c/file"
+    "downloadUrl": "/api/presets/8e5dffd0-7c2b-4798-af37-31ce1190091c/file",
+    "lastDownloadedAt": "2026-10-13 22:04:32",
+    "activityAt": "2026-10-13 22:04:32"
   }
 }

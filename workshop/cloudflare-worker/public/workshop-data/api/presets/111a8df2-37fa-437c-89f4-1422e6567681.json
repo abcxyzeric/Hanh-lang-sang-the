@@ -3,8 +3,8 @@
   "preset": {
     "id": "111a8df2-37fa-437c-89f4-1422e6567681",
     "ownerId": "1466649975227154432",
-    "ownerName": "lianka",
-    "author": "lianka",
+    "ownerName": "Lianka",
+    "author": "Lianka",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1466649975227154432/353c96e5e420daa07dff605dae22ad29.png?size=128",
     "name": "Rút Đao",
     "title": "Rút Đao",
@@ -17,13 +17,13 @@
       "Đơn mục tiêu",
       "Cơ chế"
     ],
-    "likes": 7,
+    "likes": 19,
     "liked": false,
-    "downloads": 206,
+    "downloads": 548,
     "status": "published",
     "createdAt": "2026-03-15 15:41:30",
-    "updatedAt": "2026-05-25 01:58:49",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 04:25:18",
+    "lastLikedAt": "2026-11-18 16:55:06",
     "presetData": {
       "name": "Vas",
       "class": "Kiếm khách rút đao",
@@ -34,6 +34,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/111a8df2-37fa-437c-89f4-1422e6567681/file"
+    "downloadUrl": "/api/presets/111a8df2-37fa-437c-89f4-1422e6567681/file",
+    "lastDownloadedAt": "2026-12-01 21:39:14",
+    "activityAt": "2026-12-01 21:39:14"
   }
 }

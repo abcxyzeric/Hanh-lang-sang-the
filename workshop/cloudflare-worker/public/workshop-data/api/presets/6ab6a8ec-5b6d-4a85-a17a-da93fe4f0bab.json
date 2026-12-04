@@ -13,13 +13,13 @@
     "className": "Nữ tu",
     "race": "Chủng tinh linh rừng",
     "tags": [],
-    "likes": 1,
+    "likes": 7,
     "liked": false,
-    "downloads": 18,
+    "downloads": 68,
     "status": "published",
     "createdAt": "2026-04-13 05:19:48",
-    "updatedAt": "2026-05-23 10:44:55",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 09:04:42",
+    "lastLikedAt": "2026-11-24 01:30:33",
     "presetData": {
       "name": "Lilia",
       "class": "Nữ tu",
@@ -30,6 +30,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/6ab6a8ec-5b6d-4a85-a17a-da93fe4f0bab/file"
+    "downloadUrl": "/api/presets/6ab6a8ec-5b6d-4a85-a17a-da93fe4f0bab/file",
+    "lastDownloadedAt": "2026-11-30 13:57:10",
+    "activityAt": "2026-11-30 13:57:10"
   }
 }

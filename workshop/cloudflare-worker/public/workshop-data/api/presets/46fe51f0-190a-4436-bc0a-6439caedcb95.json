@@ -3,8 +3,8 @@
   "preset": {
     "id": "46fe51f0-190a-4436-bc0a-6439caedcb95",
     "ownerId": "1364165618160373814",
-    "ownerName": "Luyện! Ngộ?",
-    "author": "Luyện! Ngộ?",
+    "ownerName": "diedoro",
+    "author": "diedoro",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1364165618160373814/03f4528e6d28090d930f7dde4951220a.png?size=128",
     "name": "Cổ Nguyệt Phương Nguyên",
     "title": "Cổ Nguyệt Phương Nguyên",
@@ -16,13 +16,13 @@
       "Chơi vui",
       "Đại Ái Tiên Tôn"
     ],
-    "likes": 5,
+    "likes": 10,
     "liked": false,
-    "downloads": 54,
+    "downloads": 144,
     "status": "published",
     "createdAt": "2026-03-20 09:04:24",
-    "updatedAt": "2026-05-23 19:37:12",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 06:24:23",
+    "lastLikedAt": "2026-09-09 17:42:00",
     "presetData": {
       "name": "Cổ Nguyệt Phương Nguyên",
       "class": "Đại Ái Tiên Tôn",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/46fe51f0-190a-4436-bc0a-6439caedcb95/file"
+    "downloadUrl": "/api/presets/46fe51f0-190a-4436-bc0a-6439caedcb95/file",
+    "lastDownloadedAt": "2026-11-29 10:15:35",
+    "activityAt": "2026-11-29 10:15:35"
   }
 }

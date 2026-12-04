@@ -1,0 +1,339 @@
+{
+  "exportedAt": "2026-10-19T17:53:34.247Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1792432414247",
+    "name": "Kokuto Aoko - Chú Kiếm Sĩ",
+    "timestamp": 1792432414247,
+    "createdAt": 1792432414247,
+    "updatedAt": 1792432414247,
+    "data": {
+      "name": "Kokuto Aoko",
+      "race": "人类种",
+      "identity": null,
+      "attributes": {
+        "strength": 15,
+        "dexterity": 10,
+        "constitution": 12,
+        "intelligence": 10,
+        "wisdom": 12,
+        "charisma": 13
+      },
+      "backstory": "Bạn mở mắt trong cơn lắc lư, khoang mũi tràn ngập mùi hôi thối của rỉ sắt, tảo mốc và phân thải. Dưới vách khoang sắt tán đinh rỉ nước, ánh đèn dầu cá voi lọt qua song sắt nắp hầm, hắt lên mặt bạn những vệt bóng như song sắt ngục tù.\nBạn không nhớ mình là ai. Đầu óc như vừa bị que sắt nung đỏ khuấy nát, quá khứ hóa thành tro tàn; cố gắng hồi tưởng chỉ đổi lại cơn đau nhói hai bên thái dương cùng tiếng thì thầm trầm đục phi nhân vang bên tai. Mảnh vỡ duy nhất bạn có thể níu giữ là một cái tên — Kokuto Aoko.\nBàn tay phải bị cấn đến đau buốt. Bạn cúi đầu, thấy mình đang nắm chặt một thanh chú kiếm dài ba thước. Vỏ kiếm làm từ thứ chất liệu tối màu chưa từng thấy, bề mặt chảy trôi những vệt đốm tối như dầu, giữa chuôi chắn khảm một viên ám tinh sâu thẳm. Khoảnh khắc chạm mắt với nó, bạn như đang nhìn chằm chằm vào vực sâu không đáy — hàng ngàn vạn khuôn mặt vặn vẹo đang gào thét không thành tiếng. Bạn giật mình ngoảnh mặt đi, nhưng lại không thể buông tay; năm ngón tay như đã bị hàn chết vào chuôi kiếm.\n\"Dậy hết cho ông! Cập cảng rồi!\"\nTrong tiếng roi da quất vào song sắt, bạn mới nhận ra đôi cùm sắt nặng trịch nơi cổ chân. Xung quanh la liệt những kẻ bị xiềng giống bạn, ánh mắt trống rỗng, có người trên da đã mọc ra những mảng đốm xám trắng. Nô lệ. Bạn cũng là nô lệ.\nCửa khoang sắt bị kéo mở, ánh đèn khí than tràn vào mang theo mùi khói than và cá mặn. Tiếng sóng biển, tiếng gầm của cần cẩu hơi nước, tiếng rao của đám tiểu thương đồng loạt ùa tới. Cảng Đảo San Hô đã đến.\nBạn bị roi da xua bước lên cầu ván; trước mắt là vịnh cảng hình vòng cung chìm trong đêm vĩnh hằng. Đèn dầu cá voi xếp thành hàng dài dọc bến tàu, trong bóng tối của những nhà kho gạch đỏ là đám thương nhân đang săm soi hàng hóa, còn chợ nô lệ cuối bến đã bật sáng biển hiệu.\nĐây chính là số phận của bạn sao? Bị đóng dấu nung, bán cho chủ mỏ, vắt kiệt hơi thở cuối cùng trong hầm mỏ không thấy ánh mặt trời, rồi bị ném xuống Hắc Hải cho cá ăn?\nBạn vô thức siết chặt chú kiếm. Ám tinh khẽ lóe u quang, tiếng thì thầm bên tai rõ ràng hơn trong khoảnh khắc — nó đang hứa hẹn điều gì đó. Sức mạnh. Tự do. Hoặc một thứ còn đáng sợ hơn cả cái chết.\nBạn biết chỉ cần mình muốn, ngay lúc này có thể rút kiếm. Một khi rút kiếm, bạn sẽ không còn là tên nô lệ chờ bị đem bán nữa, mà là kẻ giao dịch với Thâm Uyên.\nChấp nhận số phận, hay rút kiếm?\n\nVũ khí ban đầu:\nTên: Thâm Uyên\nPhẩm chất: Sử thi\nCộng thuộc tính: Sức mạnh 2, Cảm nhận 1, Toàn kỹ năng 2\nHiệu quả: [Sắc Bén Thâm Uyên] Kiểm định tấn công +2; [Phong Ấn Thâm Uyên] Ám tinh ở trung tâm chuôi chắn có thể hấp thụ một pháp thuật rồi phong ấn lưu trữ bên trong; cùng một lúc ám tinh chỉ có thể lưu trữ 1 pháp thuật; mỗi ngày 1 lần, người cầm kiếm có thể thi triển pháp thuật lưu trong ám tinh mà không tiêu hao; muốn thay thế pháp thuật đang lưu trữ cần qua 7 ngày hồi chiêu, trong thời gian hồi chiêu không thể phong ấn pháp thuật mới; [Khế Ước Thâm Uyên] Khi thanh kiếm này rời tay, có thể tiêu hao Hành động phụ để triệu hồi nó trở về tay. Người không phải chủ sở hữu không thể cầm nắm thanh kiếm này, chạm vào sẽ chịu 3d8 sát thương chân thực và trừ 1d6 SAN hiện tại",
+      "class": "Chú Kiếm Sĩ",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Chú Kiếm Sĩ",
+      "customClassStyle": "",
+      "customClassWeapon": "",
+      "customClassCombatStyle": "",
+      "skillTree": {
+        "Tier1": [
+          {
+            "名称": "Ám Thực Đột Kích",
+            "类型": "主动",
+            "描述": "Hạ thấp thân hình đâm lao nhanh về phía trước, truyền lượng nhỏ sức mạnh Ám Thực theo mũi kiếm vào cơ thể mục tiêu và gắn [Nguyền Rủa Ám Thực].",
+            "特殊效果": {
+              "1": "Lao tới tối đa 2 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực].",
+              "2": "Lao tới tối đa 2 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +1; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực].",
+              "3": "Lao tới tối đa 3 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +1; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực].",
+              "4": "Lao tới tối đa 3 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +1; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], đồng thời sát thương cuối cùng của đòn tấn công này +1%.",
+              "5": "Lao tới tối đa 3 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +1; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], đồng thời sát thương cuối cùng của đòn tấn công này +2%.",
+              "6": "Lao tới tối đa 3 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +1; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], đồng thời sát thương cuối cùng của đòn tấn công này +3%.",
+              "7": "Lao tới tối đa 4 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +1; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], đồng thời sát thương cuối cùng của đòn tấn công này +3%.",
+              "8": "Lao tới tối đa 4 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +1; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], đồng thời sát thương cuối cùng của đòn tấn công này +4%.",
+              "9": "Lao tới tối đa 4 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +1; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], đồng thời sát thương cuối cùng của đòn tấn công này +5%.",
+              "10": "Lao tới tối đa 4 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +1; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], đồng thời sát thương cuối cùng của đòn tấn công này +6%.",
+              "11": "Lao tới tối đa 5 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +2; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], đồng thời sát thương cuối cùng của đòn tấn công này +6%.",
+              "12": "Lao tới tối đa 5 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +2; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], đồng thời sát thương cuối cùng của đòn tấn công này +7%.",
+              "13": "Lao tới tối đa 5 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +2; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], đồng thời sát thương cuối cùng của đòn tấn công này +8%.",
+              "14": "Lao tới tối đa 5 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +2; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], đồng thời sát thương cuối cùng của đòn tấn công này +10%.",
+              "15": "Lao tới tối đa 5 mét và đâm 1 mục tiêu đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +2; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng của đòn tấn công này +10%; mục tiêu phải vượt qua kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Giam Cầm] (không thể di chuyển, không thể dùng kỹ năng dịch chuyển, duy trì 1 lượt, vô hiệu với cấp Lãnh chúa hoặc Huyền thoại)."
+            }
+          },
+          {
+            "名称": "Minh Chú Hoành Trảm",
+            "类型": "主动",
+            "描述": "Vung chú kiếm chém ngang theo đường cung rộng, xé toạc kẻ địch trong vùng hình quạt phía trước.",
+            "特殊效果": {
+              "1": "Chém ngang tối đa 2 đơn vị địch trong phạm vi 2 mét phía trước gây sát thương vật lý.",
+              "2": "Chém ngang tối đa 2 đơn vị địch trong phạm vi 2 mét phía trước gây sát thương vật lý, kiểm định tấn công +1.",
+              "3": "Chém ngang tối đa 3 đơn vị địch trong phạm vi 2 mét phía trước gây sát thương vật lý, kiểm định tấn công +1.",
+              "4": "Chém ngang tối đa 3 đơn vị địch trong phạm vi 3 mét phía trước gây sát thương vật lý, kiểm định tấn công +1.",
+              "5": "Chém ngang tối đa 3 đơn vị địch trong phạm vi 3 mét phía trước gây sát thương vật lý, kiểm định tấn công +1; mục tiêu bị trúng đòn phải tiến hành kiểm định miễn trừ Thể chất DC10, thất bại sẽ nhận [Xé Rách Nhẹ] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +10%, với cấp Lãnh chúa và Huyền thoại đổi thành +5%).",
+              "6": "Chém ngang tối đa 3 đơn vị địch trong phạm vi 3 mét phía trước gây sát thương vật lý, kiểm định tấn công +1; mục tiêu bị trúng đòn phải tiến hành kiểm định miễn trừ Thể chất DC11, thất bại sẽ nhận [Xé Rách Nhẹ] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +10%, với cấp Lãnh chúa và Huyền thoại đổi thành +5%).",
+              "7": "Chém ngang tối đa 4 đơn vị địch trong phạm vi 3 mét phía trước gây sát thương vật lý, kiểm định tấn công +1; mục tiêu bị trúng đòn phải tiến hành kiểm định miễn trừ Thể chất DC11, thất bại sẽ nhận [Xé Rách Nhẹ] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +10%, với cấp Lãnh chúa và Huyền thoại đổi thành +5%).",
+              "8": "Chém ngang tối đa 4 đơn vị địch trong phạm vi 3 mét phía trước gây sát thương vật lý, kiểm định tấn công +1, sát thương cuối cùng lần tấn công này +5%; mục tiêu bị trúng đòn phải tiến hành kiểm định miễn trừ Thể chất DC11, thất bại sẽ nhận [Xé Rách Nhẹ] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +10%, với cấp Lãnh chúa và Huyền thoại đổi thành +5%).",
+              "9": "Chém ngang tối đa 4 đơn vị địch trong phạm vi 4 mét phía trước gây sát thương vật lý, kiểm định tấn công +1, sát thương cuối cùng lần tấn công này +5%; mục tiêu bị trúng đòn phải tiến hành kiểm định miễn trừ Thể chất DC12, thất bại sẽ nhận [Xé Rách Nhẹ] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +10%, với cấp Lãnh chúa và Huyền thoại đổi thành +5%).",
+              "10": "Chém ngang tối đa 4 đơn vị địch trong phạm vi 4 mét phía trước gây sát thương vật lý, kiểm định tấn công +1, sát thương cuối cùng lần tấn công này +8%; mục tiêu bị trúng đòn phải tiến hành kiểm định miễn trừ Thể chất DC12, thất bại sẽ nhận [Xé Rách Nhẹ] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +10%, với cấp Lãnh chúa và Huyền thoại đổi thành +5%).",
+              "11": "Chém ngang tối đa 4 đơn vị địch trong phạm vi 4 mét phía trước gây sát thương vật lý, kiểm định tấn công +2, sát thương cuối cùng lần tấn công này +8%; mục tiêu bị trúng đòn phải tiến hành kiểm định miễn trừ Thể chất DC12, thất bại sẽ nhận [Xé Rách Nhẹ] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +10%, với cấp Lãnh chúa và Huyền thoại đổi thành +5%).",
+              "12": "Chém ngang tối đa 4 đơn vị địch trong phạm vi 4 mét phía trước gây sát thương vật lý, kiểm định tấn công +2, sát thương cuối cùng lần tấn công này +10%; mục tiêu bị trúng đòn phải tiến hành kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Xé Rách Nhẹ] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +10%, với cấp Lãnh chúa và Huyền thoại đổi thành +5%).",
+              "13": "Chém ngang tối đa 4 đơn vị địch trong phạm vi 4 mét phía trước gây sát thương vật lý, kiểm định tấn công +2, sát thương cuối cùng lần tấn công này +12%; mục tiêu bị trúng đòn phải tiến hành kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Xé Rách Nhẹ] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +10%, với cấp Lãnh chúa và Huyền thoại đổi thành +5%).",
+              "14": "Chém ngang tối đa 5 đơn vị địch trong phạm vi 4 mét phía trước gây sát thương vật lý, kiểm định tấn công +2, sát thương cuối cùng lần tấn công này +12%; mục tiêu bị trúng đòn phải tiến hành kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Xé Rách Nhẹ] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +10%, với cấp Lãnh chúa và Huyền thoại đổi thành +5%).",
+              "15": "Chém ngang toàn bộ đơn vị địch trong phạm vi 4 mét phía trước gây sát thương vật lý, kiểm định tấn công +2, sát thương cuối cùng lần tấn công này +15%; mục tiêu bị trúng đòn phải tiến hành kiểm định miễn trừ Thể chất DC14, thất bại sẽ nhận [Xé Rách Nhẹ] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +10%, với cấp Lãnh chúa và Huyền thoại đổi thành +5%)."
+            }
+          },
+          {
+            "名称": "Kích Nổ Ám Thực",
+            "类型": "特殊",
+            "描述": "Kỹ năng chiến đấu cốt lõi của Chú Kiếm Sĩ. Chủ động kích nổ Nguyền Rủa Ám Thực trong cơ thể toàn bộ mục tiêu để gây sát thương chân thực, đồng thời đón nhận khảo nghiệm lý trí để đổi lấy cường hóa từ Thâm Uyên.",
+            "特殊效果": {
+              "1": "Tiêu hao Hành động phụ để kích nổ [Nguyền Rủa Ám Thực] trên toàn bộ mục tiêu địch trên sân, quyết toán riêng lẻ cho từng mục tiêu gây [1d4×Số tầng kích nổ×Cấp độ người chơi] điểm sát thương chân thực, đồng thời tiến hành kiểm định miễn trừ Lý trí với DC=10+Số tầng kích nổ cao nhất; đại thành công miễn trừ SAN và sát thương nhân đôi (Lãnh chúa hoặc Huyền thoại đổi thành +50%), thành công trừ 1 SAN hiện tại, thất bại trừ 1d3 SAN hiện tại và sát thương -50%, đại thất bại trừ 6 SAN hiện tại đồng thời kích hoạt điên loạn tạm thời, kích nổ thất bại không gây sát thương; sau khi kích nổ xóa toàn bộ số tầng nguyền rủa và căn cứ theo số tầng cao nhất ban tăng ích duy trì cho bản thân: 1~2 tầng nhận [Ám Thực Phụ Nhận] (sát thương vật lý +[10+⌊Cấp độ người chơi/10⌋]%, duy trì 2 lượt); 3~4 tầng nhận [Ám Thực Hồi Dũng] (sát thương vật lý +[10+⌊Cấp độ người chơi/5⌋]%, toàn bộ sát thương phải chịu -[10+⌊Cấp độ người chơi/10⌋]%, duy trì 2 lượt); 5 tầng nhận [Thâm Uyên Giải Phóng] (sát thương vật lý +[20+⌊Cấp độ người chơi/3⌋]%, toàn bộ sát thương phải chịu -[20+⌊Cấp độ người chơi/3⌋]%, miễn dịch mọi khống chế, duy trì 1 lượt)."
+            }
+          }
+        ],
+        "Tier2": [
+          {
+            "名称": "Chú Ảnh Thuấn Bộ",
+            "类型": "特殊",
+            "描述": "Mượn bóng tối chú kiếm bao bọc thân hình để dịch chuyển cự ly ngắn, né tránh mũi nhọn chí mạng và nhanh chóng áp sát hoặc điều chỉnh vị trí cận chiến.",
+            "特殊效果": {
+              "1": "Tiêu hao Hành động phụ, dịch chuyển tối đa 2 mét theo hướng bất kỳ.",
+              "2": "Tiêu hao Hành động phụ, dịch chuyển tối đa 2 mét theo hướng bất kỳ, kiểm định miễn trừ Nhanh nhẹn +1.",
+              "3": "Tiêu hao Hành động phụ, dịch chuyển tối đa 3 mét theo hướng bất kỳ, kiểm định miễn trừ Nhanh nhẹn +1.",
+              "4": "Tiêu hao Hành động phụ, dịch chuyển tối đa 3 mét theo hướng bất kỳ, kiểm định miễn trừ Nhanh nhẹn +1, đồng thời kiểm định tấn công cận chiến kế tiếp +1.",
+              "5": "Tiêu hao Hành động phụ, dịch chuyển tối đa 3 mét theo hướng bất kỳ, di chuyển không kích hoạt đòn đánh cơ hội; kiểm định miễn trừ Nhanh nhẹn +1, kiểm định tấn công cận chiến kế tiếp +1.",
+              "6": "Tiêu hao Hành động phụ, dịch chuyển tối đa 3 mét theo hướng bất kỳ, di chuyển không kích hoạt đòn đánh cơ hội; kiểm định miễn trừ Nhanh nhẹn +1, kiểm định tấn công cận chiến kế tiếp +1, trong lượt này AC bản thân +1.",
+              "7": "Tiêu hao Hành động phụ, dịch chuyển tối đa 4 mét theo hướng bất kỳ, di chuyển không kích hoạt đòn đánh cơ hội; kiểm định miễn trừ Nhanh nhẹn +1, kiểm định tấn công cận chiến kế tiếp +1, trong lượt này AC bản thân +1.",
+              "8": "Tiêu hao Hành động phụ, dịch chuyển tối đa 4 mét theo hướng bất kỳ, di chuyển không kích hoạt đòn đánh cơ hội; kiểm định miễn trừ Nhanh nhẹn +1, kiểm định tấn công cận chiến kế tiếp +1 và sát thương cuối cùng +3%, trong lượt này AC bản thân +1.",
+              "9": "Tiêu hao Hành động phụ, dịch chuyển tối đa 4 mét theo hướng bất kỳ, di chuyển không kích hoạt đòn đánh cơ hội; kiểm định miễn trừ Nhanh nhẹn +1, kiểm định tấn công cận chiến kế tiếp +1 và sát thương cuối cùng +5%, trong lượt này AC bản thân +1.",
+              "10": "Tiêu hao Hành động phụ, dịch chuyển tối đa 4 mét theo hướng bất kỳ, di chuyển không kích hoạt đòn đánh cơ hội; kiểm định miễn trừ Nhanh nhẹn +1, kiểm định tấn công cận chiến kế tiếp +1 và sát thương cuối cùng +8%, trong lượt này AC bản thân +1.",
+              "11": "Tiêu hao Hành động phụ, dịch chuyển tối đa 5 mét theo hướng bất kỳ, di chuyển không kích hoạt đòn đánh cơ hội; kiểm định miễn trừ Nhanh nhẹn +2, kiểm định tấn công cận chiến kế tiếp +1 và sát thương cuối cùng +8%, trong lượt này AC bản thân +1.",
+              "12": "Tiêu hao Hành động phụ, dịch chuyển tối đa 5 mét theo hướng bất kỳ, di chuyển không kích hoạt đòn đánh cơ hội; kiểm định miễn trừ Nhanh nhẹn +2, kiểm định tấn công cận chiến kế tiếp +1 và sát thương cuối cùng +10%, trong lượt này AC bản thân +1.",
+              "13": "Tiêu hao Hành động phụ, dịch chuyển tối đa 5 mét theo hướng bất kỳ, di chuyển không kích hoạt đòn đánh cơ hội; kiểm định miễn trừ Nhanh nhẹn +2, kiểm định tấn công cận chiến kế tiếp có lợi thế và sát thương cuối cùng +10%, trong lượt này AC bản thân +1.",
+              "14": "Tiêu hao Hành động phụ, dịch chuyển tối đa 6 mét theo hướng bất kỳ, di chuyển không kích hoạt đòn đánh cơ hội; kiểm định miễn trừ Nhanh nhẹn +2, kiểm định tấn công cận chiến kế tiếp có lợi thế và sát thương cuối cùng +12%, trong lượt này AC bản thân +1.",
+              "15": "Tiêu hao Hành động phụ, dịch chuyển tối đa 6 mét theo hướng bất kỳ, di chuyển không kích hoạt đòn đánh cơ hội; kiểm định miễn trừ Nhanh nhẹn +2, kiểm định tấn công cận chiến kế tiếp có lợi thế và khiến sát thương cuối cùng +12%, trong lượt này AC bản thân +1, nhận [Tàn Ảnh Che Phủ] duy trì 1 lượt (tấn công tầm xa nhắm vào bản thân chịu bất lợi)."
+            }
+          },
+          {
+            "名称": "Minh Tập Liên Trảm",
+            "类型": "主动",
+            "描述": "Cầm ngược kiếm chém liên tiếp hai nhát vào sơ hở, mượn lưỡi kiếm ăn mòn gây thương tích và ổn định gắn [Nguyền Rủa Ám Thực].",
+            "特殊效果": {
+              "1": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực].",
+              "2": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC10, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét, giải trừ sau khi tấn công).",
+              "3": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC11, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét, giải trừ sau khi tấn công).",
+              "4": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +3%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC11, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét, giải trừ sau khi tấn công).",
+              "5": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +5%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC11, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét, giải trừ sau khi tấn công).",
+              "6": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +6%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC12, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét, giải trừ sau khi tấn công).",
+              "7": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +7%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC12, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét, giải trừ sau khi tấn công).",
+              "8": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +8%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC12, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét).",
+              "9": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +9%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC12, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét).",
+              "10": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +10%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét).",
+              "11": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +11%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét).",
+              "12": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +12%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét, giải trừ sau khi tấn công).",
+              "13": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +13%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét, giải trừ sau khi tấn công).",
+              "14": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +14%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC14, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét, giải trừ sau khi tấn công).",
+              "15": "Chém liên tiếp vào 1 mục tiêu cận chiến gây sát thương vật lý; sau khi trúng đích gắn cho mục tiêu 2 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +15%, mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC15, thất bại sẽ nhận [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 3 mét, giải trừ sau khi tấn công)."
+            }
+          },
+          {
+            "名称": "Chú Huyết Cố Giáp",
+            "类型": "特殊",
+            "描述": "Dẫn hắc huyết Thâm Uyên thấm vào da thịt, lấy sinh lực bản thân làm cái giá ngưng tụ lớp vỏ huyết ăn mòn kiên cố để hấp thụ xung kích.",
+            "特殊效果": {
+              "1": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 10% giới hạn sinh lực, duy trì 1 lượt.",
+              "2": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 11% giới hạn sinh lực, duy trì 1 lượt.",
+              "3": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 12% giới hạn sinh lực, duy trì 1 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +1.",
+              "4": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 13% giới hạn sinh lực, duy trì 2 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +1.",
+              "5": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 14% giới hạn sinh lực, duy trì 2 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +1; nếu khiên chắn bị kẻ địch cận chiến đánh vỡ, kẻ đánh vỡ phải tiến hành kiểm định miễn trừ Thể chất DC12, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "6": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 15% giới hạn sinh lực, duy trì 2 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +2; nếu khiên chắn bị kẻ địch cận chiến đánh vỡ, gắn 1 tầng [Nguyền Rủa Ám Thực] lên kẻ đánh vỡ, đồng thời kẻ đánh vỡ phải tiến hành kiểm định miễn trừ Thể chất DC12, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "7": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 16% giới hạn sinh lực, duy trì 2 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +2; nếu khiên chắn bị kẻ địch cận chiến đánh vỡ, gắn 1 tầng [Nguyền Rủa Ám Thực] lên kẻ đánh vỡ, đồng thời kẻ đánh vỡ phải tiến hành kiểm định miễn trừ Thể chất DC12, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "8": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 17% giới hạn sinh lực, duy trì 2 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +2, giảm trừ 5% sát thương vật lý phải chịu; nếu khiên chắn bị kẻ địch cận chiến đánh vỡ, gắn 1 tầng [Nguyền Rủa Ám Thực] lên kẻ đánh vỡ, đồng thời kẻ đánh vỡ phải tiến hành kiểm định miễn trừ Thể chất DC12, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "9": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 18% giới hạn sinh lực, duy trì 2 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +2, giảm trừ 8% sát thương vật lý phải chịu; nếu khiên chắn bị kẻ địch cận chiến đánh vỡ, gắn 1 tầng [Nguyền Rủa Ám Thực] lên kẻ đánh vỡ, đồng thời kẻ đánh vỡ phải tiến hành kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "10": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 19% giới hạn sinh lực, duy trì 3 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +2, giảm trừ 10% sát thương vật lý phải chịu; nếu khiên chắn bị kẻ địch cận chiến đánh vỡ, gắn 1 tầng [Nguyền Rủa Ám Thực] lên kẻ đánh vỡ, đồng thời kẻ đánh vỡ phải tiến hành kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "11": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 20% giới hạn sinh lực, duy trì 3 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +2, giảm trừ 8% toàn bộ sát thương phải chịu; nếu khiên chắn bị kẻ địch cận chiến đánh vỡ, gắn 1 tầng [Nguyền Rủa Ám Thực] lên kẻ đánh vỡ, đồng thời kẻ đánh vỡ phải tiến hành kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "12": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 21% giới hạn sinh lực, duy trì 3 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +2, giảm trừ 10% toàn bộ sát thương phải chịu; nếu khiên chắn bị kẻ địch cận chiến đánh vỡ, gắn 1 tầng [Nguyền Rủa Ám Thực] lên kẻ đánh vỡ, đồng thời kẻ đánh vỡ phải tiến hành kiểm định miễn trừ Thể chất DC13, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "13": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 22% giới hạn sinh lực, duy trì 3 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +2, giảm trừ 10% toàn bộ sát thương phải chịu; nếu khiên chắn bị kẻ địch cận chiến đánh vỡ, gắn 1 tầng [Nguyền Rủa Ám Thực] lên kẻ đánh vỡ, đồng thời kẻ đánh vỡ phải tiến hành kiểm định miễn trừ Thể chất DC14, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "14": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 23% giới hạn sinh lực, duy trì 3 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +2, giảm trừ 12% toàn bộ sát thương phải chịu; nếu khiên chắn bị kẻ địch cận chiến đánh vỡ, gắn 1 tầng [Nguyền Rủa Ám Thực] lên kẻ đánh vỡ, đồng thời kẻ đánh vỡ phải tiến hành kiểm định miễn trừ Thể chất DC14, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "15": "Trừ 20% sinh lực hiện tại của bản thân để nhận khiên chắn bằng 24% giới hạn sinh lực, duy trì 3 lượt; trong thời gian khiên chắn tồn tại, miễn trừ Thể chất của bản thân +2, giảm trừ 12% toàn bộ sát thương phải chịu; đồng thời khi khiên chắn bị cận chiến đánh vỡ sẽ gắn 1 tầng [Nguyền Rủa Ám Thực] lên toàn bộ đơn vị địch trong phạm vi 3 mét, mọi mục tiêu trong phạm vi phải tiến hành kiểm định miễn trừ Thể chất DC15, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt)."
+            }
+          }
+        ],
+        "Tier3": [
+          {
+            "名称": "Phệ Hồn Hồi Toàn",
+            "类型": "主动",
+            "描述": "Xoay người kéo theo chú kiếm quay tròn tốc độ cao, xé nát toàn bộ kẻ địch áp sát xung quanh, hồi phục sinh lực và gắn [Nguyền Rủa Ám Thực] hàng loạt lên các mục tiêu trúng đòn.",
+            "特殊效果": {
+              "1": "Xoay chú kiếm chém toàn bộ đơn vị địch trong phạm vi 2 mét xung quanh gây sát thương vật lý; sau khi trúng đích gắn mỗi mục tiêu 1 tầng [Nguyền Rủa Ám Thực], mỗi khi đánh trúng một đơn vị địch sẽ hồi phục sinh lực bằng 4% giới hạn sinh lực của bản thân (tối đa 8% mỗi lần).",
+              "2": "Xoay chú kiếm chém toàn bộ đơn vị địch trong phạm vi 2 mét xung quanh gây sát thương vật lý, kiểm định tấn công +1; sau khi trúng đích gắn mỗi mục tiêu 1 tầng [Nguyền Rủa Ám Thực], mỗi khi đánh trúng một đơn vị địch sẽ hồi phục sinh lực bằng 4% giới hạn sinh lực của bản thân (tối đa 8% mỗi lần).",
+              "3": "Xoay chú kiếm chém toàn bộ đơn vị địch trong phạm vi 3 mét xung quanh gây sát thương vật lý, kiểm định tấn công +1; sau khi trúng đích gắn mỗi mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +5%, mỗi khi đánh trúng một đơn vị địch sẽ hồi phục sinh lực bằng 4% giới hạn sinh lực của bản thân (tối đa 8% mỗi lần).",
+              "4": "Xoay chú kiếm chém toàn bộ đơn vị địch trong phạm vi 3 mét xung quanh gây sát thương vật lý, kiểm định tấn công +1; sau khi trúng đích gắn mỗi mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +8%, mỗi khi đánh trúng một đơn vị địch sẽ hồi phục sinh lực bằng 6% giới hạn sinh lực của bản thân (tối đa 12% mỗi lần).",
+              "5": "Xoay chú kiếm chém toàn bộ đơn vị địch trong phạm vi 3 mét xung quanh gây sát thương vật lý, kiểm định tấn công +1; sau khi trúng đích gắn mỗi mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +8%, mỗi khi đánh trúng một đơn vị địch sẽ hồi phục sinh lực bằng 6% giới hạn sinh lực của bản thân (tối đa 12% mỗi lần).",
+              "6": "Xoay chú kiếm chém toàn bộ đơn vị địch trong phạm vi 3 mét xung quanh gây sát thương vật lý, kiểm định tấn công +2; sau khi trúng đích gắn mỗi mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +10%, mỗi khi đánh trúng một đơn vị địch sẽ hồi phục sinh lực bằng 6% giới hạn sinh lực của bản thân (tối đa 12% mỗi lần).",
+              "7": "Xoay chú kiếm chém toàn bộ đơn vị địch trong phạm vi 4 mét xung quanh gây sát thương vật lý, kiểm định tấn công +2; sau khi trúng đích gắn mỗi mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +12%, mỗi khi đánh trúng một đơn vị địch sẽ hồi phục sinh lực bằng 8% giới hạn sinh lực của bản thân (tối đa 16% mỗi lần).",
+              "8": "Xoay chú kiếm chém toàn bộ đơn vị địch trong phạm vi 4 mét xung quanh gây sát thương vật lý, kiểm định tấn công +2; sau khi trúng đích gắn mỗi mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +15%, mỗi khi đánh trúng một đơn vị địch sẽ hồi phục sinh lực bằng 8% giới hạn sinh lực của bản thân (tối đa 16% mỗi lần).",
+              "9": "Xoay chú kiếm chém toàn bộ đơn vị địch trong phạm vi 4 mét xung quanh gây sát thương vật lý, kiểm định tấn công +2; sau khi trúng đích gắn mỗi mục tiêu 1 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +18%, mỗi khi đánh trúng một đơn vị địch sẽ hồi phục sinh lực bằng 8% giới hạn sinh lực của bản thân (tối đa 16% mỗi lần).",
+              "10": "Xoay chú kiếm chém toàn bộ đơn vị địch trong phạm vi 4 mét xung quanh gây sát thương vật lý, kiểm định tấn công +3; sau khi trúng đích gắn mỗi mục tiêu 2 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +20%, mỗi khi đánh trúng một đơn vị địch sẽ hồi phục sinh lực bằng 10% giới hạn sinh lực của bản thân (tối đa 20% mỗi lần)."
+            }
+          },
+          {
+            "名称": "Chú Hồn Tuyệt Đoạn",
+            "类型": "主动",
+            "描述": "Hạ trọng tâm tụ lực trọng trảm đơn mục tiêu, tập trung vào sức phá hủy vật lý, thích hợp kết liễu mục tiêu suy yếu trong giai đoạn tăng ích sau khi kích nổ và hồi phục cho bản thân.",
+            "特殊效果": {
+              "1": "Hạ trọng tâm tụ lực trọng trảm gây sát thương vật lý lên mục tiêu đơn lẻ, không gắn tầng Ám Thực; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +5%.",
+              "2": "Hạ trọng tâm tụ lực trọng trảm gây sát thương vật lý lên mục tiêu đơn lẻ, kiểm định tấn công +1; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +5%.",
+              "3": "Hạ trọng tâm tụ lực trọng trảm gây sát thương vật lý lên mục tiêu đơn lẻ, kiểm định tấn công +1; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +8% và Ngưỡng chí mạng -1.",
+              "4": "Hạ trọng tâm tụ lực trọng trảm gây sát thương vật lý lên mục tiêu đơn lẻ, kiểm định tấn công +1; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +10% và Ngưỡng chí mạng -1; nếu đòn tấn công này kết liễu mục tiêu sẽ lập tức hồi phục 5% sinh lực tối đa.",
+              "5": "Hạ trọng tâm tụ lực trọng trảm gây sát thương vật lý lên mục tiêu đơn lẻ, kiểm định tấn công +2; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +12% và Ngưỡng chí mạng -1; nếu đòn tấn công này kết liễu mục tiêu sẽ lập tức hồi phục 8% sinh lực tối đa.",
+              "6": "Hạ trọng tâm tụ lực trọng trảm gây sát thương vật lý lên mục tiêu đơn lẻ, kiểm định tấn công +2; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +15% và Ngưỡng chí mạng -1; nếu đòn tấn công này kết liễu mục tiêu sẽ lập tức hồi phục 10% sinh lực tối đa.",
+              "7": "Hạ trọng tâm tụ lực trọng trảm gây sát thương vật lý lên mục tiêu đơn lẻ, kiểm định tấn công +2; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +18% và Ngưỡng chí mạng -1; nếu đòn tấn công này kết liễu mục tiêu sẽ lập tức hồi phục 12% sinh lực tối đa.",
+              "8": "Hạ trọng tâm tụ lực trọng trảm gây sát thương vật lý lên mục tiêu đơn lẻ, kiểm định tấn công +2; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +20% và Ngưỡng chí mạng -1; nếu đòn tấn công này kết liễu mục tiêu sẽ lập tức hồi phục 15% sinh lực tối đa.",
+              "9": "Hạ trọng tâm tụ lực trọng trảm gây sát thương vật lý lên mục tiêu đơn lẻ, kiểm định tấn công +2; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +22% và Ngưỡng chí mạng -2; nếu đòn tấn công này kết liễu mục tiêu sẽ lập tức hồi phục 18% sinh lực tối đa.",
+              "10": "Hạ trọng tâm tụ lực trọng trảm gây sát thương vật lý lên mục tiêu đơn lẻ, kiểm định tấn công +3; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +25% và Ngưỡng chí mạng -2; nếu đòn tấn công này kết liễu mục tiêu sẽ lập tức hồi phục 20% sinh lực tối đa."
+            }
+          },
+          {
+            "名称": "Minh Uyên Tàn Hưởng",
+            "类型": "召唤",
+            "描述": "Ngưng kết một tàn ảnh chú lực đen kịt tại vị trí cận thân chỉ định, phối hợp quấy nhiễu bước di chuyển của kẻ địch và gieo rắc nguyền rủa ra xung quanh.",
+            "召唤物名称": "Tàn Ảnh Chú Kiếm",
+            "特殊效果": {
+              "1": "Triệu hồi 1 [Tàn Ảnh Chú Kiếm] trong phạm vi 3 mét quanh bản thân, duy trì 2 lượt; tàn ảnh có sinh lực bằng 20% bản thể, AC = AC bản thể -2, cuối mỗi lượt gắn 1 tầng [Nguyền Rủa Ám Thực] lên một đơn vị địch trong phạm vi 1 mét xung quanh.",
+              "2": "Triệu hồi 1 [Tàn Ảnh Chú Kiếm] trong phạm vi 3 mét quanh bản thân, duy trì 2 lượt; tàn ảnh có sinh lực bằng 22% bản thể, AC = AC bản thể -2, cuối mỗi lượt gắn 1 tầng [Nguyền Rủa Ám Thực] lên một đơn vị địch trong phạm vi 1 mét xung quanh.",
+              "3": "Triệu hồi 1 [Tàn Ảnh Chú Kiếm] trong phạm vi 4 mét quanh bản thân, duy trì 2 lượt; tàn ảnh có sinh lực bằng 25% bản thể, AC = AC bản thể -2, cuối mỗi lượt gắn 1 tầng [Nguyền Rủa Ám Thực] lên một đơn vị địch trong phạm vi 1 mét xung quanh.",
+              "4": "Triệu hồi 1 [Tàn Ảnh Chú Kiếm] trong phạm vi 4 mét quanh bản thân, duy trì 3 lượt; tàn ảnh có sinh lực bằng 28% bản thể, AC = AC bản thể -2, cuối mỗi lượt gắn 1 tầng [Nguyền Rủa Ám Thực] lên một đơn vị địch trong phạm vi 2 mét xung quanh.",
+              "5": "Triệu hồi 1 [Tàn Ảnh Chú Kiếm] trong phạm vi 4 mét quanh bản thân, duy trì 3 lượt; tàn ảnh có sinh lực bằng 30% bản thể, AC = AC bản thể -1, cuối mỗi lượt gắn 1 tầng [Nguyền Rủa Ám Thực] lên tối đa 2 đơn vị địch trong phạm vi 2 mét xung quanh; khi tàn ảnh bị đánh hủy hoặc tự hủy lúc hết thời gian duy trì, gây sát thương tâm linh bằng 25% sinh lực tối đa của tàn ảnh lên toàn bộ đơn vị địch trong 3 mét.",
+              "6": "Triệu hồi 1 [Tàn Ảnh Chú Kiếm] trong phạm vi 5 mét quanh bản thân, duy trì 3 lượt; tàn ảnh có sinh lực bằng 32% bản thể, AC = AC bản thể -1, cuối mỗi lượt gắn 1 tầng [Nguyền Rủa Ám Thực] lên tối đa 2 đơn vị địch trong phạm vi 2 mét xung quanh; khi bản thân tấn công cùng mục tiêu với tàn ảnh, kiểm định tấn công bản thể +1; khi tàn ảnh bị đánh hủy hoặc tự hủy lúc hết thời gian duy trì, gây sát thương tâm linh bằng 30% sinh lực tối đa của tàn ảnh lên toàn bộ đơn vị địch trong 2 mét.",
+              "7": "Triệu hồi 1 [Tàn Ảnh Chú Kiếm] trong phạm vi 5 mét quanh bản thân, duy trì 3 lượt; tàn ảnh có sinh lực bằng 35% bản thể, AC = AC bản thể -1, cuối mỗi lượt gắn 1 tầng [Nguyền Rủa Ám Thực] lên tối đa 2 đơn vị địch trong phạm vi 2 mét xung quanh; khi tàn ảnh bị đánh hủy, gây sát thương vật lý bằng 20% sinh lực tối đa của tàn ảnh lên toàn bộ đơn vị địch trong 2 mét xung quanh; khi tàn ảnh bị đánh hủy hoặc tự hủy lúc hết thời gian duy trì, gây sát thương tâm linh bằng 35% sinh lực tối đa của tàn ảnh lên toàn bộ đơn vị địch trong 2 mét.",
+              "8": "Triệu hồi 1 [Tàn Ảnh Chú Kiếm] trong phạm vi 5 mét quanh bản thân, duy trì 3 lượt; tàn ảnh có sinh lực bằng 38% bản thể, AC = AC bản thể -1, cuối mỗi lượt gắn 1 tầng [Nguyền Rủa Ám Thực] lên tối đa 2 đơn vị địch trong phạm vi 2 mét xung quanh; khi tàn ảnh bị đánh hủy hoặc tự hủy lúc hết thời gian duy trì, gây sát thương tâm linh bằng 40% sinh lực tối đa của tàn ảnh lên toàn bộ đơn vị địch trong 2 mét, toàn bộ mục tiêu trong phạm vi phải tiến hành kiểm định miễn trừ Thể chất DC14, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "9": "Triệu hồi 1 [Tàn Ảnh Chú Kiếm] trong phạm vi 6 mét quanh bản thân, duy trì 4 lượt; tàn ảnh có sinh lực bằng 40% bản thể, AC = AC bản thể -1, cuối mỗi lượt gắn 1 tầng [Nguyền Rủa Ám Thực] lên tối đa 2 đơn vị địch trong phạm vi 2 mét xung quanh; khi bản thân tấn công đơn vị địch ở gần tàn ảnh, sát thương cuối cùng +6%; khi tàn ảnh bị đánh hủy hoặc tự hủy lúc hết thời gian duy trì, gây sát thương tâm linh bằng 45% sinh lực tối đa của tàn ảnh lên toàn bộ đơn vị địch trong 3 mét, toàn bộ mục tiêu trong phạm vi phải tiến hành kiểm định miễn trừ Thể chất DC15, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt).",
+              "10": "Triệu hồi 1 [Tàn Ảnh Chú Kiếm] trong phạm vi 6 mét quanh bản thân, duy trì 4 lượt; tàn ảnh có sinh lực bằng 40% bản thể, AC = AC bản thể, cuối mỗi lượt gắn 1 tầng [Nguyền Rủa Ám Thực] lên toàn bộ đơn vị địch trong phạm vi 2 mét xung quanh; khi bản thân tấn công đơn vị địch ở gần tàn ảnh, sát thương cuối cùng +8%; khi tàn ảnh bị đánh hủy hoặc tự hủy lúc hết thời gian duy trì, gây sát thương tâm linh bằng 50% sinh lực tối đa của tàn ảnh lên toàn bộ đơn vị địch trong 3 mét, toàn bộ mục tiêu trong phạm vi phải tiến hành kiểm định miễn trừ Thể chất DC16, thất bại sẽ nhận [Run Rẩy] (toàn bộ kiểm định tấn công -1, duy trì 1 lượt)."
+            }
+          }
+        ],
+        "Tier4": [
+          {
+            "名称": "Minh Chú Quán Xuyên",
+            "类型": "主动",
+            "描述": "Nén chặt Ám Thực đậm đặc nơi đầu mũi kiếm, dốc toàn lực đâm xuyên tâm mạch mục tiêu để đánh cắp thuộc tính và tiêm sâu 2 tầng [Nguyền Rủa Ám Thực].",
+            "特殊效果": {
+              "1": "Đâm xuyên mục tiêu cận chiến đơn lẻ gây sát thương vật lý, kiểm định tấn công lần này +1; sau khi trúng đích gắn cho mục tiêu 2 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +10%.",
+              "2": "Đâm xuyên mục tiêu cận chiến đơn lẻ gây sát thương vật lý, kiểm định tấn công +1; sau khi trúng đích gắn 2 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +12%.",
+              "3": "Đâm xuyên mục tiêu cận chiến đơn lẻ gây sát thương vật lý, kiểm định tấn công +2; sau khi trúng đích gắn 2 tầng [Nguyền Rủa Ám Thực] và [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 4 mét, giải trừ sau khi tấn công), sát thương cuối cùng lần tấn công này +15%; mục tiêu phải tiến hành kiểm định miễn trừ Cảm nhận DC15 (cấp Lãnh chúa và Huyền thoại đổi thành DC10), thất bại sẽ bị đánh cắp 1 điểm Sức mạnh (tối đa cộng dồn 1 điểm trên cùng một mục tiêu), duy trì 2 lượt.",
+              "4": "Đâm xuyên mục tiêu cận chiến đơn lẻ gây sát thương vật lý, kiểm định tấn công +2; sau khi trúng đích gắn 2 tầng [Nguyền Rủa Ám Thực] và [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 4 mét, giải trừ sau khi tấn công), sát thương cuối cùng lần tấn công này +18%; mục tiêu phải tiến hành kiểm định miễn trừ Cảm nhận DC15 (cấp Lãnh chúa và Huyền thoại đổi thành DC10), thất bại sẽ bị đánh cắp 1 điểm Sức mạnh (tối đa cộng dồn 1 điểm trên cùng một mục tiêu), duy trì 2 lượt.",
+              "5": "Đâm xuyên mục tiêu cận chiến đơn lẻ gây sát thương vật lý, kiểm định tấn công +3; sau khi trúng đích gắn 2 tầng [Nguyền Rủa Ám Thực] và [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 4 mét, giải trừ sau khi tấn công), sát thương cuối cùng lần tấn công này +20%; mục tiêu phải tiến hành kiểm định miễn trừ Cảm nhận DC16 (cấp Lãnh chúa và Huyền thoại đổi thành DC11), thất bại sẽ bị đánh cắp 1 điểm Sức mạnh hoặc Nhanh nhẹn (do người thi triển chọn, tối đa cộng dồn 1 điểm trên cùng một mục tiêu) và không thể thực hiện Phản ứng, duy trì 2 lượt.",
+              "6": "Đâm xuyên mục tiêu cận chiến đơn lẻ gây sát thương vật lý, kiểm định tấn công +3; sau khi trúng đích gắn 2 tầng [Nguyền Rủa Ám Thực] và [Tàn Phế Nhẹ] (kiểm định tấn công kế tiếp -1 và giới hạn di chuyển giảm thêm 4 mét, giải trừ sau khi tấn công), sát thương cuối cùng lần tấn công này +22%; mục tiêu phải tiến hành kiểm định miễn trừ Cảm nhận DC16 (cấp Lãnh chúa và Huyền thoại đổi thành DC11), thất bại sẽ bị đánh cắp 1 điểm Sức mạnh hoặc Nhanh nhẹn (do người thi triển chọn, tối đa cộng dồn 2 điểm trên cùng một mục tiêu) và không thể thực hiện Phản ứng, duy trì 2 lượt.",
+              "7": "Đâm xuyên mục tiêu cận chiến đơn lẻ gây sát thương vật lý, kiểm định tấn công +3; sau khi trúng đích gắn 2 tầng [Nguyền Rủa Ám Thực] và [Tàn Phế] (không thể di chuyển và kiểm định tấn công kế tiếp -2, giải trừ sau khi tấn công), sát thương cuối cùng lần tấn công này +25%; mục tiêu phải tiến hành kiểm định miễn trừ Cảm nhận DC17 (cấp Lãnh chúa và Huyền thoại đổi thành DC12), thất bại sẽ bị đánh cắp 1 điểm Sức mạnh và 1 điểm Nhanh nhẹn của mục tiêu (mỗi loại tối đa cộng dồn 2 điểm trên cùng một mục tiêu) và không thể thực hiện Phản ứng, duy trì 2 lượt."
+            }
+          },
+          {
+            "名称": "Uyên Ảnh Phá Không",
+            "类型": "主动",
+            "描述": "Ngưng tụ toàn thân khí lực dậm bước rút kiếm bổ xuống, dùng động năng kinh người chém nát kẻ địch.",
+            "特殊效果": {
+              "1": "Bật nhảy bổ xuống gây sát thương vật lý lên toàn bộ mục tiêu trong phạm vi 4 mét phía trước, kiểm định tấn công +1; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +15%.",
+              "2": "Bật nhảy bổ xuống gây sát thương vật lý lên toàn bộ mục tiêu trong phạm vi 4 mét phía trước, kiểm định tấn công +1; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +18% và Ngưỡng chí mạng -1.",
+              "3": "Bật nhảy bổ xuống gây sát thương vật lý lên toàn bộ mục tiêu trong phạm vi 5 mét phía trước, kiểm định tấn công +2; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +20% và Ngưỡng chí mạng -1.",
+              "4": "Bật nhảy bổ xuống gây sát thương vật lý lên toàn bộ mục tiêu trong phạm vi 5 mét phía trước, kiểm định tấn công +2; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +22% và Ngưỡng chí mạng -1.",
+              "5": "Bật nhảy bổ xuống gây sát thương vật lý lên toàn bộ mục tiêu trong phạm vi 5 mét phía trước, kiểm định tấn công +3; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +25% và Ngưỡng chí mạng -1; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC15 (cấp Lãnh chúa và Huyền thoại đổi thành DC9), thất bại sẽ rơi vào [Ngã Gục] (tiêu hao di chuyển nhân đôi; đòn tấn công của bản thân chịu bất lợi; khi chịu đòn tấn công trong phạm vi 2 mét thì đòn đó có lợi thế, khi chịu đòn tấn công ngoài 2 mét thì đòn đó chịu bất lợi; có thể tiêu hao một nửa lực di chuyển trong lượt của mình để đứng dậy và chấm dứt).",
+              "6": "Bật nhảy bổ xuống gây sát thương vật lý lên toàn bộ mục tiêu trong phạm vi 6 mét phía trước, kiểm định tấn công +3; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +28% và Ngưỡng chí mạng -2; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC16 (cấp Lãnh chúa và Huyền thoại đổi thành DC10), thất bại sẽ rơi vào [Ngã Gục] (tiêu hao di chuyển nhân đôi; đòn tấn công của bản thân chịu bất lợi; khi chịu đòn tấn công trong phạm vi 2 mét thì đòn đó có lợi thế, khi chịu đòn tấn công ngoài 2 mét thì đòn đó chịu bất lợi; có thể tiêu hao một nửa lực di chuyển trong lượt của mình để đứng dậy và giải trừ).",
+              "7": "Bật nhảy bổ xuống gây sát thương vật lý lên toàn bộ mục tiêu trong phạm vi 6 mét phía trước, kiểm định tấn công +3; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +30% và Ngưỡng chí mạng -2; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC17 (cấp Lãnh chúa và Huyền thoại đổi thành DC11), thất bại sẽ rơi vào [Ngã Gục] (tiêu hao di chuyển nhân đôi; đòn tấn công của bản thân chịu bất lợi; khi chịu đòn tấn công trong phạm vi 2 mét thì đòn đó có lợi thế, khi chịu đòn tấn công ngoài 2 mét thì đòn đó chịu bất lợi; có thể tiêu hao một nửa lực di chuyển trong lượt của mình để đứng dậy và giải trừ)."
+            }
+          },
+          {
+            "名称": "Tế Nghi Thâm Uyên",
+            "类型": "特殊",
+            "描述": "Chủ động đâm rách lòng bàn tay hiến tế máu tươi cho chú kiếm, tự tổn hại thể phách để đổi lấy kiểm định tấn công và sức xuyên phá sắc bén tăng vọt trong thời gian ngắn.",
+            "特殊效果": {
+              "1": "Trừ 50% sinh lực hiện tại và 1 điểm Giá trị lý trí của bản thân; nhận [Ân Ban Thâm Uyên] duy trì 1 lượt (kiểm định tấn công cận chiến +1, sát thương cuối cùng đòn vật lý +20%).",
+              "2": "Trừ 48% sinh lực hiện tại và 1 điểm Giá trị lý trí của bản thân; nhận [Ân Ban Thâm Uyên] duy trì 1 lượt (kiểm định tấn công cận chiến +1, sát thương cuối cùng đòn vật lý +20%).",
+              "3": "Trừ 45% sinh lực hiện tại và 1 điểm Giá trị lý trí của bản thân; nhận [Ân Ban Thâm Uyên] duy trì 1 lượt (kiểm định tấn công cận chiến +1, sát thương cuối cùng đòn vật lý +20%, Ngưỡng chí mạng -1).",
+              "4": "Trừ 42% sinh lực hiện tại và 1 điểm Giá trị lý trí của bản thân; nhận [Ân Ban Thâm Uyên] duy trì 2 lượt (kiểm định tấn công cận chiến +1, sát thương cuối cùng đòn vật lý +20%, Ngưỡng chí mạng -1).",
+              "5": "Trừ 40% sinh lực hiện tại và 2 điểm Giá trị lý trí của bản thân; nhận [Ân Ban Thâm Uyên] duy trì 2 lượt (kiểm định tấn công cận chiến +1, sát thương cuối cùng đòn vật lý +20%, Ngưỡng chí mạng -1).",
+              "6": "Trừ 50% sinh lực hiện tại và 3 điểm Giá trị lý trí của bản thân; nhận [Cuồng Nộ Thâm Uyên] duy trì 2 lượt (kiểm định tấn công cận chiến +2, sát thương cuối cùng đòn vật lý +35%, Ngưỡng chí mạng -2, miễn dịch mọi khống chế tinh thần, hạ sát mục tiêu lập tức hồi phục 10% sinh lực tối đa).",
+              "7": "Trừ 40% sinh lực hiện tại và 3 điểm Giá trị lý trí của bản thân; nhận [Cuồng Nộ Thâm Uyên] duy trì 2 lượt (kiểm định tấn công cận chiến +2, sát thương cuối cùng đòn vật lý +35%, Ngưỡng chí mạng -2, miễn dịch mọi khống chế tinh thần, hạ sát mục tiêu lập tức hồi phục 10% sinh lực tối đa)."
+            }
+          }
+        ],
+        "Tier5": [
+          {
+            "名称": "Ách Kiếp Thiên Nhận",
+            "类型": "主动",
+            "描述": "Hóa thành cơn bão đen kịt vượt quá tốc độ bắt kịp của mắt thường để xuyên qua chém cắt liên hồi, gây trọng thương chia đều lên kẻ địch trong khu vực và kèm [Nguyền Rủa Ám Thực].",
+            "特殊效果": {
+              "1": "Lướt chớp trong khu vực hình tròn bán kính 2 mét chỉ định, phát động loạn trảm lên tối đa 3 đơn vị địch trong khu vực gây sát thương vật lý, kiểm định tấn công +3; sau khi trúng đích gắn mỗi mục tiêu 2 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +20%.",
+              "2": "Lướt chớp trong khu vực hình tròn bán kính 2 mét chỉ định, phát động loạn trảm lên tối đa 4 đơn vị địch trong khu vực gây sát thương vật lý, kiểm định tấn công +3; sau khi trúng đích gắn mỗi mục tiêu 2 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +22%; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC16, thất bại sẽ nhận [Tàn Phế] (không thể di chuyển và kiểm định tấn công kế tiếp -2, giải trừ sau khi tấn công).",
+              "3": "Lướt chớp trong khu vực hình tròn bán kính 3 mét chỉ định, phát động loạn trảm lên tối đa 4 đơn vị địch trong khu vực gây sát thương vật lý, kiểm định tấn công +3; sau khi trúng đích gắn mỗi mục tiêu 2 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +25%; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC14 (cấp Lãnh chúa và Huyền thoại đổi thành DC8), thất bại sẽ nhận [Tàn Phế] (không thể di chuyển và kiểm định tấn công kế tiếp -2, giải trừ sau khi tấn công).",
+              "4": "Lướt chớp trong khu vực hình tròn bán kính 3 mét chỉ định, phát động loạn trảm lên tối đa 5 đơn vị địch trong khu vực gây sát thương vật lý, kiểm định tấn công +3; sau khi trúng đích gắn mỗi mục tiêu 2 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +28%; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC16 (cấp Lãnh chúa và Huyền thoại đổi thành DC10), thất bại sẽ nhận [Tàn Phế] (không thể di chuyển và kiểm định tấn công kế tiếp -2, giải trừ sau khi tấn công).",
+              "5": "Lướt chớp trong khu vực hình tròn bán kính 4 mét chỉ định, phát động loạn trảm lên toàn bộ đơn vị địch trong khu vực gây sát thương vật lý, kiểm định tấn công +4; sau khi trúng đích gắn mỗi mục tiêu 2 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +30%; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC18 (cấp Lãnh chúa và Huyền thoại đổi thành DC12), thất bại sẽ nhận [Tàn Phế] (không thể di chuyển và kiểm định tấn công kế tiếp -2, giải trừ sau khi tấn công)."
+            }
+          },
+          {
+            "名称": "Minh Hà Liệt Tuyệt Trảm",
+            "类型": "主动",
+            "描述": "Kiếm kỹ vật lý bậc cao nhất của Chú Kiếm Sĩ, đẩy kỹ nghệ lưỡi thép tôi luyện nghìn lần lên cực hạn, vung ra nhát chém tối hậu gần như xé toạc mặt đất.",
+            "特殊效果": {
+              "1": "Tụ lực chém ra đao mang xé rách mặt đất gây sát thương vật lý lên toàn bộ đơn vị địch trong 5 mét phía trước, kiểm định tấn công +3; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +25% và Ngưỡng chí mạng -1.",
+              "2": "Tụ lực chém ra đao mang xé rách mặt đất gây sát thương vật lý lên toàn bộ đơn vị địch trong 5 mét phía trước, kiểm định tấn công +3; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +28% và Ngưỡng chí mạng -1; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC15, thất bại sẽ nhận [Xé Rách Nặng] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +20%, với cấp Lãnh chúa và Huyền thoại đổi thành +10%).",
+              "3": "Tụ lực chém ra đao mang xé rách mặt đất gây sát thương vật lý lên toàn bộ đơn vị địch trong 6 mét phía trước, kiểm định tấn công +4; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +30% và Ngưỡng chí mạng -2; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC16, thất bại sẽ nhận [Xé Rách Nặng] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +20%, với cấp Lãnh chúa và Huyền thoại đổi thành +10%).",
+              "4": "Tụ lực chém ra đao mang xé rách mặt đất gây sát thương vật lý lên toàn bộ đơn vị địch trong 6 mét phía trước, kiểm định tấn công +4; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +32% và Ngưỡng chí mạng -2; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC17, thất bại sẽ nhận [Xé Rách Nặng] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +20%, với cấp Lãnh chúa và Huyền thoại đổi thành +10%).",
+              "5": "Tụ lực chém ra đao mang xé rách mặt đất gây sát thương vật lý lên toàn bộ đơn vị địch trong 8 mét phía trước, kiểm định tấn công +4; nếu bản thân đang ở trạng thái tăng ích [Ám Thực Phụ Nhận], [Ám Thực Hồi Dũng] hoặc [Thâm Uyên Giải Phóng], sát thương cuối cùng lần tấn công này +35% và Ngưỡng chí mạng -2; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC18, thất bại sẽ nhận [Xé Rách Nặng] (toàn bộ sát thương trúng trực tiếp từ đòn đánh thường hoặc kỹ năng phải chịu trong lượt này +20%, với cấp Lãnh chúa và Huyền thoại đổi thành +10%)."
+            }
+          },
+          {
+            "名称": "Thâm Uyên Kiếm Giới",
+            "类型": "主动",
+            "描述": "Cắm mạnh chú kiếm xuống mặt đất triệu gọi kiếm trận trầm luân không ngừng tràn sương đen, áp chế quân địch trong trận và khắc ấn chú lên thân xác chúng.",
+            "特殊效果": {
+              "1": "Tạo [Kiếm Trận Thâm Uyên] bán kính 4 mét tại khu vực mặt đất chỉ định, duy trì 3 lượt; toàn bộ đơn vị địch trong trận bị nhân đôi tiêu hao di chuyển, đồng thời đầu mỗi lượt phải tiến hành kiểm định miễn trừ Thể chất DC14 (cấp Lãnh chúa và Huyền thoại đổi thành DC8), thất bại sẽ nhận 1 tầng [Nguyền Rủa Ám Thực].",
+              "2": "Tạo [Kiếm Trận Thâm Uyên] bán kính 4 mét tại khu vực mặt đất chỉ định, duy trì 3 lượt; toàn bộ đơn vị địch trong trận bị nhân đôi tiêu hao di chuyển, đồng thời đầu mỗi lượt phải tiến hành kiểm định miễn trừ Thể chất DC15 (cấp Lãnh chúa và Huyền thoại đổi thành DC9), thất bại sẽ nhận 1 tầng [Nguyền Rủa Ám Thực].",
+              "3": "Tạo [Kiếm Trận Thâm Uyên] bán kính 5 mét tại khu vực mặt đất chỉ định, duy trì 3 lượt; toàn bộ đơn vị địch trong trận bị nhân đôi tiêu hao di chuyển, đồng thời đầu mỗi lượt phải tiến hành kiểm định miễn trừ Thể chất DC16 (cấp Lãnh chúa và Huyền thoại đổi thành DC10), thất bại sẽ nhận 1 tầng [Nguyền Rủa Ám Thực]; sát thương cuối cùng đòn cận chiến của bản thân trong trận +10%.",
+              "4": "Tạo [Kiếm Trận Thâm Uyên] bán kính 5 mét tại khu vực mặt đất chỉ định, duy trì 3 lượt; toàn bộ đơn vị địch trong trận bị nhân đôi tiêu hao di chuyển, đầu mỗi lượt nhận 1 tầng [Nguyền Rủa Ám Thực], đồng thời tiến hành kiểm định miễn trừ Thể chất DC17 (cấp Lãnh chúa và Huyền thoại đổi thành DC11), thất bại sẽ nhận thêm 1 tầng [Nguyền Rủa Ám Thực]; sát thương cuối cùng đòn cận chiến của bản thân trong trận +15%.",
+              "5": "Tạo [Kiếm Trận Thâm Uyên] bán kính 6 mét tại khu vực mặt đất chỉ định, duy trì 3 lượt; đơn vị địch trong trận bị nhân đôi tiêu hao di chuyển và không thể chạy nước rút, đầu mỗi lượt nhận 1 tầng [Nguyền Rủa Ám Thực], đồng thời tiến hành kiểm định miễn trừ Thể chất DC18 (cấp Lãnh chúa và Huyền thoại đổi thành DC12), thất bại sẽ nhận thêm 1 tầng [Nguyền Rủa Ám Thực]; sát thương cuối cùng đòn cận chiến của bản thân trong trận +20%."
+            }
+          }
+        ],
+        "觉醒": [
+          {
+            "名称": "Thâm Uyên Thức Tỉnh · Vạn Chú Quy Nhất",
+            "类型": "主动",
+            "描述": "Thức tỉnh kiếm ý lần đầu. Dẫn động dòng lũ Ám Thực che trời lấp đất bùng phát theo lưỡi kiếm, quét ngang diện rộng đơn vị địch phía trước và gắn [Nguyền Rủa Ám Thực].",
+            "特殊效果": {
+              "1": "Quét ngang toàn bộ mục tiêu địch trong phạm vi 6 mét phía trước gây sát thương vật lý, kiểm định tấn công +4; sau khi trúng đích gắn mỗi mục tiêu chịu đòn 3 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +30%; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC16 (cấp Lãnh chúa và Huyền thoại đổi thành DC10), thất bại sẽ bị cưỡng chế ngắt tập trung hiện tại và rơi vào [Chú Lực Câm Lặng] (không thể thi triển bất kỳ kỹ năng hay pháp thuật nào, chỉ có thể dùng đòn đánh thường, duy trì 1 lượt).",
+              "2": "Quét ngang toàn bộ mục tiêu địch trong phạm vi 7 mét phía trước gây sát thương vật lý, kiểm định tấn công +4; sau khi trúng đích gắn mỗi mục tiêu chịu đòn 3 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +35%; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC17 (cấp Lãnh chúa và Huyền thoại đổi thành DC11), thất bại sẽ bị cưỡng chế ngắt tập trung hiện tại và rơi vào [Chú Lực Câm Lặng] (không thể thi triển bất kỳ kỹ năng hay pháp thuật nào, chỉ có thể dùng đòn đánh thường, duy trì 1 lượt).",
+              "3": "Quét ngang toàn bộ mục tiêu địch trong phạm vi 8 mét phía trước gây sát thương vật lý, kiểm định tấn công +5; sau khi trúng đích gắn mỗi mục tiêu chịu đòn 3 tầng [Nguyền Rủa Ám Thực], sát thương cuối cùng lần tấn công này +40%; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC18 (cấp Lãnh chúa và Huyền thoại đổi thành DC12), thất bại sẽ bị cưỡng chế ngắt tập trung hiện tại và rơi vào [Chú Lực Câm Lặng] (không thể thi triển bất kỳ kỹ năng hay pháp thuật nào, chỉ có thể dùng đòn đánh thường, duy trì 1 lượt)."
+            },
+            "阶位": "觉醒一"
+          },
+          {
+            "名称": "Thâm Uyên Giải Phóng · Minh Uyên Cực Trảm",
+            "类型": "主动",
+            "描述": "Cực ý thức tỉnh lần hai. Cưỡng chế câu thông cực cảnh Thâm Uyên chém đứt không gian, gây thương tích đứt gãy vật lý mang tính hủy diệt và thể hiện sự áp chế hủy diệt lên mục tiêu đã mang nguyền rủa.",
+            "特殊效果": {
+              "1": "Chém xé không gian vào mục tiêu đơn lẻ trong 2 mét gây sát thương vật lý, kiểm định tấn công +4; mỗi 1 tầng [Nguyền Rủa Ám Thực] mục tiêu mang trên người sẽ khiến sát thương cuối cùng của nhát chém này tăng thêm +8% (tối đa +40%); nếu mục tiêu mang 5 tầng [Nguyền Rủa Ám Thực], Ngưỡng chí mạng của đòn tấn công này -2.",
+              "2": "Chém xé không gian vào mục tiêu đơn lẻ trong 3 mét phía trước gây sát thương vật lý và xé toạc thân xác nó, kiểm định tấn công +5; mỗi 1 tầng [Nguyền Rủa Ám Thực] mục tiêu mang trên người sẽ khiến sát thương cuối cùng của nhát chém này tăng thêm +9% (tối đa +45%); nếu mục tiêu mang 5 tầng [Nguyền Rủa Ám Thực], Ngưỡng chí mạng của đòn tấn công này -2."
+            },
+            "阶位": "觉醒二"
+          },
+          {
+            "名称": "Thâm Uyên Quân Lâm · Minh Uyên Tài Quyết",
+            "类型": "主动",
+            "描述": "Thần tủy thức tỉnh lần ba. Chú kiếm thức tỉnh hoàn toàn, hóa thân thành Bạo Quân Thâm Uyên nắm giữ Thâm Uyên và vô tận chú ấn, dùng phán quyết tối hậu xé toạc chiều không gian lý trí để san phẳng mọi sinh cơ.",
+            "特殊效果": {
+              "1": "Hóa thân thành Bạo Quân Thâm Uyên, khóa chặt toàn bộ mục tiêu địch triển khai không gian toàn vực thực thi phán quyết tận thế, bỏ qua khoảng cách tấn công toàn bộ đơn vị địch gây sát thương vật lý, kiểm định tấn công +6; sau khi trúng đích gắn đầy 5 tầng [Nguyền Rủa Ám Thực] lên toàn bộ phe địch, sát thương cuối cùng của kỹ năng này +50%; mục tiêu phải tiến hành kiểm định miễn trừ Thể chất DC20 (cấp Lãnh chúa và Huyền thoại đổi thành DC15), thất bại sẽ rơi vào [Ngã Gục] (tiêu hao di chuyển nhân đôi; đòn tấn công của bản thân chịu bất lợi; khi chịu đòn tấn công trong phạm vi 2 mét thì đòn đó có lợi thế, khi chịu đòn tấn công ngoài 2 mét thì đòn đó chịu bất lợi; có thể tiêu hao một nửa lực di chuyển trong lượt của mình để đứng dậy và chấm dứt); ngay sau đó cưỡng chế thực hiện ngay một lần [Kích Nổ Ám Thực] không tiêu hao Hành động phụ, kiểm định miễn trừ Lý trí của lần kích nổ này có DC=10; sau khi kích nổ, bản thân chuyển từ vào [Thâm Uyên Giải Phóng] sang vào bản cường hóa [Thâm Uyên Quân Lâm] (sát thương vật lý gây ra +80%, toàn bộ sát thương phải chịu giảm 80%, miễn dịch mọi trạng thái giảm ích và khống chế, duy trì 2 lượt)."
+            },
+            "阶位": "觉醒三"
+          }
+        ]
+      },
+      "skillTreeForClass": "Chú Kiếm Sĩ",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "",
+      "teammates": [],
+      "selectedTraits": [],
+      "customTraits": [
+        {
+          "name": "Cỏ Ba Lá May Mắn",
+          "effect": "Khi tiến hành kiểm định D20, nếu xúc xắc tự nhiên từ 6 trở xuống thì kết quả kiểm định cuối cùng +3; ra 1 tự nhiên vẫn là đại thất bại. Hiệu ứng này không thay đổi kết quả xúc xắc tự nhiên, cũng không thay đổi phạm vi phán định đại thành công hay đại thất bại."
+        }
+      ],
+      "customExpertise": [],
+      "starterShopSelection": [],
+      "selectedWorldview": "corridor",
+      "selectedOpening": "",
+      "customOpeningText": ""
+    }
+  }
+}

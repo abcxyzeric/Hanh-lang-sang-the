@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "cb8f5354-8d06-43f5-9c45-695ffb8e5f3f",
+    "ownerId": "1019973542315557076",
+    "ownerName": "T7725",
+    "author": "T7725",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1019973542315557076/5696c8778042b84ee55135edbdc0adb8.png?size=128",
+    "name": "Đại Hiệp Trung Học",
+    "title": "Đại Hiệp Trung Học",
+    "intro": "Người yêu thích kiếm hiệp và người chơi thích nhập vai sâu có thể thử qua.\nCó thể nhận vô hạn kỹ năng tài nguyên tự tạo (diy) từ vật phẩm khởi đầu, đồng thời có thể liên kết với cây kỹ năng — ví dụ, thi triển Thành Tự Thập Bát Phá ngay sau Thanh Tự Cửu Đả sẽ không tiêu hao số lần tấn công.",
+    "coverUrl": "",
+    "className": "Hiệp Khách",
+    "race": "Nam sinh trung học",
+    "tags": [
+      "Bộc phát",
+      "Chơi ý tưởng"
+    ],
+    "likes": 1,
+    "liked": false,
+    "downloads": 21,
+    "status": "published",
+    "createdAt": "2026-10-19 17:24:53",
+    "updatedAt": "2026-10-19 17:27:03",
+    "lastLikedAt": "2026-11-15 10:01:46",
+    "lastDownloadedAt": "2026-11-22 12:58:35",
+    "activityAt": "2026-11-22 12:58:35",
+    "presetData": {
+      "name": "",
+      "class": "Hiệp Khách",
+      "customClassName": "Hiệp Khách",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Nam sinh trung học"
+      },
+      "customClassStyle": "Phong cách đại hiệp trong tiểu thuyết kiếm hiệp",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/cb8f5354-8d06-43f5-9c45-695ffb8e5f3f/file"
+  }
+}

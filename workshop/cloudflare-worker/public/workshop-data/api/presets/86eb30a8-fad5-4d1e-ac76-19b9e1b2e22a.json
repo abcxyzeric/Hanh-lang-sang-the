@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "86eb30a8-fad5-4d1e-ac76-19b9e1b2e22a",
+    "ownerId": "1466649975227154432",
+    "ownerName": "Lianka",
+    "author": "Lianka",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1466649975227154432/353c96e5e420daa07dff605dae22ad29.png?size=128",
+    "name": "Chuyên Gia Điều Lý Sức Khỏe",
+    "title": "Chuyên Gia Điều Lý Sức Khỏe",
+    "intro": "Lối chơi 18+ huấn luyện kiểu túi mù, ai dùng rồi cũng khen; kết hợp với 【Quy Tắc Huấn Luyện】 ở khu mở rộng càng tuyệt hơn.",
+    "coverUrl": "/api/presets/86eb30a8-fad5-4d1e-ac76-19b9e1b2e22a/cover",
+    "className": "Bác sĩ",
+    "race": "Chuyên Gia Điều Lý Sức Khỏe",
+    "tags": [
+      "Nội dung gợi dục"
+    ],
+    "likes": 9,
+    "liked": false,
+    "downloads": 345,
+    "status": "published",
+    "createdAt": "2026-08-15 16:19:48",
+    "updatedAt": "2026-08-16 00:49:25",
+    "lastLikedAt": "2026-11-08 01:25:29",
+    "lastDownloadedAt": "2026-11-30 23:02:56",
+    "activityAt": "2026-11-30 23:02:56",
+    "presetData": {
+      "name": "007",
+      "class": "Bác sĩ",
+      "customClassName": "Bác sĩ",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Chuyên Gia Điều Lý Sức Khỏe"
+      },
+      "customClassStyle": "",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/86eb30a8-fad5-4d1e-ac76-19b9e1b2e22a/file"
+  }
+}

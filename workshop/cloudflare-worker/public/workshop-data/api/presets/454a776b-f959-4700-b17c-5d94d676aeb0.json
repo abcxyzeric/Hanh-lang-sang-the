@@ -3,8 +3,8 @@
   "preset": {
     "id": "454a776b-f959-4700-b17c-5d94d676aeb0",
     "ownerId": "1466649975227154432",
-    "ownerName": "lianka",
-    "author": "lianka",
+    "ownerName": "Lianka",
+    "author": "Lianka",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1466649975227154432/353c96e5e420daa07dff605dae22ad29.png?size=128",
     "name": "Nữ tu",
     "title": "Nữ tu",
@@ -17,13 +17,13 @@
       "Ác đọa",
       "Nữ tu"
     ],
-    "likes": 34,
+    "likes": 56,
     "liked": false,
-    "downloads": 507,
+    "downloads": 832,
     "status": "published",
     "createdAt": "2026-03-15 15:29:41",
-    "updatedAt": "2026-05-25 11:49:53",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 21:23:42",
+    "lastLikedAt": "2026-11-24 01:30:03",
     "presetData": {
       "name": "Lilia",
       "class": "Nữ Tu Đoạn Tội",
@@ -34,6 +34,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/454a776b-f959-4700-b17c-5d94d676aeb0/file"
+    "downloadUrl": "/api/presets/454a776b-f959-4700-b17c-5d94d676aeb0/file",
+    "lastDownloadedAt": "2026-11-30 19:37:30",
+    "activityAt": "2026-11-30 19:37:30"
   }
 }

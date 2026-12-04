@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "6ca51d4d-7963-42a0-9c87-d7ef54b709e0",
+    "ownerId": "500319156353105955",
+    "ownerName": "Azami5455",
+    "author": "Azami5455",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/500319156353105955/10e24bcc780c30c2b158c00e91f7c905.png?size=128",
+    "name": "Lực Lượng Phòng Vệ Trái Đất",
+    "title": "Lực Lượng Phòng Vệ Trái Đất",
+    "intro": "EDF!EDF!EDF!",
+    "coverUrl": "/api/presets/6ca51d4d-7963-42a0-9c87-d7ef54b709e0/cover",
+    "className": "Lực Lượng Phòng Vệ Trái Đất",
+    "race": "Chủng tộc tùy chỉnh",
+    "tags": [
+      "Chơi ý tưởng",
+      "Bộc phát",
+      "Duy trì",
+      "Dọn quái"
+    ],
+    "likes": 1,
+    "liked": false,
+    "downloads": 12,
+    "status": "published",
+    "createdAt": "2026-07-29 05:55:56",
+    "updatedAt": "2026-07-29 05:55:56",
+    "lastLikedAt": "2026-08-06 03:03:01",
+    "lastDownloadedAt": "2026-10-24 13:41:35",
+    "activityAt": "2026-10-24 13:41:35",
+    "presetData": {
+      "name": "Dân thường",
+      "class": "Lực Lượng Phòng Vệ Trái Đất",
+      "customClassName": "Lực Lượng Phòng Vệ Trái Đất",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Chủng tộc tùy chỉnh"
+      },
+      "customClassStyle": "Lấy dòng game Lực Lượng Phòng Vệ Trái Đất/EDF làm nguyên mẫu và cảm hứng, tạo ra một loạt kỹ năng chuẩn nguyên tác, bao gồm đủ kiểu triệu gọi không kích và máy bay không người lái của Không Kích Binh, cùng một kỹ năng chuyên biệt để chuyển sang hình thái Kiếm Binh nhận lượng lớn cộng thuộc tính; phong cách chiến đấu là tầm xa dùng các đòn không kích diện rộng hoặc máy bay không người lái oanh tạc, hoặc chuyển sang Kiếm Binh tận dụng thuộc tính vượt trội lao thẳng vào chiến trường",
+      "backstory": "",
+      "selectedCustomLevel": null
+    },
+    "downloadUrl": "/api/presets/6ca51d4d-7963-42a0-9c87-d7ef54b709e0/file"
+  }
+}

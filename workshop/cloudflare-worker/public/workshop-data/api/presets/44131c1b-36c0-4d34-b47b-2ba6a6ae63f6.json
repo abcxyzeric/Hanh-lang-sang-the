@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "44131c1b-36c0-4d34-b47b-2ba6a6ae63f6",
+    "ownerId": "1525812827917652021",
+    "ownerName": "云无际",
+    "author": "云无际",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1525812827917652021/3942480e583272501d0ecc03d647407b.png?size=128",
+    "name": "Thiên Quỹ Dư Tẫn · Lục Nghiễn",
+    "title": "Thiên Quỹ Dư Tẫn · Lục Nghiễn",
+    "intro": "(Tôi đã chỉnh sửa một phần mô tả kỹ năng từ preset lần trước và bổ sung thêm thiết lập bối cảnh) Vốn là một thiếu niên bình thường trong gia đình bình thường; năm mười bảy tuổi, khe nứt tai họa hư không bị phong ấn từ thượng cổ vỡ toang, cậu vô tình rơi vào bí cảnh và được thần binh truyền thừa hàng chục triệu năm \"Tinh Khu Đoạn Giới Nhận\" chọn trúng, trở thành người cầm đao cuối cùng trên thế gian. (Các kỹ năng đều khá thú vị, tôi tự nghĩ kết hợp với AI thiết kế, có đột tiến, có đánh lan, có cả thủ đoạn giam giữ kẻ địch, trọng tâm là dịch chuyển không gian — ai mà chẳng muốn làm một cao thủ ngầu lòi lướt xoẹt xoẹt qua lại tiêu diệt kẻ địch chứ)",
+    "coverUrl": "/api/presets/44131c1b-36c0-4d34-b47b-2ba6a6ae63f6/cover",
+    "className": "Tinh Khu Giới Nhận Sứ",
+    "race": "Nhân Loại Chủng",
+    "tags": [
+      "Bộc phát",
+      "Dọn quái",
+      "Đơn mục tiêu",
+      "Dịch chuyển không gian"
+    ],
+    "likes": 1,
+    "liked": false,
+    "downloads": 20,
+    "status": "published",
+    "createdAt": "2026-07-28 19:16:19",
+    "updatedAt": "2026-07-30 17:17:59",
+    "lastLikedAt": "2026-07-30 17:19:02",
+    "lastDownloadedAt": "2026-10-18 09:47:30",
+    "activityAt": "2026-10-18 09:47:30",
+    "presetData": {
+      "name": "Lục Nghiễn",
+      "class": "Tinh Khu Giới Nhận Sứ",
+      "customClassName": "Tinh Khu Giới Nhận Sứ",
+      "race": "Nhân Loại Chủng",
+      "customClassStyle": "",
+      "backstory": "Vốn là một thiếu niên bình thường trong gia đình bình thường; năm mười bảy tuổi, khe nứt tai họa hư không bị phong ấn từ thượng cổ vỡ toang, cậu vô tình rơi vào bí cảnh và được thần binh truyền thừa hàng chục triệu năm \"Tinh Khu Đoạn Giới Nhận\" chọn trúng, trở thành người cầm đao cuối cùng trên thế gian. Chuyển đổi hình thái \"Tinh Khu Đoạn Giới Nhận\": 1. Ngụy trang thường nhật: Một chiếc vòng tay kim loại đen nhám không mấy nổi bật đeo trên cổ tay trái, chẳng khác gì trang sức bình thường, dùng để ẩn giấu khí tức hằng ngày; 2. Hình thái cận chiến: Một thanh đao thẳng lưỡi hẹp, thân đao trong suốt như lưu ly, chảy trôi ánh ngân hà, trọng lượng tùy tâm khống chế, nhẹ tựa cánh ve mà cũng nặng tựa vạn cân, nhát chém có thể cắt đứt phòng ngự vật lý và rào chắn năng lượng; 3. Hình thái viễn chiến: Tách ra thành hàng chục phi tiêu tinh nhận, điều khiển bằng ý niệm, khóa mục tiêu chuẩn xác, công thủ toàn diện; 4. Hình thái giới vực tối hậu: Triển khai kết giới tinh tú bán trong suốt; trong kết giới, cảm nhận, dự đoán và tốc độ phản ứng của Lục Nghiễn đều đẩy lên tối đa, mọi chiêu thức của kẻ địch đều bị suy diễn và dự phán trước."
+    },
+    "downloadUrl": "/api/presets/44131c1b-36c0-4d34-b47b-2ba6a6ae63f6/file"
+  }
+}

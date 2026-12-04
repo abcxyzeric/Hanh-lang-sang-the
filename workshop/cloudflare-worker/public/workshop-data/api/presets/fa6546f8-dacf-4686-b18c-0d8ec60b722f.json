@@ -17,13 +17,13 @@
       "Sinh tồn",
       "Ăn vạ phản đòn"
     ],
-    "likes": 4,
+    "likes": 5,
     "liked": false,
-    "downloads": 59,
+    "downloads": 90,
     "status": "published",
     "createdAt": "2026-03-18 18:39:27",
-    "updatedAt": "2026-05-18 12:45:09",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 09:06:38",
+    "lastLikedAt": "2026-05-28 07:29:04",
     "presetData": {
       "name": "Amane",
       "class": "Ngự Vu Truyền Thần",
@@ -34,6 +34,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/fa6546f8-dacf-4686-b18c-0d8ec60b722f/file"
+    "downloadUrl": "/api/presets/fa6546f8-dacf-4686-b18c-0d8ec60b722f/file",
+    "lastDownloadedAt": "2026-12-01 11:03:18",
+    "activityAt": "2026-12-01 11:03:18"
   }
 }

@@ -9,7 +9,7 @@
     "updatedAt": 1773976625636,
     "data": {
       "name": "Cổ Nguyệt Phương Nguyên",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "Kẻ bại trận vô danh",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới thành phố vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Đại Ái Tiên Tôn",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Đại Ái Tiên Tôn",
       "customClassStyle": "Sát chiêu, cổ trùng, toàn diện",
       "customClassWeapon": "Cổ",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Nguyệt Quang Cổ · Loạn Vũ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Điều khiển Nguyệt Quang Cổ, bắn ra nhiều lưỡi đao ánh trăng cong sắc bén. Đây là đòn bắn cơ bản và tiêu hao mở tay.",
             "特殊效果": {
               "1": "Sau khi trúng, mục tiêu thực hiện miễn trừ Nhanh nhẹn; nếu thất bại, tốc độ di chuyển giảm 10 xích, kéo dài 1 vòng.",
@@ -55,11 +55,11 @@
               "14": "Sau khi trúng, mục tiêu thực hiện miễn trừ Nhanh nhẹn; nếu thất bại, tốc độ giảm 20 xích; sát thương cuối cùng lần này +35%; kiểm định trúng đòn lên mục tiêu đang bị giảm tốc +3, tỷ lệ bạo kích tăng 10%.",
               "15": "Sau khi trúng, mục tiêu thực hiện miễn trừ Nhanh nhẹn; nếu thất bại, tốc độ giảm 30 xích (gần như cấm túc); sát thương cuối cùng lần này +40%; kiểm định trúng đòn lên mục tiêu đang bị giảm tốc +3. Nếu trúng mục tiêu đang ở trong [Trận Dây Leo], lưỡi đao ánh sáng sẽ nảy sang thêm 2 mục tiêu."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Huyết Nguyệt Cổ · Trảm Kích",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dung hợp huyết đạo và nguyệt đạo, chém ra khí nhận đỏ thẫm, xé rách thân thể và gây chảy máu. Dùng để áp đặt dấu hiệu [Chảy máu].",
             "特殊效果": {
               "1": "Sau khi trúng, áp đặt trạng thái [Chảy máu]; mỗi vòng chịu một lượng nhỏ sát thương chuẩn, kéo dài 2 vòng.",
@@ -78,11 +78,11 @@
               "14": "Sau khi trúng, áp đặt trạng thái [Chảy máu], kéo dài 4 vòng; sát thương cuối cùng lần này +35%; phạm vi trọng kích đổi thành 17-20, khi bạo kích hồi phục một phần nhỏ sinh mệnh dựa trên số tầng chảy máu.",
               "15": "Sau khi trúng, áp đặt trạng thái [Chảy máu] sâu, kéo dài 5 vòng; sát thương cuối cùng lần này +40%; phạm vi trọng kích đổi thành 16-20. Khi bạo kích có thể kích nổ toàn bộ trạng thái chảy máu trên người mục tiêu, gây sát thương bộc phát lớn một lần và hút máu."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Khô Đằng Cổ · Trận Trói",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thúc sinh dây leo trong khu vực chỉ định, tạo địa hình [Trận Dây Leo] để hạn chế di chuyển của kẻ địch. Đây là kỹ năng trải sân mở đầu cốt lõi.",
             "特殊效果": {
               "1": "Tạo địa hình [Trận Dây Leo] 2×2 ô; kẻ địch đi vào trong đó chịu kiểm định Nhanh nhẹn -1, kéo dài 2 vòng.",
@@ -101,11 +101,11 @@
               "14": "Tạo địa hình [Trận Dây Leo] 4×4 ô; kiểm định Nhanh nhẹn -3, sát thương cuối cùng mục tiêu phải chịu +35%; miễn trừ thất bại sẽ bị [Quấn trói] 2 vòng và kèm trúng độc, kéo dài 4 vòng.",
               "15": "Tạo địa hình [Trận Dây Leo] tuyệt đối 5×5 ô; kiểm định Nhanh nhẹn -4 và không thể thực hiện bất kỳ dịch chuyển ngắn nào. Sát thương cuối cùng mục tiêu phải chịu +40%; khi đi vào chắc chắn bị [Quấn trói] 1 vòng, đồng thời kẻ địch bị giết trong Trận Dây Leo sẽ hóa thành một dây leo mới, thực hiện một lần quất trả phạm vi."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Lực Đạo · Thú Hư Ảnh",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Triệu hồi hư ảnh lợn rừng cấu thành từ đạo ngân lực đạo lao vào kẻ địch, làm rối loạn đội hình.",
             "召唤物名称": "Lực Trư Hư Ảnh",
             "特殊效果": {
@@ -125,22 +125,22 @@
               "14": "Triệu hồi 3 Lực Trư Hư Ảnh, kéo dài 4 vòng; cú xung phong kèm lực đẩy 2 ô, sát thương cuối cùng +35%.",
               "15": "Triệu hồi 3 Lực Trư Hư Ảnh khổng lồ, kéo dài 5 vòng; cú xung phong khi vào sân cuốn quét tuyến đường rộng 3 ô phía trước, kèm hiệu quả hất bay và [Ngã xuống]. Sát thương cuối cùng do xung phong gây ra +40%; nếu húc kẻ địch vào rìa địa hình, gây choáng thêm."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Chí Tôn Tiên Thai Thể",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Thân thể chí cao mà Phương Nguyên có được sau khi vứt bỏ thân xác cũ; thông tu các đạo mà không bài xích lẫn nhau. Tăng mạnh khả năng thích ứng với mọi lưu phái.",
             "特殊效果": {
               "1": "Bị động có hiệu lực (tồn tại như một trạng thái): khi bạn phóng thích mọi kỹ năng, không còn chịu bất kỳ trừng phạt xung đột thuộc tính nào. Mỗi lần phóng thích kỹ năng thuộc lưu phái khác kỹ năng trước đó (như cốt đạo, kiếm đạo), sát thương cuối cùng của kỹ năng đó tăng 20%, đồng thời toàn bộ miễn trừ sáu thuộc tính của bản thân +2."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Lực Đạo · Cú Đấm Đầu Vạn Ngã",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ngưng tụ hư ảnh của vô số bản ngã đời trước, đồng loạt vung ra một quyền. Một đòn bộc phát ngắn cực kỳ áp bách.",
             "特殊效果": {
               "1": "Sau khi phát động, thêm 1 lần hư ảnh đả kích; nếu mục tiêu đang [Ngã xuống], lần công kích này có lợi thế kiểm định trúng đòn.",
@@ -159,11 +159,11 @@
               "14": "Sau khi phát động, thêm 4 lần hư ảnh đả kích; lần cuối chắc chắn trúng, tổng sát thương cuối cùng +35%.",
               "15": "Sau khi phát động, thêm 4 lần hư ảnh đả kích; nếu mục tiêu đồng thời ở trong [Trận Dây Leo] hoặc đang [Chảy máu], đòn thứ tư hóa thành Cự Thủ Vạn Ngã, gây sát thương chấn động phạm vi. Tổng sát thương cuối cùng +40%, đồng thời cưỡng chế làm tê liệt mục tiêu 1 vòng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Cốt Đạo · Bạch Cốt Loa Toàn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Bắn ra trường thương xương trắng xoay tròn tốc độ cao từ trong tay. Là lợi khí đối phó mục tiêu đang chảy máu hoặc mặc trọng giáp.",
             "特殊效果": {
               "1": "Gây sát thương xuyên thẳng trên một đường; với mục tiêu [Chảy máu], bỏ qua 10% giảm sát thương vật lý.",
@@ -182,11 +182,11 @@
               "14": "Bắn ra 3 phát thương xương xoắn ốc; với mục tiêu [Chảy máu], bỏ qua 40% giảm sát thương; sát thương cuối cùng lần này +35%; người trúng đòn chịu kiểm định Thể chất -3.",
               "15": "Bắn ra 3 phát Bạch Cốt Thương Long Loa Toàn; với mục tiêu [Chảy máu], hoàn toàn bỏ qua giảm sát thương vật lý và gây tan chảy giáp (AC -3 kéo dài 2 vòng). Sát thương cuối cùng +40%; nếu mục tiêu ở trong [Trận Dây Leo], nó sẽ bị cưỡng chế đóng đinh xuống đất, không thể dùng bất kỳ cách nào giải khống chế cho tới khi rút thương xương ra."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Hồn Đạo · Dẫn Hồn Quỷ Khấp",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phóng thích tiếng gào hồn đạo, công kích tinh thần phe địch. Dùng để lót nền cho các đòn tinh thần hệ như Phồn Tinh Toái Mộng về sau.",
             "特殊效果": {
               "1": "Gây sát thương tinh thần phạm vi lớn; mục tiêu thất bại miễn trừ Cảm nhận sẽ [Hoảng sợ] 1 vòng.",
@@ -205,13 +205,13 @@
               "14": "Dẫn phát ba lần sát thương gợn sóng; liên tục tước đoạt Cảm nhận; sát thương cuối cùng +35%.",
               "15": "Oán hồn cụ tượng hóa quấn lấy mục tiêu, khiến miễn trừ Cảm nhận của mục tiêu tuyệt đối thất bại và rơi vào [Hoảng sợ] sâu 2 vòng, đồng thời kháng tinh thần về 0. Sát thương cuối cùng +40%; kẻ địch đang [Hoảng sợ] sau khi bị giết sẽ cung cấp cho Đại Ái Tiên Tôn một lớp khiên bằng 10% giới hạn sinh mệnh của chính kẻ đó."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Trụ Đạo · Quang Âm Phi Nhận",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng đạo ngân thời gian nén trảm kích, gây liên kích không thể né. Uy lực tăng gấp bội trong Trận Dây Leo.",
             "特殊效果": {
               "1": "Bắn ra phi nhận thời gian, kiểm định trúng đòn có lợi thế; sát thương cuối cùng +5%.",
@@ -225,11 +225,11 @@
               "9": "Mục tiêu bị đánh trúng có độ ưu tiên hành động trong vòng này giảm xuống cực thấp; sát thương cuối cùng +30%.",
               "10": "Khi trúng, đánh cắp 1 BUFF có lợi của mục tiêu; nếu ở trong [Trận Dây Leo], đánh cắp thêm 1 BUFF nữa; sát thương cuối cùng +30%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Biến Hóa Đạo · Gặp Mặt Tựa Từng Quen",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Sát chiêu tuyệt thế dùng để ngụy trang thân phận hoàn hảo. Khi vận dụng trong chiến đấu có thể khiến phe địch mất mục tiêu hoặc rơi vào mê hoặc.",
             "特殊效果": {
               "1": "Chủ động mở ra và tiến vào trạng thái [Ngụy trang]: trong vòng này, kẻ địch không thể chọn bạn làm mục tiêu đơn thể công kích.",
@@ -243,11 +243,11 @@
               "9": "Tiến vào [Ngụy trang] kéo dài 3 vòng; sát thương cuối cùng khi phá ẩn +20%.",
               "10": "Tiến vào [Ngụy trang] kéo dài 3 vòng; trong thời gian ngụy trang, phạm vi kỹ năng trải địa hình của bạn (như Trận Dây Leo) mở rộng thêm 1 ô; sát thương cuối cùng khi phá ẩn +20%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Khí Đạo · Khí Hải Vô Lượng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Điều khiển lượng khí lưu khổng lồ tạo thành vòng xoáy, cưỡng ép gom tụ kẻ địch trong phạm vi rộng. Là thủ đoạn phụ trợ tuyệt hảo để nối tiếp kỹ năng bộc phát.",
             "特殊效果": {
               "1": "Tạo vòng xoáy gió ở điểm chỉ định, kéo kẻ địch trong bán kính 3 ô về trung tâm và gây một lượng nhỏ sát thương thuộc tính gió.",
@@ -261,11 +261,11 @@
               "9": "Vòng xoáy gió bán kính 5 ô; trung tâm vòng xoáy hình thành tường khí khóa chết 1 vòng, sát thương cuối cùng +25%.",
               "10": "Vòng xoáy gió bán kính 5 ô; tường khí khóa chết và kèm hiệu quả [Ngạt thở] (không thể sử dụng kỹ năng), sát thương cuối cùng +25%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Lôi Đạo · Lôi Phá Diệt Vạn Vật",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dẫn động kiếp lôi phá diệt cửu thiên oanh kích trận địch, là một đòn hủy diệt cực kỳ thuần túy và bạo liệt.",
             "特殊效果": {
               "1": "Giáng lôi đánh xuống, gây sát thương sấm sét lên một mục tiêu và phạm vi 1 ô xung quanh; nếu đang ở trong [Trận Dây Leo], dây leo sẽ dẫn điện khiến phạm vi mở rộng.",
@@ -279,13 +279,13 @@
               "9": "Giáng xuống hai đạo kiếp lôi; phát lôi thứ hai gây 80% sát thương; sát thương cuối cùng +25%.",
               "10": "Giáng xuống ba đạo kiếp lôi; khu vực lôi kích để lại sẽ sinh ra bẫy cảm điện, kéo dài 2 vòng; sát thương cuối cùng +25%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Kiếm Đạo · Vạn Kiếm Quỷ Giao",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Con giao quỷ xương trắng âm u cấu thành từ vô số phi kiếm gầm thét quét ngang chiến trường, thu hoạch diện rộng những kẻ thấp máu.",
             "特殊效果": {
               "1": "Gọi ra quỷ giao quét ngang phạm vi 3×6 phía trước; với mục tiêu có sinh mệnh dưới 50%, sát thương cuối cùng +15%.",
@@ -296,11 +296,11 @@
               "6": "Nếu va vào [Trận Dây Leo], quỷ giao sẽ nghiền nát dây leo và hấp thu sinh cơ trong đó để hồi 20% sinh mệnh bản thân; sát thương cuối cùng +30%.",
               "7": "Nếu va vào [Trận Dây Leo], quỷ giao sẽ nghiền nát dây leo và hấp thu sinh cơ trong đó để hồi 30% sinh mệnh bản thân; với mục tiêu dưới nửa máu, sát thương cuối cùng +35%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Hồn Phòng Ngự · Diêm Đế",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Sát chiêu phòng ngự chí cao của hồn đạo. Khoác hồn đế hoàng bào đen như mực, chống đỡ vạn pháp xâm nhập và áp chế chúng sinh xung quanh.",
             "特殊效果": {
               "1": "Tiêu hao một lượng nhỏ hồn lực, nhận khiên tạm thời tương đương 10% giới hạn sinh mệnh, kéo dài 2 vòng; khi khiên tồn tại, miễn nhiễm sợ hãi.",
@@ -311,11 +311,11 @@
               "6": "Khiên tăng lên 20%; kẻ địch trong phạm vi 2 ô xung quanh chịu kiểm định toàn thuộc tính -1 (đế uy áp chế).",
               "7": "Khiên tăng lên 25%; kẻ địch trong phạm vi 2 ô xung quanh chịu kiểm định toàn thuộc tính -2."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Biến Hóa Đạo · Tự Do Tàn Khuyết Biến",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thân thể tự do biến hóa để né một kích chí mạng, đồng thời hóa thành hung thú vặn vẹo phản công bằng tuyệt sát.",
             "特殊效果": {
               "1": "Dùng như phản ứng hoặc chủ động phóng thích, thực hiện một lần cắn trả kèm dịch chuyển (2 ô); sát thương cuối cùng +10%.",
@@ -326,11 +326,11 @@
               "6": "Trong vòng phóng thích kỹ năng này, bạn nhận thêm một lần né tránh tuyệt đối với một đòn công kích đơn lẻ; sát thương cuối cùng +25%.",
               "7": "Né tránh tuyệt đối 1 lần; sát thương cuối cùng +30%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Thâu Đạo · Thâu Thiên Hoán Nhật",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dựa vào cảnh giới thâu đạo vô thượng, cưỡng ép đánh cắp trạng thái cốt lõi của phe địch, thậm chí hoán đổi sinh mệnh và công kích của chúng.",
             "特殊效果": {
               "1": "Gây sát thương chuẩn, đồng thời có xác suất đánh cắp 1 tầng BUFF tích cực trên người mục tiêu.",
@@ -341,13 +341,13 @@
               "6": "Sát thương chuẩn; sát thương cuối cùng +15%; đánh cắp 4 tầng BUFF; nếu mục tiêu đang ở trong hào quang [Diêm Đế], đánh cắp thêm 10% sinh mệnh hiện tại của mục tiêu.",
               "7": "Sát thương chuẩn; sát thương cuối cùng +20%; đánh cắp 5 tầng BUFF; đánh cắp 10% sinh mệnh."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Mộng Đạo · Phồn Tinh Toái Mộng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kéo kẻ địch vào sát chiêu mộng đạo vô giải rồi kích nổ. Mộng đạo vượt lên mọi lưu phái hiện tại, cực khó phòng ngự.",
             "特殊效果": {
               "1": "Kéo một mục tiêu đơn thể vào mộng cảnh 1 vòng (xem như khống chế mạnh, bị đánh sẽ tỉnh); khi tỉnh lại, mục tiêu chịu sát thương chuẩn tinh thần rất lớn.",
@@ -356,11 +356,11 @@
               "4": "Nếu mục tiêu bị đồng bạn công kích đánh thức trong mộng cảnh, mục tiêu cũng chịu toàn bộ sát thương kích nổ; sát thương cuối cùng +10%.",
               "5": "Bị đánh thức bởi đòn công kích vẫn chịu toàn bộ sát thương; sát thương cuối cùng +15%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Luật Đạo · Ngũ Chỉ Quyền Tâm Kiếm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tuyệt kích đỉnh phong tập hợp sức mạnh và quy tắc luật đạo; năm ngón khép lại là tuyên án tử hình.",
             "特殊效果": {
               "1": "Trọng quyền cận chiến kèm kiếm khí giảo sát một mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 30%, sát thương nhân đôi.",
@@ -369,11 +369,11 @@
               "4": "Trọng quyền cận chiến kèm kiếm khí giảo sát một mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 30%, sát thương nhân đôi. Khi trúng, áp đặt luật đạo áp chế: AC của mục tiêu vòng sau -5; sát thương cuối cùng +10%.",
               "5": "Trọng quyền cận chiến kèm kiếm khí giảo sát một mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 30%, sát thương nhân đôi. Khi trúng, áp đặt luật đạo áp chế: AC của mục tiêu vòng sau -7; sát thương cuối cùng +15%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Luyện Đạo · Một Cõi Lạc Thổ",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trường vực do Phương Nguyên hóa dụng đạo cảnh của Lạc Thổ Tiên Tôn để sáng tạo. Nhìn như hòa bình, thực chất là sân nhà tuyệt đối của tôn giả; bất kỳ kẻ địch nào bước vào đều sẽ trở thành vật liệu bị \"luyện\".",
             "特殊效果": {
               "1": "Tạo khu vực ánh sáng bán kính 4 ô; phe ta trong khu vực này hồi 30% sinh mệnh mỗi vòng.",
@@ -382,11 +382,11 @@
               "4": "Bán kính 5 ô; phe ta hồi 50% sinh mệnh, đồng thời khi phe địch đi vào khu vực, AC -5.",
               "5": "Bán kính 5 ô; phe ta hồi 60% sinh mệnh, đồng thời khi phe địch đi vào khu vực, AC -10."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Luyện Thiên Chân Hỏa",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chân hỏa vô thượng thiêu xuyên tất cả. Phối hợp với [Một Cõi Lạc Thổ], nó biến cả vùng địa hình thành lò luyện trời đất.",
             "特殊效果": {
               "1": "Phun lửa hình nón, gây sát thương lửa lên kẻ địch trong phạm vi và kèm [Thiêu đốt] kéo dài 2 vòng.",
@@ -395,14 +395,14 @@
               "4": "Khi phóng thích trong [Một Cõi Lạc Thổ] hoặc [Trận Dây Leo], ngọn lửa sẽ đốt cháy toàn bộ địa hình, biến địa hình thành biển lửa; sát thương cuối cùng +10%.",
               "5": "Sát thương biển lửa tăng lên; sát thương cuối cùng +15%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Luyện Đạo Tôn Giả · Thiên Địa Nhất Gia",
-            "阶位": "Thức tỉnh một",
-            "类型": "Chủ động",
+            "阶位": "觉醒一",
+            "类型": "主动",
             "描述": "Phát động áp chế lĩnh vực cấp tôn giả. Trời đất vạn vật đều được ta sử dụng, từ đó hoàn thành lần mở rộng siêu cấp cho thế mở đầu cốt lõi.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trong trận chiến này, sát thương cuối cùng của mọi kỹ năng chủ động +20%; phạm vi trải của [Trận Dây Leo] và [Một Cõi Lạc Thổ] trực tiếp bao phủ toàn bản đồ và không thể bị phe địch phá hủy; thời lượng của mọi phe địch đang chịu [Chảy máu] và [Hoảng sợ] bị khóa ở số tầng cao nhất và không suy giảm. Mỗi khi kích nổ một lần [Quang Âm Phi Nhận] hoặc [Vạn Kiếm Quỷ Giao], lập tức hồi cho bản thân 10% sinh mệnh tối đa và nhận 1 tầng [Đại Ái Ấn Ký] (mỗi tầng tăng 5% tổng sát thương).",
@@ -414,8 +414,8 @@
         "觉醒二": [
           {
             "名称": "Luyện Thiên Ma Tôn · Thiên Nhân Cảm Ứng",
-            "阶位": "Thức tỉnh hai",
-            "类型": "Chủ động",
+            "阶位": "觉醒二",
+            "类型": "主动",
             "描述": "Khí cơ vạn vật đều nằm trong cảm ứng, có thể bỏ qua khoảng cách và vật cản để phát động nổ phá định điểm, kéo chuỗi tiếp nối và sát thương tới cực hạn.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trong trận chiến này, Đại Ái Tiên Tôn ở trong [Toàn Tri Thị Dã] tuyệt đối, bỏ qua mọi ẩn thân và tiềm hành; sát thương cuối cùng của mọi kỹ năng chủ động +40%; có thể không cần tầm nhìn, vượt qua mọi chướng ngại địa hình để phóng thích [Lôi Phá Diệt Vạn Vật] và [Ngũ Chỉ Quyền Tâm Kiếm]. Mỗi khi công kích của bạn trúng một mục tiêu, thiên đạo sẽ tự động giáng xuống một đạo [Huyết Nhận Oa Lưu] hoặc [Bạch Cốt Loa Toàn] để truy kích chính xác cao không tốn chi phí; khi đang ở trạng thái [Diêm Đế], sát thương chí mạng bạn phải chịu sẽ được thiên nhân cảm ứng chuyển sang kẻ địch có sinh mệnh cao nhất trên sân (giới hạn 1 lần mỗi trận).",
@@ -426,8 +426,8 @@
         "觉醒三": [
           {
             "名称": "Đại Ái Tiên Tôn · Đại Ái Vô Cương",
-            "阶位": "Thức tỉnh ba",
-            "类型": "Chủ động",
+            "阶位": "觉醒三",
+            "类型": "主动",
             "描述": "Tế ra bản tướng của Đại Ái Tiên Tôn: nhân danh \"yêu thương\" để thi hành giết chóc và vắt kiệt, thôn phệ vạn vật để thành toàn đại ái.",
             "特殊效果": {
               "1": "Khoảnh khắc phóng thích thức tỉnh, cưỡng chế tạm dừng thời gian toàn trường. Trong trận chiến này, bạn triệt để thoát khỏi trói buộc của thân xác phàm nhân (toàn bộ sáu thuộc tính được xem như kiểm định tuyệt đối thành công); sát thương cuối cùng của kỹ năng chủ động +70%. Khi bạn phóng thích [Phồn Tinh Toái Mộng] hoặc [Thâu Thiên Hoán Nhật], kỹ năng sẽ cưỡng chế tác dụng lên toàn bộ đơn vị phe địch trên toàn màn hình và kèm bạo kích cực hiệu. Bất cứ mục tiêu nào bị bạn giết, toàn bộ lực lượng, quyền năng và tinh hoa thân thể mà kẻ đó sở hữu đều sẽ được hiến tế cho bạn dưới hình thức \"đại ái\"; mỗi khi giết một người, Đại Ái Tiên Tôn vĩnh viễn (trong trận chiến này) nhận thêm một lượt hành động hoàn chỉnh, cho tới khi rửa sạch mọi trở ngại trước mắt."

@@ -9,7 +9,7 @@
     "updatedAt": 1773149758928,
     "data": {
       "name": "Seraphina",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 24,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo nổi trung tâm · hẻm sau thành bang Bạch Thạch",
       "class": "Tư tế Cổng Dục",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Tư tế Cổng Dục",
       "customClassStyle": "Mở khe nứt địa ngục, triệu hồi sinh vật địa ngục phong cách DND chiến đấu cho mình. Cũng giỏi hiến tế hoặc pháp thuật mê hoặc, thậm chí có thể mê hoặc kẻ địch để chúng chiến đấu hoặc hy sinh cho mình. Có thể triệu hồi succubus dâm mỹ; hình thái succubus nên phong phú hơn một chút, ngẫu nhiên từ succubus thiếu nữ trong trẻo tới succubus trưởng thành lộng lẫy. Cũng có thể triệu hồi ác ma lãnh chúa hùng mạnh hoặc các sinh vật địa ngục ngầu khác. Mọi vật triệu hồi đều có trí tuệ cao cấp.",
       "customClassWeapon": "Pháp trượng",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Cuồng nhiệt hắc ám",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Rót ý chí địa ngục vào linh hồn, tạm thời xóa bỏ cảm giác đạo đức và nhận sức quyến rũ hắc ám của vực sâu. Điều này khiến bạn càng khó bị kháng cự, mở ra cửa sổ áp chế thuộc tính hoàn hảo cho việc áp đặt mê hoặc và cho đòn tấn công của tôi tớ vực sâu.",
             "特殊效果": {
               "1": "Tăng uy áp bản thân, kiểm định liên quan tới Sức hấp dẫn +1, tốc độ di chuyển của vật triệu hồi tăng 10 feet, kéo dài 2 hiệp.",
@@ -55,21 +55,21 @@
               "14": "Đạt tới cuồng nhiệt sâu nhất của linh hồn, kiểm định liên quan tới Sức hấp dẫn +4, sát thương của vật triệu hồi tăng vọt; trong thời gian này sức kháng cự của kẻ địch với dấu ấn [dục vọng] hoàn toàn về 0, kéo dài 5 hiệp.",
               "15": "Đạt tới cuồng nhiệt sâu nhất của linh hồn, kiểm định liên quan tới Sức hấp dẫn +4, sát thương của vật triệu hồi tăng vọt; trong thời gian này sức kháng cự của kẻ địch với dấu ấn [dục vọng] hoàn toàn về 0, kéo dài 5 hiệp."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Triệu hồi: Succubus biến hóa",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Xé mở một thứ nguyên vi mô, triệu hồi cho bạn một succubus có trí tuệ cao cấp. Hình thái của cô ấy là ngẫu nhiên (dựa trên điểm xúc xắc của kiểm định triệu hồi; số lẻ là succubus tập sự trong trẻo e thẹn, số chẵn là succubus trưởng thành hở hang dâm mỹ). Mỗi lần cô ấy khẽ vuốt ve hoặc quất roi đều cộng dồn dấu ấn [dục vọng] lên kẻ địch. Sau đó có thể dùng Chi phối dục vọng để nối khống chế liên hoàn.",
             "召唤物名称": "Succubus biến hóa",
-            "阶位": "Cơ bản",
+            "阶位": "基础",
             "特殊效果": {
               "1": "Không"
             }
           },
           {
             "名称": "Trường tiên đau đớn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng lệ khí vực sâu cô đặc ngưng tụ thành một chiếc roi dài, tàn khốc quất vào phạm vi hình quạt phía trước. Khi roi đánh lên thân thể kẻ địch có dấu ấn [dục vọng], nó sẽ mang tới đau đớn và khoái cảm cực hạn, kéo dài mạnh thời gian tồn tại của dấu ấn và gây [vết rách sâu].",
             "特殊效果": {
               "1": "Sau khi trúng, mục tiêu cần thực hiện miễn trừ Thể chất; thất bại thì tốc độ di chuyển giảm 10 feet, thời gian tồn tại của dấu ấn [dục vọng] kéo dài thêm 1 hiệp.",
@@ -88,13 +88,13 @@
               "14": "Roi dài kèm sát thương chuẩn; khi trúng kẻ địch có [dục vọng], khiến mục tiêu rơi vào trạng thái [ngã xuống] 1 hiệp.",
               "15": "Một đòn xé rách phòng tuyến; với kẻ địch đang ngã xuống hoặc đang bị mê hoặc, tỷ lệ bạo kích tăng gấp đôi."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Chi phối dục vọng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng ngôn từ hoặc mệnh lệnh triệt để phá hủy phòng tuyến tinh thần của kẻ địch; phải tiêu hao dấu ấn [dục vọng] do succubus áp đặt để phát động. Kỹ năng này được xây dựng trên khoảnh khắc kẻ địch bị dục vọng ăn mòn, cưỡng ép tiếp quản tâm trí đối phương và biến chúng thành nô lệ của bạn.",
             "特殊效果": {
               "1": "Kích nổ 1 tầng [dục vọng], buộc mục tiêu đơn thể thực hiện miễn trừ Cảm nhận; thất bại thì bị [mê hoặc] 1 hiệp, trong thời gian đó đờ đẫn và đỡ cho bạn một đòn tấn công nhẹ.",
@@ -113,20 +113,20 @@
               "14": "Kích nổ 2 tầng [dục vọng], miễn trừ Cảm nhận chịu bất lợi tuyệt cảnh; thất bại thì rơi vào [mê hoặc sâu] 2 hiệp. Nó sẽ chủ động tự hại trước khi bạn bị thương để cung cấp lá chắn máu, đồng thời trong thời gian bị chi phối, sát thương cuối cùng phải chịu tăng 40%.",
               "15": "Kích nổ 2 tầng [dục vọng], miễn trừ Cảm nhận chịu bất lợi tuyệt cảnh; thất bại thì rơi vào [mê hoặc sâu] 2 hiệp. Nó sẽ chủ động tự hại trước khi bạn bị thương để cung cấp lá chắn máu, đồng thời trong thời gian bị chi phối, sát thương cuối cùng phải chịu tăng 40%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Khế ước vực sâu",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Pháp lý cơ sở mà triệu hồi sư ác ma ký kết với ý chí vị diện. Lằn ranh không thể vượt qua này khiến bạn đứng trên vạn vật địa ngục.",
             "特殊效果": {
               "1": "Kẻ địch bị mê hoặc chịu mọi sát thương tăng 20%; khi succubus của bạn tấn công mục tiêu có dấu ấn [dục vọng], mọi đòn tấn công và kỹ năng của cô ấy chắc chắn được xem là kiểm định lợi thế, không bao giờ suy giảm."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Xử hình đỏ thẫm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ngưng tụ huyết nhận vực sâu chém về phía mục tiêu. Nếu mục tiêu đang ở trạng thái [mê hoặc], biến mục tiêu thành vật tế của huyết tế và trực tiếp kích nổ hiến tế, gây sát thương chuẩn hủy diệt. Phối hợp với [Chi phối dục vọng] để hoàn thành cuộc xử hình tàn nhẫn.",
             "特殊效果": {
               "1": "Khi trúng, nếu mục tiêu đang ở trạng thái [mê hoặc], giải trừ mê hoặc và tăng một lượng cực lớn sát thương cuối cùng. Nếu dùng kỹ năng này giết mục tiêu, tại chỗ tạo ra một vùng môi trường [vũng máu]; vật triệu hồi của bạn trong phạm vi này nhận kiểm định trúng đòn +1.",
@@ -145,13 +145,13 @@
               "14": "Khi trúng, nếu mục tiêu đang ở trạng thái [mê hoặc], giải trừ mê hoặc và tăng một lượng cực lớn sát thương cuối cùng. Nếu dùng kỹ năng này giết mục tiêu, tại chỗ tạo ra một vùng môi trường [vũng máu]; vật triệu hồi của bạn trong phạm vi này nhận kiểm định trúng đòn +1. Thời gian tồn tại của [vũng máu] tăng lên 3 hiệp, đồng thời mọi kẻ địch khác ở trong đó có tốc độ di chuyển giảm một nửa.",
               "15": "Khi trúng, nếu mục tiêu đang ở trạng thái [mê hoặc], giải trừ mê hoặc và tăng một lượng cực lớn sát thương cuối cùng. Nếu dùng kỹ năng này giết mục tiêu, tại chỗ tạo ra một vùng môi trường [vũng máu]; vật triệu hồi của bạn trong phạm vi này nhận kiểm định trúng đòn +1. Thời gian tồn tại của [vũng máu] tăng lên 3 hiệp, đồng thời mọi kẻ địch khác ở trong đó có tốc độ di chuyển giảm một nửa."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Hiến tế ác độc",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Khi vật triệu hồi đã mất giá trị lợi dụng, hoặc kẻ địch đã bị mê hoặc tới mức sống không bằng chết, tàn nhẫn nghiền nát chúng, hiến tế huyết tương sôi trào và linh hồn cho vực sâu để đổi lấy chiến lực đột phá giới hạn trong thời gian ngắn.",
             "特殊效果": {
               "1": "Hiến tế một chó địa ngục hoặc vật triệu hồi cấp thấp cùng cỡ; kỹ năng chủ động bản thân phóng thích lần kế tiếp tăng 30% sát thương cuối cùng.",
@@ -165,12 +165,12 @@
               "9": "Tàn khốc tối thượng. Có thể cưỡng ép hiến tế đơn vị địch tinh anh đang bị mê hoặc, trực tiếp khiến nó chết. Không chỉ sát thương lần kế tiếp của bản thân và toàn bộ succubus tăng 100% và chắc chắn bạo kích, bạn còn nhận một lớp lá chắn chuẩn tạm thời tương đương 30% giới hạn sinh mệnh của đơn vị bị hiến tế.",
               "10": "Tàn khốc tối thượng. Có thể cưỡng ép hiến tế đơn vị địch tinh anh đang bị mê hoặc, trực tiếp khiến nó chết. Không chỉ sát thương lần kế tiếp của bản thân và toàn bộ succubus tăng 100% và chắc chắn bạo kích, bạn còn nhận một lớp lá chắn chuẩn tạm thời tương đương 30% giới hạn sinh mệnh của đơn vị bị hiến tế."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Triệu hồi: Mẫu chủ dục ma",
-            "类型": "Triệu hồi",
-            "阶位": "Nâng cao",
+            "类型": "召唤",
+            "阶位": "进阶",
             "召唤物名称": "Mẫu chủ dục ma",
             "描述": "Xé rách vị diện, triệu hồi một mẫu chủ dục ma chân trần, ăn mặc hở hang, dáng loli lạnh lùng kiêu ngạo. Cô ấy tỏa ra linh khí chết người, liên tục dụ dỗ sắc dục của mọi sinh vật có năng lực sinh sản xung quanh (bất kể nam nữ). Khi kẻ địch nhiễm đầy tầng [dục vọng] và hoàn toàn sa ngã, mẫu chủ có thể trực tiếp rút gai bóng tối ra để phát động đòn chí mạng lên chúng, đồng thời chi phối thân thể chúng trong thời gian ngắn.",
             "特殊效果": {
@@ -188,7 +188,7 @@
           },
           {
             "名称": "Hấp thụ dục nghiệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đột ngột bóp nát hư không, xé rách phòng ngự tinh thần của mục tiêu và rút lấy sinh lực. Tiếp nối dấu ấn của [Succubus biến hóa] để nhanh chóng tạo chênh lệch trạng thái.",
             "特殊效果": {
               "1": "Gây sát thương hút máu; khi mục tiêu có [dục vọng], hồi thêm sinh mệnh cho bản thân bằng 20% giá trị sát thương.",
@@ -202,13 +202,13 @@
               "9": "Gây sát thương hút máu; khi mục tiêu có [dục vọng], hồi thêm sinh mệnh cho bản thân bằng 20% giá trị sát thương.",
               "10": "Gây sát thương hút máu; khi mục tiêu có [dục vọng], hồi thêm sinh mệnh cho bản thân bằng 20% giá trị sát thương. Lượng hồi phục sinh mệnh tràn ra sẽ tự động chuyển thành lá chắn, đồng thời buộc kẻ địch cấp thấp trong phạm vi 1 ô quanh mục tiêu thực hiện miễn trừ Cảm nhận; thất bại thì nhận 1 tầng [dục vọng]."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Lãnh vực dâm mỹ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giáng xuống màn chướng khí đậm màu từ ma giới, tạo ra địa hình [cực lạc] khiến người ta mất lý trí trong khu vực chỉ định. Kẻ địch ở trong đó sẽ bị khoái lạc làm tê liệt, dần vứt bỏ mọi phương tiện phản kháng.",
             "特殊效果": {
               "1": "Tạo địa hình [cực lạc] 5x5 ô, kéo dài 3 hiệp. Kẻ địch trong khu vực khi miễn trừ Cảm nhận và ý chí đều chịu bất lợi kép. Ác ma và succubus phe bạn khi ở trong lãnh vực này nhận kiểm định trúng đòn +2 vô điều kiện.",
@@ -219,12 +219,12 @@
               "6": "Tạo địa hình [cực lạc] 5x5 ô, kéo dài 3 hiệp. Kẻ địch trong khu vực khi miễn trừ Cảm nhận và ý chí đều chịu bất lợi kép. Ác ma và succubus phe bạn khi ở trong lãnh vực này nhận kiểm định trúng đòn +2 vô điều kiện.",
               "7": "Tạo địa hình [cực lạc] 5x5 ô, kéo dài 3 hiệp. Kẻ địch trong khu vực khi miễn trừ Cảm nhận và ý chí đều chịu bất lợi kép. Ác ma và succubus phe bạn khi ở trong lãnh vực này nhận kiểm định trúng đòn +2 vô điều kiện."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Triệu hồi: Bạo quân Balor",
-            "类型": "Triệu hồi",
-            "阶位": "Tất sát",
+            "类型": "召唤",
+            "阶位": "必杀",
             "召唤物名称": "Bạo quân Balor",
             "描述": "Xé nát vách ngăn vị diện, triệu hồi ác ma lãnh chúa cao cấp có trí tuệ cao cấp -- Bạo quân Balor. Hình thái của Balor khi giáng lâm dựa trên kiểm định xúc xắc triệu hồi (số lẻ là thiếu niên ác ma nghiêm túc thuần tình, số chẵn là ác ma bạo quân tàn bạo cường tráng). Cảm giác áp bách khổng lồ khi hắn giáng lâm sẽ áp chế mất thăng bằng và sợ hãi lên mọi kẻ địch xung quanh, vung cự kiếm lửa liên tục cải tạo khu vực lân cận thành địa hình [đất cháy]. Nếu hắn vung kiếm trong chướng khí [cực lạc] của 【Lãnh vực dâm mỹ】, có thể trực tiếp kích nổ chướng khí, gây chuỗi nổ hủy thiên diệt địa.",
             "特殊效果": {
@@ -239,7 +239,7 @@
           },
           {
             "名称": "Nghi lễ · Cuồng yến vực sâu",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi miệng khổng lồ tham ăn của vực sâu bao phủ chiến trường. Nếu trong phạm vi miệng khổng lồ có kẻ địch đang rơi vào [mê hoặc], nó sẽ ưu tiên nhai nát và hiến tế chúng, sinh ra sóng xung kích năng lượng cực rộng để triệt để phá hủy mọi kháng cự còn sót.",
             "特殊效果": {
               "1": "Gây đòn hủy diệt trực tiếp lên phạm vi rộng. Nếu trong phạm vi có đơn vị đang ở trạng thái [mê hoặc], trực tiếp [nuốt chửng] đơn vị đó để kích phát chuỗi nổ, thêm một lần kiểm định sát thương chuẩn vượt mức lên toàn bộ kẻ địch trên sân.",
@@ -250,13 +250,13 @@
               "6": "Gây đòn hủy diệt trực tiếp lên phạm vi rộng. Nếu trong phạm vi có đơn vị đang ở trạng thái [mê hoặc], trực tiếp [nuốt chửng] đơn vị đó để kích phát chuỗi nổ, thêm một lần kiểm định sát thương chuẩn vượt mức lên toàn bộ kẻ địch trên sân.",
               "7": "Gây đòn hủy diệt trực tiếp lên phạm vi rộng. Nếu trong phạm vi có đơn vị đang ở trạng thái [mê hoặc], trực tiếp [nuốt chửng] đơn vị đó để kích phát chuỗi nổ, thêm một lần kiểm định sát thương chuẩn vượt mức lên toàn bộ kẻ địch trên sân."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Nô dịch linh hồn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Viết lại pháp tắc nhân quả sâu trong hiện thực, đóng dấu ấn thệ ước ác ma cấp tối cao vào não con mồi. Đưa ra phán quyết cuối cùng với những kẻ sắp chết đã bị mê hoặc và sa đọa, khiến chúng trở thành tử sĩ vĩnh viễn tử chiến vì bạn.",
             "特殊效果": {
               "1": "Có hiệu lực với một kẻ địch không tinh anh đang ở trạng thái [mê hoặc], cưỡng ép đảo phe để mục tiêu chiến đấu cho bạn. Trạng thái nô dịch kéo dài 3 hiệp; trong thời gian này, toàn bộ chỉ số bảng của mục tiêu suy yếu 20%, hết trạng thái thì đơn vị đó đột tử. Mỗi lần tối đa có hiệu lực với một người.",
@@ -265,11 +265,11 @@
               "4": "Hình thái bóc lột cực hạn của nô lệ. Sau khi dùng lên kẻ địch tinh anh và chuyển hóa thành tử sĩ, mục tiêu liên tục tham chiến nhiều hiệp (5 hiệp). Trong thời gian sa ngã, đơn vị đó tăng 25% sát thương cuối cùng, đồng thời chắc chắn tự động hấp thu và chịu thay mọi sát thương chí mạng đơn thể vốn nhắm vào bạn.",
               "5": "Sự báng bổ cuối cùng với quy tắc. Mục tiêu lãnh chúa và tinh anh bị nô dịch (không thể chọn huyền thoại) sẽ bị cố định vĩnh viễn thành quân đồng minh trên sân cho tới khi chiến đấu kết thúc hoặc chính nó tan thành tro bụi. Trong thời gian này, mục tiêu hưởng mọi khuếch đại kiểm định từ cuồng nhiệt vực sâu (toàn kiểm định +2, sát thương +50%); khi sinh mệnh cạn kiệt sẽ phát động tự bạo vực sâu tuyệt vọng, gây sát thương hủy diệt hệ số cao không phân biệt địch ta."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Đồng hóa vực sâu: Ma long giáng sinh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tiến hành đồng hóa cực kỳ bệnh hoạn với Bạo quân Balor hoặc Mẫu chủ dục ma, hòa hợp thành thân thể ma long vực sâu. Gây phá hoại cực lớn một lần và duy trì giai đoạn đồng hóa để nghiền ép toàn sân. Dùng như đòn thu hoạch chung cuộc tuyệt đối.",
             "特殊效果": {
               "1": "Ngay khoảnh khắc đồng hóa, gây một lần long tức bóng tối hệ số lớn lên toàn sân. Trong thời gian này, bạn thay thế và kế thừa toàn bộ cơ chế của kẻ bị đồng hóa, toàn bộ kháng tính tăng cực lớn, kéo dài 3 hiệp. Có thể tùy lúc kích nổ thân thể cụ thể này để giải trừ trạng thái.",
@@ -278,21 +278,21 @@
               "4": "Ngay khoảnh khắc đồng hóa, gây một lần long tức bóng tối hệ số lớn lên toàn sân. Trong thời gian này, bạn thay thế và kế thừa toàn bộ cơ chế của kẻ bị đồng hóa, toàn bộ kháng tính tăng cực lớn, kéo dài 3 hiệp. Có thể tùy lúc kích nổ thân thể cụ thể này để giải trừ trạng thái.",
               "5": "Khi giáng lâm và khi chủ động giải trừ, cưỡng ép toàn sân thực hiện miễn trừ Cảm nhận; thất bại đều bị gắn đầy tầng [dục vọng] và rơi vào [sợ hãi] tuyệt vọng kéo dài, mọi kiểm định bị tước lợi thế."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Thịnh yến dục vọng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Châm cháy toàn bộ [đất cháy] và [vũng máu] tích lũy trên chiến trường thành ngọn lửa dục vọng thuần túy, gây thiêu đốt không thể đảo ngược lên linh hồn.",
-            "阶位": "Áo nghĩa",
+            "阶位": "奥义",
             "特殊效果": null
           }
         ],
         "觉醒一": [
           {
             "名称": "Ma vương đăng quang",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Dựng lên ngai hư không đại diện cho thân phận đại ác ma; mọi pháp tắc địa ngục và phán định mê hoặc đều phục tùng bạn vô điều kiện.",
             "特殊效果": null
           }
@@ -300,8 +300,8 @@
         "觉醒二": [
           {
             "名称": "Cuồng triều nguyên tội",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Xé mở lõi đáy của bảy tầng địa ngục, biến dục niệm thành thác nước đỏ sẫm thực chất nhấn chìm toàn bộ bản đồ.",
             "特殊效果": null
           }
@@ -309,8 +309,8 @@
         "觉醒三": [
           {
             "名称": "Lời mời của Asmodeus",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Mời quân vương ác ma giáng xuống hư ảnh, trong sự giao hòa giữa cực lạc và đau đớn, kéo khái niệm của thế giới vào cơn sa đọa hỗn độn vĩnh viễn.",
             "特殊效果": null
           }
@@ -542,11 +542,11 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Quý duệ bẩm sinh",
-        "Bậc thầy luyện kim",
+        "Quý Tộc Bẩm Sinh",
+        "Tông Sư Giả Kim",
         "Kẻ giữ tiền",
-        "Ám ảnh sưu tầm",
-        "Mù mặt"
+        "Nghiện Sưu Tầm",
+        "Mù Mặt"
       ],
       "customTraits": [
         {

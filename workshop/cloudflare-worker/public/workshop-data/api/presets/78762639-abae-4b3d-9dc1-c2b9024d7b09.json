@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "78762639-abae-4b3d-9dc1-c2b9024d7b09",
+    "ownerId": "1240161654768140361",
+    "ownerName": "𒀭ʎƎ𝓺Ɐɪ𝔁ɪ",
+    "author": "𒀭ʎƎ𝓺Ɐɪ𝔁ɪ",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1240161654768140361/de678f87054b5fb29a5fa7aa330a4beb.png?size=128",
+    "name": "Naruto",
+    "title": "Naruto",
+    "intro": "Có nhẫn thuật",
+    "coverUrl": "/api/presets/78762639-abae-4b3d-9dc1-c2b9024d7b09/cover",
+    "className": "Naruto",
+    "race": "Chúng Sinh Phàm Trần",
+    "tags": [
+      "Chơi ý tưởng",
+      "Naruto"
+    ],
+    "likes": 1,
+    "liked": false,
+    "downloads": 12,
+    "status": "published",
+    "createdAt": "2026-07-18 19:41:57",
+    "updatedAt": "2026-07-18 19:57:32",
+    "lastLikedAt": "2026-11-06 11:58:07",
+    "lastDownloadedAt": "2026-11-06 11:59:36",
+    "activityAt": "2026-11-06 11:59:36",
+    "presetData": {
+      "name": "",
+      "class": "Naruto",
+      "customClassName": "Naruto",
+      "race": "Chúng Sinh Phàm Trần",
+      "customRace": null,
+      "customClassStyle": "",
+      "backstory": "",
+      "selectedCustomLevel": 50
+    },
+    "downloadUrl": "/api/presets/78762639-abae-4b3d-9dc1-c2b9024d7b09/file"
+  }
+}

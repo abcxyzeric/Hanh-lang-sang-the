@@ -32,12 +32,13 @@
     "worldbookPositionType": "at_depth",
     "worldbookDepth": 0,
     "worldbookOrder": 955,
-    "likes": 48,
+    "likes": 126,
     "liked": false,
     "contentText": "",
     "status": "published",
     "createdAt": "2026-03-28 15:29:29",
     "updatedAt": "2026-05-20 11:18:32",
-    "lastLikedAt": ""
+    "lastLikedAt": "2026-12-01 03:37:31",
+    "activityAt": "2026-12-01 03:37:31"
   }
 }

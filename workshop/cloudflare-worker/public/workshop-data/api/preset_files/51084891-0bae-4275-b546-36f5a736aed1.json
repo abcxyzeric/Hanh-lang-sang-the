@@ -1,0 +1,474 @@
+{
+  "exportedAt": "2026-06-11T12:53:14.972Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1781182369277",
+    "name": "5",
+    "timestamp": 1781182369277,
+    "createdAt": 1781182369277,
+    "updatedAt": 1781182369277,
+    "data": {
+      "name": "Vu Nữ Cầu Nguyệt",
+      "gender": "女性",
+      "age": 18,
+      "race": "月咏种",
+      "identity": "__custom__",
+      "avatar": "",
+      "attributes": {
+        "strength": 8,
+        "dexterity": 11,
+        "constitution": 12,
+        "intelligence": 10,
+        "wisdom": 15,
+        "charisma": 15
+      },
+      "backstory": "",
+      "selectedLevelMode": "custom",
+      "selectedCustomLevel": 1,
+      "selectedSpawnPoint": "Tầng dưới chợ vách cảng Hoàn Uyên · bờ biển ngoại vi",
+      "selectedAmberSpawn": null,
+      "selectedJiuzhouSpawn": null,
+      "selectedJiuzhouSect": "",
+      "class": "Vu Nữ Cầu Nguyệt",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Vu Nữ Cầu Nguyệt",
+      "customClassStyle": "Định vị: Hỗ trợ / Sát thương\nCô dùng Gohei dẫn dắt ánh trăng, dùng tiếng chuông định ra luật cầu nguyện, trên chiến trường thông qua Kagura và chúc từ để thay đổi \"Nguyệt Tướng\". Cô không phải pháp sư tuyến sau truyền thống, mà là nghề nghiệp nằm giữa tế tư, vũ công và đao phủ dưới ánh trăng: bình thường bảo hộ, thanh tẩy, khích lệ đồng đội; khi Trăng Đỏ giáng lâm, chúc phúc nhuốm màu xâm lược, che chở hóa thành nguyền rủa, trị liệu chuyển thành tước đoạt.\nHình thái Ánh Trăng: Bạch Vu Nữ\nDưới ánh trăng bình thường, cô thể hiện mặt thuần khiết như vu nữ / thánh nữ. Phong cách chiến đấu thiên về giữ vững trận tuyến, thanh tẩy trạng thái bất thường, cường hóa đồng đội và áp chế tà ma. Sát thương của cô không bùng nổ, mà bền bỉ, tĩnh lặng và chính xác như ánh trăng, thích hợp bảo vệ đồng đội chủ lực và bào mòn kẻ địch.\n\nHình thái Trăng Đỏ: Xích Kagura\nDưới Trăng Đỏ, cô không còn kìm nén sức mạnh dị chất trong cơ thể mà dệt Trăng Đỏ vào Kagura và lời cầu nguyện. Lúc này tính chất hỗ trợ của cô bị \"đảo ngược\": chúc phúc mang theo cái giá, che chở đem lại áp bức, thanh tẩy biến thành tước bỏ, trị liệu có thể chuyển hóa thành hấp thụ hoặc phản phệ. Phong cách chiến đấu của cô trở nên chủ động và nguy hiểm hơn, có thể biến nghi thức vốn dùng để bảo hộ thành vũ điệu nguyệt thực mang tính tấn công.\n\nHình thái Dâm Nguyệt: Mị Kagura\nKhi dục vọng bị ánh trăng đánh thức hoàn toàn, hoặc khi phát tình mãnh liệt, cô sẽ bước vào hình thái Mị Nguyệt. Kagura lúc này đã hoàn toàn biến chất, Gohei thấm đẫm dâm thủy của chính cô trượt dọc trên làn da, tiếng chuông hòa lẫn với hơi thở gấp gáp và tiếng rên rỉ không thể kìm nén. Cô không còn ban chúc phúc hay thanh tẩy, mà trực tiếp chuyển hóa ánh trăng và lời cầu nguyện thành làn sóng khoái cảm dâm mị cuộn trào, không phân biệt địch ta mà nhấn chìm vào địa ngục khoái cảm. Bầu ngực cùng vùng kín ẩm ướt thấp thoáng sau tà áo vu nữ buông lơi theo từng nhịp lắc hông mạnh mẽ, ánh trăng soi rõ từng giọt dâm dịch. Cô dùng những lời cầu nguyện gần như dâm đãng cùng thân thể mình, lặng lẽ như ánh trăng nhưng không gì chống nổi mà ăn mòn ý chí, vắt kiệt kẻ địch trong cơn sụp đổ cực lạc.",
+      "customClassWeapon": "Gohei, Chuông",
+      "customClassCombatStyle": "Dạng hỗn hợp",
+      "skillTree": {
+        "基础": [
+          {
+            "名称": "Chuông Cầu Nguyệt · Thanh Hưởng",
+            "类型": "主动",
+            "描述": "Lắc Chuông Cầu Nguyệt, tiếng chuông trong trẻo như ánh trăng rải xuống, xua tan trạng thái tiêu cực cho đồng minh và ban khiên ánh trăng. Đinh— như giọt sương rơi xuống mặt hồ tĩnh lặng, ô uế theo gợn sóng tan biến.",
+            "特殊效果": {
+              "1": "Xua tan 1 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×2, kéo dài 1 vòng.",
+              "2": "Xua tan 1 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×2+2, kéo dài 1 vòng.",
+              "3": "Xua tan 1 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×3, kéo dài 2 vòng.",
+              "4": "Xua tan 2 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×3, kéo dài 2 vòng.",
+              "5": "Xua tan 2 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×3+3, kéo dài 2 vòng.",
+              "6": "Xua tan 2 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×4, kéo dài 2 vòng.",
+              "7": "Xua tan 3 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×4, kéo dài 3 vòng.",
+              "8": "Xua tan 3 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×4+4, kéo dài 3 vòng.",
+              "9": "Xua tan 3 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×5, kéo dài 3 vòng.",
+              "10": "Xua tan 4 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×5, kéo dài 4 vòng.",
+              "11": "Xua tan 4 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×5+5, kéo dài 4 vòng.",
+              "12": "Xua tan 4 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×6, kéo dài 4 vòng.",
+              "13": "Xua tan 5 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×6, kéo dài 5 vòng.",
+              "14": "Xua tan 5 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×7, kéo dài 5 vòng.",
+              "15": "Xua tan 5 trạng thái tiêu cực trên người mục tiêu và ban Sinh lực tạm thời tương đương giá trị hiệu chỉnh Cảm nhận của người thi triển ×8, kéo dài 5 vòng.; đơn vị đang có Sinh lực tạm thời được ưu thế kiểm định miễn trừ Thể chất."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Gohei Phất · Nguyệt Bạch",
+            "类型": "主动",
+            "描述": "Vung Gohei vạch ra ánh vòng cung, gây sát thương lên kẻ địch trên đường thẳng. Khi trúng đồng minh không gây sát thương mà hồi phục sinh lực cho họ. Nơi Gohei lướt qua, ánh trăng sắc như lưỡi dao, chém rách tà ma mà không làm tổn thương vật thanh tịnh.",
+            "特殊效果": {
+              "1": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 25% bội suất kỹ năng hiện tại.",
+              "2": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 30% bội suất kỹ năng hiện tại.",
+              "3": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 35% bội suất kỹ năng hiện tại.",
+              "4": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 40% bội suất kỹ năng hiện tại.",
+              "5": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 45% bội suất kỹ năng hiện tại.",
+              "6": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 50% bội suất kỹ năng hiện tại.",
+              "7": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 55% bội suất kỹ năng hiện tại.",
+              "8": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 60% bội suất kỹ năng hiện tại.",
+              "9": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 65% bội suất kỹ năng hiện tại.",
+              "10": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 70% bội suất kỹ năng hiện tại.",
+              "11": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 75% bội suất kỹ năng hiện tại.",
+              "12": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 80% bội suất kỹ năng hiện tại.",
+              "13": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 85% bội suất kỹ năng hiện tại.",
+              "14": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 90% bội suất kỹ năng hiện tại.",
+              "15": "Khi trúng đồng minh, tiêu hao ấn ký để hồi phục lượng sinh lực tương đương 100% bội suất kỹ năng hiện tại."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Chuông Trăng Đỏ · Nghịch Hưởng",
+            "类型": "主动",
+            "描述": "Lật ngược chuông rồi lắc vang, phát ra âm thanh đảo nghịch trầm đục. Lấy vu nữ làm trung tâm phóng ra vòng sóng âm đỏ sẫm, gắn thêm \"Nguyệt Chước\".",
+            "特殊效果": {
+              "1": "Khi trúng kẻ địch gắn 1 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, kéo dài 2 vòng.",
+              "2": "Khi trúng kẻ địch gắn 1 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, kéo dài 2 vòng.",
+              "3": "Khi trúng kẻ địch gắn 1 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, kéo dài 3 vòng.",
+              "4": "Khi trúng kẻ địch gắn 1 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, kéo dài 3 vòng.",
+              "5": "Khi trúng kẻ địch gắn 1 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, kéo dài 4 vòng.",
+              "6": "Khi trúng kẻ địch gắn 2 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, kéo dài 4 vòng.",
+              "7": "Khi trúng kẻ địch gắn 2 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, kéo dài 5 vòng.",
+              "8": "Khi trúng kẻ địch gắn 2 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, kéo dài 5 vòng.",
+              "9": "Khi trúng kẻ địch gắn 2 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, giảm kiểm định Thể chất của mục tiêu -1, kéo dài 5 vòng.",
+              "10": "Khi trúng kẻ địch gắn 2 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, giảm kiểm định Thể chất của mục tiêu -1, kéo dài 6 vòng.",
+              "11": "Khi trúng kẻ địch gắn 2 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, giảm kiểm định Thể chất của mục tiêu -1, kéo dài 6 vòng.",
+              "12": "Khi trúng kẻ địch gắn 2 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, giảm miễn trừ Thể chất của mục tiêu -2, kéo dài 6 vòng.",
+              "13": "Khi trúng kẻ địch gắn 3 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, giảm miễn trừ Thể chất của mục tiêu -2, kéo dài 7 vòng.",
+              "14": "Khi trúng kẻ địch gắn 3 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, giảm miễn trừ Thể chất của mục tiêu -2, kéo dài 7 vòng.",
+              "15": "Khi trúng kẻ địch gắn 3 tầng [Nguyệt Chước], mỗi vòng gây sát thương phép tương đương giá trị hiệu chỉnh Cảm nhận, khi mục tiêu đang chịu [Nguyệt Chước] mọi phán định liên quan Thể chất đều ở trạng thái bất lợi, kéo dài 8 vòng."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Tiểu Dạ Nguyệt Đình",
+            "类型": "召唤",
+            "描述": "Triệu hồi một mảnh Dạ Nguyệt Đình tại khu vực chỉ định, duy trì trong một khoảng thời gian. Ánh trăng trong đình viện sẽ thay đổi theo Nguyệt Tướng hiện tại của vu nữ; Tiểu Dạ Nguyệt Đình chỉ có thể tồn tại tối đa một cái cùng lúc. Một mảnh nguyệt đình, một tấc tịnh thổ — hoặc cũng là một tấc lao ngục.",
+            "召唤物名称": "Tiểu Dạ Nguyệt Đình",
+            "特殊效果": {
+              "1": "Đình viện tồn tại 3 vòng, bán kính 8 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [1% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [10% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [2% HP tối đa] sát thương chân thật.",
+              "2": "Đình viện tồn tại 3 vòng, bán kính 9 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [1.2% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [12% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [2.5% HP tối đa] sát thương chân thật.",
+              "3": "Đình viện tồn tại 4 vòng, bán kính 10 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [1.5% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [15% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [3% HP tối đa] sát thương chân thật.",
+              "4": "Đình viện tồn tại 4 vòng, bán kính 12 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [1.8% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [18% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [3.5% HP tối đa] sát thương chân thật.",
+              "5": "Đình viện tồn tại 5 vòng, bán kính 13 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [2% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [20% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [4% HP tối đa] sát thương chân thật.",
+              "6": "Đình viện tồn tại 5 vòng, bán kính 14 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [2.2% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [22% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [4.5% HP tối đa] sát thương chân thật.",
+              "7": "Đình viện tồn tại 6 vòng, bán kính 15 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [2.5% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [25% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [5% HP tối đa] sát thương chân thật.",
+              "8": "Đình viện tồn tại 6 vòng, bán kính 16 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [2.8% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [28% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [5.5% HP tối đa] sát thương chân thật.",
+              "9": "Đình viện tồn tại 7 vòng, bán kính 17 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [3% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [30% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [6% HP tối đa] sát thương chân thật.",
+              "10": "Đình viện tồn tại 7 vòng, bán kính 18 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [3.2% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [32% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [6.5% HP tối đa] sát thương chân thật.",
+              "11": "Đình viện tồn tại 8 vòng, bán kính 19 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [3.5% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [35% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [7% HP tối đa] sát thương chân thật.",
+              "12": "Đình viện tồn tại 8 vòng, bán kính 20 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [4% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [40% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [8% HP tối đa] sát thương chân thật.",
+              "13": "Đình viện tồn tại 9 vòng, bán kính 22 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [4.5% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [45% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [9% HP tối đa] sát thương chân thật.",
+              "14": "Đình viện tồn tại 9 vòng, bán kính 24 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [5% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [50% bội suất kỹ năng]; khi Dâm Nguyệt, đơn vị trong đình viện khi bị xóa Phát tình sẽ mất [10% HP tối đa] sát thương chân thật.",
+              "15": "Đình viện tồn tại 10 vòng, bán kính 25 thước. Khi Bạch Nguyệt, đơn vị đồng minh trong khu vực này đầu mỗi vòng hồi [6% HP tối đa] máu; khi Hồng Nguyệt, kẻ địch đầu mỗi vòng chịu sát thương ám thực bằng [60% bội suất kỹ năng]; khi Dâm Nguyệt, xóa Phát tình gây [12% HP tối đa] sát thương chân thật, đồng thời mọi đơn vị trong khu vực này chịu kiểm định miễn trừ Cảm nhận -3."
+            },
+            "阶位": "基础"
+          }
+        ],
+        "转职": [
+          {
+            "名称": "Nguyệt Tướng Kagura",
+            "类型": "职业特殊",
+            "描述": "Cơ chế cốt lõi của Vu Nữ Cầu Nguyệt. Có thể thông qua \"Vũ Điệu Kagura · Nghịch Nghi\" để chuyển đổi trạng thái Nguyệt Tướng của bản thân (Bạch Nguyệt, Hồng Nguyệt, Dâm Nguyệt), lần lượt mở khóa hiệu ứng kỹ năng của từng hệ tương ứng.",
+            "特殊效果": {
+              "1": "Bạch Nguyệt: hiệu quả trị liệu và khiên +15%, đồng minh trong phạm vi được miễn trừ toàn thuộc tính +1; Hồng Nguyệt: sát thương cuối +15%; Dâm Nguyệt: Mị lực bản thân +2"
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Vũ Điệu Kagura · Nghịch Nghi",
+            "类型": "职业特殊",
+            "描述": "Dẫn dắt Vũ Điệu Kagura, chuyển đổi Nguyệt Tướng hiện tại.",
+            "特殊效果": {
+              "1": "Tiêu hao một hành động, chuyển đổi Nguyệt Tướng: Bạch Nguyệt / Hồng Nguyệt / Dâm Nguyệt"
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Bước Nhảy Kagura · Nguyệt Tuần",
+            "类型": "特殊",
+            "描述": "Bước vũ bộ về hướng chỉ định, dịch chuyển tức thời khoảng cách ngắn. Nơi ánh trăng chạm tới chính là nơi vu nữ đặt chân.",
+            "特殊效果": {
+              "1": "Dịch chuyển tức thời tối đa 6 thước.",
+              "2": "Dịch chuyển tức thời tối đa 7 thước.",
+              "3": "Dịch chuyển tức thời tối đa 8 thước.",
+              "4": "Dịch chuyển tức thời tối đa 9 thước.",
+              "5": "Dịch chuyển tức thời tối đa 10 thước.",
+              "6": "Dịch chuyển tức thời tối đa 11 thước.",
+              "7": "Dịch chuyển tức thời tối đa 12 thước.",
+              "8": "Dịch chuyển tức thời tối đa 13 thước.",
+              "9": "Dịch chuyển tức thời tối đa 14 thước.",
+              "10": "Dịch chuyển tức thời tối đa 15 thước.",
+              "11": "Dịch chuyển tức thời tối đa 16 thước.",
+              "12": "Dịch chuyển tức thời tối đa 17 thước.",
+              "13": "Dịch chuyển tức thời tối đa 18 thước.",
+              "14": "Dịch chuyển tức thời tối đa 19 thước.",
+              "15": "Dịch chuyển tức thời tối đa 20 thước; nếu mục tiêu ở trong khu vực ánh trăng, bỏ qua giới hạn khoảng cách và vật cản tầm nhìn."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Xích Phù Đảo · Lung Nguyệt Phong",
+            "类型": "主动",
+            "描述": "Rải lá bùa đỏ ra xung quanh để truy đuổi kẻ địch, sau khi đánh trúng hóa thành chỉ đỏ giam cầm mục tiêu và tạo sát thương môi trường duy trì.",
+            "特殊效果": {
+              "1": "Ném ra 2 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 1 vòng. Sát thương cuối khi tấn công mục tiêu bị cấm bước +5%.",
+              "2": "Ném ra 2 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 1 vòng. Sát thương cuối khi tấn công mục tiêu bị cấm bước +8%.",
+              "3": "Ném ra 3 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 1 vòng. Sát thương cuối khi tấn công mục tiêu bị cấm bước +11%.",
+              "4": "Ném ra 3 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 2 vòng. Sát thương cuối khi tấn công mục tiêu bị cấm bước +14%.",
+              "5": "Ném ra 3 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 2 vòng. Sát thương cuối khi tấn công mục tiêu bị cấm bước +17%.",
+              "6": "Ném ra 4 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 2 vòng. Sát thương cuối khi tấn công mục tiêu bị cấm bước +20%.",
+              "7": "Ném ra 4 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 2 vòng. Kiểm định Nhanh nhẹn của mục tiêu bị bất lợi, sát thương cuối +23%.",
+              "8": "Ném ra 4 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 3 vòng. Kiểm định Nhanh nhẹn của mục tiêu bị bất lợi, sát thương cuối +26%.",
+              "9": "Ném ra 5 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 3 vòng. Kiểm định Nhanh nhẹn của mục tiêu bị bất lợi, sát thương cuối +30%.",
+              "10": "Ném ra 5 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 3 vòng. Kiểm định Nhanh nhẹn của mục tiêu bị bất lợi, sát thương cuối +35%.",
+              "11": "Ném ra 5 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 3 vòng. Kiểm định Nhanh nhẹn của mục tiêu bị bất lợi, đồng thời giảm 1 điểm AC của mục tiêu, sát thương cuối +40%.",
+              "12": "Ném ra 6 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 4 vòng. Kiểm định Nhanh nhẹn của mục tiêu bị bất lợi, đồng thời giảm 2 điểm AC của mục tiêu, sát thương cuối +45%.",
+              "13": "Ném ra 6 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 4 vòng. Kiểm định Nhanh nhẹn của mục tiêu bị bất lợi, đồng thời giảm 2 điểm AC của mục tiêu, sát thương cuối +50%.",
+              "14": "Ném ra 6 lá bùa, mỗi lá gây sát thương và khiến mục tiêu rơi vào trạng thái [Cấm bước] 4 vòng. Kiểm định Nhanh nhẹn của mục tiêu bị bất lợi, đồng thời giảm 3 điểm AC của mục tiêu, sát thương cuối +60%.",
+              "15": "Ném ra 8 lá bùa tự động truy đuổi toàn màn hình, mỗi lá gây sát thương và khiến mục tiêu rơi vào [Định thân] 5 vòng. Tấn công cận chiến tự động đại thành công, đồng thời giảm 3 điểm AC của mục tiêu, sát thương cuối +60%."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Dâm Linh Dao · Mật Nịch",
+            "类型": "主动",
+            "描述": "Vu nữ thấm đẫm dâm dịch do chính mình tiết ra lên Chuông Cầu Nguyệt rồi lắc vang, tiếng chuông dính nhớp và dâm mị. Cộng dồn [Phát tình] và gây sát thương dựa trên số tầng",
+            "特殊效果": {
+              "1": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 1 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 10% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "2": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 1 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 12% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "3": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 1 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 14% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "4": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 2 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 16% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "5": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 2 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 18% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "6": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 2 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 20% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "7": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 2 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 21% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "8": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 3 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 22% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "9": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 3 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 23% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "10": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 3 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 24% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "11": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 4 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 25% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "12": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 4 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 26% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "13": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 4 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 27% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "14": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 5 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 28% sát thương lần này thành hồi phục cho bản thân vu nữ.",
+              "15": "Mọi đơn vị trong phạm vi (bao gồm đồng minh) cộng dồn 5 tầng [Phát tình], đồng thời lập tức buộc kẻ địch tiến hành một lần miễn trừ Cảm nhận. Nếu mục tiêu không vượt qua miễn trừ Cảm nhận, sẽ chịu sát thương tâm linh dựa theo số tầng Phát tình, và chuyển hóa 30% sát thương lần này thành hồi phục cho bản thân vu nữ."
+            },
+            "阶位": "转职"
+          }
+        ],
+        "进阶": [
+          {
+            "名称": "Dệt Tơ Trăng · Mệnh Mạch Tương Liên",
+            "类型": "特殊",
+            "描述": "Kéo dài tơ ánh trăng để liên kết. Bạch Nguyệt chia sẻ sát thương gánh chịu và dùng chung trị liệu; Hồng Nguyệt loại bỏ vu nữ và chia sẻ tăng sâu sát thương; Dâm Nguyệt nối liền mạng lưới đồng bộ khoái cảm.",
+            "特殊效果": {
+              "1": "Kết nối tối đa 1 đơn vị. Bạch Nguyệt: chia sẻ 15% sát thương gánh chịu, dùng chung 20% trị liệu. Hồng Nguyệt: liên kết 15% sát thương phải chịu. Dâm Nguyệt: chia sẻ giác quan/khoái cảm. Kéo dài 2 vòng.",
+              "2": "Kết nối tối đa 1 đơn vị. Bạch Nguyệt: chia sẻ 18% sát thương gánh chịu, dùng chung 22% trị liệu. Hồng Nguyệt: liên kết 18% sát thương phải chịu. Dâm Nguyệt: chia sẻ giác quan/khoái cảm. Kéo dài 3 vòng.",
+              "3": "Kết nối tối đa 2 đơn vị. Bạch Nguyệt: chia sẻ 20% sát thương gánh chịu, dùng chung 25% trị liệu. Hồng Nguyệt: liên kết 20% sát thương phải chịu. Dâm Nguyệt: chia sẻ giác quan/khoái cảm. Kéo dài 3 vòng.",
+              "4": "Kết nối tối đa 2 đơn vị. Bạch Nguyệt: chia sẻ 22% sát thương gánh chịu, dùng chung 28% trị liệu. Hồng Nguyệt: liên kết 22% sát thương phải chịu. Dâm Nguyệt: chia sẻ giác quan/khoái cảm. Kéo dài 4 vòng.",
+              "5": "Kết nối tối đa 3 đơn vị. Bạch Nguyệt: chia sẻ 25% sát thương gánh chịu, dùng chung 30% trị liệu. Hồng Nguyệt: liên kết 25% sát thương phải chịu. Dâm Nguyệt: chia sẻ giác quan/khoái cảm. Kéo dài 4 vòng.",
+              "6": "Kết nối tối đa 3 đơn vị. Bạch Nguyệt: chia sẻ 27% sát thương gánh chịu, dùng chung 32% trị liệu. Hồng Nguyệt: liên kết 27% sát thương phải chịu. Dâm Nguyệt: chia sẻ giác quan/khoái cảm. Kéo dài 5 vòng.",
+              "7": "Kết nối tối đa 4 đơn vị. Bạch Nguyệt: chia sẻ 30% sát thương gánh chịu, dùng chung 35% trị liệu. Hồng Nguyệt: liên kết 30% sát thương phải chịu. Dâm Nguyệt: chia sẻ giác quan/khoái cảm. Kéo dài 5 vòng.",
+              "8": "Kết nối tối đa 4 đơn vị. Bạch Nguyệt: chia sẻ 35% sát thương gánh chịu, dùng chung 40% trị liệu. Hồng Nguyệt: liên kết 32% sát thương phải chịu. Dâm Nguyệt: chia sẻ giác quan/khoái cảm. Kéo dài 6 vòng.",
+              "9": "Kết nối tối đa 4 đơn vị. Bạch Nguyệt: chia sẻ 40% sát thương gánh chịu, dùng chung 45% trị liệu. Hồng Nguyệt: liên kết 35% sát thương phải chịu. Dâm Nguyệt: chia sẻ giác quan/khoái cảm. Kéo dài 6 vòng.",
+              "10": "Kết nối tối đa 5 đơn vị. Bạch Nguyệt: chia sẻ 40% sát thương gánh chịu, dùng chung 45% trị liệu. Hồng Nguyệt: liên kết 35% sát thương phải chịu. Dâm Nguyệt: chia sẻ giác quan/khoái cảm. Kéo dài 7 vòng."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Chuông Cầu Nguyệt · Nguyệt Hoa Gia Hộ",
+            "类型": "主动",
+            "描述": "Vu nữ giơ cao Chuông Cầu Nguyệt, lắc vang chúc từ gia hộ trang nghiêm. Tiếng chuông lan tỏa, ban trạng thái tăng ích cho toàn thể đồng minh trong phạm vi.",
+            "特殊效果": {
+              "1": "Gắn trạng thái [Nguyệt Hoa], kiểm định trúng +1, kéo dài 2 vòng.",
+              "2": "Gắn trạng thái [Nguyệt Hoa], kiểm định trúng +2, kéo dài 2 vòng.",
+              "3": "Gắn trạng thái [Nguyệt Hoa], mọi kiểm định của đồng minh +2, mở rộng phạm vi chí mạng (như tung 19-20 là chí mạng), tốc độ di chuyển +4 thước, kéo dài 3 vòng.",
+              "4": "Gắn trạng thái [Nguyệt Hoa], mọi kiểm định của đồng minh +3, mở rộng phạm vi chí mạng và sát thương cuối +5%, kéo dài 3 vòng.",
+              "5": "Gắn trạng thái [Nguyệt Hoa], mọi kiểm định của đồng minh +3, mở rộng phạm vi chí mạng và sát thương cuối +10%, kéo dài 4 vòng.",
+              "6": "Gắn trạng thái [Nguyệt Hoa], mọi kiểm định của đồng minh +4, mở rộng phạm vi chí mạng và sát thương cuối +10%, kéo dài 5 vòng.",
+              "7": "Gắn trạng thái [Nguyệt Hoa], mọi kiểm định của đồng minh +4, mở rộng phạm vi chí mạng và sát thương cuối +15%, kéo dài 5 vòng.",
+              "8": "Gắn trạng thái [Nguyệt Hoa], mọi kiểm định của đồng minh +5, mở rộng phạm vi chí mạng và sát thương cuối +20%, kéo dài 5 vòng.",
+              "9": "Gắn trạng thái [Nguyệt Hoa], mọi kiểm định của đồng minh +5, mở rộng phạm vi chí mạng và sát thương cuối +25%, kéo dài 5 vòng.",
+              "10": "Gắn trạng thái [Nguyệt Hoa], mọi kiểm định của đồng minh +5, mở rộng phạm vi chí mạng (18-20 là chí mạng), sát thương cuối +25%, kéo dài 5 vòng."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Gohei Phất · Nguyệt Thực Xuyên Tâm",
+            "类型": "主动",
+            "描述": "Dưới Trăng Đỏ, vu nữ cầm Gohei trước ngực. Sau thoáng tụ lực, ném ra ngọn thương đỏ thẫm về hướng chỉ định để trảm sát đơn mục tiêu, xóa sạch và kích nổ ấn ký Nguyệt Chước trên người kẻ địch.",
+            "特殊效果": {
+              "1": "Ném thương ánh sáng xuyên thấu đơn mục tiêu. Nếu trên người mục tiêu có [Nguyệt Chước], tiêu hao toàn bộ số tầng, mỗi tầng [Nguyệt Chước] khiến sát thương cuối tạo ra từ sát thương cơ bản của ngọn thương lần này +10%.",
+              "2": "Ném thương ánh sáng xuyên thấu đơn mục tiêu. Nếu trên người mục tiêu có [Nguyệt Chước], tiêu hao toàn bộ số tầng, mỗi tầng [Nguyệt Chước] khiến sát thương cuối tạo ra lần này +11%.",
+              "3": "Ném thương ánh sáng xuyên thấu đơn mục tiêu. Nếu trên người mục tiêu có [Nguyệt Chước], tiêu hao toàn bộ số tầng, mỗi tầng [Nguyệt Chước] khiến sát thương cuối tạo ra lần này +12%.",
+              "4": "Ném thương ánh sáng xuyên thấu đơn mục tiêu, đồng thời bỏ qua 10% giảm sát thương vật lý của giáp mục tiêu. Mỗi khi tiêu hao 1 tầng [Nguyệt Chước], sát thương cuối +13%.",
+              "5": "Ném thương ánh sáng xuyên thấu đơn mục tiêu, đồng thời bỏ qua 15% giảm sát thương vật lý của giáp mục tiêu. Mỗi khi tiêu hao 1 tầng [Nguyệt Chước], sát thương cuối +14%.",
+              "6": "Ném thương ánh sáng xuyên thấu đơn mục tiêu, đồng thời bỏ qua 20% giảm sát thương vật lý của giáp mục tiêu. Mỗi khi tiêu hao 1 tầng [Nguyệt Chước], sát thương cuối +15%.",
+              "7": "Ném thương ánh sáng xuyên thấu đơn mục tiêu, đồng thời bỏ qua 25% giảm sát thương vật lý của giáp mục tiêu. Mỗi khi tiêu hao 1 tầng [Nguyệt Chước], sát thương cuối +16%.",
+              "8": "Ném thương ánh sáng xuyên thấu đơn mục tiêu, đồng thời bỏ qua 30% giảm sát thương vật lý của giáp mục tiêu. Mỗi khi tiêu hao 1 tầng [Nguyệt Chước], sát thương cuối +17%.",
+              "9": "Ném thương ánh sáng xuyên thấu đơn mục tiêu, đồng thời bỏ qua 35% giảm sát thương vật lý của giáp mục tiêu. Mỗi khi tiêu hao 1 tầng [Nguyệt Chước], sát thương cuối +18%.",
+              "10": "Như sấm sét đỏ từ mặt trăng rơi xuống. Khóa trúng 100% và bỏ qua mọi cơ chế giảm sát thương vật lý của giáp thông thường. Mỗi khi tiêu hao 1 tầng [Nguyệt Chước], sát thương cuối +20%. Loại sát thương này chuyển thành sát thương chân thật"
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Mị Kagura · Cực Lạc Thụ Thai - Bí Kính Khai Hoa",
+            "类型": "主动",
+            "描述": "Vu nữ đưa Gohei vào trong cơ thể mình thấm đẫm dâm dịch rồi rút ra, vẩy về hướng chỉ định một làn sóng dâm thủy dâm mị; sau khi trúng kẻ địch sẽ cấy vào \"Cực Lạc Thụ Thai\" — trong cơ thể mục tiêu bị gieo hạt giống ánh trăng sinh ra ảo giác mang thai, liên tục gây sát thương tinh thần và cộng dồn \"Phát tình\".",
+            "特殊效果": {
+              "1": "Đánh trúng gắn [Cực Lạc Thụ Thai], kéo dài 3 vòng, mỗi hiệp gây sát thương tâm linh bằng giá trị hiệu chỉnh Cảm nhận và cộng dồn 1 tầng Phát tình. Cấp này không thể khai hoa.",
+              "2": "Đánh trúng gắn [Cực Lạc Thụ Thai], kéo dài 4 vòng, mỗi hiệp gây sát thương tâm linh bằng giá trị hiệu chỉnh Cảm nhận và cộng dồn 1 tầng Phát tình. Sau vòng thứ 3, hạt giống sẽ \"khai hoa\" (từ niệu đạo/âm đạo/hậu môn), gây sát thương tâm linh.",
+              "3": "Đánh trúng gắn [Cực Lạc Thụ Thai], kéo dài 5 vòng, mỗi hiệp gây sát thương tâm linh bằng giá trị hiệu chỉnh Cảm nhận và cộng dồn 1 tầng Phát tình. Sau vòng thứ 3, hạt giống sẽ \"khai hoa\" (từ niệu đạo/âm đạo/hậu môn), gây sát thương tâm linh.",
+              "4": "Đánh trúng gắn [Cực Lạc Thụ Thai], kéo dài 5 vòng, mỗi hiệp gây sát thương tâm linh bằng giá trị hiệu chỉnh Cảm nhận và cộng dồn 1 tầng Phát tình. Sau vòng thứ 3, hạt giống sẽ \"khai hoa\" (từ niệu đạo/âm đạo/hậu môn), gây sát thương tâm linh.",
+              "5": "Đánh trúng gắn [Cực Lạc Thụ Thai], kéo dài 5 vòng, mỗi hiệp gây sát thương tâm linh bằng giá trị hiệu chỉnh Cảm nhận và cộng dồn 1 tầng Phát tình. Sau vòng thứ 3, hạt giống sẽ \"khai hoa\" (từ niệu đạo/âm đạo/hậu môn), gây sát thương tâm linh.",
+              "6": "Đánh trúng gắn [Cực Lạc Thụ Thai], kéo dài 6 vòng, mỗi hiệp gây sát thương tâm linh bằng giá trị hiệu chỉnh Cảm nhận và cộng dồn 1 tầng Phát tình. Sau vòng thứ 3, hạt giống sẽ \"khai hoa\" (từ niệu đạo/âm đạo/hậu môn), gây sát thương tâm linh. Nếu mục tiêu lên đỉnh trong thời gian khai hoa, hạt giống \"kết trái\" và nảy sang 1 đơn vị lân cận, bắt đầu lại chu kỳ.",
+              "7": "Đánh trúng gắn [Cực Lạc Thụ Thai], kéo dài 6 vòng, mỗi hiệp gây sát thương tâm linh bằng giá trị hiệu chỉnh Cảm nhận và cộng dồn 1 tầng Phát tình. Sau vòng thứ 3, hạt giống sẽ \"khai hoa\" (từ niệu đạo/âm đạo/hậu môn), gây sát thương tâm linh. Nếu mục tiêu lên đỉnh trong thời gian khai hoa, hạt giống \"kết trái\" và nảy sang 1 đơn vị lân cận, bắt đầu lại chu kỳ.",
+              "8": "Đánh trúng gắn [Cực Lạc Thụ Thai], kéo dài 6 vòng, mỗi hiệp gây sát thương tâm linh bằng giá trị hiệu chỉnh Cảm nhận và cộng dồn 1 tầng Phát tình. Sau vòng thứ 3, hạt giống sẽ \"khai hoa\" (từ niệu đạo/âm đạo/hậu môn), gây sát thương tâm linh. Nếu mục tiêu lên đỉnh trong thời gian khai hoa, hạt giống \"kết trái\" và nảy sang 2 đơn vị lân cận, bắt đầu lại chu kỳ.",
+              "9": "Đánh trúng gắn [Cực Lạc Thụ Thai], kéo dài 7 vòng, mỗi hiệp gây sát thương tâm linh bằng giá trị hiệu chỉnh Cảm nhận và cộng dồn 1 tầng Phát tình. Sau vòng thứ 3, hạt giống sẽ \"khai hoa\" (từ niệu đạo/âm đạo/hậu môn), gây sát thương tâm linh. Nếu mục tiêu lên đỉnh trong thời gian khai hoa, hạt giống \"kết trái\" và nảy sang 2 đơn vị lân cận, bắt đầu lại chu kỳ.",
+              "10": "Đánh trúng gắn [Cực Lạc Thụ Thai], kéo dài 7 vòng, mỗi hiệp gây sát thương tâm linh bằng giá trị hiệu chỉnh Cảm nhận và cộng dồn 1 tầng Phát tình. Sau vòng thứ 3, hạt giống sẽ \"khai hoa\" (từ niệu đạo/âm đạo/hậu môn), gây sát thương tâm linh. Nếu mục tiêu lên đỉnh trong thời gian khai hoa, hạt giống \"kết trái\" và nảy sang 3 đơn vị lân cận, bắt đầu lại chu kỳ."
+            },
+            "阶位": "进阶"
+          }
+        ],
+        "必杀": [
+          {
+            "名称": "Chuông Trăng Đỏ · Táng Âm",
+            "类型": "主动",
+            "描述": "Vu nữ lật ngược chuông rồi lắc vang, phát ra tiếng chuông như chuông tang, nhân đôi \"Nguyệt Chước\" trên toàn bộ kẻ địch, sau đó tiến hành phán xét Táng Âm. Nếu tổng sát thương còn lại của Nguyệt Chước đủ để kết liễu thì xử quyết, ngược lại gây Câm lặng. Coong— đó là Trăng Đỏ đang gọi tên ngươi.",
+            "特殊效果": {
+              "1": "Gắn 2 tầng \"Nguyệt Chước\" lên toàn bộ kẻ địch trong bán kính 20 thước và nhân đôi số tầng Nguyệt Chước hiện có của chúng (tăng tối đa 8 tầng). Sau đó tiến hành phán xét Táng Âm. Câm lặng 2 hiệp.",
+              "2": "Gắn 2 tầng \"Nguyệt Chước\" lên toàn bộ kẻ địch trong bán kính 22 thước và nhân đôi số tầng Nguyệt Chước hiện có của chúng (tăng tối đa 10 tầng). Sau đó tiến hành phán xét Táng Âm. Câm lặng 2 hiệp.",
+              "3": "Gắn 2 tầng \"Nguyệt Chước\" lên toàn bộ kẻ địch trong bán kính 24 thước và nhân đôi số tầng Nguyệt Chước hiện có của chúng (tăng tối đa 12 tầng). Sau đó tiến hành phán xét Táng Âm. Câm lặng 2 hiệp.",
+              "4": "Gắn 2 tầng \"Nguyệt Chước\" lên toàn bộ kẻ địch trong bán kính 26 thước và nhân đôi số tầng Nguyệt Chước hiện có của chúng (tăng tối đa 14 tầng). Sau đó tiến hành phán xét Táng Âm. Câm lặng 2 hiệp.",
+              "5": "Gắn 2 tầng \"Nguyệt Chước\" lên toàn bộ kẻ địch trong bán kính 28 thước và nhân đôi số tầng Nguyệt Chước hiện có của chúng (tăng tối đa 16 tầng). Sau đó tiến hành phán xét Táng Âm. Câm lặng 3 hiệp.",
+              "6": "Gắn 2 tầng \"Nguyệt Chước\" lên toàn bộ kẻ địch trong bán kính 30 thước và nhân đôi số tầng Nguyệt Chước hiện có của chúng (tăng tối đa 18 tầng). Sau đó tiến hành phán xét Táng Âm. Câm lặng 3 hiệp.",
+              "7": "Gắn 2 tầng \"Nguyệt Chước\" lên toàn bộ kẻ địch trong bán kính 30 thước và nhân đôi số tầng Nguyệt Chước hiện có của chúng (tăng tối đa 20 tầng). Sau đó tiến hành phán xét Táng Âm. Câm lặng 3 hiệp."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Bạch Chúc Từ · Gia Hộ Tokoyo",
+            "类型": "主动",
+            "描述": "Vu nữ trải cuộn chúc từ, ngâm xướng chương bảo hộ. Ban \"Gia Hộ Tokoyo\" cho toàn thể đồng minh trong phạm vi: trong thời gian duy trì miễn nhiễm một lần sát thương chí mạng (sau khi kích hoạt gia hộ biến mất) và nhận giảm sát thương.",
+            "特殊效果": {
+              "1": "Bán kính 20 thước, kéo dài 3 hiệp. Miễn nhiễm sát thương chí mạng 1 lần, giảm sát thương 10%.",
+              "2": "Bán kính 22 thước, kéo dài 3 hiệp. Miễn nhiễm sát thương chí mạng 1 lần, giảm sát thương 12%.",
+              "3": "Bán kính 24 thước, kéo dài 3 hiệp. Miễn nhiễm sát thương chí mạng 1 lần, giảm sát thương 14%.",
+              "4": "Bán kính 26 thước, kéo dài 4 hiệp. Miễn nhiễm sát thương chí mạng 1 lần, giảm sát thương 16%.",
+              "5": "Bán kính 28 thước, kéo dài 4 hiệp. Miễn nhiễm sát thương chí mạng 1 lần, giảm sát thương 18%.",
+              "6": "Bán kính 30 thước, kéo dài 5 hiệp. Miễn nhiễm sát thương chí mạng 1 lần, giảm sát thương 20%.",
+              "7": "Tất cả đơn vị đồng minh, thời gian duy trì vô hạn. Miễn nhiễm sát thương chí mạng 1 lần, giảm sát thương 20%."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Chung Khúc · Nguyệt Thực",
+            "类型": "主动",
+            "描述": "Vu nữ giơ cao Gohei chỉ lên bầu trời, ngâm xướng chúc từ cấm kỵ — mặt trăng bắt đầu bị bóng tối nuốt chửng. Trong thời gian Nguyệt Thực giáng lâm, ánh trăng biến mất hóa thành hư vô. Khi Nguyệt Thực hoàn toàn nuốt trọn vầng trăng, chiến trường chìm vào bóng tối tuyệt đối — vu nữ sẽ nuốt chửng tất cả. Mặt trăng đã chết — trước khi nó hồi sinh, dưới vòm trời này chỉ còn lại hư vô.",
+            "特殊效果": {
+              "1": "Chiến trường rơi vào trạng thái \"Nguyệt Thực\". Hấp thụ và xóa bỏ toàn bộ trạng thái bất thường hoặc BUFF tăng ích trên mọi đơn vị (bất kể địch ta), mỗi trạng thái nuốt chửng đổi lấy 1 tầng [Thực] (tối đa 5 tầng). Sau đó giáng xuống kích nổ, mỗi tầng [Thực] tiêu hao tăng 10% sát thương cuối, đồng thời trị liệu cho đơn vị phe ta bằng 30% tổng lượng sát thương.",
+              "2": "Chiến trường rơi vào trạng thái \"Nguyệt Thực\". Hấp thụ và xóa bỏ toàn bộ trạng thái bất thường hoặc BUFF tăng ích trên mọi đơn vị (bất kể địch ta), mỗi trạng thái nuốt chửng đổi lấy 1 tầng [Thực] (tối đa 10 tầng). Sau đó giáng xuống kích nổ, mỗi tầng [Thực] tiêu hao tăng 12% sát thương cuối, đồng thời trị liệu cho đơn vị phe ta bằng 35% tổng lượng sát thương.",
+              "3": "Chiến trường rơi vào trạng thái \"Nguyệt Thực\". Hấp thụ và xóa bỏ toàn bộ trạng thái bất thường hoặc BUFF tăng ích trên mọi đơn vị (bất kể địch ta), mỗi trạng thái nuốt chửng đổi lấy 1 tầng [Thực] (tối đa 15 tầng). Sau đó giáng xuống kích nổ, mỗi tầng [Thực] tiêu hao tăng 14% sát thương cuối, đồng thời trị liệu cho đơn vị phe ta bằng 40% tổng lượng sát thương.",
+              "4": "Chiến trường rơi vào trạng thái \"Nguyệt Thực\". Hấp thụ và xóa bỏ toàn bộ trạng thái bất thường hoặc BUFF tăng ích trên mọi đơn vị (bất kể địch ta), mỗi trạng thái nuốt chửng đổi lấy 1 tầng [Thực] (tối đa 20 tầng). Sau đó giáng xuống kích nổ, mỗi tầng [Thực] tiêu hao tăng 16% sát thương cuối, đồng thời trị liệu cho đơn vị phe ta bằng 45% tổng lượng sát thương.",
+              "5": "Chiến trường rơi vào trạng thái \"Nguyệt Thực\". Hấp thụ và xóa bỏ toàn bộ trạng thái bất thường hoặc BUFF tăng ích trên mọi đơn vị (bất kể địch ta), mỗi trạng thái nuốt chửng đổi lấy 1 tầng [Thực] (tối đa 25 tầng). Sau đó giáng xuống kích nổ, mỗi tầng [Thực] tiêu hao tăng 18% sát thương cuối, đồng thời trị liệu cho đơn vị phe ta bằng 50% tổng lượng sát thương.",
+              "6": "Chiến trường rơi vào trạng thái \"Nguyệt Thực\". Hấp thụ và xóa bỏ toàn bộ trạng thái bất thường hoặc BUFF tăng ích trên mọi đơn vị (bất kể địch ta), mỗi trạng thái nuốt chửng đổi lấy 1 tầng [Thực] (tối đa 30 tầng). Sau đó giáng xuống kích nổ, mỗi tầng [Thực] tiêu hao tăng 20% sát thương cuối, đồng thời trị liệu cho đơn vị phe ta bằng 50% tổng lượng sát thương.",
+              "7": "Chiến trường rơi vào trạng thái \"Nguyệt Thực\". Hấp thụ và xóa bỏ toàn bộ trạng thái bất thường hoặc BUFF tăng ích trên mọi đơn vị (bất kể địch ta), mỗi trạng thái nuốt chửng đổi lấy 1 tầng [Thực] (không giới hạn). Sau đó giáng xuống kích nổ, mỗi tầng [Thực] tiêu hao tăng 25% sát thương cuối, đồng thời trị liệu cho đơn vị phe ta bằng 100% tổng lượng sát thương, lượng dư chuyển hóa thành khiên."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Dâm Tự · Tam Huyệt Dâm Nguyệt",
+            "类型": "主动",
+            "描述": "Vu nữ lấy thân mình làm tế khí, đâm mạnh Gohei vào cơ thể, tiến vào trạng thái dẫn truyền liên tục và không thể di chuyển trong lúc dẫn truyền. Khi đâm vào tự gắn cho bản thân 5 tầng \"Phát tình\", mỗi vòng ra vào cộng thêm 1 tầng. Lấy ba huyệt âm đạo, niệu đạo, hậu môn làm vật tế, mỗi lần ra vào đều phóng thích sức mạnh hình thái khác nhau cho tới khi vu nữ lên đỉnh kết thúc tất cả. Khi lên đỉnh gây sát thương kết liễu bằng hiệu chỉnh Mị lực × \"Phát tình\" lên toàn bộ kẻ địch trên sân, sau đó \"Phát tình\" về 0, tiến vào trạng thái \"Hiền giả (tốc độ di chuyển -40%, cấm kỹ năng Dâm Nguyệt)\" trong 2 hiệp. Nếu bị ngắt dẫn truyền thì \"Phát tình\" giảm một nửa và không vào trạng thái \"Hiền giả\". Gohei thấm đẫm dâm dịch, tam huyệt đều thông cực lạc — vu nữ lấy thân làm tế, chỉ có Trăng Đỏ mới dám soi chiếu cảnh tượng này.",
+            "特殊效果": {
+              "1": "Sau khi chọn vị trí đâm vào sẽ tiến vào trạng thái dẫn truyền. Âm đạo: mỗi lần ra vào gây sát thương tinh thần bằng hiệu chỉnh Mị lực × 0.3 × số tầng \"Phát tình\" lên kẻ địch trong bán kính 10 thước. Niệu đạo: thánh thủy bắn tung tóe theo nhịp ra vào, gắn 1 tầng \"Nguyệt Chước\" lên kẻ địch trong phạm vi bắn tóe bán kính 8 thước. Hậu môn: nhung mao đường ruột tựa xúc tu lan tràn từ hậu môn, trải ra mặt đất như thảm nấm, bán kính = số tầng \"Phát tình\" * 0.2.",
+              "2": "Sau khi chọn vị trí đâm vào sẽ tiến vào trạng thái dẫn truyền. Âm đạo: mỗi lần ra vào gây sát thương tinh thần bằng hiệu chỉnh Mị lực × 0.3 × số tầng \"Phát tình\" lên kẻ địch trong bán kính 12 thước. Niệu đạo: thánh thủy bắn tung tóe theo nhịp ra vào, gắn 1 tầng \"Nguyệt Chước\" lên kẻ địch trong phạm vi bắn tóe bán kính 8 thước. Hậu môn: nhung mao đường ruột tựa xúc tu lan tràn từ hậu môn, trải ra mặt đất như thảm nấm, bán kính = số tầng \"Phát tình\" * 0.3.",
+              "3": "Sau khi chọn vị trí đâm vào sẽ tiến vào trạng thái dẫn truyền. Âm đạo: mỗi lần ra vào gây sát thương tinh thần bằng hiệu chỉnh Mị lực × 0.3 × số tầng \"Phát tình\" lên kẻ địch trong bán kính 14 thước, mở khóa nhánh Tử cung: Gohei thúc sâu vào cổ tử cung, sát thương nhân đôi, mỗi vòng ra vào tự cộng thêm 1 tầng \"Phát tình\". Niệu đạo: thánh thủy bắn tung tóe theo nhịp ra vào, gắn 1 tầng \"Nguyệt Chước\" lên kẻ địch trong phạm vi bắn tóe bán kính 8 thước. Hậu môn: nhung mao đường ruột tựa xúc tu lan tràn từ hậu môn, trải ra mặt đất như thảm nấm, bán kính = số tầng \"Phát tình\" * 0.5.",
+              "4": "Sau khi chọn vị trí đâm vào sẽ tiến vào trạng thái dẫn truyền. Âm đạo: mỗi lần ra vào gây sát thương tinh thần bằng hiệu chỉnh Mị lực × 0.3 × số tầng \"Phát tình\" lên kẻ địch trong bán kính 16 thước, mở khóa nhánh Tử cung: Gohei thúc sâu vào cổ tử cung, sát thương nhân đôi, mỗi vòng ra vào tự cộng thêm 1 tầng \"Phát tình\". Niệu đạo: thánh thủy bắn tung tóe theo nhịp ra vào, gắn 1 tầng \"Nguyệt Chước\" lên kẻ địch trong phạm vi bắn tóe bán kính 8 thước. Hậu môn: nhung mao đường ruột tựa xúc tu lan tràn từ hậu môn, trải ra mặt đất như thảm nấm, bán kính = số tầng \"Phát tình\" * 0.6.",
+              "5": "Sau khi chọn vị trí đâm vào sẽ tiến vào trạng thái dẫn truyền. Âm đạo: mỗi lần ra vào gây sát thương tinh thần bằng hiệu chỉnh Mị lực × 0.3 × số tầng \"Phát tình\" lên kẻ địch trong bán kính 18 thước, mở khóa nhánh Tử cung: Gohei thúc sâu vào cổ tử cung, sát thương nhân đôi, mỗi vòng ra vào tự cộng thêm 1 tầng \"Phát tình\". Niệu đạo: thánh thủy bắn tung tóe theo nhịp ra vào, gắn 2 tầng \"Nguyệt Chước\" lên kẻ địch trong phạm vi bắn tóe bán kính 8 thước, mở khóa nhánh Bàng quang: nâng cao thân dưới, thánh thủy bắn lên không trung rồi rơi rải khắp sân, gắn \"Nguyệt Chước\" trong phạm vi bán kính = số tầng \"Phát tình\" * 1. Hậu môn: nhung mao đường ruột tựa xúc tu lan tràn từ hậu môn, trải ra mặt đất như thảm nấm, bán kính = số tầng \"Phát tình\" * 0.8.",
+              "6": "Sau khi chọn vị trí đâm vào sẽ tiến vào trạng thái dẫn truyền. Âm đạo: mỗi lần ra vào gây sát thương tinh thần bằng hiệu chỉnh Mị lực × 0.3 × số tầng \"Phát tình\" lên kẻ địch trong bán kính 20 thước, mở khóa nhánh Tử cung: Gohei thúc sâu vào cổ tử cung, sát thương nhân đôi, mỗi vòng ra vào tự cộng thêm 1 tầng \"Phát tình\". Niệu đạo: thánh thủy bắn tung tóe theo nhịp ra vào, gắn 2 tầng \"Nguyệt Chước\" lên kẻ địch trong phạm vi bắn tóe bán kính 8 thước, mở khóa nhánh Bàng quang: nâng cao thân dưới, thánh thủy bắn lên không trung rồi rơi rải khắp sân, gắn \"Nguyệt Chước\" trong phạm vi bán kính = số tầng \"Phát tình\" * 1. Hậu môn: nhung mao đường ruột tựa xúc tu lan tràn từ hậu môn, trải ra mặt đất như thảm nấm, bán kính = số tầng \"Phát tình\" * 1, mở khóa nhánh Xuyên thấu — Gohei ngập hoàn toàn, biến mất vào sâu trong hậu đình, kéo theo cơn cuồng bạo của thảm nấm.",
+              "7": "Cực lạc không còn chỉ là địa ngục, mà đã hóa thành đáp án duy nhất của thân xác này. Chỉ cần đang trong giai đoạn tích tụ chưa lên đỉnh, mỗi vòng trôi qua đều có thể lan tỏa cơn triều dâm hủy thiên diệt địa. Mọi kẻ bị cuốn vào, dù ở cách hàng trăm thước, cũng sẽ chìm sâu trong làn sóng không có điểm dừng, vắt kiệt sinh lực biến thành khoái cảm ấy."
+            },
+            "阶位": "必杀"
+          }
+        ],
+        "奥义": [
+          {
+            "名称": "Màn Đêm Giả Tạo",
+            "类型": "召唤",
+            "描述": "Vu nữ triệu gọi màn đêm giả tạo, bao phủ chiến trường hiện tại dưới ánh trăng vĩnh hằng. Trong thời gian màn đêm duy trì, toàn bộ chiến trường được xem là \"khu vực ánh trăng\" và nhận hiệu ứng tương tự \"Tiểu Dạ Nguyệt Đình\". Vòm trời sụp xuống, sao trăng đảo lộn — khoảnh khắc này, thế giới là sân khấu của cô.",
+            "特殊效果": {
+              "1": "Toàn bộ chiến trường được xem là \"khu vực ánh trăng\" và nhận hiệu ứng tương tự \"Tiểu Dạ Nguyệt Đình\". Kéo dài 5 vòng.",
+              "2": "Toàn bộ chiến trường được xem là \"khu vực ánh trăng\" và nhận hiệu ứng tương tự \"Tiểu Dạ Nguyệt Đình\". Kéo dài 6 vòng.",
+              "3": "Toàn bộ chiến trường được xem là \"khu vực ánh trăng\" và nhận hiệu ứng tương tự \"Tiểu Dạ Nguyệt Đình\". Kéo dài 8 vòng.",
+              "4": "Toàn bộ chiến trường được xem là \"khu vực ánh trăng\" và nhận hiệu ứng tương tự \"Tiểu Dạ Nguyệt Đình\". Kéo dài 10 vòng.",
+              "5": "Toàn bộ chiến trường được xem là \"khu vực ánh trăng\" và nhận hiệu ứng tương tự \"Tiểu Dạ Nguyệt Đình\". Thời gian duy trì vô hạn."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Bạch Nguyệt Thần Đình · Tịnh Vực Tokoyo",
+            "类型": "召唤",
+            "描述": "Triệu hồi Bạch Nguyệt Thần Đình thần thánh tại khu vực chỉ định, bảo đảm an toàn tuyệt đối bên trong vòng.",
+            "召唤物名称": "Bạch Nguyệt Thần Đình",
+            "特殊效果": {
+              "1": "Trận pháp bán kính 15 thước duy trì 3 vòng. Đơn vị đồng minh trong khu vực này mỗi vòng hồi phục lượng máu [1% HP tối đa], tốc độ di chuyển của đơn vị địch -45%.",
+              "2": "Trận pháp bán kính 20 thước duy trì 4 vòng. Đơn vị đồng minh trong khu vực này mỗi vòng hồi phục lượng máu [2% HP tối đa]. Tốc độ di chuyển của đơn vị địch -45%.",
+              "3": "Trận pháp bán kính 25 thước duy trì 5 vòng. Đơn vị đồng minh trong khu vực này mỗi vòng hồi phục lượng máu [3% HP tối đa], trị liệu dư chuyển hóa thành khiên tạm thời. Tốc độ di chuyển của đơn vị địch -45%.",
+              "4": "Trận pháp bán kính 30 thước duy trì 6 vòng. Đơn vị đồng minh trong khu vực này mỗi vòng hồi phục lượng máu [4% HP tối đa], trị liệu dư chuyển hóa thành khiên tạm thời. Tốc độ di chuyển của đơn vị địch -45%, đơn vị địch mỗi vòng bị xua tan một hiệu ứng có lợi.",
+              "5": "Trận pháp bán kính 50 thước duy trì 10 vòng. Đơn vị đồng minh trong khu vực này mỗi vòng hồi phục lượng máu [5% HP tối đa], trị liệu dư chuyển hóa thành khiên tạm thời. Tốc độ di chuyển của đơn vị địch -45%, đơn vị địch mỗi vòng bị xua tan một hiệu ứng có lợi, đơn vị địch không thể bước vào Bạch Nguyệt Thần Đình."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Xích Nguyệt Thần Đình · Vô Tận Nghịch Nghi",
+            "类型": "召唤",
+            "描述": "Triệu hồi Xích Nguyệt Thần Đình màu máu tại khu vực chỉ định.",
+            "召唤物名称": "Xích Nguyệt Thần Đình",
+            "特殊效果": {
+              "1": "Trận pháp bán kính 15 thước duy trì 3 vòng. Đơn vị địch trong khu vực này bị cấm trị liệu.",
+              "2": "Trận pháp bán kính 20 thước duy trì 4 vòng. Đơn vị địch trong khu vực này bị cấm trị liệu, nhận 10% dễ tổn thương.",
+              "3": "Trận pháp bán kính 25 thước duy trì 5 vòng. Đơn vị địch trong khu vực này bị cấm trị liệu, nhận 15% dễ tổn thương, hiệu ứng tiêu cực không thể thanh tẩy.",
+              "4": "Trận pháp bán kính 30 thước duy trì 6 vòng. Đơn vị địch trong khu vực này bị cấm trị liệu, nhận 20% dễ tổn thương, hiệu ứng tiêu cực không thể thanh tẩy.",
+              "5": "Trận pháp bán kính 50 thước duy trì 10 vòng. Đơn vị địch trong khu vực này bị cấm trị liệu, nhận 25% dễ tổn thương, hiệu ứng tiêu cực không thể thanh tẩy."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Dâm Nguyệt Thần Đình · Mật Duyệt Thiên",
+            "类型": "召唤",
+            "描述": "Triệu hồi Dâm Nguyệt Thần Đình tỏa ánh hồng phấn tại khu vực chỉ định.",
+            "召唤物名称": "Dâm Nguyệt Thần Đình",
+            "特殊效果": {
+              "1": "Trận pháp bán kính 15 thước duy trì 3 vòng. Mọi đơn vị trong khu vực này (bất kể địch ta) mỗi giây cộng dồn 1 tầng \"Phát tình\".",
+              "2": "Trận pháp bán kính 20 thước duy trì 4 vòng. Mọi đơn vị trong khu vực này (bất kể địch ta) mỗi giây cộng dồn 2 tầng \"Phát tình\".",
+              "3": "Trận pháp bán kính 25 thước duy trì 5 vòng. Mọi đơn vị trong khu vực này (bất kể địch ta) mỗi giây cộng dồn 2 tầng \"Phát tình\". Bất kỳ đơn vị nào lên đỉnh trong Thần Đình, ngoài sát thương lên đỉnh của \"Tiểu Dạ Nguyệt Đình\", sẽ bộc phát thêm một lần \"Xung Kích Lên Đỉnh\" — gây sát thương tâm linh lên các đơn vị khác trong bán kính 10 thước.",
+              "4": "Trận pháp bán kính 30 thước duy trì 6 vòng. Mọi đơn vị trong khu vực này (bất kể địch ta) mỗi giây cộng dồn 3 tầng \"Phát tình\". Bất kỳ đơn vị nào lên đỉnh trong Thần Đình, ngoài sát thương lên đỉnh của \"Tiểu Dạ Nguyệt Đình\", sẽ bộc phát thêm một lần \"Xung Kích Lên Đỉnh\" — gây sát thương tâm linh lên các đơn vị khác trong bán kính 10 thước.",
+              "5": "Trận pháp bán kính 50 thước duy trì 10 vòng. Mọi đơn vị trong khu vực này (bất kể địch ta) mỗi giây cộng dồn 3 tầng \"Phát tình\". Bất kỳ đơn vị nào lên đỉnh trong Thần Đình, ngoài sát thương lên đỉnh của \"Tiểu Dạ Nguyệt Đình\", sẽ bộc phát thêm một lần \"Xung Kích Lên Đỉnh\" — gây sát thương tâm linh lên các đơn vị khác trong bán kính 10 thước và lan truyền số tầng \"Phát tình\"."
+            },
+            "阶位": "奥义"
+          }
+        ],
+        "觉醒一": [
+          {
+            "名称": "Năm Đề Khó Của Công Chúa Kaguya",
+            "类型": "特殊",
+            "阶位": "觉醒一",
+            "描述": "Năm tia nguyệt huy rủ xuống từ vòm trời, hóa thành huyễn ảnh của năm báu vật bất khả thi, giáng xuống năm tầng nguyền rủa lên toàn bộ kẻ địch trên sân.",
+            "特殊效果": {
+              "1": "Vỏ Sò Chim Én: Cấm trị liệu\n• Cành Ngọc Bồng Lai: Xua tan tăng ích\n• Bát Đá Của Phật: Câm lặng\n• Áo Lông Chuột Lửa: Nguyệt Chước\n• Ngọc Cổ Rồng: Cấm bước"
+            }
+          }
+        ],
+        "觉醒二": [
+          {
+            "名称": "Chung Yên Nguyệt · Bỉ Thế Thường Ám",
+            "类型": "主动",
+            "阶位": "觉醒二",
+            "描述": "Vu nữ bẻ gãy Gohei, ký khế ước chung yên với vầng trăng. Mặt trăng trên bầu trời bắt đầu rơi xuống chiến trường không thể đảo ngược, gây sát thương hủy diệt khổng lồ lên mọi đơn vị trên sân. Cô kéo cả mặt trăng xuống chôn cùng. Trời sập rồi, không ai có thể thoát khỏi — kể cả chính cô. Kỹ năng này mỗi trận chiến đấu chỉ được thi triển một lần.",
+            "特殊效果": {
+              "1": "Mặt trăng trên bầu trời sau độ trễ 1 vòng sẽ rơi xuống trung tâm chiến trường không thể đảo ngược, tạo ra xung kích hủy diệt bán kính 50 thước:\n• Gây sát thương hủy diệt khổng lồ lên toàn bộ đơn vị trong phạm vi\n• Sát thương bỏ qua mọi khiên, kháng tính, miễn nhiễm và giảm sát thương",
+              "2": "Đồng minh được \"Bạch Chúc Từ · Gia Hộ Tokoyo\" bảo vệ sẽ miễn nhiễm sát thương lần này. Sau khi trăng rơi, chiến trường vĩnh viễn biến thành \"Phế Tích Vô Nguyệt\": hiệu quả mọi kỹ năng liên quan ánh trăng -40%, nhận trạng thái \"Chung Yên Vu Nữ\" — toàn thuộc tính +10, Giới hạn sinh lực +30%."
+            }
+          }
+        ],
+        "觉醒三": [
+          {
+            "名称": "Dâm Vu Nữ · Cánh Cửa Cực Lạc Vô Hạn",
+            "类型": "主动",
+            "阶位": "觉醒三",
+            "描述": "Vu nữ cởi bỏ y bào, dang rộng hai chân, phơi bày hoàn toàn huyệt khẩu ẩm ướt nơi thân dưới — hóa thành một hố đen che trời lấp đất, dẫn tới Cánh Cửa Cực Lạc Vô Hạn. Sau khi hiến tế toàn bộ tài nguyên chiến đấu hiện tại, triệu hồi trên không trung phía trên mình một âm hộ nữ giới huyễn ảnh che trời lấp đất, như hố đen liên tục hút toàn bộ đơn vị trên sân; kẻ bị hút sẽ đi qua âm đạo rơi thẳng vào tử cung của vu nữ. Vu nữ sẽ bước trên nền đất ngập tràn dịch trắng và khô cốt dưới ánh trăng, đón nhận đỉnh cao cực lạc tuyệt đối.",
+            "特殊效果": {
+              "1": "Vu nữ hiến tế toàn bộ tài nguyên chiến đấu hiện tại (pháp lực/linh lực/bể năng lượng...), cởi bỏ y bào phơi bày hoàn toàn huyệt khẩu thân dưới. Lấy bản thân làm trung tâm triệu hồi trên bầu trời một âm hộ huyễn ảnh che trời lấp đất bán kính 30 thước — \"Cánh Cửa Cực Lạc Vô Hạn\"; giai đoạn hút vào (duy trì cho đến khi vu nữ lên đỉnh hoặc bị ngắt): mỗi hiệp tiến hành kiểm định miễn trừ Cảm nhận đối với mọi đơn vị (bao gồm đồng minh), kẻ thất bại bị hút vào âm đạo, rơi vào tử cung của vu nữ; kết thúc lên đỉnh: kích hoạt khi vu nữ lên đỉnh, toàn bộ đơn vị còn sống trong tử cung theo dòng triều xuy bị bắn ra các vị trí ngẫu nhiên, sau đó Phát tình của vu nữ về 0, tiến vào trạng thái Hiền giả 3 hiệp (tốc độ di chuyển -50%, cấm kỹ năng Dâm Nguyệt)\n\nNếu kỹ năng bị ngắt (vu nữ chịu sát thương đơn lẻ > 30% sinh lực), các đơn vị trong tử cung bị cưỡng chế đẩy ra, Phát tình của vu nữ giảm một nửa, kỹ năng kết thúc. Kỹ năng này mỗi trận chiến đấu chỉ được sử dụng 1 lần."
+            }
+          }
+        ]
+      },
+      "skillTreeForClass": "Vu Nữ Cầu Nguyệt",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "# Vu Nữ Trăng Đỏ · Bản thảo cây kỹ năng\n\n## Cơ bản x4 | Giới hạn cấp 15\n\n### Chuông Cầu Nguyệt · Thanh Hưởng\nLoại: Chủ động | Bạch Nguyệt\nLắc Chuông Cầu Nguyệt, tiếng chuông trong trẻo như ánh trăng rải xuống, xua tan một tầng trạng thái tiêu cực cho đồng minh trong phạm vi và ban khiên.\nĐinh— như giọt sương rơi xuống mặt hồ tĩnh lặng, ô uế theo gợn sóng tan biến.\n\n### Gohei Phất · Nguyệt Bạch\nLoại: Chủ động | Bạch Nguyệt\nVung Gohei vạch ra ánh vòng cung, gây sát thương lên kẻ địch trên đường thẳng. Khi trúng đồng minh không gây sát thương mà hồi phục sinh lực cho họ.\nNơi Gohei lướt qua, ánh trăng sắc như lưỡi dao, chém rách tà ma mà không làm tổn thương vật thanh tịnh.\n\n### Chuông Trăng Đỏ · Nghịch Hưởng\nLoại: Chủ động | Hồng Nguyệt\nLật ngược chuông rồi lắc vang, phát ra âm thanh đảo nghịch trầm đục. Lấy vu nữ làm trung tâm phóng ra một vòng sóng âm đỏ sẫm, gắn thêm một tầng \"Nguyệt Chước\" — liên tục chịu sát thương thiêu đốt.\nTiếng chuông đảo ngược thành lời cầu nguyện cho kẻ chết, từng câu chúc từ khiến linh hồn run rẩy.\n\n### Tiểu Dạ Nguyệt Đình\nLoại: Triệu hồi | Chung\nTriệu hồi một mảnh đình viện ánh trăng tại khu vực chỉ định, duy trì trong một khoảng thời gian. Ánh trăng trong đình viện sẽ thay đổi theo Nguyệt Tướng hiện tại của vu nữ; Tiểu Dạ Nguyệt Đình chỉ có thể tồn tại tối đa một cái cùng lúc:\nBạch Nguyệt: đồng minh trong đình viện hồi phục liên tục\nHồng Nguyệt: kẻ địch trong đình viện chịu sát thương liên tục\nDâm Nguyệt: mọi đơn vị trong đình viện (bao gồm đồng minh) khi có \"Phát tình\" mà lên đỉnh sẽ xóa sạch số tầng và chịu sát thương theo phần trăm sinh lực tối đa\nMột mảnh nguyệt đình, một tấc tịnh thổ — hoặc cũng là một tấc lao ngục. Vu nữ cầu nguyệt được tắm mình dưới ánh trăng.\n---\n\n## Chuyển chức x4 | Giới hạn cấp 15\n\n### Nguyệt Tướng Kagura\nLoại: Đặc biệt nghề nghiệp | Chung\nMô tả: Vu nữ cầu nguyệt quyết định phương thức chiến đấu theo Nguyệt Tướng. Hệ Nguyệt Bạch phụ trách bảo hộ, thanh tẩy, cường hóa; hệ Hồng Nguyệt phụ trách sát thương, ăn mòn, nguyền rủa.\n\n### Vũ Điệu Kagura · Nghịch Nghi\n**Loại: Đặc biệt nghề nghiệp\nVu nữ dẫn truyền, chuyển đổi Nguyệt Tướng mang lại bởi hiệu ứng kỹ năng hiện tại.\n\n### Bước Nhảy Kagura · Nguyệt Tuần\nLoại: Chủ động | Chung\nBước vũ bộ về hướng chỉ định, dịch chuyển tức thời khoảng cách ngắn. Sau khi đạt cấp tối đa, nếu vị trí mục tiêu nằm dưới ánh trăng (khu vực ánh trăng do kỹ năng tạo ra cũng tính), có thể trực tiếp dịch chuyển tức thời tới đó không giới hạn khoảng cách.\nNơi ánh trăng chạm tới chính là nơi vu nữ đặt chân.\n\n### Xích Phù Đảo · Lung Nguyệt Phong\nLoại: Chủ động | Hồng Nguyệt\nRải ra vài lá bùa đỏ, lá bùa sẽ truy đuổi kẻ địch gần đó. Sau khi đánh trúng, lá bùa hóa thành sợi chỉ đỏ quấn chặt mục tiêu, khiến chúng không thể di chuyển và liên tục chịu sát thương.\nXích phù như mảnh vỡ huyết nguyệt, đóng đinh cái bóng của con mồi xuống mặt đất.\n\n### Dâm Linh Dao · Mật Nịch\nLoại: Chủ động | Dâm Nguyệt\nVu nữ thấm đẫm dâm dịch do chính mình tiết ra lên Chuông Cầu Nguyệt rồi lắc vang, tiếng chuông dính nhớp và dâm mị. Mọi đơn vị đang chịu ảnh hưởng trong phạm vi được cộng dồn \"Phát tình\", đồng thời chịu một đợt xung kích tinh thần dựa theo số tầng hiện tại — số tầng càng cao, sát thương và hiệu ứng mất kiểm soát càng mạnh. Một phần sát thương kẻ địch phải chịu trong lúc thất thần vì \"Phát tình\" sẽ chuyển hóa thành hồi phục sinh lực cho chính vu nữ.\nChiếc chuông thấm đẫm dâm dịch, mỗi lần lắc vang đều vắt kiệt lý trí, tưới khoái cảm thành làn sóng nhấn chìm ý thức.\n---\n\n## Nâng cao x4 | Giới hạn cấp 10\n\n### Dệt Tơ Trăng · Mệnh Mạch Tương Liên\nLoại: Chủ động | Chung\nVu nữ rút ra từ lòng bàn tay vài sợi tơ bạc ngưng tụ từ ánh trăng, kết nối tới tối đa 1/2/3/4/5 đơn vị trong phạm vi (tăng theo cấp độ).\nBạch Nguyệt:\n    Các đơn vị được nối bằng sợi tơ chia sẻ 15%~30% sát thương gánh chịu \n    Toàn bộ hiệu quả trị liệu mà các đơn vị được nối nhận được sẽ chia sẻ theo tỷ lệ 20%~35% cho tất cả đơn vị được kết nối\nHồng Nguyệt:\n    Sợi tơ không còn kết nối với vu nữ\n    Toàn bộ sát thương mà các đơn vị được nối phải chịu sẽ chia sẻ thêm theo tỷ lệ 20%~35% cho tất cả đơn vị được kết nối\nDâm Nguyệt:\n    Sợi tơ chia sẻ giác quan/khoái cảm\n\n### Chuông Cầu Nguyệt · Nguyệt Hoa Gia Hộ\nLoại: Chủ động | Bạch Nguyệt\nVu nữ giơ cao Chuông Cầu Nguyệt, lắc vang một đoạn chúc từ gia hộ trang nghiêm. Tiếng chuông lan tỏa, ban trạng thái \"Nguyệt Hoa\" cho toàn thể đồng minh trong phạm vi:\nTăng sức tấn công\nTăng tỷ lệ chí mạng\nTăng tốc độ di chuyển\nvà các thuộc tính khác\nTiếng chuông không còn thanh lãnh như sương — nó hóa thành chiến ca màu bạc, cho mỗi tín đồ mượn lưỡi sắc của ánh trăng. Trong mắt người được gia hộ ánh lên sắc trắng nhạt, bước chân nhẹ nhàng như đạp trăng mà đi.\n\n### Gohei Phất · Nguyệt Thực Xuyên Tâm\nLoại: Chủ động | Hồng Nguyệt\nDưới Trăng Đỏ, vu nữ cầm Gohei trước ngực, ngưng tụ ánh trăng ở đầu chóp tạo thành ngọn thương xuyên thấu đỏ thẫm. Sau thoáng tụ lực, ném Gohei về hướng chỉ định —\nKhóa đơn mục tiêu, bùng nổ dạng xuyên thấu:\nGây sát thương đơn mục tiêu khổng lồ lên đơn vị địch đầu tiên trúng phải trên đường bay\nNếu trên người mục tiêu tồn tại \"Nguyệt Chước\", kích nổ toàn bộ số tầng Nguyệt Chước, mỗi tầng gây thêm sát thương chân thật và xóa sạch Nguyệt Chước\n\n### Mị Kagura · Cực Lạc Thụ Thai - Bí Kính Khai Hoa\nLoại: Chủ động | Dâm Nguyệt\nVu nữ đưa Gohei vào trong cơ thể mình thấm đẫm dâm dịch rồi rút ra, vẩy về hướng chỉ định một làn sóng dâm thủy dâm mị; sau khi trúng đơn vị địch sẽ cấy vào \"Cực Lạc Thụ Thai\" — trong cơ thể mục tiêu như bị gieo một cụm hạt giống ánh trăng và sinh ra ảo giác mang thai, liên tục gây sát thương tinh thần đồng thời cộng dồn số tầng \"Phát tình\". Sau một khoảng thời gian, hạt giống sẽ \"khai hoa\" (từ niệu đạo/âm đạo/hậu môn). Sau khi khai hoa hạt giống biến mất; nếu mục tiêu lên đỉnh trong thời gian khai hoa, hạt giống \"kết trái\" và nảy sang đơn vị lân cận, bắt đầu lại chu kỳ.\nGohei rút ra từ nơi sâu thẳm ướt át, mang theo không chỉ dâm thủy, mà còn có cực lạc đủ để khiến linh hồn mang thai.\n\n---\n## Tuyệt sát x4 | Giới hạn cấp 7\n\n### Chuông Trăng Đỏ · Táng Âm\nLoại: Chủ động | Hồng Nguyệt\nVu nữ lật ngược chuông rồi lắc vang, phát ra tiếng chuông như chuông tang, gắn \"Nguyệt Chước\" lên toàn bộ đơn vị địch và nhân đôi (có giới hạn), sau đó tiến hành phán xét Táng Âm. Nếu tổng giá trị sát thương duy trì còn lại của \"Nguyệt Chước\" trên mục tiêu đủ để kết liễu thì kích hoạt xử quyết; ngược lại rơi vào trạng thái \"Câm lặng\".\nCoong— đó là Trăng Đỏ đang gọi tên ngươi.\n\n### Bạch Chúc Từ · Gia Hộ Tokoyo\nLoại: Chủ động | Bạch Nguyệt\nVu nữ trải cuộn chúc từ, ngâm xướng chương bảo hộ. Ban \"Gia Hộ Tokoyo\" cho toàn thể đồng minh trong phạm vi: trong thời gian duy trì miễn nhiễm một lần sát thương chí mạng (sau khi kích hoạt gia hộ biến mất), đồng thời nhận hồi phục liên tục và giảm sát thương.\nÁnh trăng dệt thành y bào, bao bọc lấy từng sinh mệnh không đáng tàn lụi vào khoảnh khắc này.\n\n### Chung Khúc · Nguyệt Thực\nLoại: Chủ động | Chung\nVu nữ giơ cao Gohei chỉ lên bầu trời, ngâm xướng chúc từ cấm kỵ — mặt trăng bắt đầu bị bóng tối nuốt chửng. Trong thời gian Nguyệt Thực giáng lâm, ánh trăng biến mất hóa thành hư vô. Khi Nguyệt Thực hoàn toàn nuốt trọn vầng trăng, chiến trường chìm vào bóng tối tuyệt đối — vu nữ sẽ nuốt chửng tất cả.\nMỗi khi dập tắt một mảng ánh trăng, nhận 1 tầng \"Thực\" (giới hạn tăng theo cấp độ)\nThanh tẩy trạng thái của mọi đơn vị trong phạm vi, mỗi tầng trạng thái bất kỳ được thanh tẩy sẽ nhận 1 tầng \"Thực\".\nSau đó vu nữ vung mạnh Gohei xuống, toàn bộ năng lượng bị nuốt chửng bùng nổ:\nGây sát thương dựa trên số tầng \"Thực\" lên toàn bộ kẻ địch trên sân\nHồi phục sinh lực dựa trên số tầng \"Thực\" cho toàn bộ phe ta trên sân, lượng dư chuyển hóa thành khiên.\nMặt trăng đã chết — trước khi nó hồi sinh, dưới vòm trời này chỉ còn lại hư vô.\n\n### Dâm Tự · Tam Đồ Ngự Thân\nLoại: Chủ động | Dâm Nguyệt\nVu nữ lấy thân mình làm tế khí, đâm mạnh Gohei vào cơ thể, tiến vào trạng thái dẫn truyền liên tục. Khi đâm vào tự gắn cho bản thân 5 tầng \"Phát tình\", mỗi vòng ra vào cộng thêm một tầng.\nMỗi lần ra vào (mỗi vòng) gây ra hiệu ứng sau:\nDựa theo vị trí đâm vào:\n    Âm đạo — lấy vu nữ làm trung tâm phóng ra vòng sóng khoái cảm, gây sát thương lên kẻ địch trong phạm vi dựa trên số tầng \"Phát tình\" của bản thân, số tầng càng cao phạm vi càng rộng.\n    Niệu đạo — thánh thủy bắn tung tóe theo nhịp ra vào, gắn \"Nguyệt Chước\" lên kẻ địch trong phạm vi bắn tóe.\n    Hậu môn — nhung mao đường ruột tựa xúc tu lan tràn từ hậu môn, trải ra mặt đất như thảm nấm. Xúc tu tự động quấn lấy kẻ địch trong phạm vi, liên tục hút sinh lực/tinh lực chuyển hóa thành hồi phục cho vu nữ. Số lượng xúc tu và phạm vi lan tràn dựa theo số tầng \"Phát tình\".\nDựa theo mức độ ra vào, cường độ và phạm vi các hiệu ứng trên tăng dần.\nNhánh đặc biệt:\n    Âm đạo -> Tử cung — Gohei thúc sâu vào cổ tử cung. Sát thương nhân đôi, mỗi vòng ra vào tự cộng thêm một tầng \"Phát tình\".\n    Niệu đạo -> Bàng quang — nâng cao thân dưới, thánh thủy như mưa dâm bắn lên không trung rồi rơi rải khắp sân. Gắn \"Nguyệt Chước\" trên diện rộng.\n    Hậu môn -> Xuyên thấu — Gohei ngập hoàn toàn, biến mất vào sâu trong hậu đình, kéo theo cơn cuồng bạo của thảm nấm.\nKết thúc — Lên đỉnh\n    Khi vu nữ lên đỉnh, gây một lần sát thương kết liễu lên toàn bộ đơn vị địch trên sân. Sau đó số tầng \"Phát tình\" của vu nữ về 0, tiến vào trạng thái Hiền giả (tốc độ di chuyển -40%, không thể thi triển kỹ năng hệ Dâm Nguyệt). Kỹ năng kết thúc.\n    Khi kỹ năng này bị ngắt, không kích hoạt hiệu ứng lên đỉnh, sau đó số tầng \"Phát tình\" của vu nữ giảm một nửa. Kỹ năng kết thúc.\nGohei thấm đẫm dâm dịch, tam đồ đều thông cực lạc — vu nữ lấy thân làm tế, chỉ có Trăng Đỏ mới dám soi chiếu cảnh tượng này.\n---\n## Áo nghĩa x4 | Giới hạn cấp 5\n\n### Màn Đêm Giả Tạo\nLoại: Triệu hồi | Chung\nVu nữ triệu gọi màn đêm giả tạo, bao phủ chiến trường hiện tại dưới ánh trăng vĩnh hằng. Trong thời gian màn đêm duy trì, toàn bộ chiến trường được xem là \"khu vực ánh trăng\" và nhận hiệu ứng tương tự \"Tiểu Dạ Nguyệt Đình\".\nVòm trời sụp xuống, sao trăng đảo lộn — khoảnh khắc này, thế giới là sân khấu của cô.\n\n### Bạch Nguyệt Thần Đình · Tịnh Vực Tokoyo\nLoại: Triệu hồi | Bạch Nguyệt\nTriệu hồi Bạch Nguyệt Thần Đình thần thánh tại khu vực chỉ định, duy trì thời gian khá dài. Trong Thần Đình:\n    Đơn vị đồng minh miễn nhiễm mọi trạng thái tiêu cực và nhận lượng hồi phục sinh lực lớn\n    Đơn vị địch bị giảm tốc mạnh, hiệu ứng tăng ích trên người bị tước bỏ từng tầng theo thời gian\n    Rìa Thần Đình hình thành kết giới ánh trăng, kẻ địch không thể tiến vào từ bên ngoài\nBạch Nguyệt giáng xuống đại địa, vạch ra thánh vực tuyệt đối không cho tà ma đặt chân.\n\n### Xích Nguyệt Thần Đình · Vô Tận Nghịch Nghi\nLoại: Triệu hồi | Hồng Nguyệt\nTriệu hồi Xích Nguyệt Thần Đình màu máu tại khu vực chỉ định, duy trì thời gian khá dài. Trong Thần Đình:\n    Đơn vị địch không thể nhận bất kỳ hình thức trị liệu hay khiên nào\n    Hiệu ứng tiêu cực trên người địch không thể bị xua tan\n    Một phần sát thương đồng minh gây ra trong Thần Đình chuyển hóa thành sát thương chân thật\n\n### Dâm Nguyệt Thần Đình · Mật Duyệt Thiên\nLoại: Triệu hồi | Dâm Nguyệt\nTriệu hồi Dâm Nguyệt Thần Đình tỏa ánh hồng phấn tại khu vực chỉ định, duy trì thời gian khá dài. Trong Thần Đình:\n    Mọi đơn vị (bất kể địch ta) mỗi giây cộng dồn số tầng \"Phát tình\"\n    Bất kỳ đơn vị nào lên đỉnh trong Thần Đình, ngoài sát thương lên đỉnh của \"Tiểu Dạ Nguyệt Đình\", sẽ bộc phát thêm một lần \"Xung Kích Lên Đỉnh\" — gây lượng lớn sát thương tinh thần lên tất cả đơn vị khác và lây lan số tầng \"Phát tình\"\nDưới bầu trời phủ ánh trăng hồng, lý trí là thứ đầu tiên bị hiến tế. Khoái cảm như thủy triều truyền qua, chồng chất, cộng hưởng giữa tất cả mọi người — cho đến khi tiếng thở dốc cuối cùng cũng bị nuốt chửng trong sự tĩnh lặng của cơn thất thần tập thể.\n---\n\n## Thức tỉnh I\n\n### Năm Đề Khó Của Công Chúa Kaguya\nNăm tia nguyệt huy rủ xuống từ vòm trời, hóa thành huyễn ảnh của năm báu vật bất khả thi, giáng lời nguyền xuống toàn bộ kẻ địch trên sân.\nVỏ Sò Chim Én: Cấm trị liệu\nCành Ngọc Bồng Lai: Xua tan\nBát Đá Của Phật: Câm lặng\nÁo Lông Chuột Lửa: Nguyệt Chước - không thể xua tan và gây sát thương chân thật\nNgọc Cổ Rồng: Cấm bước\n\n---\n\n## Thức tỉnh II\n### Chung Yên Nguyệt · Bỉ Thế Thường Ám\nVu nữ bẻ gãy Gohei, ký khế ước chung yên với vầng trăng. Mặt trăng trên bầu trời bắt đầu rơi xuống chiến trường không thể đảo ngược.\nGây sát thương hủy diệt khổng lồ lên mọi đơn vị trên sân.\nKỹ năng này mỗi trận chiến đấu chỉ được thi triển một lần.\nCô kéo cả mặt trăng xuống chôn cùng. Trời sập rồi, không ai có thể thoát khỏi — kể cả chính cô.\nChỉ những ai nhận được gia hộ của chính vầng trăng mới có thể sống sót (liên kết: Bạch Chúc Từ · Gia Hộ Tokoyo)\n\n---\n## Thức tỉnh III\n### Dâm Vu Nữ · Cánh Cửa Cực Lạc Vô Hạn\nVu nữ cởi bỏ y bào, dang rộng hai chân, phơi bày hoàn toàn huyệt khẩu ẩm ướt nơi thân dưới — hóa thành một hố đen che trời lấp đất, dẫn tới Cánh Cửa Cực Lạc Vô Hạn.\nSau khi hiến tế toàn bộ tài nguyên chiến đấu hiện tại:\n    Triệu hồi trên không trung phía trên bản thân một âm hộ nữ giới huyễn ảnh che trời lấp đất.\n    Như hố đen liên tục hút toàn bộ đơn vị trên sân, kẻ bị hút đi qua âm đạo rơi vào tử cung của vu nữ.\n    Thời gian duy trì vô hạn.\n    Nếu vu nữ lên đỉnh trong thời gian hút vào, kỹ năng kết thúc, kẻ sống sót sẽ theo dòng triều xuy bị bắn ra ngoài.\n    Sau khi lên đỉnh, \"Phát tình\" của vu nữ về 0, tiến vào trạng thái Hiền giả.\nVu nữ sẽ bước trên nền đất ngập tràn dịch trắng và khô cốt dưới ánh trăng, đón nhận đỉnh cao cực lạc tuyệt đối.\n\nHãy tạo kỹ năng theo bản thảo kỹ năng cho tôi, tôi viết bao nhiêu thì tạo bấy nhiêu\nTạo:\nCơ bản x4\nChuyển chức x5\nNâng cao x4\nTuyệt sát x4\nÁo nghĩa x4\nThức tỉnh 1/2/3",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [],
+      "customTraits": [],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Xuất thân tùy chỉnh",
+        "desc": "",
+        "cardExpanded": false,
+        "tierIndex": 0
+      },
+      "starterShopSelection": [],
+      "selectedWorldview": "sao",
+      "selectedOpening": "sao_initial_town",
+      "customOpeningText": "",
+      "selectedDifficulty": "easy",
+      "customRace": null
+    }
+  }
+}

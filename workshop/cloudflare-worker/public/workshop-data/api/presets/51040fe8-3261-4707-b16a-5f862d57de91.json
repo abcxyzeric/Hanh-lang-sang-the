@@ -18,13 +18,13 @@
       "Trà Đá",
       "Mamba"
     ],
-    "likes": 4,
+    "likes": 9,
     "liked": false,
-    "downloads": 5,
+    "downloads": 17,
     "status": "published",
     "createdAt": "2026-04-20 04:00:25",
-    "updatedAt": "2026-05-09 08:43:42",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-05 17:13:24",
+    "lastLikedAt": "2026-10-14 05:03:57",
     "presetData": {
       "name": "Lao Đại",
       "class": "Black Mamba",
@@ -37,6 +37,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/51040fe8-3261-4707-b16a-5f862d57de91/file"
+    "downloadUrl": "/api/presets/51040fe8-3261-4707-b16a-5f862d57de91/file",
+    "lastDownloadedAt": "2026-10-05 09:54:29",
+    "activityAt": "2026-10-14 05:03:57"
   }
 }

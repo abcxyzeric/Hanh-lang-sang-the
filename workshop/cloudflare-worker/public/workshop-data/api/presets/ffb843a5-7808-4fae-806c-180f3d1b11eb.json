@@ -3,8 +3,8 @@
   "preset": {
     "id": "ffb843a5-7808-4fae-806c-180f3d1b11eb",
     "ownerId": "1463439454080467131",
-    "ownerName": "Bọ Rùa Bảy Sao",
-    "author": "Bọ Rùa Bảy Sao",
+    "ownerName": "七星瓢虫",
+    "author": "七星瓢虫",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1463439454080467131/3b0fa57f9a76fd88e399c0bfbab93ee9.png?size=128",
     "name": "Siêu gợi dục · Thiên sứ sa ngã",
     "title": "Siêu gợi dục · Thiên sứ sa ngã",
@@ -17,13 +17,13 @@
       "Dọn quái",
       "Bộc phát"
     ],
-    "likes": 27,
+    "likes": 92,
     "liked": false,
-    "downloads": 883,
+    "downloads": 3185,
     "status": "published",
     "createdAt": "2026-03-26 18:47:48",
-    "updatedAt": "2026-05-25 10:56:27",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 14:40:52",
+    "lastLikedAt": "2026-11-29 07:24:56",
     "presetData": {
       "name": "Lucifer Phineas",
       "class": "Thẩm Phán Hắc Ám",
@@ -36,6 +36,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/ffb843a5-7808-4fae-806c-180f3d1b11eb/file"
+    "downloadUrl": "/api/presets/ffb843a5-7808-4fae-806c-180f3d1b11eb/file",
+    "lastDownloadedAt": "2026-12-04 07:01:13",
+    "activityAt": "2026-12-04 07:01:13"
   }
 }

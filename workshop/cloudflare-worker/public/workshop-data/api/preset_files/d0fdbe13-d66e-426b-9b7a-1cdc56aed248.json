@@ -9,7 +9,7 @@
     "updatedAt": 1780768420229,
     "data": {
       "name": "Corvo Attano",
-      "gender": "Nam",
+      "gender": "男性",
       "age": "Không rõ (khoảng 26 tuổi)",
       "race": "__custom__",
       "identity": "__custom__",
@@ -30,7 +30,7 @@
       "selectedJiuzhouSpawn": null,
       "selectedJiuzhouSect": "",
       "class": "Royal Assassin",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Royal Assassin",
       "customClassStyle": "Sát thủ được The Outsider lựa chọn, kiêm cả năng lực siêu nhiên lẫn võ kỹ đỉnh cao.\n\nHệ thống ma lực: dùng 'ma lực' để điều khiển kỹ năng siêu nhiên; ma lực có thể chậm rãi hồi phục theo thời gian, dùng Piero's Spiritual Remedy có thể nhanh chóng hồi đầy.\n\nBậc thầy tiềm hành cực hạn: bẩm sinh giỏi lẻn vào không tiếng động, có thể ra vào vô tung trong pháo đài trọng binh canh giữ. Ra tay từ bóng tối, chớp mắt giết chết, rồi lại biến mất vào âm ảnh: không ai có thể nhận ra sự tồn tại của ông.\n\nChiến binh đa diện: tinh thông cận chiến bằng kiếm gấp, bắn súng lục và bắn tỉa bằng nỏ chữ thập, có thể tự do chuyển đổi giữa đột kích bạo lực và tiềm hành như ma tùy theo chiến huống.\n\nSức mạnh siêu nhiên: ấn ký The Outsider trao cho ông năng lực trái với pháp tắc vật lý: dịch chuyển tức thời, đóng băng thời gian, nhập vào sinh vật, triệu hồi bầy chuột, phóng thích bão tố, khiến ông trở thành tử thần bóng tối gần như không thể ngăn cản.",
       "customClassWeapon": "Kiếm gấp, súng lục Piero, nỏ chữ thập",
@@ -39,7 +39,7 @@
         "基础": [
           {
             "名称": "Kiếm thuật kiếm gấp",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đoản kiếm gấp ba đoạn, được rèn từ loại thép tốt nhất của đế quốc. Nhẹ nhàng nhưng cứng rắn vô cùng; khi đóng, lưỡi kiếm thu vào chuôi, thả cơ quan là chớp mắt bật ra, lựa chọn hàng đầu cho xử quyết không tiếng động.",
             "特殊效果": {
               "1": "Đòn tấn công vật lý cận chiến; kỹ năng này giảm ngưỡng bạo kích 3, lực công kích cơ sở +30%, kiểm định tấn công +2.",
@@ -58,11 +58,11 @@
               "14": "Đòn tấn công vật lý cận chiến; kỹ năng này giảm ngưỡng bạo kích 10, lực công kích cơ sở +550%, kiểm định tấn công +9, độ trúng liên kích +30; khi đỡ đòn thành công, làm gián đoạn động tác của kẻ địch và nhận một lần tấn công thêm.",
               "15": "Đòn tấn công vật lý cận chiến; kỹ năng này giảm ngưỡng bạo kích 12, lực công kích cơ sở +650%, kiểm định tấn công +10, độ trúng liên kích +35; phản kích sau đỡ đòn hoàn mỹ có sát thương cuối +100% và nhất định bạo kích; phản đòn vật phóng gây sát thương phản xạ gấp ba, kèm [Choáng váng] 1 hiệp; trong lúc đỡ đòn giảm sát thương vật lý và ma pháp +40%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Bắn nỏ chữ thập",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vũ khí tầm xa im lặng mà chí mạng, khi bắn gần như không tiếng động. Có thể nạp mũi tên nỏ thường, mũi tên nỏ cháy và phi tiêu gây ngủ, là lựa chọn lý tưởng cho ám sát tiềm hành.",
             "特殊效果": {
               "1": "Đòn tấn công vật lý tầm xa; tầm bắn 30 feet, lực công kích cơ sở +40%, nhất định trúng.",
@@ -71,11 +71,11 @@
               "4": "Đòn tấn công vật lý tầm xa; tầm bắn 60 feet, lực công kích cơ sở +100%, sát thương cuối +15%; trong cùng một hiệp có thể bắn lần thứ hai (kiểm định tấn công lần thứ hai -2).",
               "5": "Đòn tấn công vật lý tầm xa; tầm bắn 80 feet, lực công kích cơ sở +130%, sát thương cuối +20%; trong cùng một hiệp Corvo có thể bắn lần thứ hai mà không chịu giảm trị; [Tê liệt] từ phi tiêu gây ngủ kéo dài 2 hiệp; sát thương Thiêu đốt của mũi tên nỏ cháy tăng tới 8% sinh mệnh tối đa của phe địch."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Súng lục Piero",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Khẩu súng lục do thiên tài thợ thủ công Piero Joplin chế tạo riêng, có thể lắp đạn thường và đạn nổ. Tầm gần bắn tản phủ kín, tầm xa bắn tỉa chính xác.",
             "特殊效果": {
               "1": "Đòn tấn công vật lý tầm xa; tầm bắn 20 feet, lực công kích cơ sở +80%; ở cự ly gần (trong 10 feet), sát thương cuối +30%; nhất định trúng.",
@@ -84,11 +84,11 @@
               "4": "Đòn tấn công vật lý tầm xa; tầm bắn 50 feet, lực công kích cơ sở +160%; ở cự ly gần, sát thương cuối +60%; phạm vi đạn nổ mở rộng tới 15 feet và kèm hiệu quả [Đánh ngã].",
               "5": "Đòn tấn công vật lý tầm xa; tầm bắn 60 feet, lực công kích cơ sở +200%; ở cự ly gần, sát thương cuối +80%; đạn nổ có phạm vi 20 feet và kèm [Đánh ngã] cùng [Choáng váng] 1 hiệp; ngưỡng bạo kích giảm 4."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Tiềm hành bóng tối",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kẻ tiềm hành đứng đầu đế quốc, có thể ra vào vô tung trong pháo đài trọng binh canh giữ. Ra tay từ bóng tối, chớp mắt giết chết, rồi lại biến mất vào âm ảnh.",
             "特殊效果": {
               "1": "Bị động: khi Corvo ở trong âm ảnh hoặc vật che chắn, mọi kiểm định trúng nhắm vào Corvo đều ở trạng thái bất lợi; tiếng ồn Corvo tạo ra khi di chuyển giảm 50%.",
@@ -97,11 +97,11 @@
               "4": "Bị động: Kẻ tiềm hành hoàn mỹ - Corvo hoàn toàn ẩn hình trong âm ảnh, di chuyển không tạo tiếng động; tấn công từ sau lưng có sát thương cuối +120% và nhất định bạo kích; sau khi giết, thi thể kẻ địch biến mất và không kích hoạt bất kỳ báo động nào; Corvo có thể bám mép cửa sổ, vượt qua mái nhà và di chuyển qua ống thông gió.",
               "5": "Bị động: Kẻ tiềm hành hoàn mỹ - dù bị nhìn thẳng, Corvo cũng không bị phát giác; di chuyển không tạo tiếng động; tấn công từ sau lưng có sát thương cuối +180% và nhất định bạo kích; sát thương bạo kích +100%; sau khi giết, thi thể kẻ địch biến mất; mỗi lần giết một kẻ địch chưa phát giác, Corvo hồi phục 10% sinh mệnh tối đa."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Blink",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chớp mắt dịch chuyển tới bất kỳ vị trí nào trong tầm nhìn. Hao ma lực cực thấp, có thể Blink liên tục giữa không trung, kẻ địch chỉ nhìn thấy một tàn ảnh. Sau khi nâng cấp, khoảng cách dịch chuyển kéo dài mạnh, và khi đứng yên ngắm chuẩn, thời gian cũng sẽ ngưng trệ theo.",
             "特殊效果": {
               "1": "Chớp mắt truyền tống tới bất kỳ vị trí nào trong tầm nhìn trong 30 feet; sau truyền tống, đòn tấn công cận chiến kế tiếp có lực công kích cơ sở +50%, kiểm định tấn công +2.",
@@ -110,11 +110,11 @@
               "4": "Khoảng cách truyền tống mở rộng tới 120 feet; sau truyền tống, lực công kích cơ sở cận chiến +160%, kiểm định tấn công +5; mỗi hiệp có thể Blink liên tục hai lần, lần Blink thứ hai không tiêu hao hồi chiêu.",
               "5": "Khoảng cách truyền tống mở rộng tới 200 feet; sau truyền tống, lực công kích cơ sở cận chiến +220%, kiểm định tấn công +6; mỗi hiệp có thể Blink liên tục ba lần; khi Blink đáp xuống, tự động kích hoạt một đòn tấn công cận chiến (lực công kích cơ sở +100%), nhất định trúng."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Dark Vision",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Xuyên qua mọi vật chất để cảm nhận vị trí sinh vật và hướng tầm nhìn; sau khi nâng cấp, cả cơ quan an ninh, vật phẩm ẩn và tuyến tuần tra của địch cũng nhìn rõ không sót.",
             "特殊效果": {
               "1": "Sau khi mở, kéo dài 3 hiệp. Có thể nhìn xuyên tường để cảm nhận vị trí sinh vật và hướng tầm nhìn, miễn nhiễm hiệu quả [Mù lòa], kiểm định Phát giác +3.",
@@ -123,11 +123,11 @@
               "4": "Kéo dài 6 hiệp. Đánh dấu điểm yếu của kẻ địch; khi tấn công, sát thương cuối +20%; có thể nhìn thấu mọi ngụy trang, ảo thuật và ẩn hình; kiểm định Phát giác +10.",
               "5": "Kéo dài suốt cả trận chiến. Hoàn toàn thấu thị mọi thông tin trên chiến trường; mọi đòn tấn công nhất định trúng; đánh dấu điểm yếu của tất cả kẻ địch để sát thương cuối +30%; miễn nhiễm mọi hiệu quả [Mù lòa] và [Ảo giác]."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Possession",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiếm cứ thân thể của bất kỳ sinh vật nào, từ chuột, chó săn tới con người, hoàn toàn điều khiển hành động của nó. Khi rời đi, sinh vật nhỏ chết ngay tại chỗ; vật chủ loài người chỉ cảm thấy choáng váng một hồi và không giữ lại bất kỳ ký ức nào.",
             "特殊效果": {
               "1": "Nhập thân vào một con vật, kéo dài 2 hiệp. Trong thời gian nhập thân, hoàn toàn điều khiển hành động của nó và có thể tiến vào lối đi hẹp. Trong thời gian nhập thân, bản thể ở trạng thái ẩn hình.",
@@ -136,24 +136,24 @@
               "4": "Kéo dài 5 hiệp. Có thể liên tục chuyển đổi giữa các vật chủ (chuyển đổi không tiêu hao hồi chiêu); trong thời gian nhập thân, bản thể giảm sát thương vật lý +50%. Mở khóa thêm [Nhập thân thi thể]: có thể nhập thân vào thi thể sinh vật đã chết, điều khiển hành động của nó tối đa 3 hiệp, dùng để mê hoặc kẻ địch hoặc đi qua khu vực cần thân phận đặc định.",
               "5": "Kéo dài 6 hiệp. Có thể nhập thân bất kỳ sinh vật và thi thể nào; trong thời gian nhập thân loài người, có thể dùng kỹ năng và trang bị của vật chủ; chuyển đổi liên tục không giới hạn số lần; trong thời gian nhập thân, bản thể hoàn toàn ẩn hình và giảm sát thương vật lý lẫn ma pháp +80%. Thời gian nhập thân thi thể kéo dài tới 5 hiệp; khi nhập thân thi thể, có thể mô phỏng giọng nói và hành vi lúc sinh tiền."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Trái tim cơ khí",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tạo vật siêu nhiên do The Outsider đích thân ban cho; khi đập trong lòng bàn tay, nó sẽ chỉ dẫn phương vị rune và bùa xương, đồng thời thì thầm với người nắm giữ những bí mật không ai biết của thế giới này.",
             "特殊效果": {
               "1": "Bị động: có thể cảm nhận vật phẩm siêu nhiên và bảo vật ẩn trong bán kính 60 feet. Mỗi trận chiến 1 lần, lắng nghe trái tim thì thầm để nhận một thông tin ẩn về khu vực hiện tại hoặc kẻ địch; đòn tấn công kế tiếp nhất định trúng.",
               "2": "Phạm vi cảm nhận mở rộng tới 100 feet. Khi sử dụng trái tim, nhận thêm sát thương cuối của đòn tấn công +15% (kéo dài 2 hiệp), có thể nhìn thấy điểm yếu của kẻ địch, kiểm định Phát giác +5.",
               "3": "Phạm vi cảm nhận mở rộng tới 200 feet. Khi sử dụng trái tim, nhận sát thương cuối +30% (kéo dài 3 hiệp), có thể nhìn thấu hiệu quả tăng ích ẩn của kẻ địch và khiến nó mất hiệu lực 1 hiệp, kiểm định Phát giác +10."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Domino",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng ấn ký The Outsider nối vận mệnh của nhiều kẻ địch: một người chịu nạn, chúng sinh cùng trả. Kẻ địch bị liên kết chia sẻ sát thương, trạng thái và cái chết.",
             "特殊效果": {
               "1": "Liên kết 2 kẻ địch, kéo dài 3 hiệp. Kẻ địch bị liên kết chia sẻ sát thương phải chịu: khi một người trong đó chịu sát thương, người còn lại đồng thời chịu sát thương chân thật ngang bằng, bỏ qua giảm sát thương và kháng tính.",
@@ -162,11 +162,11 @@
               "4": "Liên kết 4 kẻ địch, kéo dài 4 hiệp. Chia sẻ toàn bộ trạng thái xấu. Khi giết mục tiêu liên kết, các mục tiêu còn lại chịu sát thương chân thật bằng 50% sinh mệnh tối đa và rơi vào [Sợ hãi] 1 hiệp.",
               "5": "Liên kết 5 kẻ địch, kéo dài 5 hiệp. Toàn bộ sát thương và trạng thái xấu được chia sẻ hoàn toàn. Khi giết bất kỳ mục tiêu liên kết nào, các mục tiêu liên kết còn lại chịu sát thương chân thật bằng 80% sinh mệnh tối đa của mục tiêu đó; nếu sát thương ấy giết chết mục tiêu thì kích hoạt chuỗi liên hoàn (mục tiêu liên kết kế tiếp chịu sát thương ngang bằng), cho đến khi toàn bộ mục tiêu liên kết chết hoặc không còn ai bị giết. Liên kết nhất định thành công, không thể bị kháng cự hoặc né tránh."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Ghost Walk",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tạm thời rời khỏi tầng vật chất, hóa thành một làn hồn ma không thể chạm tới. Mọi công kích xuyên qua thân thể, mọi bức tường như không tồn tại.",
             "特殊效果": {
               "1": "Chủ động mở, kéo dài 1 hiệp. Trong thời gian này, Corvo miễn nhiễm mọi sát thương vật lý và có thể xuyên qua chướng ngại vật (nhưng không thể xuyên qua bình chướng ma pháp). Trong thời gian này, Corvo không thể thực hiện bất kỳ động tác tấn công nào.",
@@ -175,11 +175,11 @@
               "4": "Kéo dài 3 hiệp. Corvo hoàn toàn miễn nhiễm mọi sát thương; khi xuyên qua kẻ địch, gây sát thương ma pháp bóng tối lên kẻ địch và kèm [Sợ hãi] 1 hiệp. Trong thời gian này, sát thương cuối từ tấn công của Corvo khôi phục bình thường.",
               "5": "Kéo dài 3 hiệp. Corvo hoàn toàn miễn nhiễm mọi sát thương và hiệu quả, có thể xuyên qua bất kỳ chướng ngại nào. Khi xuyên qua kẻ địch, gây sát thương ma pháp bóng tối (lực công kích cơ sở +100%) và nhất định trúng. Trong thời gian này, đòn tấn công của Corvo kèm thêm 50% sát thương ma pháp bóng tối. Khi kết thúc, để lại tại chỗ một [Tàn ảnh u linh] kéo dài 1 hiệp; kẻ địch tấn công tàn ảnh sẽ chịu sát thương phản kích."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Chuỗi chí mạng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Giết chóc là một loại nhịp điệu. Nhát đầu bổ mở máu thịt, nhát thứ hai thu hoạch linh hồn: mỗi lần giết chết đều khiến nhát kế tiếp nhanh hơn, ác hơn, chí mạng hơn.",
             "特殊效果": {
               "1": "Bị động: mỗi lần giết một kẻ địch, nhận 1 tầng [Chuỗi] (kiểm định tấn công +2, sát thương cuối +10%), cộng dồn tối đa 3 tầng, kéo dài đến khi trận chiến kết thúc.",
@@ -188,24 +188,24 @@
               "4": "Khi [Chuỗi] cộng dồn tới giới hạn, đòn tấn công kế tiếp nhất định trúng và nhất định bạo kích, sát thương bạo kích +100%, tiêu hao toàn bộ số tầng.",
               "5": "Hủy giới hạn số tầng. Khi giết kẻ địch, nhận [Chuỗi] (kiểm định tấn công +3, sát thương cuối +15%, độ trúng liên kích +5, AC+1), kéo dài đến khi trận chiến kết thúc. Mỗi lần giết một kẻ địch, hồi phục 8% sinh mệnh tối đa và xóa một trạng thái xấu. Khi giết liên tục 2 kẻ địch trở lên trong cùng một hiệp, nhận thêm một lần [Blink] (không tiêu hao hồi chiêu)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Rèn bùa xương",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tạm thời khắc bùa xương trong chiến đấu, rót sức mạnh siêu nhiên bên trong vào bản thân; cái giá là bùa sẽ vỡ vụn sau khi hiệu quả kết thúc.",
             "特殊效果": {
               "1": "Mỗi trận chiến 2 lần. Khắc một bùa tạm thời, chọn một trong các hiệu quả sau, kéo dài 3 hiệp: ① giảm sát thương vật lý +20%; ② sát thương cuối cận chiến +25%; ③ tiêu hao ma lực giảm 50%.",
               "2": "Mỗi trận chiến 3 lần. Tăng thêm hiệu quả có thể chọn: ④ kiểm định tấn công +5; ⑤ kiểm định né tránh có ưu thế. Thời gian kéo dài 4 hiệp. Có thể đồng thời duy trì hiệu quả của 2 bùa.",
               "3": "Mỗi trận chiến 3 lần. Tăng thêm hiệu quả có thể chọn: ⑥ giảm sát thương ma pháp +20%; ⑦ mọi kỹ năng siêu nhiên có sát thương cuối +30%. Thời gian kéo dài 5 hiệp. Có thể đồng thời duy trì hiệu quả của 3 bùa. Khi bùa vỡ, gây một lần sát thương ma pháp bóng tối lên kẻ địch trong 10 feet xung quanh."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Bend Time",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Làm chậm thậm chí hoàn toàn đóng băng dòng chảy thời gian, tự do hành động trong thế giới ngưng trệ. Trong khoảnh khắc vĩnh hằng này, Corvo chính là pháp tắc duy nhất.",
             "特殊效果": {
               "1": "Làm chậm thời gian, kéo dài 2 hiệp. Trong thời gian này, kiểm định tấn công của Corvo +5; mọi sinh vật ngoài Corvo không thể thực hiện động tác phản ứng.",
@@ -214,11 +214,11 @@
               "4": "Hoàn toàn đóng băng thời gian, kéo dài 3 hiệp. Trong thời gian này, lực công kích cơ sở khi tấn công +150%, nhất định trúng và nhất định bạo kích, sát thương bạo kích +100%; có thể chậm rãi đẩy thời gian tiến lên để phối hợp kích hoạt bẫy.",
               "5": "Hoàn toàn đóng băng thời gian, kéo dài 4 hiệp. Trong thời gian này, kiểm định toàn thuộc tính có ưu thế; mọi đòn tấn công có lực công kích cơ sở +250%, nhất định trúng và nhất định bạo kích, sát thương bạo kích +200%; có thể khống chế chính xác tốc độ dòng chảy thời gian."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Bầy chuột nuốt chửng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi vô số chuột từ hư không để nuốt chửng kẻ địch; sau khi nâng cấp, quy mô bầy chuột càng khổng lồ, vài giây đã hủy sạch xương xác.",
             "特殊效果": {
               "1": "Triệu hồi bầy chuột tại vị trí chỉ định, gây sát thương vật lý lên mọi mục tiêu địch trong bán kính 15 feet; mỗi hiệp gây sát thương duy trì bằng 8% sinh mệnh tối đa của mục tiêu địch, kéo dài 2 hiệp; xúc xắc sát thương lấy giá trị tối đa.",
@@ -227,11 +227,11 @@
               "4": "Phạm vi mở rộng tới 30 feet, sát thương mỗi hiệp 20%; triệu hồi hai đợt bầy chuột; sau khi nuốt chửng thi thể, Corvo hồi phục 10% sinh mệnh tối đa; kéo dài 3 hiệp.",
               "5": "Phạm vi mở rộng tới 40 feet, sát thương mỗi hiệp 30%; triệu hồi ba đợt bầy chuột; sau khi nuốt chửng thi thể, Corvo hồi phục sinh mệnh hoàn toàn. Kẻ địch bị bầy chuột giết sẽ biến mất cùng toàn bộ trang bị; kiểm định tấn công có ưu thế, bỏ qua giảm sát thương và kháng tính của mục tiêu địch."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Windblast",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phóng thích xung kích bão tố hủy diệt, thổi bay mọi kẻ địch, nghiền nát cửa sổ cửa ra vào, dập tắt mọi ánh lửa. Sau khi nâng cấp, uy lực đủ để ném kẻ địch vào tường và chết ngay tại chỗ.",
             "特殊效果": {
               "1": "Phóng thích xung kích bão tố hình nón, lực công kích cơ sở +80%; thổi bay mọi kẻ địch trong 20 feet phía trước, nhất định trúng, nghiền nát chướng ngại và dập tắt ánh lửa.",
@@ -240,11 +240,11 @@
               "4": "Phạm vi 50 feet, lực công kích cơ sở +250%, sát thương cuối +35%, kèm hiệu quả [Đánh ngã]; khi đánh bật vật phóng, phản xạ về phía kẻ tấn công và gây 100% sát thương.",
               "5": "Phạm vi 60 feet, lực công kích cơ sở +350%, sát thương cuối +50%; sóng xung kích toàn hướng, đánh bật mọi vật phóng và gây sát thương phản xạ gấp đôi; kẻ địch trong phạm vi bị [Hất tung] và [Choáng váng] 1 hiệp; nhất định trúng."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Far Reach",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Từ hư không vươn ra một bàn tay khổng lồ vô hình, kéo thẳng vật phẩm, vũ khí thậm chí kẻ địch ở xa tới trước mặt, hoặc kéo bản thân tới điểm đặt chân nơi xa. Năng lực chị em với Blink: một bên dịch chuyển, một bên kéo hút.",
             "特殊效果": {
               "1": "Có thể chớp mắt kéo vật phẩm nhỏ hoặc vũ khí trong 30 feet vào tay Corvo (không tiêu hao hành động). Hoặc kéo bản thân Corvo tới tường/nền trong 40 feet để dịch chuyển nhanh. Nếu mục tiêu bị kéo là kẻ địch (thể hình không lớn hơn Corvo), kéo hắn đến trước mặt và gây một lần sát thương vật lý lên kẻ địch đó (lực công kích cơ sở +60%); kẻ địch đó cần tiến hành miễn trừ Sức mạnh, thất bại thì bị [Đánh ngã].",
@@ -253,84 +253,84 @@
               "4": "Phạm vi kéo 120 feet, khoảng cách dịch chuyển 150 feet. Có thể dùng kẻ địch làm vật phóng để ném vào một kẻ địch khác; cả hai đều chịu sát thương vật lý với lực công kích cơ sở +200% và bị [Đánh ngã]. Có thể liên tục kéo hai kẻ địch và khiến chúng va vào nhau.",
               "5": "Phạm vi kéo 200 feet, khoảng cách dịch chuyển không giới hạn. Sức mạnh của bàn tay khổng lồ hư không có thể kéo mọi thứ vào lòng bàn tay: khi kéo kẻ địch, gây sát thương chân thật (lực công kích cơ sở +300%), bỏ qua giảm sát thương và kháng tính, nhất định trúng và nhất định bạo kích. Khi ném kẻ địch ra, phạm vi va chạm mở rộng tới 15 feet; mọi kẻ địch trong phạm vi chịu sát thương ngang bằng. Corvo có thể kéo bản thân tới bất kỳ vị trí nhìn thấy nào, và miễn nhiễm mọi sát thương trong quá trình di chuyển."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Shadow Kill",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kẻ địch tự tay giết chết trực tiếp hóa thành tro bụi tan biến, không để lại thi thể, không để lại dấu vết, như thể chưa từng tồn tại.",
             "特殊效果": {
               "1": "Bị động: thi thể kẻ địch tự tay giết sẽ hóa thành tro bụi và biến mất, không để lại bất kỳ dấu vết nào. Việc giết chết không kích hoạt báo động. Khi giết, hồi phục 5% sinh mệnh tối đa.",
               "2": "Bị động: khi thi thể kẻ địch hóa thành tro bụi, Corvo hồi phục thêm 10% ma lực. Những cú giết của Corvo hoàn toàn không tiếng động và không kích hoạt bất kỳ báo động hoặc viện quân nào. Khi Corvo giết kẻ địch, nhận [Ôm ấp bóng tối]: kỹ năng kế tiếp của Corvo có sát thương cuối +30%.",
               "3": "Bị động: khi thi thể kẻ địch hóa thành tro bụi, Corvo hồi phục 20% ma lực và 10% sinh mệnh tối đa. Những cú giết của Corvo hoàn toàn không tiếng động, không dấu vết. Khi Corvo giết kẻ địch, hồi chiêu của mọi kỹ năng giảm một nửa và nhận [Ôm ấp bóng tối]: kỹ năng kế tiếp của Corvo có sát thương cuối +50% và nhất định bạo kích."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Cơn thịnh nộ của The Outsider",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đẩy sức mạnh ấn ký The Outsider tới cực hạn, trong chớp mắt dung hợp Blink, Bend Time và một đòn chí mạng: một tàn ảnh xuyên qua thế giới ngưng trệ, mọi thứ đi qua đều hóa thành tro.",
             "特殊效果": {
               "1": "Đóng băng thời gian 1 hiệp; trong thời gian này, thực hiện một đòn Blink đột kích. Kỹ năng này giảm ngưỡng bạo kích 8, lực công kích cơ sở +300%, nhất định trúng và nhất định bạo kích, sát thương bạo kích +100%, bỏ qua 50% giảm sát thương và kháng tính của mục tiêu. Sau khi bị giết, mục tiêu hóa thành tro bụi.",
               "2": "Đóng băng thời gian 2 hiệp; trong thời gian này, Corvo có thể thực hiện hai đòn Blink đột kích (vào các mục tiêu khác nhau). Kỹ năng này giảm ngưỡng bạo kích 10, lực công kích cơ sở +450%, nhất định trúng và nhất định bạo kích, sát thương bạo kích +150%, bỏ qua 70% giảm sát thương và kháng tính của mục tiêu. Sau khi giết, Corvo hồi phục 30% sinh mệnh tối đa.",
               "3": "Đóng băng thời gian 3 hiệp; trong thời gian này, Corvo có thể thực hiện ba đòn Blink đột kích (vào các mục tiêu khác nhau). Kỹ năng này giảm ngưỡng bạo kích 12, lực công kích cơ sở +650%, nhất định trúng và nhất định bạo kích, sát thương bạo kích +250%, bỏ qua 90% giảm sát thương và kháng tính của mục tiêu. Kẻ bị giết hóa thành tro bụi; sau khi sử dụng, Corvo tự động hồi phục 50% ma lực."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Cái nhìn hư không",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Hình thái cảm nhận tối hậu của ấn ký The Outsider. Corvo tạm thời rời khỏi chiều hiện thực, dùng góc nhìn toàn tri của Cõi Hư Không nhìn xuống toàn bộ chiến trường; mọi hư thực, nhân quả và tương lai đều nằm trong mắt.",
             "特殊效果": {
               "1": "Chủ động mở, kéo dài 3 hiệp. Trong thời gian này, hiệu quả Dark Vision được tối đa hóa và không cần tiêu hao ma lực; có thể nhìn thấu mọi ngụy trang, ảo thuật và ẩn hình; mọi đòn tấn công bỏ qua 20% phòng ngự của mục tiêu; kiểm định Phát giác +15.",
               "2": "Kéo dài 4 hiệp. Corvo có thể biết trước toàn bộ hành động của kẻ địch trong 2 hiệp tương lai; mọi đòn tấn công của Corvo có sát thương cuối +30%; sau khi né tránh hoàn mỹ, Corvo tự động phản kích gây 150% sát thương vật lý; Corvo miễn nhiễm hiệu quả [Ảo giác].",
               "3": "Kéo dài 5 hiệp. Corvo hoàn toàn cảm nhận nhân quả trên chiến trường; mọi đòn tấn công của Corvo nhất định trúng và nhất định bạo kích, sát thương cuối +50%; sau khi né tránh hoàn mỹ, Corvo phản kích gây 300% sát thương vật lý và nhất định bạo kích; có thể nhìn thấu bất kỳ quy tắc ẩn hoặc bẫy nào."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Void Walker",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Hiện thân tối hậu của ấn ký The Outsider. Corvo tạm thời rời khỏi hiện thực, tiến vào rìa Cõi Hư Không. Trong chiều ấy, ông ở khắp mọi nơi.",
             "特殊效果": {
               "1": "Chủ động mở, kéo dài 3 hiệp. Trong thời gian này, Blink không tiêu hao ma lực, tiêu hao ma lực của Bend Time giảm một nửa, mọi kỹ năng siêu nhiên có sát thương cuối +50%; khi mỗi hiệp kết thúc, nhận hiệu quả [Siêu giáp] 1 hiệp.",
               "2": "Kéo dài 4 hiệp. Mọi kỹ năng siêu nhiên của Corvo có sát thương cuối +80%; hiệu quả [Siêu giáp] tiếp tục duy trì; mỗi lần Corvo sử dụng Blink, lực công kích cơ sở +100% và nhận một lần tấn công thêm.",
               "3": "Kéo dài 5 hiệp. Mọi kỹ năng siêu nhiên của Corvo có sát thương cuối +120%; Blink không bị giới hạn khoảng cách; Bend Time không cần tiêu hao ma lực; khi Corvo giết kẻ địch, hồi phục 20% sinh mệnh tối đa và thi thể kẻ bị giết hóa thành tro bụi; trong thời gian này, Corvo giảm sát thương vật lý và ma pháp +60%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Khe nứt thời gian",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Xé một khe nứt trong thời không, đồng thời triệu hồi bản thân trong quá khứ và tương lai tới hiện tại. Ba Corvo kề vai chiến đấu, mọi phòng ngự trước thời gian đều như vô nghĩa.",
             "特殊效果": {
               "1": "Triệu hồi hai phân thân thời gian, kéo dài 3 hiệp. Phân thân kế thừa 60% thuộc tính bản thể, có thể độc lập hành động và tấn công, nhất định trúng. Khi bản thể và phân thân đồng bộ tấn công cùng một mục tiêu, đòn tấn công đó có sát thương cuối +80%, sát thương bạo kích +50%.",
               "2": "Phân thân kế thừa 80% thuộc tính, kéo dài 4 hiệp. Khi bản thể và phân thân đồng bộ tấn công, sát thương cuối +120%, sát thương bạo kích +100%; khi phân thân bị phá hủy, bản thể nhận hiệu quả hồi chiêu của mọi kỹ năng giảm một nửa (kéo dài 1 hiệp).",
               "3": "Phân thân kế thừa 100% thuộc tính, kéo dài 5 hiệp. Khi bản thể và phân thân đồng bộ tấn công, sát thương cuối +200% và bỏ qua 50% giảm sát thương cùng kháng tính của mục tiêu, nhất định bạo kích, sát thương bạo kích +150%. Có thể tiêu hao một phân thân để hồi phục hoàn toàn sinh mệnh của bản thể; mọi phân thân có thể đồng thời sử dụng các kỹ năng siêu nhiên khác nhau."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Bóng của The Outsider",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hoàn toàn hòa vào âm ảnh, trở thành chính âm ảnh. Không tồn tại trên bất kỳ mặt phẳng nào, nhưng đồng thời tồn tại trên mọi mặt phẳng: pháp tắc vật lý không có ý nghĩa gì với một vệt bóng.",
             "特殊效果": {
               "1": "Chủ động mở, kéo dài 3 hiệp. Trong thời gian này, ở trạng thái ẩn hình vĩnh viễn, không thể bị bất kỳ thủ đoạn nào dò ra; có thể phát động tấn công từ bất kỳ âm ảnh nào (bỏ qua khoảng cách); sau khi tấn công lập tức trở về âm ảnh; mọi đòn tấn công gây thêm 50% sát thương ma pháp bóng tối.",
               "2": "Kéo dài 4 hiệp. Corvo ẩn hình vĩnh viễn và có thể xuyên qua bất kỳ chướng ngại hoặc bức tường nào; khi phát động tấn công từ âm ảnh, nhất định bạo kích, sát thương bạo kích +100%; mỗi lần tấn công kèm hiệu quả [Sợ hãi] (kẻ địch bị tấn công cần tiến hành miễn trừ Cảm nhận; thất bại thì rơi vào [Sợ hãi] 2 hiệp).",
               "3": "Kéo dài 5 hiệp. Corvo hoàn toàn hòa vào bóng tối: ngay cả dùng ánh sáng xua tan âm ảnh cũng không thể chạm tới; giảm sát thương vật lý và ma pháp +80%. Tấn công bỏ qua 70% giảm sát thương của mục tiêu và gây thêm 100% sát thương ma pháp bóng tối; khi giết kẻ địch, tự động Blink tới bên cạnh kẻ địch kế tiếp để tiếp tục tấn công (mỗi hiệp liên tục tối đa 5 lần); mỗi lần tấn công liên tục, sát thương cuối +30%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Royal Protector",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Ông từng là người bảo hộ của nữ hoàng. Dù nữ hoàng đã mất, bản năng bảo vệ ấy đã hòa vào huyết mạch của ông: khi một sát thủ có lý do để bảo hộ, ông không còn chỉ là lưỡi đao.",
             "特殊效果": {
               "1": "Tiến vào trạng thái [Royal Protector], kéo dài suốt cả trận chiến. Trong thời gian này: mọi thuộc tính của Corvo +10; sau khi Corvo chỉ định một đối tượng bảo hộ (đồng đội), khi đối tượng bảo hộ đó chịu tấn công, Corvo có thể lập tức Blink tới bên cạnh người đó để đỡ đòn tấn công lần này (trong lúc đỡ đòn, Corvo giảm sát thương vật lý và ma pháp +50%); mỗi lần đỡ đòn thành công, đòn tấn công kế tiếp của Corvo có sát thương cuối +30%. Bị động: khi đối tượng bảo hộ còn ở trên sân, Corvo sẽ không chết, sinh mệnh tối thiểu giảm xuống 1.",
@@ -342,8 +342,8 @@
         "觉醒二": [
           {
             "名称": "Nỗi sợ Dunwall",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "Dưới chiếc mặt nạ đầu lâu ấy là cơn ác mộng đáng sợ nhất của đế quốc. Quý tộc thì thầm tên ông trong tiệc tối, vệ binh run rẩy vì truyền thuyết của ông.",
             "特殊效果": {
               "1": "Tiến vào trạng thái [Nỗi sợ Dunwall], kéo dài suốt cả trận chiến. Trong thời gian này: mọi kiểm định tiềm hành tự động thành công; khi hiện thân từ bóng tối, khiến mọi kẻ địch trong bán kính 30 feet tiến hành miễn trừ Cảm nhận, thất bại thì rơi vào [Sợ hãi] 2 hiệp. Kẻ địch bị sợ hãi có AC-3, kiểm định tấn công -3; khi giết kẻ địch, những kẻ địch còn lại cần tiến hành miễn trừ Sợ hãi lần nữa.",
@@ -355,8 +355,8 @@
         "觉醒三": [
           {
             "名称": "Ấn ký The Outsider",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "Dấu ấn nóng rực trên tay trái là khế ước do The Outsider đích thân lưu lại. Nó không chỉ là một loại sức mạnh: nó là một cánh cửa, dẫn tới vực sâu của Cõi Hư Không.",
             "特殊效果": {
               "1": "Mỗi trận chiến 1 lần. Tiến vào trạng thái [Ấn ký The Outsider], kéo dài 5 hiệp. Có thể chọn một mục dưới đây:\n\n1. [Mắt Hư Không]: hiệu quả Dark Vision được tối đa hóa và duy trì vĩnh viễn; có thể nhìn thấu mọi ngụy trang, ảo thuật và ẩn hình; mọi đòn tấn công nhất định trúng và nhất định bạo kích.\n\n2. [Chúa tể thời không]: Bend Time không cần tiêu hao ma lực và thời gian kéo dài tăng gấp đôi; Blink không bị giới hạn khoảng cách; có thể sử dụng mọi kỹ năng trong trạng thái thời gian ngừng; mọi kỹ năng có sát thương cuối +100%.\n\n3. [Vua chuột]: số lượng triệu hồi của Bầy chuột nuốt chửng tăng gấp ba; mỗi hiệp gây sát thương chân thật bằng 50% sinh mệnh tối đa của mục tiêu; bầy chuột có thể nuốt chửng mọi vật chất (bao gồm bình chướng ma pháp); kiểm định tấn công có ưu thế, bỏ qua giảm sát thương và kháng tính của mục tiêu.\n\n4. [Hóa thân bão tố]: Windblast phóng thích toàn hướng, lực công kích cơ sở +500%; sức gió hình thành lĩnh vực bão tố duy trì liên tục (trong bán kính 40 feet, mỗi hiệp chịu sát thương bão tố tương đương 200% lực công kích cơ sở), đánh bật mọi vật phóng.\n\n5. [Hóa thân bóng tối]: hoàn toàn hòa vào âm ảnh, ở trạng thái ẩn hình vĩnh viễn và không thể bị bất kỳ thủ đoạn nào dò ra; có thể phát động tấn công từ bất kỳ âm ảnh nào (bỏ qua khoảng cách); mọi đòn tấn công gây thêm 100% sát thương ma pháp bóng tối và nhất định bạo kích.\n\nSau khi sử dụng, tiến vào trạng thái [Hư không phản phệ] (tốc độ hồi phục ma lực giảm 50%, kéo dài đến khi trận chiến kết thúc), nhưng mỗi lần né tránh hoàn mỹ hoặc giết kẻ địch sẽ giảm 1 hiệp thời gian kéo dài của [Hư không phản phệ]."

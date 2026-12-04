@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "item": {
+    "id": "7343865e-f48d-4e27-b47a-71c9b64b4c72",
+    "type": "extension",
+    "ownerId": "1131195952670199878",
+    "ownerName": "繁星今天睡大觉",
+    "author": "繁星今天睡大觉",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1131195952670199878/e8bf5dbbb5d43db76353e16ad57f7302.png?size=128",
+    "name": "Mở Rộng Thế Giới Nghề Đại Phản Diện Thiên Mệnh · Siêu Phẩm 3A Thiên Khải Dự Báo [V1.0]",
+    "title": "Mở Rộng Thế Giới Nghề Đại Phản Diện Thiên Mệnh · Siêu Phẩm 3A Thiên Khải Dự Báo [V1.0]",
+    "intro": "\"Ta muốn ăn một trận đòn nhừ tử...\"\n— Kiếm Tai Ương, Người Giữ Mộ Cựu Thế Giới, Điều Luật Sư, Người Bảo Vệ Thiên Quốc Cuối Cùng, Một Trong Hai Mươi Bốn Nhân Tố Hủy Diệt, Tiểu Peppa Đường Hoài Hải, Mặt Trời Rực Lửa Vực Sâu, Vua Địa Ngục Cuối Cùng: Hoài Thi.\nAI trích xuất chính văn, AI điều chỉnh Worldbook, AI chỉnh sửa EJS, đây chính là siêu phẩm 3A\nhttps://wwbqj.lanzout.com/iwtuA4f97e8d\nMật khẩu: at1m",
+    "overviewText": "Cách chơi: Tải về nhập vào, hiện chưa làm lối vào mở đầu, có thể tùy ý chọn một thế giới mình thích rồi vào điện thoại nhỏ chuyển đổi thế giới quan, sau đó tự bịa lý do xuyên không.\nMẹo: Có thể trích xuất lịch sử trò chuyện hiện tại của mình, ép AI tạo một đoạn văn bản liệt kê vật tư trong túi đồ, dùng để sau khi nhập lịch sử trò chuyện vào thẻ mới thì tìm Tet khôi phục đồ trong túi đồ.\nCách chơi khuyên dùng: Dùng Đại Phản Diện Thiên Mệnh trong Xưởng Sáng Tạo nói với AI rằng bạn muốn đến thế giới này, các nghề khác tự bịa.\n【Nhớ đổi thế giới quan trong điện thoại nhỏ】",
+    "coverUrl": "/api/content/7343865e-f48d-4e27-b47a-71c9b64b4c72/cover",
+    "tags": [
+      "Cốt truyện",
+      "Phiêu lưu",
+      "Chiến đấu",
+      "Thế giới quan"
+    ],
+    "triggerWords": [
+      "1"
+    ],
+    "contentSections": [
+      {
+        "id": "cw-section-1794094924702-5",
+        "kind": "overview",
+        "content": "Cách chơi: Tải về nhập vào, hiện chưa làm lối vào mở đầu, có thể tùy ý chọn một thế giới mình thích rồi vào điện thoại nhỏ chuyển đổi thế giới quan, sau đó tự bịa lý do xuyên không.\nMẹo: Có thể trích xuất lịch sử trò chuyện hiện tại của mình, ép AI tạo một đoạn văn bản liệt kê vật tư trong túi đồ, dùng để sau khi nhập lịch sử trò chuyện vào thẻ mới thì tìm Tet khôi phục đồ trong túi đồ.\nCách chơi khuyên dùng: Dùng Đại Phản Diện Thiên Mệnh trong Xưởng Sáng Tạo nói với AI rằng bạn muốn đến thế giới này, các nghề khác tự bịa.\n【Nhớ đổi thế giới quan trong điện thoại nhỏ】",
+        "triggerWords": []
+      },
+      {
+        "id": "cw-section-1794094924702-4",
+        "kind": "content",
+        "content": "V1.0\nSửa bug tự động đẩy tiến độ, chuyển ngược về thế giới quan ban đầu\nBắt đầu và tạm dừng do người chơi kiểm soát; AI chỉ tổng kết chương hiện tại theo \"Điều kiện kết thúc đơn vị\".\nSau khi AI tổng kết chỉ ghi \"Chương hiện tại Đã hoàn thành, Kiểm soát chương Chờ mở\", không tự động mở chương tiếp theo.\nChương bị bỏ qua hiển thị là Đã bỏ qua.\nKhóa thế giới quan và chặn AI quay ngược cũng đã có hiệu lực.\nV2.0\nSửa và tối ưu một đống BUG linh tinh",
+        "triggerWords": [
+          "1"
+        ]
+      }
+    ],
+    "worldbookPositionType": "after_character_definition",
+    "worldbookDepth": 0,
+    "worldbookOrder": 401,
+    "likes": 3,
+    "liked": false,
+    "contentText": "V1.0\nSửa bug tự động đẩy tiến độ, chuyển ngược về thế giới quan ban đầu\nBắt đầu và tạm dừng do người chơi kiểm soát; AI chỉ tổng kết chương hiện tại theo \"Điều kiện kết thúc đơn vị\".\nSau khi AI tổng kết chỉ ghi \"Chương hiện tại Đã hoàn thành, Kiểm soát chương Chờ mở\", không tự động mở chương tiếp theo.\nChương bị bỏ qua hiển thị là Đã bỏ qua.\nKhóa thế giới quan và chặn AI quay ngược cũng đã có hiệu lực.\nV2.0\nSửa và tối ưu một đống BUG linh tinh",
+    "status": "published",
+    "createdAt": "2026-11-07 23:55:34",
+    "updatedAt": "2026-11-08 17:58:44",
+    "lastLikedAt": "2026-11-21 11:37:58",
+    "activityAt": "2026-11-21 11:37:58"
+  }
+}

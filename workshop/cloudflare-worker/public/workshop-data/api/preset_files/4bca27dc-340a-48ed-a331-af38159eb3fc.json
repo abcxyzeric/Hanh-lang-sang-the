@@ -9,7 +9,7 @@
     "updatedAt": 1774364395942,
     "data": {
       "name": "",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới chợ vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Hề Ác Ma",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Hề Ác Ma",
       "customClassStyle": "",
       "customClassWeapon": "Song Nhận Kịch Độc",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Ma Thuật Lừa Gạt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lập tức tiến vào trạng thái [Lừa Gạt Vô Hình]: {hoàn toàn trong suốt; không thể bị phát hiện phương vị; đòn tấn công của địch phải thực hiện miễn trừ Cảm nhận, nếu thất bại thì xem như chắc chắn bị né tránh; AC+3}.",
             "特殊效果": {
               "1": "[Lừa Gạt Vô Hình]: {ẩn vào vô hình (kéo dài 1 vòng); không thể bị khóa mục tiêu; đòn đánh thường hoặc phi nhận đầu tiên trước khi lộ diện -> kèm sát thương bổ sung và bắt buộc lộ diện; ngoại lệ duy nhất: kỹ năng nhóm [Ối! Hộp!] không phá ẩn thân}.",
@@ -55,11 +55,11 @@
               "14": "[Lừa Gạt Vô Hình]: {ẩn vào vô hình (kéo dài 2 vòng); không thể bị khóa mục tiêu; đòn đánh thường hoặc phi nhận đầu tiên trước khi lộ diện -> kèm sát thương bổ sung và bắt buộc lộ diện; ngoại lệ duy nhất: kỹ năng nhóm [Ối! Hộp!] không phá ẩn thân}.",
               "15": "[Lừa Gạt Vô Hình]: {ẩn vào vô hình (kéo dài 2 vòng); không thể bị khóa mục tiêu; đòn đánh thường hoặc phi nhận đầu tiên trước khi lộ diện -> kèm sát thương bổ sung và bắt buộc lộ diện; ngoại lệ duy nhất: kỹ năng nhóm [Ối! Hộp!] không phá ẩn thân}."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Phi Nhận Hàn Độc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ném phi nhận tẩm độc tầm xa vào mục tiêu -> trúng đích -> gây sát thương ma pháp -> áp đặt trạng thái [Hàn Độc].",
             "特殊效果": {
               "2": "[Hàn Độc]: {AC-1; kiểm định trúng đích -1; kéo dài 1 vòng; không thể cộng dồn}.",
@@ -77,11 +77,11 @@
               "14": "[Hàn Độc]: {AC-3; kiểm định trúng đích -3; kéo dài 3 vòng; không thể cộng dồn}.",
               "15": "[Hàn Độc]: {AC-3; kiểm định trúng đích -3; kéo dài 3 vòng; không thể cộng dồn}."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Hộp Ma Hù Dọa",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Vật triệu hồi của kỹ năng này được phân vào nhóm [Ối! Hộp!]; triệu hồi [Hộp Ma Hù Dọa] ngay tại chỗ (kích hoạt trễ 1 vòng).",
             "召唤物名称": "Hộp Ma Hù Dọa",
             "特殊效果": {
@@ -101,11 +101,11 @@
               "14": "[Hộp Ma Hù Dọa]: {kích hoạt -> áp đặt [Sợ hãi] (1 vòng) lên kẻ địch xung quanh và lập tức phát động một lần tấn công ma pháp; đòn tấn công của hộp ma có thể phủ toàn bộ kẻ địch, nhưng nếu số mục tiêu tấn công ≥ 2 -> sát thương lần này -37%.}",
               "15": "[Hộp Ma Hù Dọa]: {kích hoạt -> áp đặt [Sợ hãi] (1 vòng) lên kẻ địch xung quanh và lập tức phát động một lần tấn công ma pháp; đòn tấn công của hộp ma có thể phủ toàn bộ kẻ địch, nhưng nếu số mục tiêu tấn công ≥ 2 -> sát thương lần này -36%.}"
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Bỉ Ngạn Cộng Sinh · Em Gái Cùng Sinh",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Nhận được ràng buộc với em gái hề cộng sinh Bu Ruo: {một cô bé ngốc đáng yêu, hoạt bát, nghịch ngợm, siêu ham chơi và hơi mê anh trai; sẽ dốc toàn lực hỗ trợ chiến đấu; thường trực tồn tại và có tính duy nhất; không thể chủ động triệu hồi; sau chiến đấu sẽ làm mới trạng thái hoặc quay lại}.",
             "召唤物名称": "Bu Ruo",
             "特殊效果": {
@@ -125,22 +125,22 @@
               "14": "Hiệu lực thường trực: \"Bu Ruo\": {luôn ở bên cạnh; toàn bộ thuộc tính bằng bạn; khi bạn phóng thích kỹ năng -> cô ấy bắt chước hoàn hảo và phóng thích đồng thời; khi sinh mệnh của cô ấy về 0 -> cuống cuồng tạo một vụ nổ (toàn bộ phe địch chịu 430% sát thương ma pháp + [Sợ hãi] (1 vòng) + tạo 3 vật triệu hồi nhóm [Ối! Hộp!] (cùng kích hoạt ở vòng kế tiếp)) rồi bỏ chạy khỏi chiến trường; sau khi rời khỏi chiến trường -> khi bạn thoát chiến/chiến đấu kết thúc, cô ấy lập tức quay lại}.",
               "15": "Hiệu lực thường trực: \"Bu Ruo\": {luôn ở bên cạnh; toàn bộ thuộc tính bằng bạn; khi bạn phóng thích kỹ năng -> cô ấy bắt chước hoàn hảo và phóng thích đồng thời; khi sinh mệnh của cô ấy về 0 -> cuống cuồng tạo một vụ nổ (toàn bộ phe địch chịu 450% sát thương ma pháp + [Sợ hãi] (1 vòng) + tạo 3 vật triệu hồi nhóm [Ối! Hộp!] (cùng kích hoạt ở vòng kế tiếp)) rồi bỏ chạy khỏi chiến trường; sau khi rời khỏi chiến trường -> khi bạn thoát chiến/chiến đấu kết thúc, cô ấy lập tức quay lại}."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Đâm Lén Sau Lưng",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Không cần phát động, hiệu lực thường trực; hiệu quả sát thương từ sau lưng được tăng mạnh. [Sợ hãi]: {kiểm định trúng đích -3; trong thời gian duy trì, bắt buộc tiến vào [Quay Lưng]}; [Quay Lưng]: {mục tiêu quay lưng về phía bạn}.",
             "特殊效果": {
               "1": "Khi kẻ địch đang trong trạng thái [Sợ hãi] hoặc [Quay Lưng] -> sát thương cuối cùng do bạn và đơn vị triệu hồi của bạn ([Bu Ruo], vật triệu hồi nhóm [Ối! Hộp!] v.v.) gây ra tăng X%; X = cấp của bạn + cấp của kẻ địch."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Ma Thuật Quang Ảnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lập tức tiến vào trạng thái [Lừa Gạt Vô Hình]: trong thời gian đó {ẩn hình; đòn công kích của địch phải thực hiện miễn trừ Cảm nhận, nếu thất bại thì chắc chắn đánh hụt; đòn đánh thường hoặc phi nhận kế tiếp gây thêm sát thương rồi lộ diện; AC+4; kỹ năng nhóm [Ối! Hộp!] không phá ẩn thân}; đồng thời kích hoạt [Bom Bụi Lân Quang] tại chỗ: {làm mù kẻ địch xung quanh -> áp đặt [Bụi Sáng Gây Mù]}; [Bụi Sáng Gây Mù]: {kiểm định trúng đích -2; kéo dài 1 vòng}.",
             "特殊效果": {
               "1": "[Bom Bụi Lân Quang]: {áp đặt [Bụi Sáng Gây Mù] lên mục tiêu; nếu đang ở ban đêm hoặc môi trường tối mờ -> áp đặt [Ánh Mạnh Gây Mù]: {kiểm định trúng đích -3; kéo dài 2 vòng}.}",
@@ -159,11 +159,11 @@
               "14": "[Bom Bụi Lân Quang]: {áp đặt [Bụi Sáng Gây Mù] lên mục tiêu; nếu đang ở ban đêm hoặc môi trường tối mờ -> áp đặt [Ánh Mạnh Gây Mù]: {kiểm định trúng đích -3; kéo dài 2 vòng}.}",
               "15": "[Bom Bụi Lân Quang]: {áp đặt [Bụi Sáng Gây Mù] lên mục tiêu; nếu đang ở ban đêm hoặc môi trường tối mờ -> áp đặt [Ánh Mạnh Gây Mù]: {kiểm định trúng đích -3; kéo dài 2 vòng}.}"
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Phi Nhận Liệt Độc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ném phi nhận tẩm độc tầm xa vào mục tiêu -> gây sát thương ma pháp và áp đặt [Liệt Độc]; nếu mục tiêu đã có [Hàn Độc] -> kích hoạt bộc phát kịch độc: gây thêm một lần sát thương ma pháp ngang bằng.",
             "特殊效果": {
               "1": "[Liệt Độc]: {mỗi vòng mất 5% sinh mệnh; kéo dài 1 vòng; không thể cộng dồn}.",
@@ -182,11 +182,11 @@
               "14": "[Liệt Độc]: {mỗi vòng mất 12% sinh mệnh; kéo dài 2 vòng; không thể cộng dồn}.",
               "15": "[Liệt Độc]: {mỗi vòng mất 12% sinh mệnh; kéo dài 2 vòng; không thể cộng dồn}."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Hộp Quà Tinh Xảo của Bu Ruo",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Vật triệu hồi của kỹ năng này được phân vào nhóm [Ối! Hộp!]; phiên bản cải tiến do Bu Ruo dày công chuẩn bị; triệu hồi [Hộp Ma Hù Dọa · Gói Tinh Xảo] ngay tại chỗ (kích hoạt trễ 1 vòng): {lớp vỏ ngoài được xem như 150 sinh mệnh tạm thời; sát thương diện rộng phải chịu -25%}.",
             "召唤物名称": "Hộp Ma Hù Dọa · Gói Tinh Xảo",
             "特殊效果": {
@@ -206,11 +206,11 @@
               "14": "[Hộp Ma Hù Dọa · Gói Tinh Xảo]: {kích hoạt -> áp đặt [Sợ hãi] (1 vòng) lên kẻ địch xung quanh và lập tức phát động một lần tấn công ma pháp; đòn tấn công của hộp ma có thể phủ toàn bộ kẻ địch, nhưng nếu số mục tiêu tấn công ≥ 2 -> sát thương lần này -37%.}",
               "15": "[Hộp Ma Hù Dọa · Gói Tinh Xảo]: {kích hoạt -> áp đặt [Sợ hãi] (1 vòng) lên kẻ địch xung quanh và lập tức phát động một lần tấn công ma pháp; đòn tấn công của hộp ma có thể phủ toàn bộ kẻ địch, nhưng nếu số mục tiêu tấn công ≥ 2 -> sát thương lần này -36%.}"
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Bỉ Ngạn Cộng Sinh · Em Gái Cùng Theo",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Ràng buộc với em gái hề cộng sinh Bu Ruo đã sâu hơn: {một cô bé ngốc đáng yêu, hoạt bát, nghịch ngợm, siêu ham chơi và nhẹ độ mê anh trai; sẽ dốc toàn lực hỗ trợ chiến đấu; thường trực tồn tại và có tính duy nhất; không thể chủ động triệu hồi; sau chiến đấu sẽ làm mới trạng thái hoặc quay lại}.",
             "召唤物名称": "Bu Ruo",
             "特殊效果": {
@@ -230,13 +230,13 @@
               "14": "Hiệu lực thường trực: \"Bu Ruo\": {luôn ở bên cạnh; toàn bộ thuộc tính bằng bạn; khi bạn phóng thích kỹ năng -> cô ấy bắt chước hoàn hảo và phóng thích đồng thời; khi sinh mệnh của cô ấy về 0 -> cuống cuồng tạo một vụ nổ (toàn bộ phe địch chịu 540% sát thương ma pháp + [Sợ hãi] (1 vòng) + tạo 3 vật triệu hồi nhóm [Ối! Hộp!] (cùng kích hoạt ở vòng kế tiếp)) rồi bỏ chạy khỏi chiến trường; sau khi rời khỏi chiến trường -> khi bạn thoát chiến/chiến đấu kết thúc, cô ấy lập tức quay lại}.",
               "15": "Hiệu lực thường trực: \"Bu Ruo\": {luôn ở bên cạnh; toàn bộ thuộc tính bằng bạn; khi bạn phóng thích kỹ năng -> cô ấy bắt chước hoàn hảo và phóng thích đồng thời; khi sinh mệnh của cô ấy về 0 -> cuống cuồng tạo một vụ nổ (toàn bộ phe địch chịu 550% sát thương ma pháp + [Sợ hãi] (1 vòng) + tạo 3 vật triệu hồi nhóm [Ối! Hộp!] (cùng kích hoạt ở vòng kế tiếp)) rồi bỏ chạy khỏi chiến trường; sau khi rời khỏi chiến trường -> khi bạn thoát chiến/chiến đấu kết thúc, cô ấy lập tức quay lại}."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Ma Thuật Tia Lửa",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lập tức tiến vào [Lừa Gạt Vô Hình] rồi lộ diện: trong thời gian đó {ẩn hình; đòn công kích của địch phải thực hiện miễn trừ Cảm nhận, nếu thất bại thì chắc chắn đánh hụt; đòn đánh thường hoặc phi nhận kế tiếp gây thêm sát thương rồi lộ diện; AC+5; kỹ năng nhóm [Ối! Hộp!] không phá ẩn thân}; đồng thời kích hoạt [Bom Tia Lửa] tại chỗ, gây sát thương ma pháp lên toàn bộ phe địch.",
             "特殊效果": {
               "1": "[Bom Tia Lửa]: {gây sát thương ma pháp lên toàn bộ phe địch; nếu tồn tại kẻ địch đang trong trạng thái [Bụi Sáng Gây Mù]/[Ánh Mạnh Gây Mù] -> kích hoạt nổ bụi: lập tức gây 1 lần sát thương ma pháp bổ sung bằng 55% sát thương của đòn tấn công lần này}.",
@@ -250,11 +250,11 @@
               "9": "[Bom Tia Lửa]: {gây sát thương ma pháp lên toàn bộ phe địch; nếu tồn tại kẻ địch đang trong trạng thái [Bụi Sáng Gây Mù]/[Ánh Mạnh Gây Mù] -> kích hoạt nổ bụi: lập tức gây 1 lần sát thương ma pháp bổ sung bằng 95% sát thương của đòn tấn công lần này}.",
               "10": "[Bom Tia Lửa]: {gây sát thương ma pháp lên toàn bộ phe địch; nếu tồn tại kẻ địch đang trong trạng thái [Bụi Sáng Gây Mù]/[Ánh Mạnh Gây Mù] -> kích hoạt nổ bụi: lập tức gây 1 lần sát thương ma pháp bổ sung bằng 100% sát thương của đòn tấn công lần này}."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Song Nhận Kịch Độc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ném hai phi nhận tẩm độc vào mục tiêu -> trúng đích -> xem như liên tiếp đánh trúng kẻ địch hai lần, gây sát thương ma pháp gấp 1,5 lần -> áp đặt [Độc Phát Kép].",
             "特殊效果": {
               "1": "[Độc Phát Kép]: {mỗi vòng mất 15% sinh mệnh; AC-4; kiểm định trúng đích -4; kéo dài 1 vòng}.",
@@ -268,11 +268,11 @@
               "9": "[Độc Phát Kép]: {mỗi vòng mất 18% sinh mệnh; AC-5; kiểm định trúng đích -5; kéo dài 1 vòng}.",
               "10": "[Độc Phát Kép]: {mỗi vòng mất 18% sinh mệnh; AC-6; kiểm định trúng đích -6; kéo dài 2 vòng}."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Hộp Nhạc của Bu Ruo",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Vật triệu hồi của kỹ năng này được phân vào nhóm [Ối! Hộp!]; sản phẩm Bu Ruo nảy ý tưởng sau khi chơi OO Corporation; triệu hồi [Hộp Nhạc Hù Dọa · Kiểu Đi Bộ] ngay tại chỗ (kích hoạt trễ 1 vòng): {dưới hộp có một đôi chân thon dài, có thể chủ động né tránh hoặc truy kích kẻ địch; AC+3; kiểm định trúng đích +3}.",
             "召唤物名称": "Hộp Nhạc Hù Dọa · Kiểu Đi Bộ",
             "特殊效果": {
@@ -287,11 +287,11 @@
               "9": "[Hộp Nhạc Hù Dọa · Kiểu Đi Bộ]: {kích hoạt -> áp đặt [Sợ hãi] (1 vòng) lên kẻ địch xung quanh và lập tức phát động một lần tấn công ma pháp; đòn tấn công của hộp nhạc có thể phủ toàn bộ kẻ địch, nhưng nếu số mục tiêu tấn công ≥ 2 -> sát thương lần này -34%.}",
               "10": "[Hộp Nhạc Hù Dọa · Kiểu Đi Bộ]: {kích hoạt -> áp đặt [Sợ hãi] (1 vòng) lên kẻ địch xung quanh và lập tức phát động một lần tấn công ma pháp; đòn tấn công của hộp nhạc có thể phủ toàn bộ kẻ địch, nhưng nếu số mục tiêu tấn công ≥ 2 -> sát thương lần này -32%.}"
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Bỉ Ngạn Cộng Sinh · Em Gái Bầu Bạn",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Ràng buộc với em gái hề cộng sinh Bu Ruo đã sâu thêm lần thứ hai: {một cô bé ngốc đáng yêu, hoạt bát, nghịch ngợm, siêu ham chơi và trung độ mê anh trai; sẽ dốc toàn lực hỗ trợ chiến đấu; thường trực tồn tại và có tính duy nhất; không thể chủ động triệu hồi; sau chiến đấu sẽ làm mới trạng thái hoặc quay lại}.",
             "召唤物名称": "Bu Ruo",
             "特殊效果": {
@@ -306,13 +306,13 @@
               "9": "Hiệu lực thường trực: \"Bu Ruo\": {luôn ở bên cạnh; toàn bộ thuộc tính bằng bạn; khi bạn phóng thích kỹ năng -> cô ấy bắt chước hoàn hảo và phóng thích đồng thời; khi sinh mệnh của cô ấy về 0 -> cuống cuồng tạo một vụ nổ (toàn bộ phe địch chịu 730% sát thương ma pháp + [Sợ hãi] (1 vòng) + tạo 3 vật triệu hồi nhóm [Ối! Hộp!] (cùng kích hoạt ở vòng kế tiếp)) rồi bỏ chạy khỏi chiến trường; sau khi rời khỏi chiến trường -> khi bạn thoát chiến/chiến đấu kết thúc, cô ấy lập tức quay lại}.",
               "10": "Hiệu lực thường trực: \"Bu Ruo\": {luôn ở bên cạnh; toàn bộ thuộc tính bằng bạn; khi bạn phóng thích kỹ năng -> cô ấy bắt chước hoàn hảo và phóng thích đồng thời; khi sinh mệnh của cô ấy về 0 -> cuống cuồng tạo một vụ nổ (toàn bộ phe địch chịu 740% sát thương ma pháp + [Sợ hãi] (1 vòng) + tạo 3 vật triệu hồi nhóm [Ối! Hộp!] (cùng kích hoạt ở vòng kế tiếp)) rồi bỏ chạy khỏi chiến trường; sau khi rời khỏi chiến trường -> khi bạn thoát chiến/chiến đấu kết thúc, cô ấy lập tức quay lại}."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Ma Thuật Hư Vô",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lập tức tiến vào trạng thái [Lừa Gạt Hư Vô]: {trong thời gian đó miễn dịch sát thương vật lý; đòn công kích của địch phải thực hiện miễn trừ Cảm nhận, nếu thất bại thì chắc chắn đánh hụt; đòn đánh thường hoặc phi nhận kế tiếp gây thêm sát thương rồi lộ diện; AC+6}.",
             "特殊效果": {
               "1": "[Lừa Gạt Hư Vô]: {ẩn vào hư vô (kéo dài 1 vòng); đòn đánh thường hoặc phi nhận đầu tiên trước khi lộ diện -> kèm sát thương bổ sung và bắt buộc lộ diện; ngoại lệ duy nhất: kỹ năng nhóm [Ối! Hộp!] không phá ẩn thân}.",
@@ -323,11 +323,11 @@
               "6": "[Lừa Gạt Hư Vô]: {ẩn vào hư vô (kéo dài 2 vòng); đòn đánh thường hoặc phi nhận đầu tiên trước khi lộ diện -> kèm sát thương bổ sung và bắt buộc lộ diện; ngoại lệ duy nhất: kỹ năng nhóm [Ối! Hộp!] không phá ẩn thân}.",
               "7": "[Lừa Gạt Hư Vô]: {ẩn vào hư vô (kéo dài 2 vòng); đòn đánh thường hoặc phi nhận đầu tiên trước khi lộ diện -> kèm sát thương bổ sung và bắt buộc lộ diện; ngoại lệ duy nhất: kỹ năng nhóm [Ối! Hộp!] không phá ẩn thân}."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Phi Nhận Lực Mạnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ném một phi nhận cỡ lớn, gây sát thương vật lý; không có hiệu quả bổ sung. Không biết Bu Ruo kiếm thứ này từ đâu, dùng nó đúng là thuần sức mạnh!",
             "特殊效果": {
               "1": "Phi nhận lần này: {sát thương +80%; ngưỡng bạo kích -3; sát thương bạo kích +50%}.",
@@ -338,11 +338,11 @@
               "6": "Phi nhận lần này: {sát thương +100%; ngưỡng bạo kích -5; sát thương bạo kích +70%}.",
               "7": "Phi nhận lần này: {sát thương +120%; ngưỡng bạo kích -6; sát thương bạo kích +70%}."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Hộp Cơm Giao Tận Nơi của Bu Ruo",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Vật triệu hồi của kỹ năng này được phân vào nhóm [Ối! Hộp!]; sản phẩm Bu Ruo nảy ý tưởng sau ba lần liên tiếp bị trộm mất đồ giao tận nơi; triệu hồi [Hộp Cơm Giao Tận Nơi · Kiểu Ẩn] ngay tại chỗ (kích hoạt trễ 1 vòng): {một chiếc hộp trông như có đồ ngon bên trong; mỗi trận chiến chỉ dùng một lần; khi hộp này ra sân -> toàn bộ phe địch miễn trừ Trí lực; thất bại -> vòng này bỏ công kích + mở hộp -> kích hoạt nắm đấm lò xo (sát thương vật lý chắc chắn bạo kích)}.",
             "召唤物名称": "Hộp Cơm Giao Tận Nơi · Kiểu Ẩn",
             "特殊效果": {
@@ -354,11 +354,11 @@
               "6": "[Hộp Cơm Giao Tận Nơi · Kiểu Ẩn]: {kích hoạt -> áp đặt [Sợ hãi] (1 vòng) lên kẻ địch xung quanh và lập tức phát động một lần tấn công ma pháp; đòn tấn công của hộp ma có thể phủ toàn bộ kẻ địch, nhưng nếu số mục tiêu tấn công ≥ 2 -> sát thương lần này -30%.}",
               "7": "[Hộp Cơm Giao Tận Nơi · Kiểu Ẩn]: {kích hoạt -> áp đặt [Sợ hãi] (1 vòng) lên kẻ địch xung quanh và lập tức phát động một lần tấn công ma pháp; đòn tấn công của hộp ma có thể phủ toàn bộ kẻ địch, nhưng nếu số mục tiêu tấn công ≥ 2 -> sát thương lần này -26%.}"
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Bỉ Ngạn Cộng Sinh · Em Gái Nương Tựa",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Ràng buộc với em gái hề cộng sinh Bu Ruo đã rất sâu: {một cô bé ngốc đáng yêu, hoạt bát, nghịch ngợm, siêu ham chơi và nặng độ mê anh trai; sẽ dốc toàn lực hỗ trợ chiến đấu; thường trực tồn tại và có tính duy nhất; không thể chủ động triệu hồi; sau chiến đấu sẽ làm mới trạng thái hoặc quay lại}.",
             "召唤物名称": "Bu Ruo",
             "特殊效果": {
@@ -370,13 +370,13 @@
               "6": "Hiệu lực thường trực: \"Bu Ruo\": {luôn ở bên cạnh; toàn bộ thuộc tính bằng bạn; khi bạn phóng thích kỹ năng -> cô ấy bắt chước hoàn hảo và phóng thích đồng thời; khi sinh mệnh của cô ấy về 0 -> cuống cuồng tạo một vụ nổ (toàn bộ phe địch chịu 850% sát thương ma pháp + [Sợ hãi] (1 vòng) + tạo 3 vật triệu hồi nhóm [Ối! Hộp!] (cùng kích hoạt ở vòng kế tiếp)) rồi bỏ chạy khỏi chiến trường; sau khi rời khỏi chiến trường -> khi bạn thoát chiến/chiến đấu kết thúc, cô ấy lập tức quay lại}.",
               "7": "Hiệu lực thường trực: \"Bu Ruo\": {luôn ở bên cạnh; toàn bộ thuộc tính bằng bạn; khi bạn phóng thích kỹ năng -> cô ấy bắt chước hoàn hảo và phóng thích đồng thời; khi sinh mệnh của cô ấy về 0 -> cuống cuồng tạo một vụ nổ (toàn bộ phe địch chịu 900% sát thương ma pháp + [Sợ hãi] (1 vòng) + tạo 3 vật triệu hồi nhóm [Ối! Hộp!] (cùng kích hoạt ở vòng kế tiếp)) rồi bỏ chạy khỏi chiến trường; sau khi rời khỏi chiến trường -> khi bạn thoát chiến/chiến đấu kết thúc, cô ấy lập tức quay lại}."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Ma Thuật Hoàn Mỹ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lập tức tiến vào trạng thái [Lừa Gạt Hoàn Mỹ]: {vô hình; vô địch; đòn đánh thường và phi nhận sẽ không khiến bản thân lộ diện, đồng thời đều có thể kèm sát thương bổ sung}.",
             "特殊效果": {
               "1": "[Lừa Gạt Hoàn Mỹ]: {ẩn vào lĩnh vực không thể nhìn thấy (kéo dài 1 vòng); đòn đánh thường hoặc phi nhận đầu tiên -> kèm sát thương bổ sung; trong thời gian duy trì sẽ vô địch; vô hình; không chịu ảnh hưởng của hiệu quả bất lợi}.",
@@ -385,11 +385,11 @@
               "4": "[Lừa Gạt Hoàn Mỹ]: {ẩn vào lĩnh vực không thể nhìn thấy (kéo dài 2 vòng); đòn đánh thường hoặc phi nhận đầu tiên -> kèm sát thương bổ sung; trong thời gian duy trì sẽ vô địch; vô hình; không chịu ảnh hưởng của hiệu quả bất lợi}.",
               "5": "[Lừa Gạt Hoàn Mỹ]: {ẩn vào lĩnh vực không thể nhìn thấy (kéo dài 2 vòng); đòn đánh thường hoặc phi nhận đầu tiên -> kèm sát thương bổ sung; trong thời gian duy trì sẽ vô địch; vô hình; không chịu ảnh hưởng của hiệu quả bất lợi}."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Mưa Dao Găm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ném phi nhận như mưa xối -> trúng đích -> gây sát thương hỗn hợp vật lý/ma pháp bỏ qua kháng tính lên toàn bộ phe địch; áp đặt [Trăm Độc Cùng Phát]; sau đó -> lập tức gây thêm một lần sát thương ma pháp.",
             "特殊效果": {
               "1": "[Trăm Độc Cùng Phát]: {chảy máu không dứt; đau đớn không dứt; ngứa ngáy khó chịu; tinh thần rối loạn; toàn bộ kiểm định hành động -5; sát thương cuối cùng phải chịu +20%; kéo dài tới khi chiến đấu kết thúc}.",
@@ -398,11 +398,11 @@
               "4": "[Trăm Độc Cùng Phát]: {chảy máu không dứt; đau đớn không dứt; ngứa ngáy khó chịu; tinh thần rối loạn; toàn bộ kiểm định hành động -6; sát thương cuối cùng phải chịu +80%; kéo dài tới khi chiến đấu kết thúc}.",
               "5": "[Trăm Độc Cùng Phát]: {chảy máu không dứt; đau đớn không dứt; ngứa ngáy khó chịu; tinh thần rối loạn; toàn bộ kiểm định hành động -7; sát thương cuối cùng phải chịu +100%; kéo dài tới khi chiến đấu kết thúc}."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Hộp Búp Bê Lồng Nhau của Bu Ruo",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Vật triệu hồi của kỹ năng này được phân vào nhóm [Ối! Hộp!]; Bu Ruo lấy ra món đồ chơi tuổi thơ rất có ý nghĩa kỷ niệm; triệu hồi [Hộp Ma Búp Bê Lồng Nhau · Bản Tuổi Thơ] ngay tại chỗ (kích hoạt trễ 1 vòng): {trong hộp vẫn còn hộp; khi chịu sát thương chí tử -> miễn dịch lần sát thương đó và lập tức hồi sinh đầy máu (mỗi Hộp Ma Búp Bê Lồng Nhau chỉ giới hạn 1 lần)}.",
             "召唤物名称": "Hộp Ma Búp Bê Lồng Nhau · Bản Tuổi Thơ",
             "特殊效果": {
@@ -412,11 +412,11 @@
               "4": "[Hộp Ma Búp Bê Lồng Nhau · Bản Tuổi Thơ]: {kích hoạt -> áp đặt [Sợ hãi] (1 vòng) lên kẻ địch xung quanh và lập tức phát động một lần tấn công ma pháp; đòn tấn công của hộp ma có thể phủ toàn bộ kẻ địch, nhưng nếu số mục tiêu tấn công ≥ 2 -> sát thương lần này -32%.}",
               "5": "[Hộp Ma Búp Bê Lồng Nhau · Bản Tuổi Thơ]: {kích hoạt -> áp đặt [Sợ hãi] (1 vòng) lên kẻ địch xung quanh và lập tức phát động một lần tấn công ma pháp; đòn tấn công của hộp ma có thể phủ toàn bộ kẻ địch, nhưng nếu số mục tiêu tấn công ≥ 2 -> sát thương lần này -26%.}"
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Bỉ Ngạn Cộng Sinh · Em Gái Yêu Nhau",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Ràng buộc với em gái hề cộng sinh Bu Ruo đã kéo đầy: {một cô dâu mới ngốc đáng yêu, hoạt bát, nghịch ngợm, siêu ham chơi và không gả cho ai ngoài anh trai; sẽ dốc toàn lực hỗ trợ chiến đấu; thường trực tồn tại và có tính duy nhất; không thể chủ động triệu hồi; sau chiến đấu sẽ làm mới trạng thái hoặc quay lại}.",
             "召唤物名称": "Bu Ruo",
             "特殊效果": {
@@ -426,14 +426,14 @@
               "4": "Hiệu lực thường trực: \"Bu Ruo\": {luôn ở bên cạnh; toàn bộ thuộc tính bằng bạn; khi bạn phóng thích kỹ năng -> cô ấy bắt chước hoàn hảo và phóng thích đồng thời; khi sinh mệnh của cô ấy về 0 -> ung dung tạo một vụ nổ (toàn bộ phe địch chịu 3000% sát thương ma pháp + [Sợ hãi] (1 vòng) + tạo 3 vật triệu hồi nhóm [Ối! Hộp!] (cùng kích hoạt ở vòng kế tiếp)) rồi hôn anh trai một cái trước khi rời khỏi chiến trường; sau khi rời khỏi chiến trường -> khi bạn thoát chiến/chiến đấu kết thúc, cô ấy lập tức quay lại}.",
               "5": "Hiệu lực thường trực: \"Bu Ruo\": {luôn ở bên cạnh; toàn bộ thuộc tính bằng bạn; khi bạn phóng thích kỹ năng -> cô ấy bắt chước hoàn hảo và phóng thích đồng thời; khi sinh mệnh của cô ấy về 0 -> ung dung tạo một vụ nổ (toàn bộ phe địch chịu 4000% sát thương ma pháp + [Sợ hãi] (1 vòng) + tạo 3 vật triệu hồi nhóm [Ối! Hộp!] (cùng kích hoạt ở vòng kế tiếp)) rồi hôn anh trai một cái trước khi rời khỏi chiến trường; sau khi rời khỏi chiến trường -> khi bạn thoát chiến/chiến đấu kết thúc, cô ấy lập tức quay lại}."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Ma Thuật Chân Lý",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Đưa chân lý vào phạm trù ma thuật -> tiến vào trạng thái [Diễn Giải Chân Lý].",
             "特殊效果": {
               "1": "[Diễn Giải Chân Lý]: {ẩn vào thế giới tinh thần của phe địch (1 vòng); trong thời gian đó vô địch và bỏ qua mọi kháng tính; mỗi lần toàn bộ đơn vị phe ta tấn công -> khiến sáu thuộc tính của mục tiêu -5 (tối đa cộng dồn 5 lần)}.",
@@ -445,8 +445,8 @@
         "觉醒二": [
           {
             "名称": "Bỉ Ngạn Cộng Sinh · Họa Phúc Nương Nhau",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Khiến bản thân và Bu Ruo tiến vào trạng thái [Họa Phúc Nương Nhau].",
             "特殊效果": {
               "1": "[Họa Phúc Nương Nhau]: {sau khi có hiệu lực -> sinh mệnh của Bu Ruo về 0 chỉ kích hoạt vụ nổ và không còn rời khỏi chiến trường; sau vụ nổ -> bạn trừ 30% sinh mệnh để khiến cô ấy lập tức hồi phục tới 100% sinh mệnh (phần trừ này không tính vào kích hoạt vụ nổ); mỗi khi bạn mất 30% sinh mệnh -> Bu Ruo lập tức kích hoạt một vụ nổ}.",
@@ -457,8 +457,8 @@
         "觉醒三": [
           {
             "名称": "Nhà Hát Chung Mạt",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Thế giới này chỉ là sân khấu biểu diễn của một cặp anh em; chúng sinh đều là đồ chơi, và sắp phải rời sân khấu.",
             "特殊效果": {
               "1": "Sau khi mở ra -> triển khai [Nhà Hát Chung Mạt] phong tỏa toàn chiến trường; phong ấn mọi kỹ năng/đặc chất/vật phẩm của phe địch (không thể kháng cự); bước vào đếm ngược 3 vòng (không thể gián đoạn); khi đếm ngược kết thúc -> toàn bộ kẻ địch bắt buộc chiến bại."
@@ -473,7 +473,7 @@
       "customTeammate": null,
       "selectedTraits": [
         "Hề cung đình",
-        "Nghiện cờ bạc"
+        "Nghiện Cờ Bạc"
       ],
       "customTraits": [],
       "customExpertise": [],

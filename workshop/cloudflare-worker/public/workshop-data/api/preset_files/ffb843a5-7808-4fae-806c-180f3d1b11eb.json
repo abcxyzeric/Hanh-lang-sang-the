@@ -9,7 +9,7 @@
     "updatedAt": 1774550493045,
     "data": {
       "name": "Lucifer Phineas",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 23,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới chợ vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Thẩm Phán Hắc Ám",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Thẩm Phán Hắc Ám",
       "customClassStyle": "Thẩm Phán Hắc Ám do thiên sứ sa ngã hóa thân thành. Thanh kiếm tay trái là sức mạnh hắc ám lạnh lẽo, thanh kiếm tay phải là lửa phán xét rực cháy; hai tay dùng ma kiếm chém bổ và tạo ra các đòn công kích ma pháp khổng lồ. Sau khi đôi cánh sau lưng mở ra, có thể bay tốc độ cao và xuyên qua chiến trường. Sức mạnh thiên sứ còn sót lại còn cho phép anh nhìn thấy mảnh vụn tương lai, dự đoán đòn tấn công của kẻ địch.",
       "customClassWeapon": "Song kiếm",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Hắc ám liệt trảm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thanh kiếm hắc ám tay trái quét ngang, nơi lưỡi kiếm xẹt qua lưu lại vệt bóng tối ăn mòn mặt đất. Khu vực bị hắc thực nuốt chửng sẽ trở thành tế đàn phán xét, chờ thánh hỏa giáng xuống để kích nổ. Đây là bước đệm khởi đầu cho mọi chuỗi liên kết.",
             "特殊效果": {
               "1": "Sau khi trúng, tạo 1 ô địa hình [hắc thực] dưới chân mục tiêu, kéo dài 2 hiệp; kẻ địch đứng trên [hắc thực] khi tiến hành kiểm định Cảm nhận chịu -1.",
@@ -55,11 +55,11 @@
               "14": "Sau khi trúng, tạo 3 ô địa hình [hắc thực] dưới chân mục tiêu, kéo dài 5 hiệp; kẻ địch đứng trên [hắc thực] khi tiến hành kiểm định Cảm nhận chịu -3; nếu mục tiêu đã ở trong [hắc thực], sát thương cuối cùng của đòn này +35%, đồng thời khiến tốc độ di chuyển của mục tiêu -1 ô trong 2 hiệp.",
               "15": "Sau khi trúng, tạo 3 ô địa hình [hắc thực] dưới chân mục tiêu, kéo dài 5 hiệp; kẻ địch đứng trên [hắc thực] khi tiến hành kiểm định Cảm nhận chịu -3; nếu mục tiêu đã ở trong [hắc thực], sát thương cuối cùng của đòn này +40%, đồng thời khiến tốc độ di chuyển của mục tiêu -2 ô trong 2 hiệp; lần đầu nhốt kẻ địch trong [hắc thực], khiến kẻ đó tiến hành miễn trừ Cảm nhận, thất bại thì [mù lòa] 1 hiệp."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Liệt diễm phán xét",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thanh kiếm phán xét tay phải bốc lên thánh hỏa, chém ra một làn sóng lửa nóng rực. Tội nhân bị thánh hỏa chạm tới sẽ bị khắc dấu phán xét [thiêu đốt]; khi hắc thực và thánh hỏa giao nhau, hủy diệt sẽ giáng xuống gấp bội.",
             "特殊效果": {
               "1": "Sau khi trúng, kèm trạng thái [thiêu đốt] 2 hiệp; trong trạng thái [thiêu đốt], mỗi đầu hiệp kẻ địch chịu một lần kiểm định sát thương lửa (kết toán theo 30% sát thương của kỹ năng này).",
@@ -78,11 +78,11 @@
               "14": "Sau khi trúng, kèm trạng thái [thiêu đốt] 4 hiệp; trong trạng thái [thiêu đốt], mỗi đầu hiệp kẻ địch chịu một lần kiểm định sát thương lửa (kết toán theo 60% sát thương của kỹ năng này); nếu mục tiêu đang trên địa hình [hắc thực], sát thương cuối cùng của đòn này +33%, đồng thời tiêu hao 2 ô [hắc thực] để tạo cháy nổ, gây bắn tóe lên kẻ địch trong phạm vi 2 ô kề bên; mục tiêu trúng bắn tóe bị kèm [thiêu đốt] 2 hiệp.",
               "15": "Sau khi trúng, kèm trạng thái [thiêu đốt] 4 hiệp; trong trạng thái [thiêu đốt], mỗi đầu hiệp kẻ địch chịu một lần kiểm định sát thương lửa (kết toán theo 65% sát thương của kỹ năng này); nếu mục tiêu đang trên địa hình [hắc thực], sát thương cuối cùng của đòn này +40%, đồng thời tiêu hao 2 ô [hắc thực] để tạo cháy nổ, gây bắn tóe lên mọi kẻ địch trong phạm vi 2 ô kề bên; mục tiêu trúng bắn tóe bị kèm [thiêu đốt] 2 hiệp; mục tiêu đang [thiêu đốt] bị giảm kháng lửa một cấp."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Tàn ảnh tiên tri",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Sức mạnh thiên sứ còn sót lại giúp thẩm phán nhìn thấy mảnh vụn tương lai. Khi đòn tấn công của kẻ địch còn chưa rơi xuống, thân hình anh đã hóa thành tàn ảnh để né tránh. Khe hở trong tiên tri cũng là thời cơ phản kích tốt nhất, mở ra cửa sổ chính xác cho chuỗi phán xét kế tiếp.",
             "特殊效果": {
               "1": "Sau khi phóng, nhận trạng thái [tiên tri], kéo dài 2 hiệp; trong trạng thái [tiên tri], đòn tấn công đầu tiên nhắm vào bạn nhận bất lợi.",
@@ -101,13 +101,13 @@
               "14": "Sau khi phóng, nhận trạng thái [tiên tri], kéo dài 5 hiệp; trong trạng thái [tiên tri], bốn đòn tấn công đầu tiên nhắm vào bạn nhận bất lợi; nếu bất kỳ đòn nào trong đó không trúng bạn, bạn có thể lập tức dùng động tác phản ứng để di chuyển 2 ô theo hướng bất kỳ, đồng thời đòn tấn công kế tiếp có kiểm định trúng đòn +3, sát thương cuối cùng +25%.",
               "15": "Sau khi phóng, nhận trạng thái [tiên tri], kéo dài 5 hiệp; trong trạng thái [tiên tri], năm đòn tấn công đầu tiên nhắm vào bạn nhận bất lợi; nếu bất kỳ đòn nào trong đó không trúng bạn, bạn có thể lập tức dùng động tác phản ứng để bay 3 ô theo hướng bất kỳ (không cần mở đôi cánh), đồng thời đòn tấn công kế tiếp có kiểm định trúng đòn +3, sát thương cuối cùng +30%, và kèm 1 tầng [dấu ấn phán xét] lên mục tiêu của đòn tấn công đó."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Đột kích cánh sa ngã",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Mở đôi cánh sa ngã đen nhánh, hóa thành mũi tên bóng tối xuyên qua chiến trường; kẻ địch dọc đường bị lưỡi cánh xé rách và cuốn vào dòng hắc thực phía sau. Khi đáp đất, song kiếm giao kích, tạo một vùng phán xét đan xen bóng tối và lửa ở điểm cuối. Đây là phương tiện di chuyển lõi để lao vào chiến trường, gom cụm địch và tạo điều kiện cho song kiếm kích nổ sau đó.",
             "特殊效果": {
               "1": "Bay đột kích về hướng mục tiêu tối đa 3 ô; mỗi khi đi qua một ô có kẻ địch, gây cho kẻ đó một lần chém; điểm rơi tạo 1 ô địa hình [hắc thực], kéo dài 2 hiệp.",
@@ -126,11 +126,11 @@
               "14": "Bay đột kích về hướng mục tiêu tối đa 6 ô; mỗi khi đi qua một ô có kẻ địch, gây cho kẻ đó một lần chém và kèm [thiêu đốt] 2 hiệp; điểm rơi tạo 3 ô địa hình [hắc thực], kéo dài 5 hiệp; kẻ địch bị đánh trúng trên đường bị kéo 2 ô về hướng điểm rơi; kẻ địch tại điểm rơi tiến hành miễn trừ Sức mạnh, thất bại thì [ngã xuống] 1 hiệp; nếu trên đường đánh trúng từ 3 kẻ địch trở lên, nhát chém ở điểm rơi có sát thương cuối cùng +30%, đồng thời bạn nhận kiểm định trúng đòn +1 trong 2 hiệp.",
               "15": "Bay đột kích về hướng mục tiêu tối đa 6 ô; mỗi khi đi qua một ô có kẻ địch, gây cho kẻ đó một lần chém và kèm [thiêu đốt] 2 hiệp cùng 1 tầng dấu ấn [hắc thực]; điểm rơi tạo 3 ô địa hình [hắc thực], kéo dài 5 hiệp; kẻ địch bị đánh trúng trên đường bị kéo 2 ô về hướng điểm rơi; mọi kẻ địch tại điểm rơi tiến hành miễn trừ Sức mạnh, thất bại thì [ngã xuống] 1 hiệp; nếu trên đường đánh trúng từ 3 kẻ địch trở lên, nhát chém ở điểm rơi có sát thương cuối cùng +35%, đồng thời bạn nhận kiểm định trúng đòn +2 trong 2 hiệp; không kích hoạt tấn công mượn cơ hội."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Song kiếm thập tự trảm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hắc ám tay trái và thánh hỏa tay phải đồng thời vung ra, song kiếm cắt chéo trên thân mục tiêu; hắc ám đóng băng máu thịt, thánh hỏa thiêu đốt linh hồn. Khi mục tiêu đồng thời chịu hắc thực và thiêu đốt, hai luồng sức mạnh sẽ sinh ra phản ứng hủy diệt, gây vụ nổ phá hoại. Đây là phương tiện kích nổ lõi sau khi Tier1 đã rải trạng thái.",
             "特殊效果": {
               "1": "Song kiếm đồng thời tấn công mục tiêu, lần lượt gây một lần kiểm định sát thương thuộc tính hắc ám và một lần kiểm định sát thương thuộc tính lửa; nếu mục tiêu đang ở trạng thái [thiêu đốt], nhát chém hắc ám có sát thương cuối cùng +10%.",
@@ -149,22 +149,22 @@
               "14": "Song kiếm đồng thời tấn công mục tiêu, lần lượt gây một lần kiểm định sát thương thuộc tính hắc ám và một lần kiểm định sát thương thuộc tính lửa; nếu mục tiêu đang ở trạng thái [thiêu đốt], nhát chém hắc ám có sát thương cuối cùng +40%; nếu mục tiêu đang đứng trên địa hình [hắc thực], nhát chém thuộc tính lửa có sát thương cuối cùng +38%; nếu đồng thời thỏa mãn hai điều kiện, phát sinh thêm vụ nổ [hủy diệt], gây cho mục tiêu và kẻ địch trong phạm vi 2 ô kề bên một lần kiểm định sát thương bổ sung (sát thương cuối cùng +28%), xóa toàn bộ hiệu ứng tăng ích của mục tiêu, đồng thời buộc mục tiêu tiến hành miễn trừ Thể chất, thất bại thì [câm lặng] 2 hiệp.",
               "15": "Song kiếm đồng thời tấn công mục tiêu, lần lượt gây một lần kiểm định sát thương thuộc tính hắc ám và một lần kiểm định sát thương thuộc tính lửa; nếu mục tiêu đang ở trạng thái [thiêu đốt], nhát chém hắc ám có sát thương cuối cùng +45%; nếu mục tiêu đang đứng trên địa hình [hắc thực], nhát chém thuộc tính lửa có sát thương cuối cùng +40%; nếu đồng thời thỏa mãn hai điều kiện, phát sinh thêm vụ nổ [hủy diệt], gây cho mục tiêu và mọi kẻ địch trong phạm vi 2 ô kề bên một lần kiểm định sát thương bổ sung (sát thương cuối cùng +35%), xóa toàn bộ hiệu ứng tăng ích của mục tiêu, đồng thời buộc mục tiêu tiến hành miễn trừ Thể chất, thất bại thì [câm lặng] 2 hiệp; vụ nổ [hủy diệt] sẽ tiêu hao địa hình [hắc thực] dưới chân mục tiêu và để lại địa hình [tro tàn] tại chỗ trong 1 hiệp; kẻ địch bước vào [tro tàn] bị kèm [thiêu đốt] 1 hiệp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Hình thái phán xét sa ngã",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Thẩm Phán Hắc Ám mở đôi cánh từng huy hoàng nay đã sa ngã: cánh trái đen như vực sâu, cánh phải cháy mãi không tắt. Chân thân của thiên sứ sa ngã tạm thời hiện ra, song kiếm và đôi cánh cộng hưởng, sức mạnh hắc thực và thánh hỏa không còn bài xích nhau mà đạt tới thế cân bằng nguy hiểm trong cơ thể thẩm phán. Hình thái này là nền móng cho toàn bộ chiến kỹ của Thẩm Phán Hắc Ám.",
             "特殊效果": {
               "1": "Sau khi thi triển, bước vào trạng thái [hình thái phán xét sa ngã] kéo dài suốt trận chiến: mỗi lần song kiếm của bạn tấn công đều đồng thời kèm thuộc tính hắc ám và thuộc tính lửa (không thay đổi xúc xắc sát thương, nhưng được xem là đồng thời có hai loại sát thương, có thể kích hoạt điểm yếu hoặc loại kháng tính có lợi hơn khi đối chiếu với kẻ địch); khi đứng trên địa hình [hắc thực] do bạn tạo, mỗi hiệp được tiến hành thêm một lần tấn công, đòn này kèm một tầng [thiêu đốt]; DEBUFF [thiêu đốt] được kèm có thời lượng +1 hiệp; lần đầu mỗi hiệp đánh trúng mục tiêu đang đồng thời ở trạng thái [thiêu đốt] và đứng trên [hắc thực], hồi 10% sinh mệnh đã mất."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Vòng tội phạt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Song kiếm vạch ra pháp trận phán xét giao nhau trước người, sóng xung kích hình vòng đan giữa hắc ám và thánh hỏa khuếch tán từ thẩm phán, ghim tất cả tội nhân bị cuốn vào tại chỗ. Hắc thực và thiêu đốt đồng thời trải ra trên quỹ đạo vòng tròn, chuẩn bị tế đàn hoàn mỹ cho vụ kích nổ hủy diệt kế tiếp. Phối hợp với Đột kích cánh sa ngã: gom địch trước rồi khóa chặt.",
             "特殊效果": {
               "1": "Lấy bản thân làm trung tâm phóng xung kích hình vòng bán kính 2 ô; kẻ địch bị đánh trúng tiến hành miễn trừ Sức mạnh, thất bại thì bị [cấm cố] 1 hiệp; các ô xung kích đi qua tạo địa hình [hắc thực], kéo dài 2 hiệp.",
@@ -178,11 +178,11 @@
               "9": "Lấy bản thân làm trung tâm phóng xung kích hình vòng bán kính 3 ô; kẻ địch bị đánh trúng tiến hành miễn trừ Sức mạnh, thất bại thì bị [cấm cố] 2 hiệp; các ô xung kích đi qua tạo địa hình [hắc thực], kéo dài 4 hiệp; mục tiêu bị [cấm cố] bị giảm kháng lửa một cấp trong 3 hiệp; đối với mục tiêu đã ở trạng thái [thiêu đốt], DC miễn trừ +2; bạn tấn công mục tiêu [cấm cố] thì kiểm định trúng đòn +2; đồng thời kèm [thiêu đốt] 2 hiệp.",
               "10": "Lấy bản thân làm trung tâm phóng xung kích hình vòng bán kính 3 ô; kẻ địch bị đánh trúng tiến hành miễn trừ Sức mạnh, thất bại thì bị [cấm cố] 2 hiệp và [ngã xuống]; các ô xung kích đi qua tạo địa hình [hắc thực], kéo dài 4 hiệp; mục tiêu bị [cấm cố] bị giảm kháng lửa một cấp trong 3 hiệp; đối với mục tiêu đã ở trạng thái [thiêu đốt], DC miễn trừ +3; bạn tấn công mục tiêu [cấm cố] thì kiểm định trúng đòn +2; đồng thời kèm [thiêu đốt] 2 hiệp; trong thời gian [cấm cố], mục tiêu không thể thực hiện động tác phản ứng."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Vũ điệu song nhận luyện ngục",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thẩm phán lấy bản thân làm trục và xoay với tốc độ cao, song kiếm hóa thành cơn bão đan giữa hắc ám và thánh hỏa, dệt nên lưới chém kín không kẽ hở xung quanh. Mỗi luồng kiếm phong đều mang lời nguyền kép của hắc thực và thiêu đốt, nuốt trọn những tội nhân bị giam trong Vòng tội phạt. Sau khi Đột kích cánh sa ngã gom địch, Vòng tội phạt khóa chặt, dùng Song nhận vũ để dốc toàn bộ sát thương.",
             "特殊效果": {
               "1": "Mọi kẻ địch trong bán kính 2 ô quanh bạn chịu 3 đoạn chém hắc/lửa luân phiên, mỗi đoạn tiến hành kiểm định sát thương riêng; nếu mục tiêu đang [cấm cố], mọi nhát chém có kiểm định trúng đòn +1.",
@@ -196,11 +196,11 @@
               "9": "Mọi kẻ địch trong bán kính 3 ô quanh bạn chịu 5 đoạn chém hắc/lửa luân phiên, mỗi đoạn tiến hành kiểm định sát thương riêng; nếu mục tiêu đang [cấm cố], mọi nhát chém có kiểm định trúng đòn +2, sát thương cuối cùng +20%; sau mỗi đoạn trúng đòn, mục tiêu tiến hành miễn trừ Thể chất (DC15), thất bại thì kèm [thiêu đốt] 2 hiệp; đoạn cuối đánh trúng mục tiêu đang đứng trên địa hình [hắc thực] thì sát thương cuối cùng cộng thêm +20%, đồng thời đẩy mục tiêu về phía trung tâm 1 ô; trong lúc xoay, bạn miễn nhiễm tấn công mượn cơ hội.",
               "10": "Mọi kẻ địch trong bán kính 3 ô quanh bạn chịu 6 đoạn chém hắc/lửa luân phiên, mỗi đoạn tiến hành kiểm định sát thương riêng; nếu mục tiêu đang [cấm cố], mọi nhát chém có kiểm định trúng đòn +3, sát thương cuối cùng +25%; sau mỗi đoạn trúng đòn, mục tiêu tiến hành miễn trừ Thể chất (DC16), thất bại thì kèm [thiêu đốt] 2 hiệp; đoạn cuối đánh trúng mục tiêu đồng thời đứng trên [hắc thực] và đang [thiêu đốt] sẽ kích hoạt vụ nổ [hủy diệt], tiến hành thêm một lần kiểm định sát thương (sát thương cuối cùng +30%); trong lúc xoay, bạn miễn nhiễm tấn công mượn cơ hội, đồng thời đẩy mọi mục tiêu trong phạm vi về phía trung tâm 1 ô."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Dấu ấn phán xét",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng quyền năng thiên sứ còn sót lại để khắc dấu ấn phán xét không thể xóa lên linh hồn mục tiêu. Kẻ bị khắc ấn sẽ không còn nơi ẩn náu trước hắc thực và thánh hỏa; mỗi lần chịu công kích song thuộc tính đều khiến dấu ấn ăn mòn sâu hơn, cho tới khi linh hồn hoàn toàn sụp đổ. Kỹ năng này cung cấp điểm nối tăng sát thương then chốt cho các kỹ năng kích nổ như Song kiếm thập tự trảm và Vũ điệu song nhận luyện ngục.",
             "特殊效果": {
               "1": "Kèm trạng thái [dấu ấn phán xét] lên một mục tiêu, kéo dài 3 hiệp; khi ở trạng thái [dấu ấn phán xét], mục tiêu chịu sát thương thuộc tính hắc ám và thuộc tính lửa thì sát thương cuối cùng +5%.",
@@ -214,13 +214,13 @@
               "9": "Kèm trạng thái [dấu ấn phán xét] lên một mục tiêu, kéo dài 5 hiệp; khi ở trạng thái [dấu ấn phán xét], mục tiêu chịu sát thương thuộc tính hắc ám và thuộc tính lửa thì sát thương cuối cùng +18%; bạn tấn công mục tiêu đó thì kiểm định trúng đòn +2; kháng hắc ám và kháng lửa của mục tiêu đều giảm một cấp; nếu mục tiêu đồng thời ở trạng thái [thiêu đốt] và đứng trên [hắc thực], hiệu ứng dấu ấn cộng thêm +5% sát thương cuối cùng.",
               "10": "Kèm trạng thái [dấu ấn phán xét] lên một mục tiêu, kéo dài 5 hiệp; khi ở trạng thái [dấu ấn phán xét], mục tiêu chịu sát thương thuộc tính hắc ám và thuộc tính lửa thì sát thương cuối cùng +20%; bạn tấn công mục tiêu đó thì kiểm định trúng đòn +2; kháng hắc ám và kháng lửa của mục tiêu đều giảm một cấp; nếu mục tiêu đồng thời ở trạng thái [thiêu đốt] và đứng trên [hắc thực], hiệu ứng dấu ấn cộng thêm +8% sát thương cuối cùng; khi dấu ấn tan đi, mục tiêu tiến hành miễn trừ Cảm nhận, thất bại thì [sợ hãi] 1 hiệp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Thánh tài hắc ám",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thẩm phán hợp nhất song kiếm, sức mạnh hắc ám và thánh hỏa phán xét va chạm dữ dội trên thân kiếm, ngưng tụ thành một cột hủy diệt xuyên trời đất. Nơi mũi kiếm chỉ tới, mặt đất hắc thực và màn trời thánh hỏa đồng thời sụp đổ, giáng phán quyết cuối cùng lên mọi tội nhân. Mục tiêu mang [dấu ấn phán xét] cùng hai lớp đánh dấu [thiêu đốt] + [hắc thực] sẽ chịu hủy diệt khó tưởng tượng. Đây là đòn thu hoạch tối hậu của chuỗi liên kết phán xét hoàn chỉnh.",
             "特殊效果": {
               "1": "Sau khi hợp nhất song kiếm, phóng về phía trước một cột sáng hủy diệt dài 3 ô, rộng 1 ô; mọi kẻ địch trên đường chịu một lần kiểm định sát thương nặng hỗn hợp hắc hỏa; nếu mục tiêu mang [dấu ấn phán xét], sát thương cuối cùng của đòn này +20%.",
@@ -231,11 +231,11 @@
               "6": "Sau khi hợp nhất song kiếm, phóng về phía trước một cột sáng hủy diệt dài 5 ô, rộng 2 ô; mọi kẻ địch trên đường chịu một lần kiểm định sát thương nặng hỗn hợp hắc hỏa; nếu mục tiêu mang [dấu ấn phán xét], sát thương cuối cùng của đòn này +40%; địa hình [hắc thực] trên đường bị kích nổ, mỗi ô [hắc thực] gây thêm một lần kiểm định sát thương bắn tóe lên kẻ địch đứng trên đó và trong phạm vi 1 ô kề bên; nếu mục tiêu đồng thời ở ba trạng thái [thiêu đốt] + [hắc thực] + [dấu ấn phán xét], kích hoạt [phán xét tối hậu]: kết toán thêm một lần kiểm định sát thương hoàn chỉnh, đồng thời buộc mục tiêu tiến hành miễn trừ Cảm nhận, thất bại thì [choáng] 1 hiệp.",
               "7": "Sau khi hợp nhất song kiếm, phóng về phía trước một cột sáng hủy diệt dài 6 ô, rộng 2 ô; mọi kẻ địch trên đường chịu một lần kiểm định sát thương nặng hỗn hợp hắc hỏa; nếu mục tiêu mang [dấu ấn phán xét], sát thương cuối cùng của đòn này +45%; toàn bộ địa hình [hắc thực] trên đường bị kích nổ, mỗi ô [hắc thực] gây thêm một lần kiểm định sát thương bắn tóe lên kẻ địch đứng trên đó và trong phạm vi 1 ô kề bên; nếu mục tiêu đồng thời ở ba trạng thái [thiêu đốt] + [hắc thực] + [dấu ấn phán xét], kích hoạt [phán xét tối hậu]: kết toán thêm một lần kiểm định sát thương hoàn chỉnh (sát thương cuối cùng +20%), đồng thời buộc mục tiêu tiến hành miễn trừ Cảm nhận, thất bại thì [choáng] 1 hiệp và hiệu quả trị liệu giảm một nửa trong 2 hiệp; cuối cột sáng phát nổ, gây thêm một lần kiểm định sát thương phạm vi trong bán kính 2 ô ở điểm cuối."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Thiên thạch đoạn tội",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thẩm phán nhảy vọt lên cao, mở đôi cánh lơ lửng trên chiến trường. Song kiếm lần lượt hội tụ sức mạnh cực hạn của hắc ám và thánh hỏa, sau đó lao xuống với tư thái thiên sứ rơi, đồng thời cắm hai kiếm vào mặt đất. Lấy thẩm phán làm trung tâm, sóng xung kích của hắc thực và thánh hỏa quét ra bốn phía như thiên phạt. Kỹ năng này có thể dùng sau khi Đột kích cánh sa ngã gom địch, Vòng tội phạt khóa chặt, rồi từ không trung giáng xuống đòn tiêu diệt phạm vi tối hậu.",
             "特殊效果": {
               "1": "Nhảy lên giữa không trung rồi lao xuống đất; mọi kẻ địch trong bán kính 2 ô quanh điểm rơi chịu một lần kiểm định sát thương nặng; điểm rơi tạo 2 ô địa hình [hắc thực], kéo dài 3 hiệp; kẻ địch trong phạm vi đang [thiêu đốt] chịu thêm một lần kiểm định sát thương truy kích thuộc tính lửa.",
@@ -246,11 +246,11 @@
               "6": "Nhảy lên giữa không trung rồi lao xuống đất; mọi kẻ địch trong bán kính 3 ô quanh điểm rơi chịu một lần kiểm định sát thương nặng; điểm rơi tạo 4 ô địa hình [hắc thực], kéo dài 4 hiệp; kẻ địch trong phạm vi đang [thiêu đốt] chịu thêm một lần kiểm định sát thương truy kích thuộc tính lửa (sát thương cuối cùng +15%); xung kích khi đáp đất buộc mọi mục tiêu tiến hành miễn trừ Sức mạnh, thất bại thì [ngã xuống] 1 hiệp và bị đẩy ra ngoài 1 ô; toàn bộ địa hình [hắc thực] trong phạm vi bị kích nổ, mỗi ô [hắc thực] gây cho kẻ địch đứng trên đó và trong phạm vi 1 ô kề bên một lần kiểm định sát thương bắn tóe bổ sung; mục tiêu mang [dấu ấn phán xét] chịu thêm +10% sát thương cuối cùng.",
               "7": "Nhảy lên giữa không trung rồi lao xuống đất; mọi kẻ địch trong bán kính 3 ô quanh điểm rơi chịu một lần kiểm định sát thương nặng; điểm rơi tạo 4 ô địa hình [hắc thực], kéo dài 4 hiệp; kẻ địch trong phạm vi đang [thiêu đốt] chịu thêm một lần kiểm định sát thương truy kích thuộc tính lửa (sát thương cuối cùng +20%); xung kích khi đáp đất buộc mọi mục tiêu tiến hành miễn trừ Sức mạnh, thất bại thì [ngã xuống] 1 hiệp, bị đẩy ra ngoài 1 ô rồi lại bị kéo về trung tâm 1 ô (dịch chuyển lần hai); toàn bộ địa hình [hắc thực] trong phạm vi bị kích nổ, mỗi ô [hắc thực] gây cho kẻ địch đứng trên đó và trong phạm vi 1 ô kề bên một lần kiểm định sát thương bắn tóe bổ sung; mục tiêu mang [dấu ấn phán xét] chịu thêm +20% sát thương cuối cùng; khoảnh khắc đáp đất, bạn nhận kiểm định trúng đòn +2 trong 1 hiệp để nối tiếp đòn tấn công sau đó."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Cánh sa ngã · khống chế chiến trường",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Thẩm phán giải phóng hoàn toàn sức mạnh của cánh sa ngã, đôi cánh mở tới cực hạn. Cánh hắc ám tỏa ra uy áp áp chế mọi sinh linh, cánh thánh hỏa phóng ánh phán xét nóng rực. Dưới sự bao phủ của đôi cánh, thẩm phán nhận quyền khống chế tuyệt đối với chiến trường; đồng minh được cổ vũ, còn kẻ địch mất chiến ý trong sợ hãi và thiêu đốt. Kỹ năng này cung cấp cả buff lẫn debuff khống chế chiến trường cho đại quy mô đoàn chiến.",
             "特殊效果": {
               "1": "Mở đôi cánh giải phóng khí trường, kéo dài 3 hiệp; phạm vi khí trường bán kính 3 ô; đồng minh trong phạm vi (bao gồm bản thân) có kiểm định trúng đòn +1; khi kẻ địch bước vào phạm vi, kẻ đó tiến hành miễn trừ Cảm nhận (DC12), thất bại thì [sợ hãi] 1 hiệp.",
@@ -261,13 +261,13 @@
               "6": "Mở đôi cánh giải phóng khí trường, kéo dài 4 hiệp; phạm vi khí trường bán kính 4 ô; đồng minh trong phạm vi (bao gồm bản thân) có kiểm định trúng đòn +2, sát thương cuối cùng +10%; khi kẻ địch bước vào phạm vi, kẻ đó tiến hành miễn trừ Cảm nhận (DC14), thất bại thì [sợ hãi] 1 hiệp; bạn bay di chuyển trong khí trường không kích hoạt tấn công mượn cơ hội; địa hình [hắc thực] trong khí trường có thời lượng +1 hiệp; sát thương duy trì của [thiêu đốt] trong khí trường kết toán với sát thương cuối cùng +5%.",
               "7": "Mở đôi cánh giải phóng khí trường, kéo dài 5 hiệp; phạm vi khí trường bán kính 4 ô; đồng minh trong phạm vi (bao gồm bản thân) có kiểm định trúng đòn +2, sát thương cuối cùng +12%; khi kẻ địch bước vào phạm vi, kẻ đó tiến hành miễn trừ Cảm nhận (DC15), thất bại thì [sợ hãi] 1 hiệp và tốc độ di chuyển -1 ô; bạn bay di chuyển trong khí trường không kích hoạt tấn công mượn cơ hội; địa hình [hắc thực] trong khí trường có thời lượng +1 hiệp; sát thương duy trì của [thiêu đốt] trong khí trường kết toán với sát thương cuối cùng +10%; khi kích hoạt vụ nổ [hủy diệt] trong khí trường, phạm vi mở rộng 1 ô."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Phán xét chung mạt · Mặt trời đen",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thẩm phán giơ cao thanh kiếm hắc ám tay trái, hút lấy mọi ánh sáng trong phạm vi mấy chục trượng, bầu trời hóa thành đêm vĩnh cửu. Một vầng mặt trời đen ngưng tụ ở mũi kiếm rồi bị ném xuống mặt đất; nơi mặt trời đen chạm tới, vạn vật mục rữa, hắc thực nuốt chửng tất cả. Trong đêm vĩnh cửu của mặt trời đen, mọi mục tiêu bị đánh dấu thiêu đốt sẽ hóa thành hải đăng dẫn đường hủy diệt, kéo bóng tối về phía mình. Trước hết dùng dấu ấn phán xét đánh dấu mục tiêu giá trị cao, rồi giáng mặt trời đen để hoàn tất tiêu diệt.",
             "特殊效果": {
               "1": "Triệu hồi [Mặt trời đen] rơi xuống vị trí chỉ định; mọi kẻ địch trong bán kính 3 ô quanh điểm rơi chịu một lần kiểm định sát thương nặng thuộc tính hắc ám; trong phạm vi sinh ra địa hình [hắc thực], kéo dài 4 hiệp; mục tiêu đang [thiêu đốt] chịu sát thương cuối cùng cộng thêm +15%.",
@@ -276,11 +276,11 @@
               "4": "Triệu hồi [Mặt trời đen] rơi xuống vị trí chỉ định; mọi kẻ địch trong bán kính 4 ô quanh điểm rơi chịu một lần kiểm định sát thương nặng thuộc tính hắc ám; trong phạm vi sinh ra địa hình [hắc thực], kéo dài 5 hiệp; mục tiêu đang [thiêu đốt] chịu sát thương cuối cùng cộng thêm +30%, đồng thời [thiêu đốt] sẽ không tự nhiên tiêu tán trong bóng tối; nguồn sáng trong phạm vi bị dập tắt 3 hiệp, kẻ địch dựa vào thị giác trong bóng tối sẽ bất lợi khi tấn công; mục tiêu mang [dấu ấn phán xét] bị [Mặt trời đen] kéo về trung tâm điểm rơi 2 ô; khi đánh trúng từ 3 mục tiêu trở lên, bạn hồi 10% sinh mệnh tối đa.",
               "5": "Triệu hồi [Mặt trời đen] rơi xuống vị trí chỉ định; mọi kẻ địch trong bán kính 4 ô quanh điểm rơi chịu một lần kiểm định sát thương nặng thuộc tính hắc ám; trong phạm vi sinh ra địa hình [hắc thực], kéo dài 5 hiệp; mục tiêu đang [thiêu đốt] chịu sát thương cuối cùng cộng thêm +40%, đồng thời [thiêu đốt] sẽ không tự nhiên tiêu tán trong bóng tối; nguồn sáng trong phạm vi bị dập tắt 4 hiệp, kẻ địch dựa vào thị giác trong bóng tối sẽ bất lợi khi tấn công; mục tiêu mang [dấu ấn phán xét] bị [Mặt trời đen] kéo về trung tâm điểm rơi 2 ô, đồng thời tiến hành miễn trừ Cảm nhận, thất bại thì [mù lòa] 2 hiệp; khi đánh trúng từ 3 mục tiêu trở lên, bạn hồi 15% sinh mệnh tối đa; sau khi [Mặt trời đen] rơi xuống, tại trung tâm điểm rơi lưu lại [lõi tàn Mặt trời đen] trong 1 hiệp; đầu hiệp tiếp theo, nó nổ thêm lần nữa, gây một lần kiểm định sát thương hắc ám truy kích lên mọi kẻ địch trong bán kính 2 ô."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Phán xét chung mạt · Thánh viêm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thẩm phán chĩa thanh kiếm phán xét tay phải lên trời, xé ra một khe nứt trong màn đêm vĩnh cửu. Lửa phán xét trắng tinh tuôn xuống từ khe nứt, như lễ rửa tội bằng lửa của quân đoàn thiên sứ, đốt toàn bộ vùng hắc thực thành luyện ngục. Nơi thánh hỏa và hắc thực giao nhau sinh ra phản ứng dây chuyền [hủy diệt] kéo dài, thiêu sạch cả thân xác lẫn linh hồn tội nhân. Kỹ năng này phối hợp hoàn mỹ với Phán xét chung mạt · Mặt trời đen: trước giáng mặt trời đen phủ đầy hắc thực, sau đó giáng thánh viêm kích nổ toàn trường.",
             "特殊效果": {
               "1": "Giáng cột thánh hỏa xuống vị trí chỉ định; mọi kẻ địch trong bán kính 3 ô quanh điểm rơi chịu một lần kiểm định sát thương nặng thuộc tính lửa; mọi kẻ địch trong phạm vi bị kèm [thiêu đốt] 2 hiệp; toàn bộ địa hình [hắc thực] đã tồn tại trong phạm vi bị kích nổ và sinh ra [hủy diệt], mỗi ô [hắc thực] gây thêm một lần kiểm định sát thương bắn tóe.",
@@ -289,11 +289,11 @@
               "4": "Giáng cột thánh hỏa xuống vị trí chỉ định; mọi kẻ địch trong bán kính 4 ô quanh điểm rơi chịu một lần kiểm định sát thương nặng thuộc tính lửa; mọi kẻ địch trong phạm vi bị kèm [thiêu đốt] 3 hiệp; toàn bộ địa hình [hắc thực] đã tồn tại trong phạm vi bị kích nổ và sinh ra [hủy diệt], mỗi ô [hắc thực] gây thêm một lần kiểm định sát thương bắn tóe (sát thương cuối cùng +15%); [hủy diệt] bắn tóe đánh trúng mục tiêu mang [dấu ấn phán xét] thì sát thương cuối cùng lại +20%; khu vực thánh hỏa tiếp tục cháy 2 hiệp, ai bước vào bị kèm [thiêu đốt] 2 hiệp; khi số lượng [hắc thực] bị kích nổ đạt từ 3 ô trở lên, bạn nhận kiểm định trúng đòn +2 trong 2 hiệp.",
               "5": "Giáng cột thánh hỏa xuống vị trí chỉ định; mọi kẻ địch trong bán kính 4 ô quanh điểm rơi chịu một lần kiểm định sát thương nặng thuộc tính lửa; mọi kẻ địch trong phạm vi bị kèm [thiêu đốt] 4 hiệp; toàn bộ địa hình [hắc thực] đã tồn tại trong phạm vi bị kích nổ và sinh ra [hủy diệt] liên hoàn, mỗi ô [hắc thực] gây thêm một lần kiểm định sát thương bắn tóe (sát thương cuối cùng +20%), đồng thời [hủy diệt] lan truyền dây chuyền giữa các ô [hắc thực] kề nhau; [hủy diệt] bắn tóe đánh trúng mục tiêu mang [dấu ấn phán xét] thì sát thương cuối cùng lại +25%, đồng thời buộc mục tiêu tiến hành miễn trừ Thể chất, thất bại thì [câm lặng] 2 hiệp và hiệu quả trị liệu vô hiệu trong 1 hiệp; khu vực thánh hỏa tiếp tục cháy 2 hiệp, ai bước vào bị kèm [thiêu đốt] 2 hiệp; khi số lượng [hắc thực] bị kích nổ đạt từ 3 ô trở lên, bạn nhận kiểm định trúng đòn +3 trong 2 hiệp và hồi 15% sinh mệnh tối đa."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Tàn quang thiên sứ · tiên tri định mệnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Thẩm phán tạm thời đánh thức toàn bộ sức mạnh tiên tri khi còn là thiên sứ trước lúc sa ngã; mảnh vụn thời gian lóe qua trước mắt như đèn kéo quân. Trong khoảnh khắc cực ngắn, thẩm phán nhìn thấy mọi tương lai có thể xảy ra, rồi chọn ra con đường có lợi nhất, để bản thân và đồng minh nhận quyền ra tay trước cùng năng lực phản chế tuyệt đối dưới sự che chở của định mệnh. Kỹ năng này cung cấp bảo đảm trúng đòn chính xác và cửa sổ sinh tồn cho cặp kỹ năng Phán xét chung mạt.",
             "特殊效果": {
               "1": "Sau khi thi triển, nhận trạng thái [tiên tri định mệnh], kéo dài 3 hiệp; trong thời gian [tiên tri định mệnh], mọi đòn tấn công của bạn có kiểm định trúng đòn +1; vào đầu mỗi hiệp, bạn có thể chọn một kẻ địch trong tầm nhìn, kẻ đó nhận trạng thái [bị nhìn thấu]: mọi đòn tấn công tiếp theo trong hiệp này đều không thể trúng.",
@@ -302,14 +302,14 @@
               "4": "Sau khi thi triển, nhận trạng thái [tiên tri định mệnh], kéo dài 4 hiệp; trong thời gian [tiên tri định mệnh], mọi đòn tấn công của bạn có kiểm định trúng đòn +2; vào đầu mỗi hiệp, bạn có thể chọn một kẻ địch trong tầm nhìn, kẻ đó nhận trạng thái [bị nhìn thấu]: mọi đòn tấn công tiếp theo trong hiệp này đều không thể trúng; đồng minh trong phạm vi 3 ô của bạn có kiểm định Cảm nhận +1 và kiểm định trúng đòn +1; đòn tấn công kế tiếp của bạn nếu đánh trúng mục tiêu mang [dấu ấn phán xét] thì sát thương cuối cùng +8%.",
               "5": "Sau khi thi triển, nhận trạng thái [tiên tri định mệnh], kéo dài 4 hiệp; trong thời gian [tiên tri định mệnh], mọi đòn tấn công của bạn có kiểm định trúng đòn +3; vào đầu mỗi hiệp, bạn có thể chọn tối đa hai kẻ địch trong tầm nhìn, kẻ đó nhận trạng thái [bị nhìn thấu]: mọi đòn tấn công tiếp theo trong hiệp này đều không thể trúng; đồng minh trong phạm vi 4 ô của bạn có kiểm định Cảm nhận +2 và kiểm định trúng đòn +1; mọi đòn tấn công của bạn nhằm vào mục tiêu mang [dấu ấn phán xét] đều có sát thương cuối cùng +10%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Thiên sứ sa ngã · Phán quyết giả hắc diễm",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Thẩm phán hoàn toàn chấp nhận vận mệnh sa ngã, chân danh của thiên sứ sa ngã được gọi tỉnh từ sâu trong linh hồn. Đôi cánh hoàn toàn mở ra, hóa thành hình thái cuối cùng với một cánh đen như vực sâu, một cánh trắng rực như thiên đường. Song kiếm và đôi cánh cộng hưởng sinh ra chấn động pháp tắc mãnh liệt; hắc thực và thánh hỏa không còn là hai sức mạnh đối lập, mà dung hợp trong cơ thể thẩm phán thành \"hắc diễm\" - một sức mạnh hủy diệt vượt khỏi khái niệm nguyên tố. Từ đây, mỗi lần thẩm phán vung kiếm đều mang quyền bính của thiên sứ sa ngã.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trong trận chiến này: mọi kỹ năng chủ động của bạn có sát thương cuối cùng +20%; [thiêu đốt] và [hắc thực] do bạn áp đặt đều có thời lượng +1 hiệp; vụ nổ [hủy diệt] của bạn không còn tiêu hao địa hình [hắc thực] (địa hình được giữ lại, vẫn có thể bị kỹ năng sau đó kích nổ lần nữa); khi đòn tấn công song kiếm của bạn kích hoạt [hủy diệt], phạm vi vụ nổ [hủy diệt] +1 ô.",
@@ -321,8 +321,8 @@
         "觉醒二": [
           {
             "名称": "Giải phóng chân danh · Thiên đường luyện ngục",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Thẩm phán đọc ra chân danh đã bị thần đình xóa bỏ, pháp tắc giữa trời đất tạm thời vặn xoắn. Mặt đất dưới chân hóa thành vực sâu hắc thực, bầu trời trên đầu bốc lên thánh hỏa phán xét; hai cõi trên dưới giao nhau quanh thẩm phán, hình thành \"Thiên đường luyện ngục\" trong phạm vi mấy chục trượng. Trong lãnh vực méo mó này, quy tắc của hắc thực và thánh hỏa bị viết lại hoàn toàn; mọi mục tiêu bị phán xét sẽ đồng thời chịu ăn mòn của vực sâu và thiêu đốt của thiên đường.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trong trận chiến này: mọi kỹ năng chủ động của bạn có sát thương cuối cùng +35%; địa hình [hắc thực] do bạn tạo tự động kèm hiệu ứng [thiêu đốt] - kẻ địch đứng trên [hắc thực] được xem là đồng thời ở trạng thái [thiêu đốt]; [dấu ấn phán xét] của bạn khi bị kích hoạt để nổ sẽ không biến mất nữa mà được giữ lại 1 hiệp; mỗi khi trong một hiệp bạn đồng thời gây sát thương hắc ám và sát thương lửa lên cùng một kẻ địch, mọi kiểm định miễn trừ của kẻ đó trong hiệp tiếp theo -1; khi đứng trên địa hình [hắc thực], bạn nhận bay di chuyển +2 ô.",
@@ -333,8 +333,8 @@
         "觉醒三": [
           {
             "名称": "Phán xét chung yên · Hắc diễm sáng thế",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Thẩm phán đâm song kiếm vào đôi cánh của chính mình, lấy máu thiên sứ sa ngã làm mực, lấy đôi cánh làm vật hiến tế, viết ra pháp điển phán xét cuối cùng giữa trời đất. Đôi cánh vỡ vụn thành vô số mảnh lông đen trắng, mỗi mảnh đều chứa sức mạnh kép của sáng thế và hủy diệt. Những mảnh lông cuốn qua chiến trường như bão tuyết; mọi thứ bị chúng chạm tới, dù thiện hay ác, đều sẽ tiếp nhận phán xét cuối cùng - không phải cái chết, mà là sự tái định nghĩa của chính sự tồn tại. Đây là tuyên ngôn tối hậu mà thiên sứ sa ngã dùng để đồng thời tuyên chiến với thiên giới từng lưu đày mình và vực sâu từng tiếp nhận mình.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, lập tức gây cho toàn bộ kẻ địch trên chiến trường một lần kiểm định sát thương tối hậu hỗn hợp hắc hỏa (bỏ qua kháng hắc ám và kháng lửa); mọi kẻ địch bị đánh trúng tự động nhận [dấu ấn phán xét], [thiêu đốt] 3 hiệp, đồng thời dưới chân sinh ra địa hình [hắc thực] kéo dài 3 hiệp; trong trận chiến này, mọi kỹ năng chủ động của bạn có sát thương cuối cùng +50%; bạn nhận trạng thái [hắc diễm sáng thế]: mỗi khi bạn đánh bại một kẻ địch, vị trí của kẻ đó phát sinh một vụ nổ [hủy diệt] (phạm vi 2 ô, tự động kết toán kiểm định sát thương); lần tấn công đầu tiên mỗi hiệp của bạn nếu trúng đòn, có thể lập tức dùng động tác tự do để truy kích thêm một nhát song kiếm trảm (kết toán theo 50% sát thương); lần đầu đánh bại kẻ địch sau khi thức tỉnh, bạn lập tức nhận thêm một hiệp hành động hoàn chỉnh."

@@ -9,7 +9,7 @@
     "updatedAt": 1774878757556,
     "data": {
       "name": "Neptune",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Hạ tầng chợ vách Cảng Hoàn Uyên · Bờ biển ngoại vi",
       "class": "Nữ thần dũng giả (tự xưng)",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Nữ thần dũng giả (tự xưng)",
       "customClassStyle": "Từ nữ thần chuyển nghề thành dũng giả! Nhưng tại sao vẫn là nữ thần? Hiểu rồi, nói cách khác bây giờ mình là nữ thần dũng giả đúng không!\nVũ khí vẫn là thái đao, chiến đấu vẫn dựa vào kiếm kỹ, cùng cường hóa bằng năng lượng tín ngưỡng hoặc trực tiếp công kích. Điều đáng nói là giờ còn có thể giống một dũng giả thực thụ, phối hợp công kích nguyên tố đa thuộc tính và ma pháp.",
       "customClassWeapon": "Thái đao ma pháp năng lượng tín ngưỡng",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Thập tự tổ hợp kiếm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng bước chân như tốc độ ánh sáng áp sát đối thủ, vung ra một đòn thập tự trảm cực nhanh. Đây là kỹ mở màn vừa có tốc độ vừa đầy ngầu, có thể phá rã phòng ngự của địch rất hiệu quả.",
             "特殊效果": {
               "1": "Phóng tới tối đa 3 ô để tung thập tự trảm. Sau khi đánh trúng, buộc mục tiêu thực hiện miễn trừ Sức mạnh; nếu thất bại thì chịu trạng thái [Sơ hở] (cấp phòng ngự -1), kéo dài 1 lượt。",
@@ -55,11 +55,11 @@
               "14": "Phóng tới tối đa 7 ô để tung thập tự trảm. Sau khi đánh trúng, buộc mục tiêu thực hiện miễn trừ Sức mạnh; nếu thất bại thì chịu trạng thái [Sơ hở] (cấp phòng ngự -4), kéo dài 4 lượt; khi cận chiến với địch đang có [Sơ hở], kiểm định trúng đích +3 và sát thương cuối cùng +15%. Quỹ đạo lao tới sẽ kèm hiệu quả [Sơ hở].",
               "15": "Phóng tới tối đa 8 ô để tung thập tự trảm. Sau khi đánh trúng, buộc mục tiêu thực hiện miễn trừ Sức mạnh; nếu thất bại thì chịu trạng thái [Sơ hở] (cấp phòng ngự -4), kéo dài 5 lượt; đánh trúng sẽ cưỡng ép gắn [Sơ hở] mà bỏ qua miễn trừ. Khi cận chiến với địch đang có [Sơ hở], bạn có lợi thế trúng đích và sát thương cuối cùng +20%. Kiếm khí hình chữ thập sẽ lưu lại tại chỗ 1 lượt, gây phá thế đỡ đòn và đẩy lùi nhẹ lên kẻ tiến lại gần."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Trảm kích đa thuộc tính",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thân là nữ thần thì biết dùng ma pháp là chuyện quá bình thường! Phụ ma băng, lửa, gió, sấm và ánh sáng lên lưỡi kiếm để tung chuỗi trảm kích, đồng thời áp thêm dị tượng nguyên tố lên kẻ địch đang ở trạng thái [Sơ hở].",
             "特殊效果": {
               "1": "Phát động 1 lần trảm kích nguyên tố. Sau khi đánh trúng sẽ gắn [Dị tượng nguyên tố] của thuộc tính tương ứng lên mục tiêu trong 1 lượt (sát thương thuộc tính đó mục tiêu phải chịu tăng 5%).",
@@ -78,11 +78,11 @@
               "14": "Phát động 4 lần trảm kích nguyên tố. Gắn [Dị tượng nguyên tố] trong 4 lượt (sát thương thuộc tính đó mục tiêu phải chịu tăng 35%); nếu mục tiêu có [Sơ hở], sát thương cuối cùng +35%, phong ấn kháng nguyên tố trong 2 lượt.",
               "15": "Phát động đại liên trảm ngũ sắc rực rỡ gồm 5 đoạn! Mỗi đoạn đánh trúng đều gắn [Dị tượng nguyên tố] toàn thuộc tính (mọi sát thương thuộc tính tăng 40%) kéo dài 5 lượt; với kẻ địch có [Sơ hở], mỗi lần công kích sẽ cưỡng ép kích nổ một vụ nổ nguyên tố phạm vi nhỏ tương ứng (đẩy lùi/giảm tốc/thiêu đốt/tê liệt/gây mù, chọn ngẫu nhiên một hiệu ứng), đồng thời tước đoạt hoàn toàn loại kháng nguyên tố cao nhất của mục tiêu trong 3 lượt."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Hack của nhân vật chính",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "\"Sức chiến đấu của mình tăng lên rồi! Vì mình là nhân vật chính mà!\" Kích hoạt hào quang nhân vật chính bí ẩn bằng cách làm màu, ngang ngược tăng vận khí cùng các kiểm định công thủ của bản thân.",
             "特殊效果": {
               "1": "Sau khi chủ động thi triển sẽ kéo dài 2 lượt; trong thời gian đó mọi miễn trừ Sức hấp dẫn và Nhanh nhẹn nhận thêm +1.",
@@ -101,22 +101,22 @@
               "14": "Sau khi chủ động thi triển sẽ kéo dài 7 lượt; trong thời gian đó các kiểm định miễn trừ nhận thêm +4, kiểm định trúng đích vũ khí +4, phạm vi chí mạng mở rộng (18-20); sát thương cuối cùng +30%, đồng thời đồng minh quanh bạn được hưởng một nửa mức tăng miễn trừ.",
               "15": "Sau khi chủ động thi triển sẽ kéo dài suốt trận chiến (hoặc tối đa 10 lượt). Trong thời gian đó, bất kỳ kỹ năng khóa mục tiêu đơn thể nào nhắm vào bạn đều có 30% xác suất MISS (định lý trượt đạn của nhân vật chính); miễn trừ +5, kiểm định trúng đích +5, phạm vi chí mạng mở rộng (17-20), sát thương cuối cùng +35%. Mỗi lần đánh bại địch sẽ dùng ánh sáng bí ẩn làm mù những kẻ địch xung quanh (gây mù 1 lượt)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Nữ thần hóa",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Kết nối với lõi tín ngưỡng của Planeptune, hiển lộ chân thân Purple Heart của nữ thần tím. Giáng lâm lên chiến trường với tư thái trưởng thành và lạnh lùng (?)!",
             "特殊效果": {
               "1": "Biến thân thành hình thái nữ thần, kéo dài tới hết chiến đấu. Trong trạng thái nữ thần hóa, mọi đòn tấn công bằng thái đao của bạn bị cưỡng ép xem như đồng thời mang thuộc tính [Ma pháp] và [Chém], đồng thời nhận năng lực bay cơ bản (cao tối đa 3 ô khỏi mặt đất); kiểm định thuộc tính Sức mạnh và Sức hấp dẫn của bạn có lợi thế. Kỹ năng này không thể nâng cấp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Neppu Neppu loạn vũ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phiên bản cơ bản của liên trảm siêu tốc đến mức ngay cả tàn ảnh cũng không nhìn rõ. Nếu dùng trong [Khu pixel] sẽ tung được chuỗi liên đoạn tàn bạo hơn nữa.",
             "特殊效果": {
               "1": "Phát động 5 lần liên trảm cực tốc lên đơn thể. Mỗi hit gây một lượng sát thương nhỏ; nếu mục tiêu đang có [Dị tượng nguyên tố], sát thương cuối cùng của nhát chém cuối +10%.",
@@ -135,11 +135,11 @@
               "14": "Phát động 10 lần liên trảm cực tốc lên đơn thể! Nếu mục tiêu đang có [Dị tượng nguyên tố], mọi nhát chém đều nhận +35% sát thương cuối cùng; nếu phát động trong [Khu pixel], chuỗi chém sẽ hất mục tiêu lên không, khiến mục tiêu không thể né tránh trong phần thời gian còn lại của lượt này, đồng thời để lộ điểm yếu tuyệt đối.",
               "15": "Phát động 10 lần liên trảm cực tốc lên đơn thể! Nếu mục tiêu đang có [Dị tượng nguyên tố], mọi nhát chém đều nhận +35% sát thương cuối cùng; nếu phát động trong [Khu pixel], chuỗi chém sẽ hất mục tiêu lên không, khiến mục tiêu không thể né tránh trong phần thời gian còn lại của lượt này, đồng thời để lộ điểm yếu tuyệt đối."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Trảm thắng lợi",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giải phóng sức mạnh của nữ thần để tung ra nhát chém hình chữ \"V\". Đánh dấu chiến thắng lên mục tiêu, đóng vai trò then chốt nối tiếp các kỹ bộc phát hạng nặng.",
             "特殊效果": {
               "1": "Vung kiếm khí hình chữ V về phía trước. Sau khi đánh trúng sẽ gắn [Khóa V] lên mục tiêu trong 1 lượt (lần kế tiếp bị kỹ năng chủ động công kích sẽ chắc chắn trúng).",
@@ -158,13 +158,13 @@
               "14": "Giải phóng nhát V khổng lồ với sức mạnh tối cao (phạm vi nón 3 ô). Mọi kẻ địch bị đánh trúng nhận +40% sát thương cuối cùng, đồng thời bị cưỡng ép gắn [Khóa V] trong 3 lượt. Kẻ địch có [Khóa V] không chỉ chắc chắn bị đánh trúng bởi hai đòn tiếp theo, mà còn tự động thất bại kiểm định miễn trừ khi bị [Chủ giác trảm] hoặc [Neptune bạo liệt trảm] công kích.",
               "15": "Giải phóng nhát V khổng lồ với sức mạnh tối cao (phạm vi nón 3 ô). Mọi kẻ địch bị đánh trúng nhận +40% sát thương cuối cùng, đồng thời bị cưỡng ép gắn [Khóa V] trong 3 lượt. Kẻ địch có [Khóa V] không chỉ chắc chắn bị đánh trúng bởi hai đòn tiếp theo, mà còn tự động thất bại kiểm định miễn trừ khi bị [Chủ giác trảm] hoặc [Neptune bạo liệt trảm] công kích."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Lưỡi kiếm bạo liệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Loạn vũ bộc phá trảm kích học được từ bí kíp của nữ thần đời trước. Dồn sức mạnh lên kiếm rồi vung ra một tiếng \"Keng - !\", kích nổ dị tượng nguyên tố trên mục tiêu.",
             "特殊效果": {
               "1": "Sau khi tụ lực, tung ra một nhát trọng phách. Khi đánh trúng mục tiêu đang có [Dị tượng nguyên tố], sẽ tiêu hao dị tượng đó và cộng thêm 1 lần sát thương nổ.",
@@ -178,11 +178,11 @@
               "9": "Tung đại trọng phách tức thời kèm hiệu ứng xé rách không gian. Tiêu hao toàn bộ [Dị tượng nguyên tố] để tạo ra bộc phá hủy diệt. Sát thương cuối cùng cơ bản +45%, vụ nổ có hiệu lực trong 2 ô xung quanh, đồng thời thay đổi mạnh thuộc tính nguyên tố của môi trường chiến trường sang nguyên tố chủ đạo.",
               "10": "\"Keng - !\" Tuyệt đối bạo liệt trảm. Dù không tiêu hao cũng có thể kích hoạt vụ nổ; nếu mục tiêu đồng thời có [Dị tượng nguyên tố] và [Sơ hở], xúc xắc sát thương sẽ tự động lấy giá trị tối đa và kích hoạt [Phá giáp bộc phá], sát thương cuối cùng +60%, cưỡng ép bẻ xoắn thuộc tính hình thái của địch, khiến mọi sát thương chúng nhận trong 3 lượt kế tiếp đều bị xem là sát thương đánh trúng điểm yếu tuyệt đối."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "32 thức X chi kiếm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng sức mạnh tín ngưỡng triệu hồi đại kiếm phong cách pixel rồi nện \"Rầm - !\" xuống mặt đất, thay đổi địa hình và cung cấp năng lực khống chế địa bàn cực mạnh.",
             "特殊效果": {
               "1": "Triệu hồi cự kiếm pixel nện xuống vùng chỉ định 2x2. Kẻ địch trong vùng phải thực hiện miễn trừ Nhanh nhẹn; nếu thất bại sẽ chịu sát thương và tạo ra địa hình [Khu pixel] kéo dài 2 lượt (kẻ tiến vào có lực di chuyển giảm một nửa).",
@@ -196,11 +196,11 @@
               "9": "Triệu hồi hoàng kim pixel cự kiếm giáng mạnh xuống vùng 4x4. Kẻ địch ở trung tâm khi bị nện trúng sẽ ngã xuống đất và [Choáng] 1 lượt. Sát thương cuối cùng +45%, nồng độ sức mạnh tín ngưỡng trong khu vực cực cao, bạn dùng kỹ năng trong vùng này sẽ không tiêu hao bất kỳ tài nguyên nghề nghiệp nào.",
               "10": "Siêu trọng kiếm 32-bit nâng cấp thành 16-bit phá vỡ bức tường thứ nguyên! \"Rầm - !\" Triệu hồi cự kiếm phủ kín toàn bộ chiến trường phía trước rồi nện xuống. Đòn đánh chắc chắn bạo kích và sát thương cuối cùng +60%. Toàn màn hình sinh ra địa hình [Chân · Khu pixel] kéo dài 5 lượt; kẻ địch trong địa hình đó mất toàn bộ năng lực tàng hình và hư hóa, mô hình vật lý bị cưỡng ép giáng chiều (AC tụt mạnh, mất toàn bộ kháng vật lý)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Nạp năng lượng tín ngưỡng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Thu thập năng lượng tín ngưỡng của dân chúng Planeptune (Share Energy), tăng mạnh quy mô của bản thân lẫn kỹ năng.",
             "特殊效果": {
               "1": "Chủ động dẫn dắt 1 lượt, nhận trạng thái [Tín ngưỡng tràn đầy] kéo dài 3 lượt: trong thời gian đó phạm vi công kích cơ bản của mọi kỹ năng +1 ô.",
@@ -214,13 +214,13 @@
               "9": "Có thể kích hoạt bằng hành động tự do (mỗi trận tối đa 2 lần), nhận [Tín ngưỡng tràn đầy] kéo dài 6 lượt: phạm vi kỹ năng +2 ô, sát thương cuối cùng +30%, mỗi lần phát động công kích đều hồi lượng sinh mệnh tạm thời bằng 10% giá trị sát thương gây ra.",
               "10": "Kích hoạt bằng hành động tự do (mỗi trận 3 lần), giá trị tín ngưỡng phá giới hạn bùng nổ! Nhận trạng thái [Nữ thần thống ngự] kéo dài 6 lượt: mọi kỹ năng biến thành oanh tạc diện rộng (phạm vi +3 ô), sát thương cuối cùng +45%; trong thời gian đó hoàn toàn miễn nhiễm mọi hiệu ứng khống chế có bậc phán định thấp hơn bạn, đồng thời nếu có dân thường hò reo vì bạn trong phạm vi, kỹ năng chủ động kế tiếp của bạn sẽ vô điều kiện được xem là đại thành công (Critical)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Chủ giác trảm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Rót thứ ánh sáng bí ẩn như hào quang nhân vật chính vào vũ khí rồi phát động, dùng sức mạnh tuyệt đối của nhân vật chính gây ra thương tổn khổng lồ và vô lý lên kẻ địch. Sau khi có [Khóa V] thì sẽ thu hoạch với độ trúng chắc chắn.",
             "特殊效果": {
               "1": "Hội tụ ánh sáng vào thái đao rồi nhất đao lưỡng đoạn. Sát thương cuối cùng +20%; nếu bản thân đang có tăng ích [Hack của nhân vật chính], đòn này bỏ qua 10% phòng ngự của mục tiêu.",
@@ -231,11 +231,11 @@
               "6": "Nhát chém vô lý độc quyền của nhân vật chính. Sát thương cuối cùng +75%; bỏ qua 75% phòng ngự của mục tiêu (cần có tăng ích hack); mỗi lần hành quyết một kẻ địch sẽ đặt lại toàn bộ thời lượng của mọi buff về đầy.",
               "7": "Một đòn bổ nát lẽ thường. Sát thương cuối cùng +100%; hoàn toàn bỏ qua giáp và khiên (cần có tăng ích hack). Nếu mục tiêu đồng thời có [Khóa V] + [Sơ hở], đòn này sẽ bị cưỡng ép xem là một lần viết lại quy tắc thế giới, trực tiếp chém bỏ 20% sinh mệnh hiện tại của mục tiêu như một lượng sát thương cộng thêm vô thuộc tính (có giới hạn với cấp thủ lĩnh, nhưng chắc chắn gây trọng thương)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Siêu Neppu Neppu loạn vũ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Bản tối thượng của hệ loạn vũ! Tuyệt kiếm kỹ vượt trần số chuỗi liên kích, kết hợp với nạp tín ngưỡng để biến phía trước thành cơn bão lưỡi kiếm.",
             "特殊效果": {
               "1": "Phát động 15 lần loạn trảm cao tốc liên tiếp. Trong thời gian đó bản thân không thể di chuyển, mọi mục tiêu trong vùng hình quạt phía trước đều phải chịu công kích. Tổng sát thương cuối cùng +30%.",
@@ -246,11 +246,11 @@
               "6": "Phát động 25 lần huyễn ảnh kiếm vũ. Tốc độ liên kích nhanh tới mức sinh ra tàn ảnh không thời gian; cứ mỗi 5 nhát chém sẽ sinh thêm một phân thân có 30% thuộc tính của bạn, từ góc chết tung ra cư hợp trảm. Mức tăng dồn thương tối đa 40%. Tổng sát thương cuối cùng +90%.",
               "7": "Thăng hoa khái niệm \"loạn vũ\" thành tinh bạo liên trảm! Phát động 32 nhát chém vượt quá giới hạn vật lý, mục tiêu trong kiếm giới dù đang ở trạng thái hư hóa/vô địch/dừng thời gian cũng sẽ bị cưỡng ép kéo vào phán định trúng đòn. Đòn cuối sẽ gom toàn bộ dồn thương (tối đa +50%) và sức mạnh tín ngưỡng hấp thu trên đường thành một vụ nổ thứ nguyên, tổng sát thương cuối cùng +120%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Thế hệ mới hóa",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng trên nền tảng nữ thần hóa để tiến hóa thành \"hình thái Next Purple\". Đây chính là công năng của thế hệ mới đó nhé! Tái cấu trúc mạnh mẽ nền tảng pháp tắc chiến đấu.",
             "特殊效果": {
               "1": "Chỉ có thể thi triển khi đang ở trạng thái nữ thần hóa (mỗi trận 1 lần). Sau khi kích hoạt kéo dài 3 lượt; trong thời gian đó thuộc tính Sức mạnh và Sức hấp dẫn của bạn đều bị xem như đạt tới cực hạn phàm nhân của thế giới hiện tại (20 điểm), mọi kiểm định công kích mặc định đều có lợi thế.",
@@ -261,13 +261,13 @@
               "6": "Sau khi kích hoạt kéo dài 5 lượt. Sửa đổi thần tính hoàn thành (24 điểm, vượt khỏi phàm nhân). Mọi đòn đánh thường tự động kèm sát thương lan chém. Trong thời gian hiệu lực, nếu sinh mệnh về 0, sẽ cưỡng ép sửa mã số vận mệnh (hủy bỏ đòn sát thương đó và khởi động lại với đầy máu, tiêu hao trạng thái thế hệ mới).",
               "7": "Mở thế hệ mới! Khung chiến thuật cốt lõi bị bẻ cong suốt trận chiến. Khái niệm tồn tại của bạn được thăng chiều, toàn bộ DC miễn trừ bị cưỡng ép +3, toàn bộ môi trường bị xem là sân nhà của bạn (miễn mọi hình phạt môi trường tiêu cực). Trong thời gian đó sẽ mở khóa quyền dùng áo nghĩa cuối [Nhất thiểm thứ nguyên]. Mỗi lần bạn chủ động công kích đều làm suy yếu \"dữ liệu trò chơi\" của mục tiêu (mỗi hit làm giảm 2% giới hạn sinh mệnh tối đa của phe địch, không thể đảo ngược cho tới khi trận chiến kết thúc)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Neptune bạo liệt trảm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Theo lời bản thân cô ấy thì đây là một trong những tuyệt kỹ đủ sức phá hỏng cân bằng trò chơi. Đập nát bảng chỉ số của phe địch bằng cách hoàn toàn chẳng chơi đẹp gì cả.",
             "特殊效果": {
               "1": "Sau khi nhảy lên không trung thật cao, mang sức phá hoại khổng lồ giáng xuống một nhát phách địa. Gây đòn hủy diệt lên đơn thể và vùng 1 ô quanh đó, sát thương cuối cùng +50%. Mục tiêu bị đánh trúng phải thực hiện miễn trừ Thể chất; nếu thất bại thì toàn bộ Buff tăng ích hiện tại sẽ bị cưỡng ép xóa sạch.",
@@ -276,11 +276,11 @@
               "4": "Một kiếm chém nát cân bằng chỉ số. Sát thương cuối cùng +140%. Khi nhảy lên bạn ở trạng thái không thể bị chọn làm mục tiêu. Nếu lúc giáng xuống đánh trúng đơn vị không phải thủ lĩnh đang có [Khóa V] và sinh mệnh dưới 30%, sẽ kích hoạt trảm sát bức tường thứ tư (xóa thẳng mô hình đơn vị địch, tức tử).",
               "5": "Bộc phá cuối cùng phá hỏng cả pháp tắc của động cơ trò chơi! Sát thương cuối cùng +200%, đồng thời mọi xúc xắc sát thương của đòn này bị cưỡng ép lấy giá trị tối đa. Khi tiếp đất không chỉ có thể kích hoạt tức tử, mà ngay cả với đơn vị thủ lĩnh cũng sẽ gây [Tổn hại vĩnh viễn] cho mô hình của chúng (cấp phòng ngự vĩnh viễn -5 trong trận này, sức hành động tối đa giảm một nửa). Khi thi triển kỹ năng này, hiệu ứng đặc biệt quá rực rỡ sẽ quét sạch toàn bộ đạn bay phi chỉ hướng của phe địch trên màn hình."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Chiến cơ: Neptune",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Tuyệt kỹ thứ hai! Phá hủy mọi thứ, nối kết mọi thứ - Neptune! Triệu hồi, hoặc nói đúng hơn là tạm thời hóa thân thành chiến cơ để oanh tạc hỗ trợ từ trên không trung.",
             "召唤物名称": "Ảo ảnh chiến cơ Purple Heart",
             "特殊效果": {
@@ -290,11 +290,11 @@
               "4": "Ảo ảnh chiến cơ tồn tại 4 lượt. Ngay khi vào sân, chiến cơ sẽ lập tức bắn một đợt xung điện từ toàn màn hình, buộc toàn bộ kẻ địch thực hiện miễn trừ Thể chất; nếu thất bại sẽ rơi vào trạng thái [Cảm điện] và bị cắt ngang trạng thái tập trung/niệm xướng hiện tại. Tần suất hỏa lực tên lửa được tăng gấp đôi.",
               "5": "Hỏa lực yểm trợ vượt thứ nguyên! Ảo ảnh chiến cơ tồn tại 5 lượt. Nó giành quyền khống chế tuyệt đối bầu trời trong tầng mây (không thể bị cận chiến chọn làm mục tiêu, miễn nhiễm ma pháp thông thường). Mỗi lượt không chỉ xối xuống mạng tên lửa (sát thương cuối cùng +80%), mà còn ném một viên \"đạn hố đen dẫn kéo\" xuống sân, kéo toàn bộ kẻ địch hạng trung và hạng nhẹ về phía trung tâm 2 ô, tạo ra địa hình hành quyết hoàn hảo cho [Nhất thiểm thứ nguyên] và [Neptune bạo liệt trảm] sau đó."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Tràn tín ngưỡng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "\"Nhập xong mã gian lận rồi!\" Kỹ năng cấm kỵ giải phóng hoàn toàn giới hạn tín ngưỡng. Đây là tăng ích ngắn hạn rủi ro cực cao nhưng lợi ích cũng cực cao, dùng lượng dữ liệu quá tải khổng lồ để bẻ cong chiến lực phe mình.",
             "特殊效果": {
               "1": "Chủ động kích hoạt (mỗi trận 1 lần). Tiêu hao toàn bộ [Tín ngưỡng tràn đầy] hoặc tài nguyên tín ngưỡng hiện có, chuyển hóa chúng thành lá chắn cho toàn đội (tương đương 30% sinh mệnh tối đa của bạn), đồng thời trong 2 lượt kế tiếp, tốc độ di chuyển của toàn đội tăng 1 ô.",
@@ -303,14 +303,14 @@
               "4": "Kích hoạt mã gian lận. Toàn đội nhận lá chắn bằng 50% sinh mệnh tối đa cùng bá thể tuyệt đối trong 1 lượt. Trong 3 lượt kế tiếp, toàn đội không chỉ nhận tăng ích tốc độ và trúng đích, mà mọi kỹ năng gây sát thương của bạn còn được lấy xúc xắc giá trị cao hơn, đồng thời cộng thêm sát thương chuẩn thần thánh bằng giá trị kiểm định thuộc tính Sức hấp dẫn của bạn.",
               "5": "Mã gian lận cấp thần Bug chính thức mở! Toàn đội hồi đầy máu đầy trạng thái, đồng thời quanh thân hình thành \"tầng mã lỗi\" (miễn nhiễm 1 lần sát thương chí tử đầu tiên). Trong 3 lượt kế tiếp, mọi kỹ năng từ cấp bậc của bạn không tiêu hao điểm hành động/điểm hành động tặng thêm nào (chỉ còn chịu giới hạn số lần công kích trong một lượt theo luật cơ bản), sát thương cuối cùng của bạn +80%. Sau khi thời gian kết thúc, vì \"bộ nhớ không đủ\" bạn sẽ rơi vào 1 lượt suy yếu với mọi kiểm định thuộc tính ở thế bất lợi."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Thức tỉnh một: Tuyên cáo dũng giả của nữ thần",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Giơ thái đao lên trời để tuyên bố dũng giả đã ra đời! Dựng nên một hào quang tăng ích khổng lồ xoay quanh bản thân, tăng mạnh độ ổn định và độ chịu lỗi cho cả bộ liên đoạn, phô bày khí chất nhân vật chính vô song.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, bị động có hiệu lực trong toàn bộ trận chiến: đòn mở màn của [Thập tự tổ hợp kiếm] chắc chắn sẽ không bị đòn đánh cơ hội cắt ngang, đồng thời [Sơ hở] do nó gây ra không thể bị ma pháp cấp thấp thanh tẩy. Mỗi lần bạn chuyển nguyên tố của [Trảm kích đa thuộc tính], bạn vĩnh viễn nhận thêm +5% sát thương cuối cùng (tối đa cộng dồn +25%). Bạn sẽ vĩnh viễn bị xem là hạt nhân của đội ngũ; khi đồng đội chịu một đòn chí tử, bạn có thể lập tức dùng một lần phản ứng miễn phí để chớp lóe tới trước mặt họ và tuyệt đối đỡ đòn sát thương đó (mỗi trận 1 lần).",
@@ -322,8 +322,8 @@
         "觉醒二": [
           {
             "名称": "Thức tỉnh hai: Bùng nổ hào quang nhân vật chính chân chính",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Hoàn toàn nhận thức và chấp nhận thiết lập kiêu ngạo rằng \"mình là nhân vật chính duy nhất\" (không mang nghĩa xấu)! Dưới ánh sáng hào quang, dòng dữ liệu của thế giới sẽ xoay quanh bạn mà sắp xếp lại, khiến uy lực của mọi kỹ năng thăng hoa tới mức khó tin.",
             "特殊效果": {
               "1": "Sau khi dùng bùng nổ thức tỉnh: phóng thích một lần \"Ánh chớp bức tường thứ tư\" lên toàn màn hình, không phân địch ta. Trong trận chiến này, [Hack của nhân vật chính] của bạn không còn cần tiêu hao hành động để thi triển mà trở thành hào quang thường trú (bao phủ toàn đội). Mọi kẻ địch đang mang [Khóa V] không chỉ bị khóa chắc trúng đòn, mà cả thứ tự lượt hành động của chúng cũng sẽ bị cưỡng ép dời xuống sau lượt của bạn. Khi chiến đấu trong [Khu pixel], đòn bạo kích của bạn sẽ bị phán định trực tiếp là \"nghiền ép\", sát thương gây ra kèm hiệu quả phá hủy vật lý như chặt cụt chi thể hoặc phá hỏng giáp trụ.",
@@ -334,8 +334,8 @@
         "觉醒三": [
           {
             "名称": "Thức tỉnh ba: Nhất thiểm thứ nguyên",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Áo nghĩa cuối cùng chỉ được mở khóa trong hình thái 【Thế hệ mới hóa】. Vận dụng sức mạnh tuyệt đối của thế hệ mới để chém đứt đối thủ từ tận tầng khái niệm chỉ bằng một đao vô tưởng đó nhé!",
             "特殊效果": {
               "1": "Mỗi trận chiến chỉ được dùng 1 lần, và buộc phải ở trong trạng thái [Thế hệ mới hóa] mới có thể rút kiếm. Khóa định toàn bộ mục tiêu thù địch trên chiến trường, trừu tượng hóa không gian, thời gian và sinh mệnh của kẻ địch thành một đường thẳng rồi chém đứt nó. Đây là một đòn công kích không thể bị bất kỳ miễn trừ, né tránh hay lá chắn thông thường nào ngăn cản (đánh trúng ở tầng khái niệm). Mọi mục tiêu phải chịu lượng sát thương hủy diệt bằng 5 lần sát thương cơ bản của bạn + tổng lượng sinh mệnh đã mất của toàn đội. Nếu tại khoảnh khắc trúng đòn, mục tiêu đồng thời mang ba Debuff [Sơ hở], [Khóa V] và [Dị tượng nguyên tố], sinh mệnh của chúng sẽ trực tiếp về 0 bất kể còn bao nhiêu, đồng thời dữ liệu tồn tại của chúng sẽ bị xóa sạch hoàn toàn khỏi kịch bản của trận chiến này (ngay cả cơ chế tự nổ sau chết hoặc lời trăn trối cũng bị chặt đứt cùng lúc)."
@@ -349,7 +349,7 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Lữ khách dị giới",
+        "Lữ Khách Dị Giới",
         "Trực giác chiến trường"
       ],
       "customTraits": [

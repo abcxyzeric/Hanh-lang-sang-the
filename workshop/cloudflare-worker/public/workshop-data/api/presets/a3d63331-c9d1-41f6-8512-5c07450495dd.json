@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "a3d63331-c9d1-41f6-8512-5c07450495dd",
+    "ownerId": "513533780057915414",
+    "ownerName": "magnuswooo",
+    "author": "magnuswooo",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/513533780057915414/50d4f6e6a4fd0cfd191d8d0024841b1c.png?size=128",
+    "name": "Chúa Giê-su",
+    "title": "Chúa Giê-su",
+    "intro": "Điều kiện thắng chiến đấu đổi thành khiến đối phương nhận (Cấp độ × 10) tầng [Thuận Phục], tinh nhuệ cần số tầng ×2, lãnh chúa ×10, huyền thoại ×50. Khi kẻ địch chết trong chiến đấu mà bạn không thể hồi sinh chúng thì coi như thua trận. Chủ yếu tập trung vào việc cộng tầng [Thuận Phục] cho địch cùng tăng ích và hồi phục không phân biệt địch ta. Toàn bộ kỹ năng trong cây kỹ năng đều không thể gây sát thương.",
+    "coverUrl": "/api/presets/a3d63331-c9d1-41f6-8512-5c07450495dd/cover",
+    "className": "Đấng Cứu Thế",
+    "race": "Thánh Tử",
+    "tags": [
+      "Chơi ý tưởng"
+    ],
+    "likes": 0,
+    "liked": false,
+    "downloads": 15,
+    "status": "published",
+    "createdAt": "2026-07-30 05:43:48",
+    "updatedAt": "2026-07-30 05:43:48",
+    "lastLikedAt": "",
+    "lastDownloadedAt": "2026-11-17 14:06:46",
+    "activityAt": "2026-11-17 14:06:46",
+    "presetData": {
+      "name": "Chúa Giê-su",
+      "class": "Đấng Cứu Thế",
+      "customClassName": "Đấng Cứu Thế",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Thánh Tử"
+      },
+      "customClassStyle": "",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/a3d63331-c9d1-41f6-8512-5c07450495dd/file"
+  }
+}

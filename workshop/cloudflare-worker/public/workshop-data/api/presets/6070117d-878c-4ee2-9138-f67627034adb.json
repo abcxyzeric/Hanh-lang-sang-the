@@ -13,13 +13,13 @@
     "className": "Chấp hành quan xuất tinh",
     "race": "Dâm ma chủng",
     "tags": [],
-    "likes": 1,
+    "likes": 5,
     "liked": false,
-    "downloads": 9,
+    "downloads": 89,
     "status": "published",
     "createdAt": "2026-05-27 23:37:46",
     "updatedAt": "2026-06-03 14:14:24",
-    "lastLikedAt": "",
+    "lastLikedAt": "2026-08-22 19:42:14",
     "presetData": {
       "name": "Gwen Beckinsale",
       "class": "Chấp hành quan xuất tinh",
@@ -32,6 +32,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/6070117d-878c-4ee2-9138-f67627034adb/file"
+    "downloadUrl": "/api/presets/6070117d-878c-4ee2-9138-f67627034adb/file",
+    "lastDownloadedAt": "2026-11-29 16:59:06",
+    "activityAt": "2026-11-29 16:59:06"
   }
 }

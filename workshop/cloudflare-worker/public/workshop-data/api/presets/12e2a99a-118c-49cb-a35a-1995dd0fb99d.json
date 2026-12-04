@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "12e2a99a-118c-49cb-a35a-1995dd0fb99d",
+    "ownerId": "1449028310213460082",
+    "ownerName": "yanyang213",
+    "author": "yanyang213",
+    "authorAvatar": "",
+    "name": "Erich Wagenknecht",
+    "title": "Erich Wagenknecht",
+    "intro": "Tận dụng đủ loại phương thức tấn công để cộng dồn tầng [Cứng Người], từ đó kích hoạt xử quyết, tung một đòn gây sát thương cực lớn lên kẻ địch.\nDùng các kiếm kỹ cơ động cao để tấn công cuồng bạo; đòn đánh thường chia thành đòn nhẹ và đòn nặng. Đòn nhẹ nhận cộng điểm kiểm định tấn công, ra đòn chính xác và nhanh hơn, nhưng cộng dồn tầng [Cứng Người] chậm hơn. Đòn nặng hy sinh khả năng di chuyển và độ chính xác đánh trúng, nhưng chỉ một đòn có thể tích lũy lượng lớn tầng [Cứng Người]. Khi số tầng đạt mức nhất định, có thể thực hiện xử quyết, gây sát thương cực lớn lên kẻ địch.\n\nĐồng thời có thể dùng các phép màu lôi điện nguyên tác Dark Souls như Lôi Thương và Thương Ánh Dương, cũng có thể cộng dồn tầng [Cứng Người].\n\nSố tầng [Cứng Người] tối đa là 10 tầng. Khi số tầng [Cứng Người] của mục tiêu >= số tầng yêu cầu của chiêu xử quyết, mục tiêu trở thành đối tượng có thể dùng chiêu xử quyết đó",
+    "coverUrl": "/api/presets/12e2a99a-118c-49cb-a35a-1995dd0fb99d/cover",
+    "className": "Kỵ sĩ",
+    "race": "Mồi Lửa",
+    "tags": [],
+    "likes": 0,
+    "liked": false,
+    "downloads": 6,
+    "status": "published",
+    "createdAt": "2026-10-24 13:36:40",
+    "updatedAt": "2026-10-24 13:36:40",
+    "lastLikedAt": "",
+    "lastDownloadedAt": "2026-11-22 14:16:19",
+    "activityAt": "2026-11-22 14:16:19",
+    "presetData": {
+      "name": "Erich Wagenknecht",
+      "class": "Kỵ sĩ",
+      "customClassName": "Kỵ sĩ",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Mồi Lửa"
+      },
+      "customClassStyle": "Tận dụng đủ loại phương thức tấn công để cộng dồn tầng [Cứng Người], từ đó kích hoạt xử quyết, tung một đòn gây sát thương cực lớn lên kẻ địch.\nDùng các kiếm kỹ cơ động cao để tấn công cuồng bạo; đòn đánh thường chia thành đòn nhẹ và đòn nặng. Đòn nhẹ nhận cộng điểm kiểm định tấn công, ra đòn chính xác và nhanh hơn, nhưng cộng dồn tầng [Cứng Người] chậm hơn. Đòn nặng hy sinh khả năng di chuyển và độ chính xác đánh trúng, nhưng chỉ một đòn có thể tích lũy lượng lớn tầng [Cứng Người]. Khi số tầng đạt mức nhất định, có thể thực hiện xử quyết, gây sát thương cực lớn lên kẻ địch.\n\nĐồng thời có thể dùng các phép màu lôi điện nguyên tác Dark Souls như Lôi Thương và Thương Ánh Dương, cũng có thể cộng dồn tầng [Cứng Người].\n\nSố tầng [Cứng Người] tối đa là 10 tầng. Khi số tầng [Cứng Người] của mục tiêu >= số tầng yêu cầu của chiêu xử quyết, mục tiêu trở thành đối tượng có thể dùng chiêu xử quyết đó",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/12e2a99a-118c-49cb-a35a-1995dd0fb99d/file"
+  }
+}

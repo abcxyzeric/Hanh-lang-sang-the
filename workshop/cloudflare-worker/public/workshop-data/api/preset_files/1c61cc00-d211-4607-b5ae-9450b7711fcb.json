@@ -9,7 +9,7 @@
     "updatedAt": 1774054208467,
     "data": {
       "name": "Sung Jin-Woo",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 20,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới Thành Cảng Vách Hoàn Uyên · bờ biển ngoại vi",
       "class": "Quân Vương Bóng Tối",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Quân Vương Bóng Tối",
       "customClassStyle": "",
       "customClassWeapon": "Dao găm",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Trích xuất bóng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trích xuất bóng từ kẻ địch đã chết và chuyển hóa thành binh sĩ.",
             "特殊效果": {
               "1": "Từ lính thường, tinh anh hoặc kẻ địch cấp Boss đã chết, có 60% xác suất trích xuất bóng của chúng. Binh sĩ bóng kế thừa toàn bộ kỹ năng, năng lực và thuộc tính của đơn vị gốc; tối đa có thể đồng thời triệu hồi tồn tại 2 người.",
@@ -55,11 +55,11 @@
               "14": "Từ lính thường, tinh anh hoặc kẻ địch cấp Boss đã chết, có 90% xác suất trích xuất bóng của chúng. Binh sĩ bóng kế thừa toàn bộ kỹ năng, năng lực và thuộc tính của đơn vị gốc; tối đa có thể đồng thời triệu hồi tồn tại 6 người. Binh sĩ bóng tử trận có 50% xác suất tái tổ hợp và hồi sinh sau 1 vòng.",
               "15": "Từ lính thường, tinh anh hoặc kẻ địch cấp Boss đã chết, có 100% xác suất trích xuất bóng của chúng. Binh sĩ bóng kế thừa toàn bộ kỹ năng, năng lực và thuộc tính của đơn vị gốc; tối đa có thể đồng thời triệu hồi tồn tại 8 người. Binh sĩ bóng tử trận có 80% xác suất tái tổ hợp và hồi sinh sau 1 vòng."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Bước bóng tối",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dịch chuyển tức thời tới bóng râm hoặc phía sau kẻ địch.",
             "特殊效果": {
               "1": "Kỹ năng này giảm ngưỡng bạo kích 6, dịch chuyển tức thời tới bất kỳ bóng râm hoặc sau lưng kẻ địch trong 15 m (sức tấn công cơ bản +50%). Nếu kích hoạt bạo kích, kiểm định tấn công +3, kiểm định Nhanh nhẹn +2, AC mục tiêu địch -3, sát thương vật lý cuối cùng tăng 100%, sát thương bạo kích +60%.",
@@ -78,11 +78,11 @@
               "14": "Kỹ năng này giảm ngưỡng bạo kích 10, dịch chuyển tức thời tới bất kỳ bóng râm hoặc sau lưng kẻ địch trong 160 m (sức tấn công cơ bản +450%). Nếu kích hoạt bạo kích, kiểm định tấn công +6, kiểm định Nhanh nhẹn +3, AC mục tiêu địch -8, sát thương vật lý cuối cùng tăng 280%, sát thương bạo kích +280%.",
               "15": "Kỹ năng này giảm ngưỡng bạo kích 12, dịch chuyển tức thời tới bất kỳ bóng râm hoặc sau lưng kẻ địch trong 400 m (sức tấn công cơ bản +480%). Nếu kích hoạt bạo kích, kiểm định tấn công +8, kiểm định Nhanh nhẹn +5, AC mục tiêu địch -15, sát thương vật lý cuối cùng tăng 400%, sát thương bạo kích +400%. Nhận trạng thái vô hình 1 vòng, miễn dịch mọi sát thương và vẫn có thể tấn công. Trong trạng thái vô hình, có thể liên tục dùng Bước bóng tối lần thứ hai mà không tiêu hao hồi chiêu."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Thân hòa bóng tối",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cường hóa binh sĩ bóng và cung cấp giảm sát thương cho bản thân.",
             "特殊效果": {
               "1": "Binh sĩ bóng và bản thân có giảm sát thương vật lý và ma pháp +40%, AC+6, kiểm định tấn công +3, kéo dài 3 vòng; tự động biến mất sau khi chiến đấu kết thúc.",
@@ -101,11 +101,11 @@
               "14": "Binh sĩ bóng và bản thân có giảm sát thương vật lý và ma pháp +80%, AC+15, kiểm định tấn công +7, kéo dài 3 vòng; tự động biến mất sau khi chiến đấu kết thúc.",
               "15": "Binh sĩ bóng và bản thân có giảm sát thương vật lý và ma pháp +90%, AC+15, kiểm định tấn công +7, kéo dài 4 vòng; tự động biến mất sau khi chiến đấu kết thúc."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Tinh thông vũ khí",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Sức mạnh bóng tối cường hóa bất kỳ vũ khí nào.",
             "特殊效果": {
               "1": "Kỹ năng này không có hồi chiêu. Sau khi phóng thích, vũ khí đang trang bị sẽ bám 1 tầng sức mạnh bóng tối, sức tấn công cơ bản +40%, trúng đòn liên kích +5.",
@@ -124,22 +124,22 @@
               "14": "Kỹ năng này không có hồi chiêu. Sau khi phóng thích, vũ khí đang trang bị sẽ bám 1 tầng sức mạnh bóng tối, sức tấn công cơ bản +170%, trúng đòn liên kích +20.",
               "15": "Kỹ năng này không có hồi chiêu. Sau khi phóng thích, vũ khí đang trang bị sẽ bám 1 tầng sức mạnh bóng tối, sức tấn công cơ bản +180%, trúng đòn liên kích +20."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Lãnh vực quân vương",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Phóng thích và triển khai lãnh vực bóng tối, suy yếu kẻ địch và cường hóa đồng minh.",
             "特殊效果": {
               "1": "Bắt buộc phải thêm vào ô buff. Mỗi lần chiến đấu đều đọc ô buff để làm mới biến; dùng lặp lại không có hiệu lực. Triển khai lãnh vực bóng tối bán kính 200 m; kẻ địch trong lãnh vực có tốc độ di chuyển -30%, kiểm định tấn công -3; thuộc tính cơ bản và hệ số kỹ năng của binh sĩ bóng tăng 100%. Thời gian buff kéo dài vĩnh viễn."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Đâm bóng tối",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Gây lượng lớn sát thương hỗn hợp lên một mục tiêu đơn lẻ.",
             "特殊效果": {
               "1": "Ngưng tụ bóng tối vào vũ khí hoặc đầu ngón tay. Kỹ năng này giảm ngưỡng bạo kích 4, phát động một cú đâm mạnh lên một mục tiêu đơn lẻ, gây 200% sát thương hỗn hợp vật lý và ma pháp.",
@@ -158,22 +158,22 @@
               "14": "Ngưng tụ bóng tối vào vũ khí hoặc đầu ngón tay. Kỹ năng này giảm ngưỡng bạo kích 8, phát động một cú đâm mạnh lên một mục tiêu đơn lẻ, gây 550% sát thương hỗn hợp vật lý và ma pháp. Sau khi trúng, để lại gai bóng trong cơ thể mục tiêu, khiến mục tiêu trong 3 vòng chịu sát thương ma pháp duy trì mỗi vòng bằng 2% máu của chính mục tiêu.",
               "15": "Ngưng tụ bóng tối vào vũ khí hoặc đầu ngón tay. Kỹ năng này giảm ngưỡng bạo kích 10, phát động một cú đâm mạnh lên một mục tiêu đơn lẻ, gây 1250% sát thương hỗn hợp vật lý và ma pháp. Sau khi trúng, để lại gai bóng trong cơ thể mục tiêu, khiến mục tiêu trong 3 vòng chịu sát thương ma pháp duy trì mỗi vòng bằng 2% máu của chính mục tiêu. Nếu mục tiêu chưa chết sau khi Đâm bóng tối kết thúc, kích hoạt 1 lần nổ bóng phạm vi nhỏ, gây cho kẻ địch xung quanh và chính mục tiêu sát thương bằng 5% HP tối đa của toàn bộ đơn vị địch."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Cường hóa linh hồn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tăng toàn diện cường độ và tiềm lực của binh sĩ bóng.",
             "特殊效果": {
               "1": "Bắt buộc phải thêm vào ô buff. Mỗi lần chiến đấu đều đọc ô buff để làm mới biến; dùng lặp lại không có hiệu lực. Binh sĩ bóng đã thu phục luôn có cấp độ ngang bằng quân vương; mỗi 1 cấp đồng bộ của binh sĩ bóng khiến hệ số kỹ năng +10%, đồng thời sinh mệnh tối đa của binh sĩ bóng +100%. Thời gian buff kéo dài vĩnh viễn."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Bàn tay bóng tối",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi bàn tay bóng tối để khống chế nhiều kẻ địch.",
             "特殊效果": {
               "1": "Kỹ năng này giảm ngưỡng bạo kích 5, từ mặt đất vươn ra 4 bàn tay bóng, bắt 4 mục tiêu trong 20 m. Nếu chỉ có 1 mục tiêu, toàn bộ bàn tay bóng dồn lên mục tiêu đó; nếu không đủ 4 mục tiêu thì bàn tay bóng chia đều lên kẻ địch. Sát thương ma pháp của một bàn tay bóng +100%, mục tiêu bị bắt sẽ bất động 1 vòng, xúc xắc sát thương lấy tối đa, kiểm định tấn công có lợi thế, bỏ qua giảm sát thương và kháng tính của mục tiêu, sát thương vật lý cuối cùng tăng 200%, sát thương bạo kích +180%. 4 bàn tay, mỗi bàn tay có 1/4 sát thương cuối cùng của kỹ năng.",
@@ -187,29 +187,29 @@
               "9": "Kỹ năng này giảm ngưỡng bạo kích 8, từ mặt đất vươn ra 8 bàn tay bóng, bắt 4 mục tiêu trong 40 m. Nếu chỉ có 1 mục tiêu, toàn bộ bàn tay bóng dồn lên mục tiêu đó; nếu không đủ 8 mục tiêu thì bàn tay bóng chia đều lên kẻ địch. Sát thương ma pháp của một bàn tay bóng +180%, mục tiêu bị bắt sẽ bất động 1 vòng, xúc xắc sát thương lấy tối đa, kiểm định tấn công có lợi thế, bỏ qua giảm sát thương và kháng tính của mục tiêu, sát thương vật lý cuối cùng tăng 400%, sát thương bạo kích +250%. 8 bàn tay, mỗi bàn tay có 1/8 sát thương cuối cùng của kỹ năng.",
               "10": "Kỹ năng này giảm ngưỡng bạo kích 15, từ mặt đất vươn ra 10 bàn tay bóng, bắt 10 mục tiêu trong 40 m. Nếu chỉ có 1 mục tiêu, toàn bộ bàn tay bóng dồn lên mục tiêu đó; nếu không đủ 10 mục tiêu thì bàn tay bóng chia đều lên kẻ địch. Sát thương ma pháp của một bàn tay bóng +200%, mục tiêu bị bắt sẽ bất động 2 vòng, xúc xắc sát thương lấy tối đa, kiểm định tấn công có lợi thế, bỏ qua giảm sát thương và kháng tính của mục tiêu, sát thương vật lý cuối cùng tăng 400%, sát thương bạo kích +250%. 10 bàn tay, mỗi bàn tay có 1/10 sát thương cuối cùng của kỹ năng."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Thể phách quân vương",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cường hóa khả năng sinh tồn của bản thể.",
             "特殊效果": {
               "1": "Bắt buộc phải thêm vào ô buff. Mỗi lần chiến đấu đều đọc ô buff để làm mới biến; dùng lặp lại không có hiệu lực. Gây phản sát thương bóng tối lên kẻ địch xung quanh. Sau khi chiến đấu bắt đầu, toàn thân sinh ra 1 lớp khiên bảo hộ sức mạnh bóng tối; dù sát thương của kẻ địch cao tới đâu, sau khi tấn công bản thân bạn, toàn bộ sát thương đó bị miễn dịch và khiên biến mất, 100% sát thương kẻ địch gây cho bạn được hoàn trả lại. Lưu ý: mỗi trận chiến chỉ có thể kích hoạt 1 lần. Thời gian buff kéo dài vĩnh viễn."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Uy quyền kẻ thống trị",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cơ động trên không bằng niệm động lực và dùng niệm lực điều khiển vật chất.",
             "特殊效果": {
               "1": "Dùng niệm lực cách không bắt, nghiền ép hoặc ném vật thể và kẻ địch; cũng có thể tạo tường chắn vô hình để cản tấn công, hoặc điều khiển không khí và trọng lực quanh bản thân bằng niệm lực để bay không cánh, lơ lửng và đổi hướng tốc độ cao. Không sinh vật nào có thể chống lại niệm lực."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Nổ bóng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ra lệnh cho binh sĩ bóng tự bạo, gây sát thương phạm vi.",
             "特殊效果": {
               "1": "Ra lệnh cho 2 binh sĩ bóng tự bạo. Lưu ý phạm vi tự bạo của binh sĩ cấp 1 là 15 m, mỗi cấp tăng thêm phạm vi nổ +10 m. Lưu ý sát thương vật lý tự bạo của binh sĩ cấp 1 là +100%, mỗi cấp tăng thêm sát thương vật lý +20%. Toàn bộ sát thương nổ cuối cùng chuyển thành sát thương chân thực, không thể bị bất kỳ AC, kháng tính, buff, né tránh hoặc giảm sát thương nào miễn dịch. Sau khi nổ, binh sĩ chết vĩnh viễn.",
@@ -223,33 +223,33 @@
               "9": "Ra lệnh cho 6 binh sĩ bóng tự bạo. Lưu ý phạm vi tự bạo của binh sĩ cấp 1 là 30 m, mỗi cấp tăng thêm phạm vi nổ +25 m. Lưu ý sát thương vật lý tự bạo của binh sĩ cấp 1 là +380%, mỗi cấp tăng thêm sát thương vật lý +50%. Toàn bộ sát thương nổ cuối cùng chuyển thành sát thương chân thực, không thể bị bất kỳ AC, kháng tính, buff, né tránh hoặc giảm sát thương nào miễn dịch. Nếu mục tiêu địch chưa chết, gây choáng 1 vòng. Sau vụ nổ, đất cháy bóng tối kéo dài 1 vòng; kẻ địch bước vào chịu sát thương duy trì bằng 2% HP tối đa của chính chúng. Sau khi nổ, binh sĩ chết vĩnh viễn.",
               "10": "Ra lệnh cho 8 binh sĩ bóng tự bạo. Lưu ý phạm vi tự bạo của binh sĩ cấp 1 là 50 m, mỗi cấp tăng thêm phạm vi nổ +35 m. Lưu ý sát thương vật lý tự bạo của binh sĩ cấp 1 là +480%, mỗi cấp tăng thêm sát thương vật lý +80%. Toàn bộ sát thương nổ cuối cùng chuyển thành sát thương chân thực, không thể bị bất kỳ AC, kháng tính, buff, né tránh hoặc giảm sát thương nào miễn dịch. Nếu mục tiêu địch chưa chết, gây choáng 1 vòng. Sau vụ nổ, đất cháy bóng tối kéo dài 2 vòng; kẻ địch bước vào chịu sát thương duy trì bằng 3% HP tối đa của chính chúng. Sau khi nổ, binh sĩ chết vĩnh viễn."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Chia sẻ cảm giác",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chia sẻ tầm nhìn và cảm giác với binh sĩ bóng.",
             "特殊效果": {
               "1": "Bắt buộc phải thêm vào ô buff. Mỗi lần chiến đấu đều đọc ô buff để làm mới biến; dùng lặp lại không có hiệu lực. Giới hạn chia sẻ là 8 binh sĩ bóng. Toàn bộ binh sĩ bóng nhận tầm nhìn chân thật (có thể nhìn thấu tiềm hành và ảo tượng), có thể chia sẻ tầm nhìn với binh sĩ bóng; bản thân lập tức biết trạng thái của toàn bộ kẻ địch trong lãnh vực (HP, AC, tăng ích/bất lợi). Thời gian buff kéo dài vĩnh viễn."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Uy thế quân chủ",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Phóng thích uy áp, chấn nhiếp và suy yếu kẻ địch trên phạm vi lớn.",
             "特殊效果": {
               "1": "Kẻ địch trong trạng thái Uy thế quân chủ rơi vào sợ hãi 1 vòng, đối diện ảo giác kinh khủng nhất trong lòng. Đồng thời rơi vào hỗn loạn 1 vòng; khi hỗn loạn, chúng sẽ tấn công đồng đội hoặc không phân biệt địch ta.",
               "2": "Kẻ địch trong trạng thái Uy thế quân chủ rơi vào sợ hãi 2 vòng, đối diện ảo giác kinh khủng nhất trong lòng. Đồng thời rơi vào hỗn loạn 2 vòng; khi hỗn loạn, chúng sẽ tấn công đồng đội hoặc không phân biệt địch ta. Ngoài ra còn bị mù 2 vòng, mất tầm nhìn, kiểm định trúng đòn -4.",
               "3": "Kẻ địch trong trạng thái Uy thế quân chủ rơi vào sợ hãi 3 vòng, đối diện ảo giác kinh khủng nhất trong lòng. Đồng thời rơi vào hỗn loạn 3 vòng; khi hỗn loạn, chúng sẽ tấn công đồng đội hoặc không phân biệt địch ta. Ngoài ra còn bị mù 3 vòng, mất tầm nhìn, kiểm định trúng đòn -5, đồng thời chịu tấn công tinh thần. Kẻ địch có nội tâm yếu ớt sẽ vĩnh viễn biến thành kẻ điên và kẻ ngốc chỉ biết nói nhảm."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Hoán đổi bóng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hoán đổi vị trí với binh sĩ bóng.",
             "特殊效果": {
               "1": "Khoảng cách hoán đổi 100 m. Sau khi hoán đổi, tại điểm gốc và vị trí mới đều sinh ra 1 lần chấn động bóng tối, nhận lợi thế kiểm định tấn công. Kỹ năng này giảm ngưỡng bạo kích 4, gây cho kẻ địch xung quanh sát thương (sức tấn công cơ bản * 300%) và làm choáng 1.5 giây.",
@@ -260,13 +260,13 @@
               "6": "Khoảng cách hoán đổi 900 m. Sau khi hoán đổi, tại điểm gốc và vị trí mới đều sinh ra 1 lần chấn động bóng tối, nhận lợi thế kiểm định tấn công. Kỹ năng này giảm ngưỡng bạo kích 8, gây cho kẻ địch xung quanh sát thương (sức tấn công cơ bản * 550%) và làm choáng 6.5 giây.",
               "7": "Khoảng cách hoán đổi 1200 m. Sau khi hoán đổi, tại điểm gốc và vị trí mới đều sinh ra 1 lần chấn động bóng tối, nhận lợi thế kiểm định tấn công. Kỹ năng này giảm ngưỡng bạo kích 8, gây cho kẻ địch xung quanh sát thương (sức tấn công cơ bản * 600%) và làm choáng 8.5 giây."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Dòng lũ bóng tối",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dẫn dắt sức mạnh bóng tối để tấn công phạm vi kéo dài.",
             "特殊效果": {
               "1": "Dẫn dắt sức mạnh bóng tối, triệu hồi dòng lũ bóng tối kéo dài 1 vòng trong khu vực hình quạt trước người, phạm vi 30 m; mỗi vòng gây 1480% sát thương ma pháp cho kẻ địch trong phạm vi. Trong thời gian dẫn, nhận hiệu ứng bá thể 3 giây và có thể tự do di chuyển.",
@@ -275,11 +275,11 @@
               "4": "Dẫn dắt sức mạnh bóng tối, triệu hồi dòng lũ bóng tối kéo dài 2 vòng trong khu vực hình quạt trước người, phạm vi 80 m; mỗi vòng gây 2480% sát thương ma pháp cho kẻ địch trong phạm vi. Trong thời gian dẫn, nhận hiệu ứng bá thể 3 giây và có thể tự do di chuyển.",
               "5": "Dẫn dắt sức mạnh bóng tối, triệu hồi dòng lũ bóng tối kéo dài 3 vòng trong khu vực hình quạt trước người, phạm vi 100 m; mỗi vòng gây 3480% sát thương ma pháp cho kẻ địch trong phạm vi. Khi dòng lũ kết thúc sẽ nổ, gây sát thương cho toàn bộ kẻ địch trong phạm vi, sát thương cuối cùng +300%. Trong thời gian dẫn, nhận hiệu ứng bá thể 3 giây và có thể tự do di chuyển."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Ý chí huyết ảnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Từ khóa máu cận tử theo xác suất chuyển thành cuồng nộ tấn công khát máu. Hai tay biến thành vuốt sắc đỏ sẫm, nhưng thần trí sẽ dần bị ảnh hưởng, trở nên cuồng bạo và đẫm máu; quanh thân tỏa ra huyết ảnh đen đỏ.",
             "特殊效果": {
               "1": "Khi chiến đấu, hai tay biến thành vuốt sắc đỏ sẫm, đôi mắt đỏ tươi. Vuốt đỏ sẫm +100% sát thương vật lý, trúng đòn liên kích +10, nhận 3 tầng [Huyết lục] (mỗi 1 tầng [Huyết lục] AC+2, kiểm định tấn công +2). Mỗi khi hạ sát một mục tiêu nhận 1 tầng [Huyết lục], giới hạn tầng [Huyết lục] là 10. Sau khi hạ sát một mục tiêu có thể tiến hành nuốt sinh mệnh; mỗi mục tiêu chỉ có thể bị nuốt một lần, sau khi nuốt hồi phục HP 5%. Sau khi chiến đấu kết thúc, [Huyết lục] kết thúc.",
@@ -288,11 +288,11 @@
               "4": "Khi chiến đấu, hai tay biến thành vuốt sắc đỏ sẫm, đôi mắt đỏ tươi. Vuốt đỏ sẫm +250% sát thương vật lý, trúng đòn liên kích +20, nhận 3 tầng [Huyết lục] (mỗi 1 tầng [Huyết lục] AC+3, kiểm định tấn công +3). Mỗi khi hạ sát một mục tiêu nhận 1 tầng [Huyết lục], giới hạn tầng [Huyết lục] là 10. Sau khi hạ sát một mục tiêu có thể tiến hành nuốt sinh mệnh; mỗi mục tiêu chỉ có thể bị nuốt một lần, sau khi nuốt hồi phục HP 5%. Sau khi chiến đấu kết thúc, [Huyết lục] kết thúc.",
               "5": "Khi chiến đấu, hai tay biến thành vuốt sắc đỏ sẫm, đôi mắt đỏ tươi. Vuốt đỏ sẫm +300% sát thương vật lý, trúng đòn liên kích +20, nhận 3 tầng [Huyết lục] (mỗi 1 tầng [Huyết lục] AC+5, kiểm định tấn công +5). Mỗi khi hạ sát một mục tiêu nhận 2 tầng [Huyết lục], giới hạn tầng [Huyết lục] là 10. Sau khi hạ sát một mục tiêu có thể tiến hành nuốt sinh mệnh; mỗi mục tiêu chỉ có thể bị nuốt một lần, sau khi nuốt hồi phục HP 10%. Sau khi chiến đấu kết thúc, [Huyết lục] kết thúc."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Cổng bóng tối",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cánh cửa xuyên toa, thiết yếu cho di chuyển đường dài và chạy trốn.",
             "特殊效果": {
               "1": "Kỹ năng này không có hồi chiêu. Triệu hồi một cánh cổng bóng tối; bước vào có thể tùy ý xuyên toa tới bất kỳ nơi nào trong 5000 m. Bỏ qua địa hình khó: lần di chuyển này có thể bỏ qua ảnh hưởng của địa hình khó không phải ma pháp (như bụi rậm, bãi đá vụn).",
@@ -301,14 +301,14 @@
               "4": "Kỹ năng này không có hồi chiêu. Triệu hồi một cánh cổng bóng tối; bước vào có thể tùy ý xuyên toa tới bất kỳ nơi nào trong 20000 m. Bỏ qua địa hình khó: lần di chuyển này có thể bỏ qua ảnh hưởng của địa hình khó không phải ma pháp (như bụi rậm, bãi đá vụn).",
               "5": "Kỹ năng này không có hồi chiêu. Triệu hồi một cánh cổng bóng tối; bước vào có thể tùy ý xuyên toa tới bất kỳ nơi nào trong 50000 m. Bỏ qua địa hình khó: lần di chuyển này có thể bỏ qua ảnh hưởng của địa hình khó không phải ma pháp (như bụi rậm, bãi đá vụn)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Cộng hưởng bóng",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Ta chính là quân đoàn, vạn ảnh quy về một. Liên kết linh hồn giữa Quân Vương Bóng Tối và toàn bộ binh sĩ bóng vượt qua giới hạn chiều không gian, tiến vào trạng thái cộng hưởng tuyệt đối. Trong trạng thái này, quân vương tạm thời trở thành “kỳ điểm duy nhất” của mọi tồn tại bóng; binh sĩ không còn là cá thể độc lập, mà là phần kéo dài và tiếng vọng của ý chí quân vương trong thời không.",
             "特殊效果": {
               "1": "Không có."
@@ -318,8 +318,8 @@
         "觉醒二": [
           {
             "名称": "Bóng tận cùng",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Đây chính là chung cuộc của vạn ảnh. Nó là thể hiện tối hậu của quyền năng Quân Vương Bóng Tối, là một nhát chém do chính pháp tắc bóng tối sau khi được cụ tượng hóa bổ xuống hiện thực. Khi quân vương quyết ý phóng thích kỹ năng này, thứ đã bị khái niệm bóng phán định là phải kết thúc sẽ đối diện với bản chất của kỹ năng: phủ định tồn tại. Nó kéo chính sự tồn tại của mục tiêu vào chiều không gian chung cuộc cấu thành từ bóng tối thuần túy để chôn vùi và hủy diệt. Những thứ trông như sóng xung kích bóng tối thực chất là xé rách quy tắc sinh ra khi ranh giới chiều không gian chung cuộc chồng lên thế giới hiện thực.",
             "特殊效果": {
               "1": "Không có."
@@ -329,8 +329,8 @@
         "觉醒三": [
           {
             "名称": "Dấu ấn quân vương",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Kẻ bị vương kết thúc, toàn bộ khả năng thuộc quá khứ, hiện tại và tương lai của sự tồn tại ấy đều quy về mộ bóng của vương, trở thành gạch đá xây dựng vương quốc vĩnh hằng. Dấu ấn tức là quyền sở hữu. Kỹ năng này không phải bị động trưởng thành cung cấp thuộc tính, mà là quy tắc vị cách định nghĩa bản chất tồn tại của Quân Vương Bóng Tối. Nó mô tả một vương quốc sau khi chết không ngừng mở rộng, cấu thành từ các linh hồn bị chinh phục, cũng như sự phản hồi và gia miện của mộ bóng dành cho quân vương hiện thực.",
             "特殊效果": {
               "1": "Không có."
@@ -656,7 +656,7 @@
       "customTeammate": {
         "enabled": true,
         "name": "Lừa Nhỏ Phát Tài",
-        "gender": "Nam",
+        "gender": "男",
         "race": "Chủng yêu tinh",
         "affinity": 100,
         "oath": true,
@@ -674,9 +674,9 @@
         "equipment": [
           {
             "name": "Vàng khối tự nhiên",
-            "type": "Trang sức",
-            "slot": "Dây chuyền",
-            "quality": "Thần thoại",
+            "type": "首饰",
+            "slot": "项链",
+            "quality": "神话",
             "effect": "Khi bỏ chạy, tốc độ di chuyển +9999%; hiệu quả có thể chia sẻ cho đồng đội xung quanh.",
             "desc": "Thần khí bắt buộc phải có khi chạy trốn, là vật phẩm duy nhất.",
             "bonuses": {
@@ -697,20 +697,20 @@
         "skills": [
           {
             "name": "Lừa ban phát tiền tài",
-            "type": "Đặc biệt",
+            "type": "特殊",
             "effect": "Lừa Nhỏ Phát Tài sẽ ngẫu nhiên đưa cho bạn một hộp quà; điều kiện sử dụng là tiêu hao 10000 đồng tiền chung để mở 1 lần, không giới hạn số lần.",
             "desc": "Lừa Nhỏ Phát Tài sẽ ngẫu nhiên tặng hộp quà cho bạn. Bên trong có thể là đồng tiền chung, vật liệu quý, hoặc vật phẩm từ thế giới khác như Như Ý Kim Cô Bổng, tọa kỵ hiếm, Cửu Chuyển Kim Đan có thể cải tử hoàn sinh, khiên vibranium của Captain America và những vật phẩm dị giới khác; bắt buộc phải thực hiện."
           },
           {
             "name": "May mắn nối tiếp",
-            "type": "Đặc biệt",
+            "type": "特殊",
             "effect": "Khi làm bất kỳ việc gì, xác suất thành công tăng gấp 5 lần; hết hiệu lực sau 1 vòng, thời gian hồi chiêu 3 vòng.",
             "desc": "Vận may bùng nổ, ngồi yên cũng có thể nhặt được tiền; làm việc gì cũng cực kỳ may mắn, xác suất thành công tăng gấp 5 lần."
           }
         ],
         "combo": {
           "name": "Tài duyên từ trời rơi xuống",
-          "type": "Sát thương",
+          "type": "伤害",
           "effect": "Từ trên trời rơi xuống một thỏi nguyên bảo khổng lồ, nặng tới một trăm triệu tấn, lao cực nhanh xuống đập vào kẻ địch, sát thương vật lý +1000%.",
           "desc": "Tài vận từ trời giáng xuống, ùn ùn kéo đến."
         }

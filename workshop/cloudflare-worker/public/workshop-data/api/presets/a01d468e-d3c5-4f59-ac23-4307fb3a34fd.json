@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "a01d468e-d3c5-4f59-ac23-4307fb3a34fd",
+    "ownerId": "1516418651216023615",
+    "ownerName": "KevinCCC",
+    "author": "KevinCCC",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1516418651216023615/a74026413dd440b61544fef141fdc24d.png?size=128",
+    "name": "Bóng Tối Mordor — Talion",
+    "title": "Bóng Tối Mordor — Talion",
+    "intro": "Tham khảo nhân vật chính Talion trong tựa game kinh điển Trung Địa: Bóng Tối Mordor.\n\nHồi nhỏ chơi bị mấy chiêu thức của Talion làm cho mê mẩn vì quá ngầu, mang cảm giác kết hợp giữa Bóng Tối + Sát Thủ Du Hiệp + Vua Pháp Sư, nhưng lại thuộc phe Trật Tự (\n\nỨng chiến linh hoạt bằng kiếm thuật, cung tên, ẩn hành và năng lực u hồn, đánh bại rồi chi phối những cường địch tà ác biến thành hộ vệ và chiến đoàn; không phụ thuộc vào chuỗi liên chiêu cố định, từng bước trưởng thành từ thợ săn quái vật thành Kẻ Hành Bộ Mộ Địa thống ngự quân đoàn bóng tối.\n\nChỉ số khá bảo thủ, cũng không để AI viết quá nhiều thứ cần cộng dồn tầng, vì về sau AI cũng chẳng nhớ nổi (, tổng thể đầu game có thể không quá mạnh, nhưng giữa và cuối game chơi chi phối với triệu hồi quân đoàn khá thú vị, bộ kỹ năng thuộc dạng đa năng (cận chiến, tầm xa, hồi phục, AOE, đẩy lùi v.v. đều có đủ). Tôi thấy nếu chạy với AI thì cái chi phối này dùng khéo là mạnh lắm đấy (ai bảo chỉ chi phối được kẻ địch), người chơi nào đầu óc lanh lợi có thể thử xem.\n\nTrải nghiệm đúng chất game gốc: đầu game một mình bị lũ Orc vây đánh, giữa game đi thu thập Pokémon Orc, cuối game kéo cả đại quân càn quét sạch bên kia",
+    "coverUrl": "/api/presets/a01d468e-d3c5-4f59-ac23-4307fb3a34fd/cover",
+    "className": "Kẻ Hành Bộ Mộ Địa",
+    "race": "Nhân loại",
+    "tags": [
+      "Triệu hồi",
+      "Duy trì",
+      "Bóng tối",
+      "Khống chế",
+      "Du Hiệp"
+    ],
+    "likes": 3,
+    "liked": false,
+    "downloads": 42,
+    "status": "published",
+    "createdAt": "2026-08-17 17:31:54",
+    "updatedAt": "2026-08-18 07:04:50",
+    "lastLikedAt": "2026-10-19 23:59:02",
+    "lastDownloadedAt": "2026-11-23 23:55:40",
+    "activityAt": "2026-11-23 23:55:40",
+    "presetData": {
+      "name": "Talion",
+      "class": "Kẻ Hành Bộ Mộ Địa",
+      "customClassName": "Kẻ Hành Bộ Mộ Địa",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Nhân loại"
+      },
+      "customClassStyle": "Kẻ Hành Bộ Mộ Địa là một chiến binh đa năng kết hợp võ kỹ Du Hiệp Gondor với sức mạnh u hồn. Talion có thể dùng trường kiếm giao chiến trực diện, trường cung bắn tỉa tầm xa, dao găm ẩn hành săn giết, đồng thời mượn sức mạnh u hồn của Celebrimbor để cảm nhận, hấp thụ, dịch chuyển bóng tối, khống chế diện rộng và chi phối tinh thần. Nghề nghiệp này không có chuỗi liên chiêu cố định hay vòng lặp tài nguyên bắt buộc duy trì, mỗi kỹ năng đều có thể độc lập giải quyết các tình huống chiến trường khác nhau. Có thể thử chi phối trực tiếp kẻ địch thường; kẻ địch tinh nhuệ bắt buộc phải bị trọng thương, khống chế, sợ hãi hoặc chủ động đầu hàng trước; Thủ lĩnh và nhân vật cấp cốt truyện trừ khi quy tắc thế giới cho phép rõ ràng, nếu không thì không thể bị chi phối vĩnh viễn chỉ bằng một kỹ năng. Khi cấp bậc tăng lên, Talion dần trưởng thành từ thợ săn đơn độc thành Lãnh Chúa Bóng Tối có thể hiệu triệu kẻ đi theo, thống ngự quân đoàn và cuối cùng nắm giữ sức mạnh tử vong.",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/a01d468e-d3c5-4f59-ac23-4307fb3a34fd/file"
+  }
+}

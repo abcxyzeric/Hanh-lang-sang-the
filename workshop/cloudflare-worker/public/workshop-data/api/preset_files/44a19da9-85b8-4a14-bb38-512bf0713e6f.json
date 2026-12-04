@@ -9,7 +9,7 @@
     "updatedAt": 1774553046576,
     "data": {
       "name": "Peter Witzel",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới thành phố vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Võ sĩ Jedi",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Võ sĩ Jedi",
       "customClassStyle": "Võ sĩ Jedi cuối cùng, dùng Thần lực điều khiển vật thể, đẩy lùi hoặc kéo kẻ địch, tiên đoán tương lai, dựa vào kiếm thuật tinh xảo để dùng kiếm ánh sáng giết địch và thu hoạch chiến trường.",
       "customClassWeapon": "Kiếm ánh sáng/Thần lực",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Đẩy Thần Lực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Võ sĩ Jedi duỗi bàn tay, phóng ra một luồng xung kích Thần lực mạnh mẽ, đẩy kẻ địch phía trước ra xa và làm chúng mất thăng bằng. Nếu kẻ địch bị đẩy văng đâm vào tường hoặc chướng ngại vật khác, chúng sẽ chịu thêm xung kích. Đây là thủ đoạn khống chế mở đầu cơ bản nhất của võ sĩ Jedi, tạo khoảng cách an toàn và cửa sổ tấn công cho những đòn chém kiếm ánh sáng tiếp theo.",
             "特殊效果": {
               "1": "Đẩy lùi 1 mục tiêu phía trước 1 ô; mục tiêu thực hiện miễn trừ Sức mạnh, thất bại sẽ nhận trạng thái [Mất Thăng Bằng] 1 vòng ([Mất Thăng Bằng]: AC -1).",
@@ -55,11 +55,11 @@
               "14": "Đẩy lùi mọi mục tiêu trong phạm vi rộng 3 ô phía trước 4 ô; mục tiêu thực hiện miễn trừ Sức mạnh, thất bại sẽ nhận [Mất Thăng Bằng] 3 vòng ([Mất Thăng Bằng]: AC -3); nếu đâm vào chướng ngại vật, sát thương cuối cùng +35% và [Ngã Xuống] 1 vòng; khi đâm vào kẻ địch khác, kẻ bị va cũng thực hiện miễn trừ Sức mạnh, thất bại sẽ [Mất Thăng Bằng] 2 vòng và chịu sát thương văng tóe bằng 50% đòn này.",
               "15": "Đẩy lùi mọi mục tiêu trong phạm vi rộng 3 ô phía trước 4 ô; mục tiêu thực hiện miễn trừ Sức mạnh, thất bại sẽ nhận [Mất Thăng Bằng] 3 vòng ([Mất Thăng Bằng]: AC -3); nếu đâm vào chướng ngại vật, sát thương cuối cùng +40% và [Ngã Xuống] 2 vòng; khi đâm vào kẻ địch khác, kẻ bị va cũng thực hiện miễn trừ Sức mạnh, thất bại sẽ [Mất Thăng Bằng] 2 vòng và chịu sát thương văng tóe bằng 60% đòn này; mục tiêu bị đẩy bay để lại địa hình [Dư Ba Thần Lực] 1 ô trên đường đi (kéo dài 2 vòng, kẻ địch đi qua có tốc độ -1 ô)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Đâm Kiếm Ánh Sáng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Võ sĩ Jedi lao tới bằng bước chân nhanh nhẹn, đâm kiếm ánh sáng vào yếu huyệt kẻ địch. Đây là kỹ năng cận chiến cơ bản nhất của võ sĩ Jedi, chuẩn xác và hiệu quả, đặc biệt chí mạng với kẻ địch đang mất thăng bằng. Cú đâm sắc bén xuyên thủng phòng tuyến của kẻ địch như tia chớp.",
             "特殊效果": {
               "1": "Lao tới phía trước 1 ô và thực hiện một lần đâm vào mục tiêu; nếu mục tiêu đang [Mất Thăng Bằng], kiểm định trúng đòn +1.",
@@ -78,11 +78,11 @@
               "14": "Lao tới phía trước 4 ô và thực hiện một lần đâm vào mục tiêu; nếu mục tiêu đang [Mất Thăng Bằng], kiểm định trúng đòn +3, sát thương cuối cùng +35%; phạm vi bạo kích mở rộng thành 18-20; khi bạo kích áp đặt [Dấu Ấn Thần Lực] 2 vòng, đồng thời sau cú đâm có thể lập tức lùi 1 ô.",
               "15": "Lao tới phía trước 4 ô và thực hiện một lần đâm vào mục tiêu; nếu mục tiêu đang [Mất Thăng Bằng], kiểm định trúng đòn +4, sát thương cuối cùng +40%; phạm vi bạo kích mở rộng thành 18-20; khi bạo kích áp đặt [Dấu Ấn Thần Lực] 3 vòng, đồng thời sau cú đâm có thể lập tức lùi 1 ô. Nếu mục tiêu đồng thời đang [Mất Thăng Bằng] và có [Dấu Ấn Thần Lực], đòn này nhận lợi thế trúng đòn."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Cảm Nhận Thần Lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Võ sĩ Jedi nhắm mắt ngưng thần, dùng Thần lực cảm nhận chuyển động của vạn vật xung quanh. Trên chiến trường, sát ý của từng kẻ địch và mỗi đòn công kích sắp tới đều hiện rõ trong Thần lực đến từng chi tiết. Khả năng tiên tri này ban cho võ sĩ Jedi năng lực né tránh và phản kích siêu phàm, là cốt lõi của chiến thuật phòng thủ phản công.",
             "特殊效果": {
               "1": "Nhận hiệu quả [Cảm Nhận Thần Lực], kéo dài 2 vòng: AC +1.",
@@ -101,13 +101,13 @@
               "14": "Nhận hiệu quả [Cảm Nhận Thần Lực], kéo dài 6 vòng: AC +3; miễn trừ Nhanh nhẹn +3; kiểm định trúng đòn lên mục tiêu [Mất Thăng Bằng] hoặc [Dấu Ấn Thần Lực] +3; khi bị công kích nhưng đối phương trượt, có thể dùng phản ứng di chuyển 2 ô về phía kẻ công kích và thực hiện một lần công kích chớp thời cơ.",
               "15": "Nhận hiệu quả [Cảm Nhận Thần Lực], kéo dài 6 vòng: AC +4; miễn trừ Nhanh nhẹn +3; kiểm định trúng đòn lên mục tiêu [Mất Thăng Bằng] hoặc [Dấu Ấn Thần Lực] +3; khi bị công kích nhưng đối phương trượt, có thể dùng phản ứng di chuyển 2 ô về phía kẻ công kích và thực hiện một lần công kích chớp thời cơ; trong thời gian kéo dài, miễn nhiễm [Mù Lòa] và lợi thế trúng đòn của kẻ địch [Vô Hình]."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Ném Kiếm Ánh Sáng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Võ sĩ Jedi ném kiếm ánh sáng ra, thanh kiếm dưới sự dẫn dắt của Thần lực vạch thành một đường cong chém cắt mọi thứ trên quỹ đạo, cuối cùng quay về tay. Những kẻ địch mất thăng bằng bị Đẩy Thần Lực hất văng chính là mục tiêu hoàn hảo của lưỡi kiếm xoay này. Kẻ địch trên đường bay của kiếm nếu mang Dấu Ấn Thần Lực sẽ dẫn phát xung kích dây chuyền do cộng hưởng Thần lực.",
             "特殊效果": {
               "1": "Kiếm ánh sáng bay thẳng 3 ô rồi quay về, gây một lần chém lên mọi kẻ địch trên đường đi; nếu mục tiêu đang [Mất Thăng Bằng], kiểm định trúng đòn +1.",
@@ -126,11 +126,11 @@
               "14": "Kiếm ánh sáng bay thẳng 6 ô rồi quay về, gây một lần chém lên mọi kẻ địch trên đường đi; nếu mục tiêu đang [Mất Thăng Bằng], kiểm định trúng đòn +3, sát thương cuối cùng +35%; khi trúng mục tiêu có [Dấu Ấn Thần Lực], thêm 1 lần kiểm định sát thương (tính theo 90% sát thương), đồng thời khuếch tán dấu ấn sang mọi kẻ địch chưa bị đánh dấu trong phạm vi 2 ô quanh mục tiêu đó; khi kiếm ánh sáng quay về, gây thêm một lần chém thứ hai bằng 50% sát thương lên mọi kẻ địch trên đường.",
               "15": "Kiếm ánh sáng bay thẳng 6 ô rồi quay về, gây một lần chém lên mọi kẻ địch trên đường đi; nếu mục tiêu đang [Mất Thăng Bằng], kiểm định trúng đòn +4, sát thương cuối cùng +40%; khi trúng mục tiêu có [Dấu Ấn Thần Lực], thêm 1 lần kiểm định sát thương (tính theo 100% sát thương), đồng thời khuếch tán dấu ấn sang mọi kẻ địch chưa bị đánh dấu trong phạm vi 2 ô quanh mục tiêu đó; khi kiếm ánh sáng quay về, gây thêm một lần chém thứ hai bằng 60% sát thương lên mọi kẻ địch trên đường. Nếu mục tiêu đồng thời đang [Mất Thăng Bằng] + [Dấu Ấn Thần Lực], đòn cuối khiến mục tiêu thực hiện miễn trừ Cảm nhận; thất bại sẽ [Choáng Váng] 1 vòng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Kéo Bằng Thần Lực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Võ sĩ Jedi mở bàn tay, dùng Thần lực nắm lấy kẻ địch ở xa và kéo chúng về dưới chân mình. Kẻ bị kéo không thể giữ thăng bằng dưới tác động của Thần lực mạnh mẽ, như bị một bàn tay khổng lồ vô hình lôi về vực sâu. Gom những kẻ địch phân tán vào phạm vi sát thương của kiếm ánh sáng, tạo bãi thu hoạch hoàn hảo cho các kỹ năng phạm vi như Trảm Gió Lốc.",
             "特殊效果": {
               "1": "Chọn 1 mục tiêu trong phạm vi 3 ô, kéo mục tiêu tới cạnh bạn 1 ô; mục tiêu thực hiện miễn trừ Sức mạnh, thất bại sẽ nhận [Mất Thăng Bằng] 1 vòng.",
@@ -149,22 +149,22 @@
               "14": "Chọn 4 mục tiêu trong phạm vi 6 ô, kéo chúng tới cạnh bạn 1 ô; mục tiêu thực hiện miễn trừ Sức mạnh, thất bại sẽ nhận [Mất Thăng Bằng] 3 vòng và kèm [Dấu Ấn Thần Lực] 2 vòng; sát thương cuối cùng +30%; mục tiêu bị kéo trong vòng này không thể thực hiện công kích chớp thời cơ và tốc độ di chuyển -2 ô kéo dài 1 vòng.",
               "15": "Chọn 4 mục tiêu trong phạm vi 7 ô, kéo chúng tới cạnh bạn 1 ô; mục tiêu thực hiện miễn trừ Sức mạnh, thất bại sẽ nhận [Mất Thăng Bằng] 3 vòng và kèm [Dấu Ấn Thần Lực] 3 vòng; sát thương cuối cùng +35%; mục tiêu bị kéo trong vòng này và vòng sau không thể thực hiện công kích chớp thời cơ, tốc độ di chuyển -2 ô kéo dài 2 vòng; mục tiêu cỡ lớn trở xuống chịu bất lợi miễn trừ."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Tín Niệm Thần Lực",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Liên kết sâu giữa võ sĩ Jedi và Thần lực ban cho họ tín niệm không thể lay chuyển. Trong chiến đấu, Thần lực tự nhiên chảy qua từng nhát kiếm và từng bước di chuyển của võ sĩ Jedi, khiến họ có thể theo bản năng để lại dấu ấn của Thần lực trong đòn công kích và rút trực giác chiến đấu từ dòng chảy Thần lực. Tín niệm này là nền móng cho mọi sức mạnh của võ sĩ Jedi.",
             "特殊效果": {
               "1": "Tăng ích vĩnh viễn: khi công kích cận chiến của bạn bạo kích, tự động áp đặt [Dấu Ấn Thần Lực] 2 vòng lên mục tiêu ([Dấu Ấn Thần Lực]: khi mục tiêu bị đánh dấu chịu công kích của bạn, sát thương cuối cùng +10%; miễn trừ Cảm nhận của mục tiêu bị đánh dấu -1). Mỗi vòng, lần công kích cận chiến đầu tiên của bạn khi trúng sẽ hồi sinh mệnh bằng trị số điều chỉnh Cảm nhận của bạn (tối thiểu 1 điểm). Bạn miễn nhiễm hiệu quả [Sợ Hãi]."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Trảm Gió Lốc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Võ sĩ Jedi lấy bản thân làm trục, xoay kiếm ánh sáng thành một vòng cung chói mắt, chém cắt toàn bộ kẻ địch xung quanh. Khi Kéo Bằng Thần Lực gom kẻ địch về bên cạnh, chính là thời khắc Trảm Gió Lốc phát huy uy lực. Với kẻ địch bị Dấu Ấn Thần Lực đánh dấu, dấu ấn sẽ cộng hưởng khi lưỡi sáng quét qua, dẫn phát sóng xung kích bổ sung.",
             "特殊效果": {
               "1": "Gây một lần chém phạm vi lên mọi kẻ địch trong phạm vi 1 ô xung quanh; khi trúng 2 mục tiêu trở lên, sát thương cuối cùng +5%.",
@@ -178,11 +178,11 @@
               "9": "Gây hai đoạn chém phạm vi lên mọi kẻ địch trong phạm vi 2 ô xung quanh, đoạn thứ hai tính theo 80% sát thương; khi trúng 3 mục tiêu trở lên, sát thương cuối cùng +30%; khi trúng mục tiêu có [Dấu Ấn Thần Lực], thêm 1 lần xung kích Thần lực gây 80% sát thương, đồng thời tiêu hao dấu ấn khiến mục tiêu [Mất Thăng Bằng] 2 vòng.",
               "10": "Gây ba đoạn chém phạm vi lên mọi kẻ địch trong phạm vi 2 ô xung quanh, hai đoạn sau mỗi đoạn tính theo 70% sát thương; khi trúng 3 mục tiêu trở lên, sát thương cuối cùng +35%; khi trúng mục tiêu có [Dấu Ấn Thần Lực], thêm 1 lần xung kích Thần lực gây 80% sát thương, đồng thời tiêu hao dấu ấn khiến mục tiêu [Mất Thăng Bằng] 2 vòng và bị đẩy lùi 1 ô."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Đỡ Kiếm Ánh Sáng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Võ sĩ Jedi đưa kiếm ánh sáng chắn ngang trước người, dùng Thần lực khuếch đại giác quan để dự đoán quỹ đạo đòn đánh sắp tới, dùng lưỡi sáng lệch hướng từng đòn một cách chuẩn xác. Trong tư thế đỡ, võ sĩ Jedi như sự tĩnh lặng giữa tâm bão, chờ khoảnh khắc đối thủ lộ sơ hở rồi phát động phản kích chí mạng. Đây là tư thế phòng thủ phản công tiêu biểu của võ sĩ Jedi.",
             "特殊效果": {
               "1": "Vào tư thế [Đỡ Kiếm Ánh Sáng], kéo dài 2 vòng: AC +2; có thể dùng phản ứng triệt tiêu sát thương của 1 lần công kích cận chiến.",
@@ -196,11 +196,11 @@
               "9": "Vào tư thế [Đỡ Kiếm Ánh Sáng], kéo dài 4 vòng: AC +4; mỗi vòng có thể dùng phản ứng triệt tiêu sát thương của 1 lần công kích cận chiến hoặc tầm xa; sau khi đỡ thành công, kiểm định trúng đòn lên kẻ công kích +2 kéo dài 2 vòng, đồng thời có thể lập tức di chuyển 1 ô và áp đặt [Dấu Ấn Thần Lực] 1 vòng lên kẻ công kích; khi đỡ công kích tầm xa, phản xạ vật phóng về kẻ công kích (gây 50% sát thương gốc).",
               "10": "Vào tư thế [Đỡ Kiếm Ánh Sáng], kéo dài 4 vòng: AC +4; mỗi vòng có thể dùng phản ứng triệt tiêu sát thương của 2 lần công kích cận chiến hoặc tầm xa; sau khi đỡ thành công, kiểm định trúng đòn lên kẻ công kích +3 kéo dài 2 vòng, đồng thời có thể lập tức di chuyển 2 ô và áp đặt [Dấu Ấn Thần Lực] 2 vòng lên kẻ công kích; khi đỡ công kích tầm xa, phản xạ vật phóng về kẻ công kích (gây 60% sát thương gốc); trong thời gian tư thế, miễn nhiễm [Sợ Hãi] và [Mê Hoặc]."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Nhảy Thần Lực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Võ sĩ Jedi dùng Thần lực cường hóa hai chân, nhảy vút lên cao rồi lao xuống từ không trung, chém sâu kiếm ánh sáng vào mặt đất. Sóng xung kích tại điểm rơi lan ra bốn phía, làm rung chuyển mọi thứ xung quanh. Sau khi Kéo Bằng Thần Lực gom địch rồi bật nhảy chém xuống, đây là thủ đoạn tấn công từ không trung tiêu biểu của võ sĩ Jedi, một kiếm đánh tản cụm địch bị gom lại.",
             "特殊效果": {
               "1": "Nhảy tới vị trí mục tiêu trong phạm vi 3 ô, gây một lần chém xuống mọi kẻ địch trong phạm vi 1 ô quanh điểm rơi; mục tiêu thực hiện miễn trừ Nhanh nhẹn, thất bại sẽ [Ngã Xuống] 1 vòng.",
@@ -214,13 +214,13 @@
               "9": "Nhảy tới vị trí mục tiêu trong phạm vi 6 ô, gây một lần chém xuống mọi kẻ địch trong phạm vi 2 ô quanh điểm rơi; mục tiêu thực hiện miễn trừ Nhanh nhẹn, thất bại sẽ [Ngã Xuống] 2 vòng; sát thương cuối cùng +25%; nếu mục tiêu đang [Mất Thăng Bằng], lần miễn trừ này chịu bất lợi; mục tiêu có [Dấu Ấn Thần Lực] tại điểm rơi chịu thêm sát thương cuối cùng +15% và bị đẩy lùi 1 ô.",
               "10": "Nhảy tới vị trí mục tiêu trong phạm vi 6 ô, gây một lần chém xuống mọi kẻ địch trong phạm vi 2 ô quanh điểm rơi; mục tiêu thực hiện miễn trừ Nhanh nhẹn, thất bại sẽ [Ngã Xuống] 2 vòng; sát thương cuối cùng +30%; nếu mục tiêu đang [Mất Thăng Bằng], lần miễn trừ này chịu bất lợi và thời lượng [Ngã Xuống] +1 vòng; mục tiêu có [Dấu Ấn Thần Lực] tại điểm rơi chịu thêm sát thương cuối cùng +20% và bị đẩy lùi 1 ô; miễn nhiễm công kích chớp thời cơ trong quá trình nhảy."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Bão Lưỡi Kiếm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Võ sĩ Jedi phóng thích toàn bộ Thần lực trong cơ thể để gia trì lên kiếm ánh sáng, hóa thành một cơn bão lưỡi kiếm sắc bén. Quỹ đạo kiếm ánh sáng đan thành lưới chém kín kẽ trong không trung, bất cứ kẻ địch nào rơi vào đều bị bóc xé vô tình. Sau khi dùng Kéo Bằng Thần Lực gom quái và dùng Dấu Ấn Thần Lực đánh dấu mục tiêu, Bão Lưỡi Kiếm là thủ đoạn bộc phát quần thể và thu hoạch hoàn hảo nhất.",
             "特殊效果": {
               "1": "Thực hiện ba đoạn chém liên tục lên mọi kẻ địch trong phạm vi 2 ô xung quanh, hai đoạn sau mỗi đoạn tính theo 70% sát thương; nếu mục tiêu có [Dấu Ấn Thần Lực], sát thương cuối cùng của mỗi đoạn chém +10%.",
@@ -231,11 +231,11 @@
               "6": "Thực hiện bốn đoạn chém liên tục lên mọi kẻ địch trong phạm vi 2 ô xung quanh, ba đoạn sau mỗi đoạn tính theo 75% sát thương; nếu mục tiêu có [Dấu Ấn Thần Lực], sát thương cuối cùng của mỗi đoạn chém +20%; nếu mục tiêu đồng thời đang [Mất Thăng Bằng] + [Dấu Ấn Thần Lực], mỗi đoạn chém thêm sát thương cuối cùng +10%; khi đòn cuối trúng, khiến mục tiêu thực hiện miễn trừ Sức mạnh, thất bại sẽ bị đẩy lùi 1 ô và [Mất Thăng Bằng] 2 vòng.",
               "7": "Thực hiện năm đoạn chém liên tục lên mọi kẻ địch trong phạm vi 3 ô xung quanh, bốn đoạn sau mỗi đoạn tính theo 70% sát thương; nếu mục tiêu có [Dấu Ấn Thần Lực], sát thương cuối cùng của mỗi đoạn chém +25%; nếu mục tiêu đồng thời đang [Mất Thăng Bằng] + [Dấu Ấn Thần Lực], mỗi đoạn chém thêm sát thương cuối cùng +15%; đòn cuối tiêu hao toàn bộ [Dấu Ấn Thần Lực], mỗi tầng dấu ấn bị tiêu hao thêm 1 lần trảm bạo phá Thần lực gây 100% sát thương, đồng thời khiến mục tiêu thực hiện miễn trừ Thể chất, thất bại sẽ [Choáng Váng] 1 vòng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Cộng Hưởng Thần Lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Võ sĩ Jedi ngưng tụ ý niệm, phóng một xung Thần lực ra xung quanh, cộng hưởng với toàn bộ mục tiêu mang Dấu Ấn Thần Lực trên chiến trường. Cộng hưởng khiến Dấu Ấn Thần Lực sinh phản ứng dây chuyền, tạo liên kết Thần lực giữa các kẻ địch bị đánh dấu; bất cứ một mục tiêu dấu ấn nào chịu thương tổn, vết thương đó sẽ truyền qua liên kết tới các mục tiêu dấu ấn khác. Đây là thủ đoạn bố cục then chốt để đan những Dấu Ấn Thần Lực rời rạc thành cạm bẫy chí mạng.",
             "特殊效果": {
               "1": "Phóng xung Thần lực, áp đặt [Dấu Ấn Thần Lực] 2 vòng lên mọi kẻ địch chưa mang [Dấu Ấn Thần Lực] trong phạm vi 3 ô xung quanh. Kẻ địch đã có [Dấu Ấn Thần Lực] thì thời lượng dấu ấn +1 và nhận trạng thái [Thần Lực Dâng Trào] kéo dài 3 vòng: khi bất kỳ mục tiêu [Thần Lực Dâng Trào] nào chịu sát thương, các mục tiêu [Thần Lực Dâng Trào] khác chịu sát thương cộng hưởng bằng 10% sát thương đó.",
@@ -246,11 +246,11 @@
               "6": "Phóng xung Thần lực, áp đặt [Dấu Ấn Thần Lực] 4 vòng lên mọi kẻ địch chưa mang [Dấu Ấn Thần Lực] trong phạm vi 5 ô xung quanh. Kẻ địch đã có [Dấu Ấn Thần Lực] thì thời lượng dấu ấn +2 và nhận [Thần Lực Dâng Trào] 4 vòng: khi bất kỳ mục tiêu [Thần Lực Dâng Trào] nào chịu sát thương, các mục tiêu [Thần Lực Dâng Trào] khác chịu sát thương cộng hưởng bằng 25% sát thương đó; mục tiêu có [Thần Lực Dâng Trào] bị AC -2.",
               "7": "Phóng xung Thần lực, áp đặt [Dấu Ấn Thần Lực] 5 vòng lên mọi kẻ địch chưa mang [Dấu Ấn Thần Lực] trong phạm vi 5 ô xung quanh. Kẻ địch đã có [Dấu Ấn Thần Lực] thì thời lượng dấu ấn +3 và nhận [Thần Lực Dâng Trào] 5 vòng: khi bất kỳ mục tiêu [Thần Lực Dâng Trào] nào chịu sát thương, các mục tiêu [Thần Lực Dâng Trào] khác chịu sát thương cộng hưởng bằng 30% sát thương đó; mục tiêu có [Thần Lực Dâng Trào] bị AC -4. Mỗi khi có mục tiêu [Thần Lực Dâng Trào] bị đánh bại, dấu ấn của mục tiêu đó nổ tản ra, áp đặt [Thần Lực Dâng Trào] 2 vòng lên mọi kẻ địch trong phạm vi 1 ô xung quanh."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Trảm Xử Hình",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Võ sĩ Jedi giơ cao kiếm ánh sáng, rót toàn bộ Thần lực vào mũi kiếm, dùng một nhát chém từ trên trời giáng xuống để tuyên cáo kết cục của kẻ địch. Nhát chém này chứa đựng tín niệm chính nghĩa của võ sĩ Jedi, đặc biệt chí mạng với kẻ địch đã suy yếu và mang Dấu Ấn Thần Lực. Khoảnh khắc kiếm ánh sáng rơi xuống, Dấu Ấn Thần Lực cộng hưởng với lưỡi kiếm rồi sụp vỡ hoàn toàn, phóng ra sức mạnh hủy diệt. Trước tiên dùng Cộng Hưởng Thần Lực phủ đầy dấu ấn, sau đó dùng Trảm Xử Hình để kết liễu.",
             "特殊效果": {
               "1": "Gây một lần trọng trảm lên đơn mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 50%, sát thương cuối cùng +15%.",
@@ -261,13 +261,13 @@
               "6": "Gây một lần trọng trảm lên đơn mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 50%, sát thương cuối cùng +50%; nếu mục tiêu có [Dấu Ấn Thần Lực], thêm sát thương cuối cùng +25%; sau khi trúng, tiêu hao [Dấu Ấn Thần Lực], khiến hiệu quả trị liệu của mục tiêu giảm một nửa trong 3 vòng và không thể thực hiện phản ứng 1 vòng; nếu mục tiêu đồng thời đang [Mất Thăng Bằng], kiểm định trúng đòn nhận lợi thế.",
               "7": "Gây một lần trọng trảm lên đơn mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 50%, sát thương cuối cùng +60%; nếu mục tiêu đồng thời có [Dấu Ấn Thần Lực] + [Mất Thăng Bằng], thêm 1 lần kết toán sát thương và khiến mục tiêu thực hiện miễn trừ Thể chất, thất bại sẽ [Choáng Váng] 1 vòng, hiệu quả trị liệu giảm một nửa 3 vòng và không thể thực hiện phản ứng 1 vòng. Nếu chỉ thỏa một trong hai điều kiện, vẫn lần lượt nhận sát thương cuối cùng +30% hoặc lợi thế trúng đòn."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Minh Tưởng Thần Lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trong kẽ hở chiến đấu, võ sĩ Jedi chìm vào minh tưởng tầng sâu của Thần lực, ngắn ngủi thiết lập kết nối trực tiếp với bản nguyên Thần lực. Sau khi minh tưởng kết thúc, thân thể và tinh thần đều đạt trạng thái đỉnh phong. Cảm nhận chuyển động của vạn vật, mỗi nhát chém kiếm ánh sáng đều chứa ý chí của Thần lực. Đây là nghi thức chuẩn bị trước khi bước vào vòng bộc phát cuối cùng.",
             "特殊效果": {
               "1": "Tiến vào trạng thái [Minh Tưởng Thần Lực], vòng này nhận giảm sát thương 80% và từ bỏ động tác công kích; sau khi vòng sau bắt đầu, nhận [Hoàn Tất Minh Tưởng], hiệu quả kéo dài 3 vòng: kiểm định trúng đòn +1, sát thương cuối cùng +10%.",
@@ -276,11 +276,11 @@
               "4": "Tiến vào trạng thái [Minh Tưởng Thần Lực], vòng này nhận giảm sát thương 95% và từ bỏ động tác công kích; sau khi vòng sau bắt đầu, nhận hiệu quả [Hoàn Tất Minh Tưởng] kéo dài 4 vòng: kiểm định trúng đòn +2, sát thương cuối cùng +20%; đầu mỗi vòng hồi 10% sinh mệnh tối đa.",
               "5": "Tiến vào trạng thái [Minh Tưởng Thần Lực], vòng này nhận giảm sát thương 99% và từ bỏ động tác công kích; sau khi vòng sau bắt đầu, nhận hiệu quả [Hoàn Tất Minh Tưởng] kéo dài 4 vòng: kiểm định trúng đòn +4, sát thương cuối cùng +25%; đầu mỗi vòng hồi 15% sinh mệnh tối đa; trong thời gian minh tưởng, miễn nhiễm khống chế cắt ngang."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Phán Quyết Thần Lực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ở trạng thái đỉnh phong sau Minh Tưởng Thần Lực, võ sĩ Jedi phóng thích trảm kích tối hậu: kiếm ánh sáng hóa thành một vòng cung Thần lực trắng thuần, quét ngang cả chiến trường. Đòn này mang ý chí phán quyết của Thần lực, thanh toán tối hậu mọi mục tiêu bị Dấu Ấn Thần Lực đánh dấu. Dấu ấn triệt để nổ tung trong khoảnh khắc ánh kiếm lướt qua, xung kích Thần lực giáng xuống như búa phán quyết. Phóng thích trong cửa sổ đỉnh phong sau minh tưởng để hoàn tất lần thu hoạch tối hậu của toàn bộ chuỗi liên kết.",
             "特殊效果": {
               "1": "Gây một lần trảm kích tối hậu lên mọi kẻ địch trong phạm vi hình nón 4 ô phía trước; nếu mục tiêu có [Dấu Ấn Thần Lực], sát thương cuối cùng +20%.",
@@ -289,11 +289,11 @@
               "4": "Gây một lần trảm kích tối hậu lên mọi kẻ địch trong phạm vi hình nón 5 ô phía trước; nếu mục tiêu có [Dấu Ấn Thần Lực], sát thương cuối cùng +40%; tiêu hao [Dấu Ấn Thần Lực], mục tiêu bị tiêu hao dấu ấn thực hiện miễn trừ Cảm nhận, thất bại sẽ [Sợ Hãi] 2 vòng; nếu phóng thích khi đang trong trạng thái [Hoàn Tất Minh Tưởng], thêm 1 lần kết toán sát thương và phạm vi bạo kích mở rộng thành 18-20.",
               "5": "Gây một lần trảm kích tối hậu lên mọi kẻ địch trong phạm vi hình nón 6 ô phía trước; nếu mục tiêu có [Dấu Ấn Thần Lực], sát thương cuối cùng +50%, tiêu hao toàn bộ [Dấu Ấn Thần Lực], mỗi tầng bị tiêu hao thêm 1 lần bạo phá Thần lực gây 60% sát thương. Mục tiêu bị tiêu hao dấu ấn thực hiện miễn trừ Cảm nhận, thất bại sẽ [Sợ Hãi] 2 vòng và AC -3 kéo dài 2 vòng; nếu phóng thích khi đang trong trạng thái [Hoàn Tất Minh Tưởng], thêm 1 lần kết toán sát thương và phạm vi bạo kích mở rộng thành 17-20; khi trúng 3 mục tiêu trở lên, hồi 20% sinh mệnh tối đa."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Kiếm Thuật Shii-Cho",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Võ sĩ Jedi thi triển kiếm thuật tối hậu Shii-Cho, truyền thừa từ Thánh Điện Jedi cổ xưa. Bộ kiếm thuật này dung hợp tinh túy của mọi hình thức kiếm ánh sáng, liên tục vung ra hàng chục nhát chém với tốc độ khó tin, mỗi nhát đều chuẩn xác đánh vào yếu huyệt mục tiêu. Kiếm ánh sáng trong tay hóa thành dòng sáng nối liền không dứt, bao phủ hoàn toàn kẻ địch trong cơn bão chém. Đây là cảnh giới chí cao của kiếm thuật Jedi.",
             "特殊效果": {
               "1": "Thực hiện năm đoạn liên trảm cực tốc lên một mục tiêu đơn thể, bốn đoạn sau mỗi đoạn tính theo 60% sát thương; mỗi đoạn trúng sẽ mở rộng phạm vi bạo kích thêm 1 điểm (cộng dồn, đoạn đầu bình thường).",
@@ -302,14 +302,14 @@
               "4": "Thực hiện sáu đoạn liên trảm cực tốc lên một mục tiêu đơn thể, năm đoạn sau mỗi đoạn tính theo 65% sát thương; mỗi đoạn trúng sẽ mở rộng phạm vi bạo kích thêm 1 điểm (cộng dồn, đoạn đầu bình thường); nếu mục tiêu có [Dấu Ấn Thần Lực], mỗi đoạn thêm sát thương cuối cùng +10%; đòn cuối khiến mục tiêu thực hiện miễn trừ Thể chất, thất bại sẽ [Mất Thăng Bằng] 2 vòng.",
               "5": "Thực hiện bảy đoạn liên trảm cực tốc lên một mục tiêu đơn thể, sáu đoạn sau mỗi đoạn tính theo 65% sát thương; mỗi đoạn trúng sẽ mở rộng phạm vi bạo kích thêm 1 điểm (cộng dồn, đoạn đầu bình thường, phạm vi bạo kích thấp nhất có thể tới 14-20); nếu mục tiêu có [Dấu Ấn Thần Lực], mỗi đoạn thêm sát thương cuối cùng +15%; đòn cuối khiến mục tiêu thực hiện miễn trừ Thể chất, thất bại sẽ [Choáng Váng] 1 vòng và [Mất Thăng Bằng] 2 vòng; khi bất kỳ đoạn nào bạo kích, tự động áp đặt [Dấu Ấn Thần Lực] 2 vòng lên mục tiêu; nếu phóng thích khi đang trong trạng thái [Hoàn Tất Minh Tưởng], đoạn đầu lập tức nhận lợi thế trúng đòn."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Thức Tỉnh Bậc Thầy Jedi",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Liên kết giữa võ sĩ Jedi và Thần lực đạt tới độ sâu chưa từng có, thức tỉnh thành bậc thầy Jedi chân chính. Thần lực tuôn chảy trong cơ thể như dòng lũ, kiếm ánh sáng trong tay như có ý chí riêng. Từ khoảnh khắc này, mỗi lần vung kiếm đều gánh theo lịch sử của Hội Jedi.",
             "特殊效果": {
               "1": "Chỉ có thể sử dụng khi sinh mệnh thấp hơn 10%. Sau khi thức tỉnh, nhận trạng thái [Bậc Thầy Jedi] kéo dài suốt trận chiến: mỗi khi phóng thích kỹ năng chủ động, sẽ tự động chọn một kỹ năng ngẫu nhiên để phóng thích và thêm sát thương; khi công kích cận chiến trúng mục tiêu có [Dấu Ấn Thần Lực], hồi 3% sinh mệnh tối đa.",
@@ -321,8 +321,8 @@
         "觉醒二": [
           {
             "名称": "Ý Chí Thần Lực",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Ý chí của võ sĩ Jedi hoàn toàn hòa làm một với Thần lực, hóa thành tồn tại vượt khỏi cảm nhận phàm nhân. Không gian trước Ý Chí Thần Lực không còn là chướng ngại, mọi hành động của kẻ địch đều nằm trong dự kiến. Mỗi nhát kiếm ánh sáng đều không thể né tránh như phán quyết của vận mệnh, Dấu Ấn Thần Lực trở thành vết sắt phán xét khắc lên linh hồn.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, nhận trạng thái [Ý Chí Thần Lực] kéo dài 2 vòng: khi chịu công kích, thực hiện kiểm định Cảm nhận DC10, thông qua thì né tránh; công kích đơn thể chuyển thành công kích quần thể phóng thích lên toàn bộ kẻ địch trên sân có [Dấu Ấn Thần Lực]; mỗi vòng, khi lần đầu đánh trúng mục tiêu có [Dấu Ấn Thần Lực], dấu ấn khuếch tán sang mọi kẻ địch chưa bị đánh dấu trong phạm vi 1 ô xung quanh (dấu ấn kéo dài 2 vòng); di chuyển không kích phát công kích chớp thời cơ.",
@@ -333,8 +333,8 @@
         "觉醒三": [
           {
             "名称": "Hóa Thân Thần Lực",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Trong minh tưởng chí cao, võ sĩ Jedi chạm tới bản nguyên Thần lực, thân xác ngắn ngủi hóa thành tồn tại Thần lực thuần túy. Khoảnh khắc này, võ sĩ Jedi chính là Thần lực; không gian, thời gian và nhân quả đều uốn cong dưới ý chí của người đó. Kiếm ánh sáng hóa thành ánh sáng Thần lực, trảm kích xuyên qua mọi ràng buộc của pháp tắc vật lý. Đây là cảnh giới tối hậu của võ sĩ Jedi, là khoảnh khắc thân phàm chạm tới vĩnh hằng.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, lập tức áp đặt [Dấu Ấn Thần Lực] 3 vòng lên toàn bộ kẻ địch trên chiến trường; bản thân nhận trạng thái [Hóa Thân Thần Lực] kéo dài 3 vòng: sát thương cuối cùng của kỹ năng chủ động +50%, mọi công kích chắc chắn trúng. Mỗi khi bạn tiêu hao một [Dấu Ấn Thần Lực], hồi 5% sinh mệnh tối đa và khiến kiểm định trúng đòn của lần công kích kế tiếp +2; sau khi lần đầu đánh bại kẻ địch, lập tức nhận thêm một lượt hành động hoàn chỉnh."
@@ -423,7 +423,7 @@
       ],
       "customTeammate": null,
       "selectedTraits": [
-        "Khách đến từ dị giới"
+        "Lữ Khách Dị Giới"
       ],
       "customTraits": [
         {

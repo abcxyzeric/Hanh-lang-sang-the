@@ -3,8 +3,8 @@
   "preset": {
     "id": "ed09ed9e-d636-44f9-a614-788e04e18a04",
     "ownerId": "1466649975227154432",
-    "ownerName": "lianka",
-    "author": "lianka",
+    "ownerName": "Lianka",
+    "author": "Lianka",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1466649975227154432/353c96e5e420daa07dff605dae22ad29.png?size=128",
     "name": "Megumin",
     "title": "Megumin",
@@ -16,13 +16,13 @@
       "Bộc phát",
       "Dọn quái"
     ],
-    "likes": 4,
+    "likes": 8,
     "liked": false,
-    "downloads": 83,
+    "downloads": 151,
     "status": "published",
     "createdAt": "2026-03-24 12:25:13",
-    "updatedAt": "2026-05-24 05:52:44",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-12 16:32:13",
+    "lastLikedAt": "2026-07-04 09:51:41",
     "presetData": {
       "name": "Megumin",
       "class": "Pháp sư bạo liệt",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/ed09ed9e-d636-44f9-a614-788e04e18a04/file"
+    "downloadUrl": "/api/presets/ed09ed9e-d636-44f9-a614-788e04e18a04/file",
+    "lastDownloadedAt": "2026-11-30 13:56:22",
+    "activityAt": "2026-11-30 13:56:22"
   }
 }

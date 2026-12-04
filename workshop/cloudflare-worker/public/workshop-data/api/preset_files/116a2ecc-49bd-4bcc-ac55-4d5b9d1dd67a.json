@@ -9,7 +9,7 @@
     "updatedAt": 1773958494255,
     "data": {
       "name": "Stephen Cumberbatch",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 27,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo nổi trung tâm · hẻm sau thành bang Bạch Thạch",
       "class": "Pháp Sư Tối Thượng",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Pháp Sư Tối Thượng",
       "customClassStyle": "Dùng Sling Ring triệu hồi cổng dịch chuyển; Con Mắt Agamotto đeo trên cổ sở hữu năng lực điều khiển thời gian, cho phép xuyên qua nhiều chiều không gian khác nhau.",
       "customClassWeapon": "Sling Ring",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Phi đạn Áo thuật",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Sling Ring ngưng tụ năng lượng áo thuật thuần túy, bắn ra phi đạn truy tung để tấn công kẻ địch. Đây là thủ đoạn tấn công tầm xa cơ bản nhất của Pháp Sư Tối Thượng; khi trên người mục tiêu có [Vết sao], phi đạn sẽ chuẩn xác trúng đích như bị lực hấp dẫn kéo tới.",
             "特殊效果": {
               "1": "Bắn 1 phi đạn áo thuật tấn công một mục tiêu đơn; nếu mục tiêu có [Vết sao], kiểm định trúng đòn +1.",
@@ -55,11 +55,11 @@
               "14": "Bắn 4 phi đạn áo thuật tấn công một mục tiêu đơn, ba phi đạn sau mỗi phi đạn tính theo 65% sát thương; nếu mục tiêu có [Vết sao], kiểm định trúng đòn +3, sát thương cuối cùng +22%, đồng thời thời lượng [Vết sao] kéo dài thêm 1 vòng.",
               "15": "Bắn 4 phi đạn áo thuật tấn công một mục tiêu đơn, ba phi đạn sau mỗi phi đạn tính theo 70% sát thương; nếu mục tiêu có [Vết sao], kiểm định trúng đòn +3, sát thương cuối cùng +25%, đồng thời thời lượng [Vết sao] kéo dài thêm 1 vòng; nếu mục tiêu đồng thời ở trong khu vực [Khe nứt thứ nguyên], phi đạn cuối cùng tự động kích nổ khe nứt đó, gây thêm một lần sát thương văng."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Khe nứt chiều không gian",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Xé rách lớp màng mỏng của hiện thực, mở một khe nứt dẫn tới chiều không gian gương tại vị trí chỉ định, làm méo không gian để gây sát thương cho kẻ địch đi qua và để lại địa hình [Khe nứt thứ nguyên]. Khe nứt này là điểm khởi đầu cho mọi chiến thuật thứ nguyên của Pháp Sư Tối Thượng: mỏ neo cho Xích sao trời và lõi kích nổ cho Gương ảnh vỡ.",
             "特殊效果": {
               "1": "Gây một lần sát thương xé rách không gian tại vị trí chỉ định; mặt đất sinh ra 1 ô địa hình [Khe nứt thứ nguyên], kéo dài 2 vòng. Kẻ địch đi vào khu vực này cần miễn trừ Cảm nhận; thất bại thì bị [Lạc lối] 1 vòng (kiểm định tấn công -1).",
@@ -78,11 +78,11 @@
               "14": "Gây một lần sát thương xé rách không gian tại vị trí chỉ định; mặt đất sinh ra 3 ô địa hình [Khe nứt thứ nguyên], kéo dài 5 vòng. Kẻ địch đi vào khu vực này cần miễn trừ Cảm nhận; thất bại thì bị [Lạc lối] 2 vòng (kiểm định tấn công -2); khi mục tiêu trong khu vực khe nứt chịu sát thương pháp thuật của bạn, sát thương cuối cùng +25%; khu vực khe nứt được xem là địa hình khó đi, và khi mục tiêu rời khỏi khe nứt sẽ chịu một lần sát thương cắt không gian, đồng thời bị gắn [Vết sao] 2 vòng.",
               "15": "Gây một lần sát thương xé rách không gian tại vị trí chỉ định; mặt đất sinh ra 4 ô địa hình [Khe nứt thứ nguyên], kéo dài 5 vòng. Kẻ địch đi vào khu vực này cần miễn trừ Cảm nhận; thất bại thì bị [Lạc lối] 2 vòng (kiểm định tấn công -3); khi mục tiêu trong khu vực khe nứt chịu sát thương pháp thuật của bạn, sát thương cuối cùng +30%; khu vực khe nứt được xem là địa hình khó đi, và khi mục tiêu rời khỏi khe nứt sẽ chịu một lần sát thương cắt không gian rồi bị gắn [Vết sao] 2 vòng; khi đồng thời tồn tại từ 2 [Khe nứt thứ nguyên] trở lên, giữa các khe nứt hình thành [Hành lang thứ nguyên], bạn có thể tiêu hao 1 ô di chuyển để dịch chuyển tức thời giữa các khe nứt."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Khiên Mandala",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Lấy Sling Ring làm lõi để triển khai khiên năng lượng cấu thành từ phù văn hình học Mandala, hấp thu sát thương và phản dội sức mạnh sao trời cho kẻ tấn công khi bị đánh cận chiến, đánh dấu [Vết sao] lên kẻ đó. Tấm khiên tạo cho Pháp Sư Tối Thượng khoảng an toàn để bố trí khe nứt và thi pháp.",
             "特殊效果": {
               "1": "Nhận một khiên sinh mệnh tạm thời bằng trị số điều chỉnh Cảm nhận của bạn ×3, kéo dài 2 vòng; khi khiên tồn tại, nếu bị tấn công cận chiến, kẻ tấn công nhận [Vết sao] 1 vòng.",
@@ -101,13 +101,13 @@
               "14": "Nhận một khiên sinh mệnh tạm thời bằng trị số điều chỉnh Cảm nhận của bạn ×15, kéo dài 5 vòng; khi khiên tồn tại, nếu bị tấn công cận chiến hoặc tầm xa, kẻ tấn công nhận [Vết sao] 3 vòng; kiểm định trúng đòn pháp thuật của bạn với mục tiêu mang [Vết sao] +3; khi khiên tồn tại, kiểm định chuyên chú của bạn +3; khi khiên bị phá, sinh ra một xung sao trời, đẩy toàn bộ kẻ địch trong 3 ô ra xa 2 ô và gắn [Vết sao] 2 vòng.",
               "15": "Nhận một khiên sinh mệnh tạm thời bằng trị số điều chỉnh Cảm nhận của bạn ×16, kéo dài 5 vòng; khi khiên tồn tại, nếu bị tấn công cận chiến hoặc tầm xa, kẻ tấn công nhận [Vết sao] 3 vòng; kiểm định trúng đòn pháp thuật của bạn với mục tiêu mang [Vết sao] +3; khi khiên tồn tại, kiểm định chuyên chú của bạn +3, đồng thời DC miễn trừ pháp thuật của bạn +1; khi khiên bị phá, sinh ra một xung sao trời, đẩy toàn bộ kẻ địch trong 3 ô ra xa 2 ô và gắn [Vết sao] 3 vòng, đồng thời bạn nhận [Né tránh gương ảnh] 1 vòng (áp bất lợi lên kiểm định tấn công của đòn tấn công kế tiếp nhằm vào bạn)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Xích sao trời",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng Sling Ring ngưng tụ sức mạnh sao trời dệt thành xích sáng, quất vào kẻ địch và trói buộc chúng. Xích sẽ tự động tìm mục tiêu mang [Vết sao]; nếu mục tiêu đang đứng trên [Khe nứt thứ nguyên], xích sẽ cắm sâu vào khe nứt và neo chúng trong kẽ hở chiều không gian, gắn trạng thái [Neo chiều không gian].",
             "特殊效果": {
               "1": "Gây một lần quất xích lên mục tiêu đơn; nếu mục tiêu có [Vết sao], kiểm định trúng đòn +1; sau khi trúng, mục tiêu cần miễn trừ Sức mạnh, thất bại thì bị [Trói buộc] 1 vòng (tốc độ về 0).",
@@ -126,11 +126,11 @@
               "14": "Gây quất xích lên tối đa 3 mục tiêu, hai mục tiêu sau mỗi mục tiêu tính theo 85% sát thương; nếu mục tiêu có [Vết sao], kiểm định trúng đòn +3, sát thương cuối cùng +30%; sau khi trúng, mục tiêu cần miễn trừ Sức mạnh, thất bại thì bị [Trói buộc] 2 vòng; nếu mục tiêu đang ở trong [Khe nứt thứ nguyên], [Trói buộc] nâng cấp thành [Neo chiều không gian] 3 vòng, và trong thời gian [Neo chiều không gian], sát thương pháp thuật cuối cùng mục tiêu phải chịu +22%, đồng thời bạn có thể kéo mục tiêu về phía [Khe nứt thứ nguyên] gần nhất 2 ô.",
               "15": "Gây quất xích lên tối đa 3 mục tiêu, hai mục tiêu sau mỗi mục tiêu tính theo 90% sát thương; nếu mục tiêu có [Vết sao], kiểm định trúng đòn +3, sát thương cuối cùng +35%; sau khi trúng, mục tiêu cần miễn trừ Sức mạnh, thất bại thì bị [Trói buộc] 2 vòng; nếu mục tiêu đang ở trong [Khe nứt thứ nguyên], [Trói buộc] nâng cấp thành [Neo chiều không gian] 3 vòng, mục tiêu trong thời gian [Neo chiều không gian] phải chịu sát thương pháp thuật cuối cùng +25%, bạn có thể kéo mục tiêu về phía [Khe nứt thứ nguyên] gần nhất 2 ô; nếu đồng thời trúng từ 2 mục tiêu [Neo chiều không gian] trở lên, xích hình thành [Cộng hưởng sao trời] giữa chúng, mọi mục tiêu trên chuỗi cộng hưởng cùng chia sẻ 10% sát thương mà từng mục tiêu phải chịu."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Dịch chuyển thứ nguyên",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng Sling Ring xé mở một cổng dịch chuyển khoảng cách ngắn, lập tức di chuyển tới vị trí mục tiêu. Đây là thủ đoạn cốt lõi để Pháp Sư Tối Thượng xuyên qua chiến trường và điều chỉnh vị trí; dao động thứ nguyên còn lưu lại sau khi dịch chuyển sẽ cường hóa lần thi pháp kế tiếp.",
             "特殊效果": {
               "1": "Lập tức dịch chuyển tới bất kỳ vị trí nhìn thấy được trong phạm vi 4 ô; sau khi dịch chuyển, lần tấn công pháp thuật kế tiếp của bạn kiểm định trúng đòn +1, kéo dài đến hết lượt kế tiếp của bạn.",
@@ -149,22 +149,22 @@
               "14": "Lập tức dịch chuyển tới bất kỳ vị trí nhìn thấy được trong phạm vi 8 ô; sau khi dịch chuyển, lần tấn công pháp thuật kế tiếp của bạn kiểm định trúng đòn +3 và sát thương cuối cùng +20%, kéo dài đến hết lượt kế tiếp của bạn; dịch chuyển không kích hoạt tấn công cơ hội; nếu điểm đến nằm trên [Khe nứt thứ nguyên], cự ly dịch chuyển +3 ô; khi dịch chuyển, tại vị trí ban đầu để lại 1 ô [Khe nứt thứ nguyên] kéo dài 2 vòng; kẻ địch trong phạm vi 1 ô quanh điểm đến cần miễn trừ Cảm nhận, thất bại thì [Lạc lối] 1 vòng.",
               "15": "Lập tức dịch chuyển tới bất kỳ vị trí nhìn thấy được trong phạm vi 9 ô; sau khi dịch chuyển, lần tấn công pháp thuật kế tiếp của bạn kiểm định trúng đòn +3 và sát thương cuối cùng +25%, kéo dài đến hết lượt kế tiếp của bạn; dịch chuyển không kích hoạt tấn công cơ hội; nếu điểm đến nằm trên [Khe nứt thứ nguyên], cự ly dịch chuyển +4 ô; khi dịch chuyển, tại vị trí ban đầu để lại 1 ô [Khe nứt thứ nguyên] kéo dài 3 vòng; kẻ địch trong phạm vi 1 ô quanh điểm đến cần miễn trừ Cảm nhận, thất bại thì [Lạc lối] 1 vòng; sau lần dịch chuyển đầu tiên mỗi vòng, bạn có thể triển khai hoặc thu hồi Khiên Mandala như hành động tự do."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Kẻ đi trong chiều không gian",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Pháp Sư Tối Thượng thức tỉnh năng lực cảm nhận đa chiều không gian. Sling Ring bắt đầu cộng hưởng với chiều không gian gương, cho phép Pháp Sư Tối Thượng đồng thời cảm ứng thông tin của cả hiện thực lẫn gương ảnh: nhìn thấu tàng hình, phát hiện mai phục, và trong khoảnh khắc nguy cấp bản năng khiến bản thân bán pha hóa để né đòn chí mạng. Đây là thiên phú căn bản khiến Pháp Sư Tối Thượng vượt xa pháp sư thông thường.",
             "特殊效果": {
               "1": "Vĩnh viễn nhận [Cảm nhận chiều không gian]: bạn có thể nhìn thấy sinh vật tàng hình và hư thể, kiểm định miễn trừ ảo thuật +2; DC miễn trừ pháp thuật của bạn với mục tiêu trong khu vực [Khe nứt thứ nguyên] +1; lần đầu bị bạo kích trong mỗi trận, có thể dùng phản ứng tiến vào trạng thái [Bán pha], hạ lần bạo kích đó xuống thành trúng đòn thường, [Bán pha] kéo dài đến đầu lượt kế tiếp của bạn. Ngoài chiến đấu, có thể mở một thông đạo không gian; địa điểm mục tiêu phải là nơi có thể hình dung rõ ràng trong tâm trí, nếu không sẽ không thể mở."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Chiều không gian gương vỡ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kích nổ toàn bộ [Khe nứt thứ nguyên] trên chiến trường, khiến mảnh vỡ của chiều không gian gương tràn vào hiện thực và gây lượng lớn sát thương xé rách không gian lên khu vực khe nứt cùng vùng xung quanh. Khi mục tiêu [Neo chiều không gian] bị sóng vỡ quét qua, chúng sẽ bị cuốn ngắn vào chiều không gian gương: trong thế giới méo mó đó, mọi hành động đều như băng qua kính vỡ. Đây là thủ đoạn kích nổ tối hậu của chiến thuật bố trí khe nứt.",
             "特殊效果": {
               "1": "Kích nổ toàn bộ [Khe nứt thứ nguyên] trên sân, mỗi khe nứt gây một lần sát thương vỡ chiều không gian ra xung quanh 1 ô; nếu mục tiêu đang ở trạng thái [Neo chiều không gian], sát thương cuối cùng của lần này +10%.",
@@ -178,11 +178,11 @@
               "9": "Kích nổ toàn bộ [Khe nứt thứ nguyên] trên sân, mỗi khe nứt gây một lần sát thương vỡ chiều không gian ra xung quanh 2 ô; nếu mục tiêu đang ở trạng thái [Neo chiều không gian], sát thương cuối cùng của lần này +40%, đồng thời mục tiêu cần miễn trừ Cảm nhận, thất bại thì [Mù] 1 vòng và bị kéo vào trung tâm khe nứt 1 ô; khi kích nổ từ 3 khe nứt trở lên, gây thêm một lần sát thương vọng vỡ lên mọi mục tiêu bị ảnh hưởng; mục tiêu bị nhiều khe nứt quét trúng, mỗi khe nứt bổ sung khiến sát thương cuối cùng +10%; sau khi kích nổ, tại mỗi vị trí khe nứt để lại 1 ô địa hình [Gương vỡ] kéo dài 1 vòng, kẻ địch đi vào [Gương vỡ] bị tốc độ -2 ô.",
               "10": "Kích nổ toàn bộ [Khe nứt thứ nguyên] trên sân, mỗi khe nứt gây một lần sát thương vỡ chiều không gian ra xung quanh 2 ô; nếu mục tiêu đang ở trạng thái [Neo chiều không gian], sát thương cuối cùng của lần này +45%, đồng thời mục tiêu cần miễn trừ Cảm nhận, thất bại thì [Mù] 2 vòng và bị kéo vào trung tâm khe nứt 1 ô; khi kích nổ từ 3 khe nứt trở lên, gây thêm một lần sát thương vọng vỡ lên mọi mục tiêu bị ảnh hưởng, tính theo 80%; mục tiêu bị nhiều khe nứt quét trúng, mỗi khe nứt bổ sung khiến sát thương cuối cùng +12%; sau khi kích nổ, tại mỗi vị trí khe nứt để lại 1 ô địa hình [Gương vỡ] kéo dài 2 vòng, kẻ địch đi vào [Gương vỡ] bị tốc độ -2 ô và kiểm định tấn công -1; nếu đợt kích nổ trúng từ 3 kẻ địch trở lên, bạn lập tức nhận 1 hành động tặng thêm."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Ảo trận nghìn kim",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Sling Ring vạch ra hình học Mandala phức tạp giữa không trung, triệu hồi tại khu vực chỉ định một ảo trận tạo bởi hàng nghìn mũi kim thứ nguyên cỡ nhỏ. Kim vỡ lơ lửng xoay tròn như một bụi gai hư không liên tục xoắn giết, cắt xé mọi vật chất đi qua. Những mũi kim của ảo trận sẽ truy tung mục tiêu mang [Vết sao], khiến chúng không còn nơi trốn.",
             "召唤物名称": "Trận kim vỡ thứ nguyên",
             "特殊效果": {
@@ -197,11 +197,11 @@
               "9": "Triệu hồi một khu vực [Kim ảo] 3 ô × 3 ô tại vị trí chỉ định, kéo dài 5 vòng; kẻ địch đi vào hoặc bắt đầu lượt trong khu vực [Kim ảo] sẽ chịu một lần sát thương cắt từ kim vỡ; kẻ địch có [Vết sao] bị tốc độ di chuyển -2 ô khi ở trong khu vực [Kim ảo], đồng thời sát thương cắt cuối cùng +20%; khu vực [Kim ảo] được xem là địa hình khó đi; nếu khu vực [Kim ảo] chồng lên [Khe nứt thứ nguyên], sát thương cắt tại vùng chồng lấn thêm sát thương cuối cùng +12%; khi kẻ địch thử rời khỏi khu vực [Kim ảo], cần miễn trừ Nhanh nhẹn, thất bại thì dừng lại tại chỗ và bị gắn [Vết sao] 1 vòng.",
               "10": "Triệu hồi một khu vực [Kim ảo] 4 ô × 4 ô tại vị trí chỉ định, kéo dài 5 vòng; kẻ địch đi vào hoặc bắt đầu lượt trong khu vực [Kim ảo] sẽ chịu một lần sát thương cắt từ kim vỡ; kẻ địch có [Vết sao] bị tốc độ di chuyển -3 ô khi ở trong khu vực [Kim ảo], đồng thời sát thương cắt cuối cùng +25%; khu vực [Kim ảo] được xem là địa hình khó đi; nếu khu vực [Kim ảo] chồng lên [Khe nứt thứ nguyên], sát thương cắt tại vùng chồng lấn thêm sát thương cuối cùng +15%; khi kẻ địch thử rời khỏi khu vực [Kim ảo], cần miễn trừ Nhanh nhẹn, thất bại thì dừng lại tại chỗ và bị gắn [Vết sao] 2 vòng; khi trận kim vỡ tan biến, mọi kẻ địch trong khu vực chịu một lần sát thương nổ tan cuối cùng, tính theo 60% sát thương cơ bản của kim vỡ."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Thiền định Agamotto",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Pháp Sư Tối Thượng chạm ngắn vào dư âm của Con Mắt Agamotto, để sức mạnh thời gian chảy trong cơ thể. Sau khi tiến vào trạng thái thiền định, pháp thuật của bạn bắt đầu kèm hiệu quả bóp méo thời gian yếu: làm chậm hành động của mục tiêu khi trúng đòn, còn bản thân nhận được trực giác chiều không gian sắc bén hơn. Trạng thái thiền định là cửa sổ tăng ích then chốt để nối tiếp các kỹ năng kích nổ cao cấp.",
             "特殊效果": {
               "1": "Tiến vào trạng thái thiền định, kéo dài 3 vòng; trong thời gian thiền định, kiểm định trúng đòn pháp thuật của bạn +1, và sau khi pháp thuật của bạn trúng mục tiêu, khiến tiên công của mục tiêu -1 trong 1 vòng.",
@@ -215,13 +215,13 @@
               "9": "Tiến vào trạng thái thiền định, kéo dài 5 vòng; trong thời gian thiền định, kiểm định trúng đòn pháp thuật của bạn +2, và sau khi pháp thuật của bạn trúng mục tiêu, khiến tiên công của mục tiêu -3 trong 2 vòng; trong thời gian thiền định, sát thương pháp thuật cuối cùng của bạn lên mục tiêu [Neo chiều không gian] +20%; trong thời gian thiền định, DC miễn trừ pháp thuật của bạn +1; trong thời gian thiền định, khi bắt đầu lượt của bản thân, bạn hồi sinh mệnh bằng trị số điều chỉnh Cảm nhận ×2.",
               "10": "Tiến vào trạng thái thiền định, kéo dài 6 vòng; trong thời gian thiền định, kiểm định trúng đòn pháp thuật của bạn +2, và sau khi pháp thuật của bạn trúng mục tiêu, khiến tiên công của mục tiêu -3 trong 2 vòng; trong thời gian thiền định, sát thương pháp thuật cuối cùng của bạn lên mục tiêu [Neo chiều không gian] +25%; trong thời gian thiền định, DC miễn trừ pháp thuật của bạn +2; trong thời gian thiền định, khi bắt đầu lượt của bản thân, bạn hồi sinh mệnh bằng trị số điều chỉnh Cảm nhận ×2; trong thời gian thiền định, khi bạn thi pháp trên [Khe nứt thứ nguyên], thời lượng của khe nứt đó kéo dài thêm 1 vòng."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Trục xuất thứ nguyên",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lấy Sling Ring làm tiêu điểm mở một cánh cửa trục xuất dẫn tới chiều không gian gương, tạm thời đẩy kẻ địch trong khu vực mục tiêu vào tầng kẹp chiều không gian. Kẻ bị trục xuất chịu sức ép gấp nếp không gian trong tầng kẹp; khi trở lại, chúng sẽ bị rải ngẫu nhiên lên [Khe nứt thứ nguyên] hoặc khu vực [Kim ảo] mà bạn đã bố trí. Pháp Sư Tối Thượng nhờ đó sắp xếp lại vị trí địch, đưa con mồi vào tử địa.",
             "特殊效果": {
               "1": "Gây một lần sát thương ép chiều không gian lên mọi kẻ địch trong phạm vi 3 ô. Mục tiêu cần miễn trừ Sức hấp dẫn (DC13), thất bại thì bị [Trục xuất] 1 vòng (loại khỏi chiến trường, trở lại khi bắt đầu lượt); khi trở lại, xuất hiện tại vị trí [Khe nứt thứ nguyên] trên sân do bạn chọn, nếu không có khe nứt thì trở lại vị trí cũ.",
@@ -232,11 +232,11 @@
               "6": "Gây một lần sát thương ép chiều không gian lên mọi kẻ địch trong phạm vi 4 ô, sát thương cuối cùng +15%. Mục tiêu cần miễn trừ Sức hấp dẫn (DC18), thất bại thì bị [Trục xuất] 1 vòng; khi trở lại, xuất hiện tại vị trí [Khe nứt thứ nguyên] hoặc [Kim ảo] trên sân do bạn chọn, nếu không có thì trở lại vị trí cũ; khi trở lại, mục tiêu bị gắn [Lạc lối] 2 vòng và [Vết sao] 2 vòng; mục tiêu miễn trừ thành công vẫn chịu 50% sát thương và bị gắn [Vết sao] 1 vòng.",
               "7": "Gây một lần sát thương ép chiều không gian lên mọi kẻ địch trong phạm vi 5 ô, sát thương cuối cùng +20%. Mục tiêu cần miễn trừ Sức hấp dẫn (DC19), thất bại thì bị [Trục xuất] 1 vòng; khi trở lại, xuất hiện tại vị trí [Khe nứt thứ nguyên] hoặc [Kim ảo] trên sân do bạn chọn, nếu không có thì trở lại vị trí cũ; khi trở lại, mục tiêu bị gắn [Lạc lối] 2 vòng và [Vết sao] 2 vòng, đồng thời bị gắn [Neo chiều không gian] 1 vòng; mục tiêu miễn trừ thành công vẫn chịu 50% sát thương và bị gắn [Vết sao] 1 vòng; nếu vị trí trở lại của mục tiêu đồng thời nằm trong vùng chồng lấn [Khe nứt thứ nguyên] + [Kim ảo], mục tiêu chịu thêm một lần sát thương nghiền ép chiều không gian, tính theo 40% sát thương cơ bản."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Xâm thực chiều tối",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dẫn một luồng sức mạnh hư vô từ chiều tối của Dormammu để xâm thực bản chất tồn tại của mục tiêu. Năng lượng tối này sẽ lan theo [Vết sao] và [Neo chiều không gian], gây ăn mòn ngày càng nghiêm trọng lên mục tiêu bị đánh dấu. Đây là công kích kết liễu của Pháp Sư Tối Thượng nhằm vào cường địch đơn thể, nhất là khi mục tiêu đã bị tầng tầng đánh dấu và không còn nơi trốn.",
             "特殊效果": {
               "1": "Phóng một tia xâm thực chiều tối vào một mục tiêu đơn; nếu mục tiêu có [Vết sao], lần công kích này sát thương cuối cùng +10%.",
@@ -247,11 +247,11 @@
               "6": "Phóng một tia xâm thực chiều tối vào một mục tiêu đơn; nếu mục tiêu có [Vết sao], lần công kích này sát thương cuối cùng +35%; nếu mục tiêu đang [Neo chiều không gian], thêm sát thương cuối cùng +15%; sau khi trúng, mục tiêu cần miễn trừ Thể chất, thất bại thì [Suy yếu] 2 vòng; nếu sinh mệnh mục tiêu thấp hơn 50%, lần công kích này thêm sát thương cuối cùng +15%; sau khi trúng, thời lượng [Vết sao] của mục tiêu kéo dài thêm 1 vòng.",
               "7": "Phóng một tia xâm thực chiều tối vào một mục tiêu đơn; nếu mục tiêu đồng thời có [Vết sao] + [Neo chiều không gian], lần công kích này sát thương cuối cùng +60%, đồng thời buộc mục tiêu miễn trừ Thể chất, thất bại thì [Suy yếu] 2 vòng và hiệu quả trị liệu giảm một nửa trong 2 vòng; nếu sinh mệnh mục tiêu thấp hơn 50%, thêm sát thương cuối cùng +20%; nếu chỉ thỏa một trong hai điều kiện [Vết sao] hoặc [Neo chiều không gian], vẫn nhận phần sát thương cuối cùng tương ứng +35% hoặc +20%; sau khi trúng, mọi dấu ấn do Pháp Sư Tối Thượng gắn trên mục tiêu kéo dài thêm 1 vòng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Con Mắt Agamotto",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tạm thời mượn quyền năng thời gian còn sót lại trong Con Mắt Agamotto, tạo một trường ngưng trệ thời gian cục bộ. Thời gian gần như dừng lại trong khu vực: kẻ địch bị mắc kẹt chậm chạp như côn trùng trong hổ phách, còn Pháp Sư Tối Thượng tận dụng cửa sổ đóng băng này để thong thả bố trí khe nứt thứ nguyên và dấu ấn. Hiệu quả đặc biệt rõ với mục tiêu mang [Vết sao], vì sức mạnh thời gian sẽ khóa chặt tồn tại của chúng theo vết sao.",
             "特殊效果": {
               "1": "Tạo một khu vực [Ngưng trệ thời gian] bán kính 3 ô tại vị trí chỉ định, kéo dài 2 vòng; kẻ địch trong khu vực bị giảm một nửa tốc độ; kẻ địch có [Vết sao] ở trong khu vực thì kiểm định tấn công -1.",
@@ -262,13 +262,13 @@
               "6": "Tạo một khu vực [Ngưng trệ thời gian] bán kính 4 ô tại vị trí chỉ định, kéo dài 3 vòng; kẻ địch trong khu vực bị giảm một nửa tốc độ và tiên công -3; kẻ địch có [Vết sao] ở trong khu vực thì kiểm định tấn công -2 và không thể thực hiện phản ứng; kiểm định trúng đòn pháp thuật của bạn với mục tiêu trong khu vực +2; sát thương pháp thuật cuối cùng của bạn với mục tiêu trong khu vực +10%; [Khe nứt thứ nguyên] trong khu vực kéo dài thêm 1 vòng.",
               "7": "Tạo một khu vực [Ngưng trệ thời gian] bán kính 4 ô tại vị trí chỉ định, kéo dài 4 vòng; kẻ địch trong khu vực bị giảm một nửa tốc độ và tiên công -3; kẻ địch có [Vết sao] ở trong khu vực thì kiểm định tấn công -2, không thể thực hiện phản ứng, đồng thời miễn trừ Nhanh nhẹn -2; kiểm định trúng đòn pháp thuật của bạn với mục tiêu trong khu vực +2; sát thương pháp thuật cuối cùng của bạn với mục tiêu trong khu vực +15%; [Khe nứt thứ nguyên] và [Kim ảo] trong khu vực kéo dài thêm 1 vòng; khi khu vực tan biến, mọi kẻ địch còn ở trong khu vực chịu một lần thời gian phản chấn, khiến chúng [Choáng] 1 vòng (miễn trừ Thể chất để chống lại)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Thánh tài Vishanti",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kêu gọi thần lực của tam vị nhất thể Vishanti: ánh sáng toàn thị của Agamotto, sức mạnh vô tận của Oshtur và ý chí vĩnh hằng của Hoggoth; ngưng tụ ba tầng năng lượng áo thuật thành một cột sáng hủy diệt xuyên qua chiều không gian. Đây là công kích thần lực cấp cao nhất mà Pháp Sư Tối Thượng có thể điều khiển. Cột sáng sẽ truy tung mục tiêu bị [Neo chiều không gian], khiến chúng không còn đường thoát; thánh tài rơi xuống [Khe nứt thứ nguyên] sẽ cộng hưởng toàn bộ mạng khe nứt, gây sụp đổ chiều không gian dây chuyền.",
             "特殊效果": {
               "1": "Triệu hồi một cột sáng chiều không gian bán kính 2 ô tại vị trí chỉ định, gây một lần sát thương hủy diệt lên mọi kẻ địch trong khu vực; nếu mục tiêu đang [Neo chiều không gian], lần công kích này sát thương cuối cùng +20%; nếu cột sáng trúng khu vực [Khe nứt thứ nguyên], khe nứt đó bị kích nổ và gây thêm một lần sát thương văng.",
@@ -277,11 +277,11 @@
               "4": "Triệu hồi một cột sáng chiều không gian bán kính 3 ô tại vị trí chỉ định, gây một lần sát thương hủy diệt lên mọi kẻ địch trong khu vực; nếu mục tiêu đang [Neo chiều không gian], lần công kích này sát thương cuối cùng +40%; nếu cột sáng trúng khu vực [Khe nứt thứ nguyên], mọi khe nứt liên kết đều bị kích nổ và mỗi khe nứt gây một lần sát thương văng; mục tiêu cần miễn trừ Thể chất, thất bại thì bị [Đẩy lùi] 3 ô và [Ngã]; nếu mục tiêu có [Vết sao], cột sáng tự động truy tung, kiểm định tấn công +2; nếu đồng thời trúng từ 3 kẻ địch trở lên, cột sáng sinh ra cộng hưởng chiều không gian, gây thêm một lần truy kích tính theo 50% sát thương cơ bản lên mọi mục tiêu bị ảnh hưởng.",
               "5": "Triệu hồi một cột sáng chiều không gian bán kính 4 ô tại vị trí chỉ định, gây một lần sát thương hủy diệt lên mọi kẻ địch trong khu vực; nếu mục tiêu đang [Neo chiều không gian], lần công kích này sát thương cuối cùng +50%, và sau khi [Neo chiều không gian] bị tiêu hao, tại vị trí cũ để lại 1 ô [Khe nứt thứ nguyên]; nếu cột sáng trúng khu vực [Khe nứt thứ nguyên], mọi khe nứt liên kết đều bị kích nổ và mỗi khe nứt gây một lần sát thương văng; mục tiêu cần miễn trừ Thể chất, thất bại thì bị [Đẩy lùi] 3 ô, [Ngã] và [Câm lặng] 2 vòng; nếu mục tiêu có [Vết sao], cột sáng tự động truy tung, kiểm định tấn công +3; nếu đồng thời trúng từ 3 kẻ địch trở lên, cột sáng sinh ra cộng hưởng chiều không gian, gây thêm một lần truy kích tính theo 60% sát thương cơ bản lên mọi mục tiêu bị ảnh hưởng; sau khi trúng, khiến kháng ma pháp của mọi mục tiêu bị đánh trúng giảm về 0 trong 1 vòng."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Dệt tuyến định mệnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Pháp Sư Tối Thượng nhìn trộm những mảnh vỡ trong dòng thời gian của Agamotto, tạm thời có được năng lực tiên đoán hướng đi số mệnh gần kề. Sợi thời gian mở ra trước mắt bạn: mỗi lần kẻ địch tấn công, mỗi lần chúng né tránh đều trở nên có thể đoán trước. Dưới chỉ dẫn của Dệt tuyến định mệnh, mỗi lần thi pháp của bạn đều đặt đúng nút thời gian hoàn mỹ nhất, còn mỗi lần phản kháng của kẻ địch đều rơi vào cái bẫy bạn đã thấy trước. Đây là cửa sổ khuếch đại tối thượng trước khi tiến vào vòng bộc phát chí cao.",
             "特殊效果": {
               "1": "Tiến vào trạng thái [Dệt tuyến định mệnh], kéo dài 3 vòng; trong thời gian này, kiểm định trúng đòn pháp thuật của bạn +2, DC miễn trừ pháp thuật +1; sát thương pháp thuật cuối cùng với mục tiêu mang [Neo chiều không gian] +10%.",
@@ -290,11 +290,11 @@
               "4": "Tiến vào trạng thái [Dệt tuyến định mệnh], kéo dài 4 vòng; trong thời gian này, kiểm định trúng đòn pháp thuật của bạn +2, DC miễn trừ pháp thuật +2; sát thương pháp thuật cuối cùng với mục tiêu mang [Neo chiều không gian] +20%; miễn trừ của bạn trước công kích +1; mỗi lần pháp thuật của bạn trúng mục tiêu mang [Vết sao], thời lượng [Dệt tuyến định mệnh] kéo dài thêm nửa vòng (tối đa cộng dồn 2 vòng); trong thời gian này, khi [Khe nứt thứ nguyên] của bạn sinh ra, nó mở rộng thêm 1 ô.",
               "5": "Tiến vào trạng thái [Dệt tuyến định mệnh], kéo dài 4 vòng; trong thời gian này, kiểm định trúng đòn pháp thuật của bạn +3, DC miễn trừ pháp thuật +2; sát thương pháp thuật cuối cùng với mục tiêu mang [Neo chiều không gian] +25%; mọi kiểm định miễn trừ của bạn +2; mỗi lần pháp thuật của bạn trúng mục tiêu mang [Vết sao], thời lượng [Dệt tuyến định mệnh] kéo dài thêm nửa vòng (tối đa cộng dồn 3 vòng); trong thời gian này, khi [Khe nứt thứ nguyên] của bạn sinh ra, nó mở rộng thêm 1 ô; khi [Dệt tuyến định mệnh] có hiệu lực, sau lần đầu tiên trúng kẻ địch mỗi vòng, bạn có thể dùng Dịch chuyển thứ nguyên một lần như hành động tự do (không tiêu hao số lần dùng Dịch chuyển thứ nguyên)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Vòng đỏ thẫm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Sling Ring phóng thích ma lực đỏ thẫm của Cyttorak, ngưng tụ thành một vòng năng lượng đỏ thẫm khổng lồ quét ngang chiến trường. Vòng năng lượng xoay cắt tốc độ cao sát mặt đất, xé rách mọi vật cản. [Khe nứt thứ nguyên] mà nó đi qua sẽ bị đốt thành [Khe nứt đỏ thẫm], phóng ra năng lượng thứ nguyên cuồng bạo hơn. Kẻ địch bị sức mạnh đỏ thẫm đánh dấu sẽ để lại [Dấu ấn đỏ thẫm], trở thành đối tượng kích nổ hoàn hảo cho Thánh tài Vishanti sau đó.",
             "特殊效果": {
               "1": "Phóng một vòng năng lượng đỏ thẫm theo đường thẳng 8 ô, gây một lần sát thương cắt lên mọi kẻ địch trên đường đi; sau khi trúng mục tiêu, gắn [Vết sao] 1 vòng.",
@@ -303,14 +303,14 @@
               "4": "Phóng một vòng năng lượng đỏ thẫm theo đường thẳng 10 ô, gây một lần sát thương cắt lên mọi kẻ địch trên đường đi, sát thương cuối cùng +10%; sau khi trúng mục tiêu, gắn [Vết sao] 2 vòng; [Khe nứt thứ nguyên] trên đường đi bị đốt thành [Khe nứt đỏ thẫm], sát thương pháp thuật cuối cùng thêm +10%; khi trúng từ 2 mục tiêu trở lên, vòng năng lượng quay lại, gây lần cắt thứ hai lên mọi mục tiêu, tính theo 55% sát thương cơ bản; mục tiêu bị cắt trúng cần miễn trừ Sức mạnh, thất bại thì bị kéo về trung tâm đường đi của vòng năng lượng 2 ô.",
               "5": "Phóng một vòng năng lượng đỏ thẫm theo đường thẳng 12 ô, bề rộng mở rộng thành 2 ô, gây một lần sát thương cắt lên mọi kẻ địch trên đường đi, sát thương cuối cùng +15%; sau khi trúng mục tiêu, gắn [Vết sao] 3 vòng; [Khe nứt thứ nguyên] trên đường đi bị đốt thành [Khe nứt đỏ thẫm], sát thương pháp thuật cuối cùng thêm +15% và kẻ địch trong [Khe nứt đỏ thẫm] không thể tàng hình hoặc tiến vào hư thể; khi trúng từ 2 mục tiêu trở lên, vòng năng lượng quay lại, gây lần cắt thứ hai lên mọi mục tiêu, tính theo 65% sát thương cơ bản; mục tiêu bị cắt trúng cần miễn trừ Sức mạnh (DC+2), thất bại thì bị kéo về trung tâm đường đi của vòng năng lượng 3 ô và [Ngã]; sau khi vòng năng lượng tan biến, ở điểm cuối đường đi sinh ra 2 ô [Khe nứt thứ nguyên] kéo dài 3 vòng."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Pháp Sư Tối Thượng · Truyền thừa Cổ Nhất",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Kế thừa y bát của Ancient One, Sling Ring và linh hồn cộng hưởng hoàn toàn. Trong một khoảnh khắc, tri thức của vô số chiều không gian tràn vào ý thức như thủy triều: bạn hiểu được nếp gấp không gian, nhánh rẽ thời gian và kết cấu hiện thực. Từ giây phút này, bạn là người bảo hộ chiều không gian, chúa tể của thứ nguyên. Ancient One từng nói: 'Không phải chúng ta chọn ma pháp, mà là đa vũ trụ chọn chúng ta.'",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trong trận chiến này, mọi sát thương pháp thuật cuối cùng của bạn +15%; [Vết sao] do bạn gắn kéo dài thêm 1 vòng; khi [Khe nứt thứ nguyên] của bạn sinh ra, tự động mở rộng thêm 1 ô; sau lần đầu tiên mỗi vòng đánh trúng mục tiêu đang ở trong [Khe nứt thứ nguyên], tự động gắn [Neo chiều không gian] 1 vòng cho mục tiêu đó.",
@@ -322,8 +322,8 @@
         "觉醒二": [
           {
             "名称": "Chiều không gian gương · Phong tỏa toàn vực",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Tạm thời kéo toàn bộ chiến trường vào chiều không gian gương. Trong thế giới phản chiếu méo mó này, pháp tắc vật lý bị viết lại: không gian tự gấp nếp, mặt đất vỡ vụn rồi tái tổ hợp như kính vạn hoa, công trình lật úp như những lá bài. Bạn đứng ở trung tâm thế giới này như người điều khiển bàn cờ, còn mọi kẻ địch chỉ là những kẻ bé nhỏ bị nhốt trong bóng phản chiếu. 'Thứ ngươi không hiểu mới là uy hiếp lớn nhất của ngươi, còn ta thì hiểu tất cả.'",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trong trận chiến này, mọi sát thương pháp thuật cuối cùng của bạn +30%; diện tích của mọi khu vực [Khe nứt thứ nguyên] và [Kim ảo] do bạn thi triển trên chiến trường tăng gấp đôi; kiểm định trúng đòn pháp thuật của bạn với mục tiêu đang chịu bất kỳ trạng thái nào do bạn gắn ([Vết sao], [Neo chiều không gian], [Lạc lối], [Trục xuất]) +2; mỗi khi kẻ địch bị giết trong khu vực hiệu quả địa hình của bạn, tại vị trí đó sinh ra 1 ô [Khe nứt thứ nguyên] kéo dài 3 vòng; Dịch chuyển thứ nguyên của bạn không tiêu hao hành động, đổi thành hành động tự do (mỗi vòng giới hạn 1 lần).",
@@ -334,8 +334,8 @@
         "觉醒三": [
           {
             "名称": "Đa vũ trụ · Pháp tắc chung yên",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Chạm tới cảnh giới tối hậu của Pháp Sư Tối Thượng: tạm thời đột phá bức tường đa vũ trụ, nhìn thấy mọi khả năng và mọi kết thúc. Bạn không còn chỉ thao túng pháp tắc của một chiều không gian, mà chồng vô số vũ trụ song song tại cùng một khoảnh khắc lên nơi này. Trong khoảnh khắc đó, bạn vừa là Pháp Sư Tối Thượng của mỗi vũ trụ, vừa là Pháp Sư Tối Thượng duy nhất. Thời gian, không gian, hiện thực: mọi khái niệm trước mặt bạn chẳng qua là những trang sách có thể lật đọc. 'Trong mười bốn triệu sáu trăm lẻ năm tương lai, ta đã thấy chiến thắng.'",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, lập tức sinh ra 6 ô [Khe nứt thứ nguyên] trên chiến trường (vị trí do bạn chỉ định), đồng thời đặt lại một lần cơ hội dùng mọi kỹ năng không phải thức tỉnh Tier4 trở xuống của bạn; trong trận chiến này, mọi sát thương pháp thuật cuối cùng của bạn +50%; DC miễn trừ pháp thuật của bạn với mọi kẻ địch +3; khi pháp thuật của bạn trúng mục tiêu [Neo chiều không gian], tự động kích hoạt thêm một lần truy kích Xâm thực chiều tối (tính theo 40% sát thương cơ bản ở cấp hiện tại của Xâm thực chiều tối); lần đầu đánh bại một kẻ địch, thời gian hồi ngược ngắn ngủi, bạn lập tức nhận một lượt hành động bổ sung hoàn chỉnh; trong trận chiến này, bạn miễn nhiễm [Mê hoặc], [Sợ hãi] và hiệu ứng cưỡng chế truyền tống."
@@ -349,7 +349,7 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Khách đến từ dị giới"
+        "Lữ Khách Dị Giới"
       ],
       "customTraits": [
         {

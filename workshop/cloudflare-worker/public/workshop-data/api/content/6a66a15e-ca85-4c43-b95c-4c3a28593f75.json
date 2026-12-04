@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "item": {
+    "id": "6a66a15e-ca85-4c43-b95c-4c3a28593f75",
+    "type": "extension",
+    "ownerId": "1449485216128438290",
+    "ownerName": "0F",
+    "author": "0F",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1449485216128438290/04b5ee89afaebd6a923734738fd680d7.png?size=128",
+    "name": "Tiện ích mở rộng GM",
+    "title": "Tiện ích mở rộng GM",
+    "intro": "Tiện ích mở rộng nằm tại https://discord.com/channels/1134557553011998840/1475468066640105514/1577737176962179082, cài đặt và gỡ bỏ chỉ bằng một nút bấm, hỗ trợ nhẹ nhàng không lo rắc rối\nNhằm khắc phục các vấn đề thường gặp khi chơi đường dài như cốt truyện thiếu mạch lạc, diễn tiến thiếu nhịp điệu, nhân vật toàn tri đọc suy nghĩ, và nhân vật dần trở nên một chiều.\n\nNguyên lý hoạt động và hướng dẫn làm quen\nPhối hợp song kênh: Trước mỗi lần tạo chính văn, 「GM hậu trường」 sẽ gọi AI một lần để duy trì mạch cốt truyện và động thái nhân vật hiện tại, sau đó bơm vào 「AI chính văn」 một bản 「Sự thật khách quan & Bản tóm tắt đạo diễn」 của lượt đó. (Model cho GM hậu trường khuyến nghị dùng ít nhất từ 4A trở lên)\nCắm là chạy (hỗ trợ cả file lưu mới lẫn cài giữa chừng): Trong giai đoạn tạo nhân vật/tùy chỉnh mở đầu, plugin sẽ ở chế độ chờ im lặng; sau khi chính thức bước vào chính văn, nếu phát hiện hiện tại chưa có kịch bản chương nào đang chạy (và không nằm trong sự kiện <event> định sẵn của bản gốc), ở tin nhắn tiếp theo bạn gửi đi, hệ thống sẽ tự động đọc ngữ cảnh hiện tại, Worldbook và trạng thái nhân vật để tạo đại cương chương đầu tiên và bắt đầu dẫn dắt (file lưu cũ cài giữa chừng cũng có thể bấm trực tiếp 「Khởi tạo kịch bản」 trên bảng điều khiển để tiếp quản mượt mà).\n「Sương mù chiến tranh」 cấp độ vật lý chống toàn tri: Mọi tuyến ngầm cốt truyện chưa hé lộ, cục diện phương xa và trạng thái sâu kín của nhân vật đều do GM hậu trường duy trì trong sổ tay sương mù độc lập mà AI chính văn không thể đọc được; các phục bút và manh mối tại hiện trường chỉ được truyền xuống cho AI chính văn bằng ngôn ngữ tự nhiên khách quan, triệt tiêu từ cấp độ vật lý tình trạng AI chính văn tiết lộ trước cốt truyện hoặc đọc suy nghĩ toàn tri.\nTôn trọng tự do của nhân vật chính, từ chối ép buộc tuyến truyện: Tuyệt đối tôn trọng mọi hành động của nhân vật chính. Nếu hành động của bạn hợp lý nhưng đi chệch hoặc thậm chí phá vỡ mạch kịch bản GM đã định sẵn, GM sẽ thuận theo việc bạn làm để suy diễn lại chuỗi hệ quả và hướng đi tiếp theo, tuyệt đối không gượng ép kéo về cốt truyện ban đầu.\n\nGiới thiệu cơ chế vận hành kịch bản\n\nBốn cấu trúc chương + Mở chương tự do / Tạm gác sử thi\nChương đầu mặc định dùng kiểu mở màn kinh điển 「Ba chìm bảy nổi」; mỗi khi kết thúc một chương, bên dưới chính văn sẽ hiện ra thẻ mở chương — bạn có thể tự tay chọn thể loại chương tiếp theo và viết hướng đi mong muốn, hoặc giao cho 「Đạo diễn ngẫu nhiên có trọng số của GM」 bốc thăm theo trọng số để giữ lại sự bất ngờ:\n\n🍵 Chương nghỉ nhàn nhã (2 giai đoạn: Triển khai → Khép lại): Khoảng lặng thường nhật sau trận đại chiến hoặc sóng gió. Trong thời gian này không treo đồng hồ nguy cơ, không cài tuyến ngầm xuyên giai đoạn, thuần túy tập trung vào sinh hoạt dọc đường, trò chuyện cùng đồng hành và hâm nóng tình cảm.\n⚔️ Tiến bước vững vàng (3 giai đoạn: Dẫn dắt → Thúc đẩy → Khép lại): Một trục chính duy nhất phá cục dứt khoát gọn gàng, phù hợp với ủy thác có mục tiêu rõ ràng, đàm phán hoặc thám hiểm khu vực.\n🌊 Ba chìm bảy nổi (4 giai đoạn: Khởi thế → Kế thừa → Bước ngoặt → Khép lại): Đầu và giữa chương tích tụ mạch ngầm, sang giai đoạn 3 các phục bút khép lại gây ra cú lật cục diện hoặc nút thắt lộ diện, cuối cùng tiến tới màn quyết toán cốt lõi.\n🏛️ Trường tuyến sử thi (lồng nhiều màn, tối đa 3 màn): Phù hợp cho đại chương đấu trí đa thế lực, đồng thời hỗ trợ 「Tạm gác giữa màn」 — đánh xong màn một muốn nghỉ hơi một chút? Bạn có thể tạm treo đóng băng trường tuyến tại điểm an toàn giữa màn, đi chơi vài chương thường nhật hoặc tuyến phụ trước, sau đó bất cứ lúc nào cũng có thể nhặt lại viết tiếp trong thẻ mở chương!\n\nĐếm ngược cục diện (Đồng hồ nguy cơ)\nDùng để hữu hình hóa 「thời hạn bên ngoài hoặc nguy cơ đang ập tới」 (ví dụ: lưới truy lùng khép kín, đếm ngược hoàn tất nghi thức, phong ấn lỏng lẻo, v.v.), có thể xem trực quan số ô hiện tại trên bảng nổi (tối đa 2 đồng hồ cùng lúc, giai đoạn êm ả không nhồi nhét gượng ép).\nCó thể tương tác, không ép chết theo kịch bản: Nếu bạn mặc kệ không quan tâm, khi các ô đầy thì hậu quả nguy cơ sẽ lập tức xảy ra ngay tại hiện trường; nhưng nếu bạn chủ động ra tay phá bỏ tiền đề của nguy cơ, GM sẽ trực tiếp trì hoãn hoặc thậm chí xóa bỏ đồng hồ đó.\n\nHệ thống tuyến ngầm song song (Để thế giới tự vận động phía sau hậu trường)\nNgoài chuyện trước mắt, GM còn duy trì trong sương mù hai mạch hậu trường tự tiến triển theo từng lượt (có thể bật/tắt tự động tiến triển bất kỳ lúc nào trong trang quy tắc):\n\nTuyến cận giai đoạn: Động thái ngắn hạn dẫn dắt giai đoạn hiện tại chuyển tiếp tự nhiên sang giai đoạn tiếp theo;\nTuyến ngầm xuyên giai đoạn (trong trường tuyến sử thi là 「Tuyến ngầm chương mẹ」 xuyên suốt nhiều màn): Mưu đồ tầng sâu mà các thế lực đang ấp ủ phía sau hậu trường.\nTrong giai đoạn tích thế, tuyến ngầm sẽ để lại các điểm chạm có thể điều tra thông qua chi tiết môi trường hoặc tin đồn; một khi tiến độ tích đủ chín muồi, dù bạn đang ở đâu, nó cũng sẽ hóa thành sự đã rồi hoặc biến cố cục diện lan tới hiện trường, tạm biệt cảm giác rối gỗ kiểu \"nhân vật chính không động thì cả thế giới đứng yên\".\n\nHé lộ dần bí mật nhân vật & Bộ công cụ điều phối tiện tay\nDiễn tiến ba trạng thái của bí mật: Những bí mật chưa công khai của nhân vật sẽ luân chuyển động trong sương mù theo trình tự Ẩn giấu → Gợn sóng lộ sơ hở → Phơi bày rõ ràng. Khi chưa đến thời cơ, AI chính văn hoàn toàn không hay biết; khi tiệm cận chân tướng, nó chỉ nhận được gợi ý manh mối dạng \"nửa câu thần thái hoặc chi tiết bất thường\", cho đến khi bạn thực sự thăm dò hoặc thời cơ chín muồi mới hoàn toàn hé mở, vừa chống đọc suy nghĩ, vừa không cố chấp giấu kín biến thành kẻ nói chuyện úp mở.\nXúc xắc ẩn điều nhịp & Hộp công cụ đạo diễn: Hỗ trợ tự do điều chỉnh nhịp độ kể chuyện (Chậm rãi / Cân bằng / Dồn dập) và thiên hướng xúc xắc định mệnh (Thường nhật ôn hòa / Ngẫu nhiên cân bằng / Thử thách hiểm nguy); bảng điều khiển tích hợp sẵn 「Chuyển mảnh giấy nhỏ」 (lén chỉ định điều muốn xảy ra ở lượt kế tiếp, có hiệu lực xong tự hủy), 「Điều chỉnh cốt truyện」 (không làm bẩn lịch sử trò chuyện, trực tiếp gọi GM sửa đại cương từ ngoài sân khấu) và 「Đổ lại lượt này」, giúp bạn kiểm soát hướng đi câu chuyện mọi lúc.",
+    "overviewText": "Xem chi tiết tại liên kết discord",
+    "coverUrl": "/api/content/6a66a15e-ca85-4c43-b95c-4c3a28593f75/cover",
+    "tags": [
+      "Cốt truyện"
+    ],
+    "triggerWords": [
+      "1"
+    ],
+    "contentSections": [
+      {
+        "id": "cw-section-1795628138890-7",
+        "kind": "overview",
+        "content": "Xem chi tiết tại liên kết discord",
+        "triggerWords": []
+      },
+      {
+        "id": "cw-section-1795628138890-6",
+        "kind": "content",
+        "content": "Xem chi tiết tại liên kết discord",
+        "triggerWords": [
+          "1"
+        ]
+      }
+    ],
+    "worldbookPositionType": "after_character_definition",
+    "worldbookDepth": 0,
+    "worldbookOrder": 401,
+    "likes": 7,
+    "liked": false,
+    "contentText": "Xem chi tiết tại liên kết discord",
+    "status": "published",
+    "createdAt": "2026-11-25 17:51:55",
+    "updatedAt": "2026-12-02 17:27:58",
+    "lastLikedAt": "2026-11-30 12:48:03",
+    "activityAt": "2026-12-02 17:27:58"
+  }
+}

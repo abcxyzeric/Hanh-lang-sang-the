@@ -3,8 +3,8 @@
   "preset": {
     "id": "4e58e387-a586-4e96-9125-2e41c8939deb",
     "ownerId": "990868580247666728",
-    "ownerName": "Không muốn nói chuyện",
-    "author": "Không muốn nói chuyện",
+    "ownerName": "不想说话",
+    "author": "不想说话",
     "authorAvatar": "https://cdn.discordapp.com/avatars/990868580247666728/15012bfba42bb7b975c84355c32b07c6.png?size=128",
     "name": "Lý Soái Tây",
     "title": "Lý Soái Tây",
@@ -13,13 +13,13 @@
     "className": "Thương Hành Giả",
     "race": "Nhân loại chủng",
     "tags": [],
-    "likes": 0,
+    "likes": 1,
     "liked": false,
-    "downloads": 2,
+    "downloads": 10,
     "status": "published",
     "createdAt": "2026-03-31 20:13:16",
-    "updatedAt": "2026-04-23 10:43:53",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 09:56:12",
+    "lastLikedAt": "2026-07-03 01:55:39",
     "presetData": {
       "name": "Lý Soái Tây",
       "class": "Thương Hành Giả",
@@ -30,6 +30,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/4e58e387-a586-4e96-9125-2e41c8939deb/file"
+    "downloadUrl": "/api/presets/4e58e387-a586-4e96-9125-2e41c8939deb/file",
+    "lastDownloadedAt": "2026-10-28 02:15:30",
+    "activityAt": "2026-10-28 02:15:30"
   }
 }

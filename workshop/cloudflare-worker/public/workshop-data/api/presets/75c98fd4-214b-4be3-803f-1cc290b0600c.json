@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "75c98fd4-214b-4be3-803f-1cc290b0600c",
+    "ownerId": "1416957691045089320",
+    "ownerName": "木下",
+    "author": "木下",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1416957691045089320/f3522b6f8de58a6b0e61166a63b68036.png?size=128",
+    "name": "Hệ Thốn Phệ Tiến Hóa",
+    "title": "Hệ Thốn Phệ Tiến Hóa",
+    "intro": "Từ một con Slime trưởng thành thành Tinh Thần Thôn Thiên, vô hạn thôn phệ không ngừng tiến hóa, từ nhục thể phàm thai (không phải đâu) biến thành Hỗn Độn Thể.\n\nTham khảo bản đồng nhân Rimuru của tác giả diedoro để chỉnh sửa.\n\nNói đơn giản là chơi lối tiến hóa: có thể trộm kỹ năng, dung hợp kỹ năng và tiến hóa. Nếu không đủ ô đặc chất bổ sung, bạn có thể thêm một ô đặc chất bổ sung trong phần thưởng sau khi tiến hóa, hoặc tự sửa trong biến (mình lười nên sửa thẳng thành 99 ô đặc chất bổ sung)\n\n**Lưu ý: khi chơi nhất định phải bảo AI (Gemini) viết một phẩm chất trước phần mô tả của đặc chất; có một hai cái rồi nó sẽ tự bắt chước theo, ví dụ [Sử thi] xxxx, để tiện chơi Dung Biến đặc chất.**\n\nKhông giới hạn ở Slime, muốn chơi Goblin tiến hóa cũng OK hết; cũng có thể tùy ý thêm vài giới hạn, ví dụ mỗi ngày chỉ dùng Đồng Tử Thấu Thị một lần, mỗi 10 cấp mới tiến hóa một lần... mình tham lam nên không đặt giới hạn.\n\n\nCách kiểm định cũng có thể sửa cho thông thường hơn một chút để AI (Gemini) đỡ áp lực; có thể bớt hợp lý một tí, nhưng chơi game rồi thì quan tâm mấy chuyện đó làm gì.\n\nNgày 29/6: sửa một phần mô tả, trọng tâm là nâng phẩm chất cả phần biến dị của kỹ năng Dung Biến, và Đồng Tử Thấu Thị không còn để AI ngáo lấy thêm chiến lợi phẩm của kẻ địch nữa.",
+    "coverUrl": "/api/presets/75c98fd4-214b-4be3-803f-1cc290b0600c/cover",
+    "className": "Ma Vương",
+    "race": "Slime",
+    "tags": [
+      "Vô hạn",
+      "Thôn phệ",
+      "Tái hiện",
+      "Dung hợp",
+      "Chơi ý tưởng"
+    ],
+    "likes": 14,
+    "liked": false,
+    "downloads": 293,
+    "status": "published",
+    "createdAt": "2026-07-26 02:49:38",
+    "updatedAt": "2026-07-29 06:05:29",
+    "lastLikedAt": "2026-11-30 14:27:02",
+    "lastDownloadedAt": "2026-12-04 04:05:29",
+    "activityAt": "2026-12-04 04:05:29",
+    "presetData": {
+      "name": "Ciel",
+      "class": "Ma Vương",
+      "customClassName": "Ma Vương",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Slime"
+      },
+      "customClassStyle": "",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/75c98fd4-214b-4be3-803f-1cc290b0600c/file"
+  }
+}

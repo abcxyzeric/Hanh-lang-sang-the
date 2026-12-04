@@ -1,0 +1,107 @@
+{
+  "exportedAt": "2026-09-20T10:00:00.000Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1789895142264",
+    "name": "Dị Tướng Meme · Thể Quái Đàm GAL",
+    "timestamp": 1789895142264,
+    "createdAt": 1789895142264,
+    "updatedAt": 1789895142264,
+    "data": {
+      "name": "Hiên",
+      "gender": "男性",
+      "age": 22,
+      "race": "__custom__",
+      "identity": "__custom__",
+      "avatar": "",
+      "attributes": {
+        "strength": 10,
+        "dexterity": 10,
+        "constitution": 9,
+        "intelligence": 11,
+        "wisdom": 10,
+        "charisma": 12
+      },
+      "backstory": "Bề ngoài là một thanh niên ôn hòa sống bình lặng, giỏi nấu ăn và việc nhà. Thực chất bản chất tồn tại của anh đã bị sự bóp méo thực tại ở chiều không gian cao đồng hóa thành một thiết bị đầu cuối vận hành tầng lõi Galgame sống. Mọi quy luật thực tại phát sinh tương tác vật lý hay xã hội với anh đều sẽ bị cưỡng chế biên dịch thành logic rẽ nhánh của game hẹn hò mỹ thiếu nữ Nhật Bản và phản phệ quy tắc quái đàm. Anh là người quan sát và đầu mối nhân quả duy nhất còn giữ được lẽ thường tuyệt đối trong làn sóng meme đời thường hoang đường bao trùm toàn vùng này.",
+      "selectedLevelMode": "custom",
+      "selectedCustomLevel": 1,
+      "selectedSpawnPoint": "Nam Kinh",
+      "selectedAmberSpawn": null,
+      "selectedJiuzhouSpawn": null,
+      "selectedDragonSpawn": {
+        "名称": "Nam Kinh",
+        "大陆": "Thế giới hiện đại",
+        "区域": "Nam Kinh",
+        "场所": "Tiệm Phục Chế Sách Cũ",
+        "层级": "Đô thị đời thường / Tâm điểm lây nhiễm meme",
+        "地区等级": "★☆☆☆☆",
+        "危险等级": "★☆☆☆☆",
+        "地貌特征": "Đô thị hiện đại được dệt nên từ nhịp sống phố thị và những hàng ngô đồng trong hẻm sâu; bề ngoài yên ả, bên dưới đang dần bị quy luật của game mô phỏng hẹn hò và quy tắc quái đàm ăn mòn, ghi đè.",
+        "聚落描述": "Thành phố lịch sử nổi tiếng ở hạ lưu Trường Giang. Hương trà nơi hẻm sâu khu phố cổ và tiệm sách cũ trở thành nơi ẩn náu hoàn hảo nhất cho sự bóp méo meme.",
+        "周边威胁": "Cư dân bất thường chịu ảnh hưởng của meme khái niệm toàn vùng, điều tra viên và nhân viên trị an bị ô nhiễm bởi quy tắc giấy ghi chú quái đàm.",
+        "地点类型": "Thành phố lớn",
+        "节点ID": "city_hometown",
+        "地图层级": 0
+      },
+      "selectedJiuzhouSect": "",
+      "class": "Nguồn Lây Nhiễm Meme",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Nguồn Lây Nhiễm Meme",
+      "customClassStyle": "Biên dịch thực tại / Cưỡng chế lựa chọn / Phản phệ quy tắc",
+      "customClassWeapon": "Đoản nhận / Giấy ghi chú quy tắc",
+      "customClassCombatStyle": "Can thiệp khái niệm và cải viết nhân quả hài nhẹ",
+      "skillTree": {
+        "基础": [],
+        "转职": [],
+        "进阶": [],
+        "必杀": [],
+        "奥义": []
+      },
+      "skillTreeForClass": "Nguồn Lây Nhiễm Meme",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "Không có kỹ năng vật lý thông thường, dựa vào ghi đè khái niệm toàn vùng và can thiệp nhân quả quái đàm",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [],
+      "customTraits": [
+        {
+          "name": "Tứ Trọng Định Mệnh Lựa Chọn",
+          "effect": "Bất kỳ cá thể có trí tuệ nào tiến vào tầm trung quanh bạn đều bị cưỡng chế hiện lơ lửng bốn khung lựa chọn tương tác trong tầm nhìn và trung khu ngôn ngữ. Câu nói hoặc phản ứng đầu tiên của mục tiêu với bạn bắt buộc phải chọn một trong bốn: 【Lựa chọn A: Nhánh Hảo Cảm】thái độ ngoan ngoãn tán đồng và tặng quà; 【Lựa chọn B: Nhánh Đứng Đắn】xử sự công tư rạch ròi không chê vào đâu được; 【Lựa chọn C: Nhánh Đánh Giá Xấu】phủ nhận kiểu tsundere hoặc quát mắng rút đao; 【Lựa chọn D: Nhánh Đặc Biệt】nếu mục tiêu là nữ sẽ cưỡng chế lao vào 【Tuyến 18+】, bất chấp luân lý và tôn ti mà thốt ra lời lẽ quấy rối lộ liễu kèm tiếp xúc cơ thể, nếu không phải nữ sẽ biến thành 【Bạo Tẩu Hài Hước】, vấp ngã giữa đường bằng hoặc tấu hài mặt biểu cảm kiệt sức trước đám đông. Nếu mục tiêu cố thoát khỏi khung lựa chọn để nói câu thứ năm, lập tức bị xem là vi phạm quy tắc và chịu trừng phạt nhân quả."
+        },
+        {
+          "name": "Giấy Ghi Chú Quái Đàm · Định Luật Chân Ngụy",
+          "effect": "Phàm là cá thể phát sinh tương tác thực chất với bạn, trong túi áo hoặc lòng bàn tay sẽ tự động xuất hiện một tờ 《Quy Tắc Sinh Tồn Quái Đàm》 khắc in 3 đến 5 điều lệ chung sống, trong đó chắc chắn trà trộn 1 đến 2 quy tắc giả hoàn toàn bịa đặt. Kẻ vi phạm quy tắc thật hoặc tin theo quy tắc giả sẽ kích hoạt trừng phạt ác thú ngay tại chỗ: bao gồm nhưng không giới hạn ở mất kiểm soát sinh lý (rên rỉ âm lượng cao / đồ lót bung rách), khuất phục tuyệt đối (chống đẩy 100 cái tại chỗ để xin lỗi) hoặc hảo cảm dị biến (sát ý bị bóp méo cưỡng chế thành dục vọng giam cầm kiểu yandere)."
+        }
+      ],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Thực Thể Quái Đàm GAL",
+        "desc": "Tai họa khái niệm di động cưỡng chế biên dịch thực tại khách quan nghiêm túc thành khung lựa chọn game hẹn hò mỹ thiếu nữ và quái đàm nhân quả luật.",
+        "cardExpanded": false,
+        "tierIndex": 0
+      },
+      "starterShopSelection": [],
+      "selectedWorldview": "dragon",
+      "selectedOpening": "dragon_custom",
+      "customOpeningText": "Bề ngoài là chàng chủ tiệm trẻ tuổi của cửa hàng phục chế sách cũ trong con hẻm sâu khu phố cổ Nam Kinh, đeo tạp dề nấu cơm nhà, sống những ngày tháng bình lặng không gợn sóng. Nhưng ẩn dưới lớp vỏ phàm nhân tưởng chừng bình thường ấy lại ký sinh một loại virus meme cưỡng ép kéo cả thế giới thực tại vào logic tầng lõi của game hẹn hò mỹ thiếu nữ. Mỗi sáng thức dậy, toàn thế giới đều coi những meme hoang đường là lẽ thường; bất kỳ thiếu nữ nào bước đến trước mặt đều buộc phải vật lộn đầy chật vật giữa bốn khung lựa chọn ngập tràn xấu hổ và cám dỗ.",
+      "selectedCombatValueMode": "new",
+      "selectedDifficulty": "normal",
+      "customRace": {
+        "enabled": true,
+        "name": "Dị Tướng Meme · Thể Quái Đàm GAL",
+        "trait1": {
+          "name": "Meme Dị Hóa Đời Thường Cấp Thế Giới",
+          "detail": "Mỗi khi bình minh sang ngày mới, khu vực lớn nơi bạn ở sẽ ngẫu nhiên làm mới một meme khái niệm toàn vùng, toàn nhân loại trong thời gian này đều coi đó là lẽ thường tuyệt đối từ cổ chí kim: bao gồm nhưng không giới hạn ở 【Bình Thường Hóa Tình Dục】 (lòng xấu hổ về sinh sản và hạ thể về 0 hoàn toàn, rủ rê quan hệ ngay giữa phố bình thường như hỏi ăn sáng), 【Ngày Cả Làng Mặc Nhẹ】 (quần áo bị xem là xiềng xích dị đoan, kẻ mặc kín mít toàn thân ngược lại sẽ bị chặn lại kiểm tra như biến thái), 【Hiện Thực Hóa Thua Cuộc】 (kẻ thất bại nổi mắt rưng rưng trứng ốp la trên đỉnh đầu và suốt 24 giờ chỉ phát ra được tiếng nức nở), 【Thu Hồi Flag Nhân Quả Luật】 (kẻ dựng Death Flag sẽ đại thất bại ở lần kiểm định kế tiếp) v.v.",
+          "negative": false
+        },
+        "trait2": {
+          "name": "Đèn Sân Khấu Nhân Quả Và Dư Âm SL",
+          "detail": "Thể chất hai lưỡi. Hiệu ứng bất lợi: Vì bất kỳ nhân chứng nào cũng bị cưỡng chế bật khung lựa chọn trước mắt, lén lút luôn chịu bất lợi trước sinh vật có trí tuệ, đồng thời xung quanh không bao giờ tồn tại người qua đường thờ ơ, chuyện vặt đời thường cực dễ biến thành chiến trường tình ái. Hiệu ứng có lợi: Mỗi đợt nghỉ dài có thể tiêu hao 1 lần chuyên trường phát động 【Dư Âm Của Đại Pháp SL】; khi gặp thảm họa diệt đoàn hoặc sự kiện truy nã toàn vùng, chịu cái giá 1 cấp kiệt sức để cưỡng chế đảo ngược nhân quả thực tại lùi lại 3 giây về đúng khoảnh khắc trước khi đưa ra lựa chọn.",
+          "negative": false
+        }
+      },
+      "buildReview": null
+    }
+  }
+}

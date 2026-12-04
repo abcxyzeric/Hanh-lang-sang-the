@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "6afd79d1-c21f-4723-aa7a-ab053559d753",
+    "ownerId": "1459382615323705444",
+    "ownerName": "轩",
+    "author": "轩",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1459382615323705444/d34e1dda8bbfd38fe95c59f2ebd964af.png?size=128",
+    "name": "Quy Tắc GalGame Bẻ Cong Giới Tính (Bản Cập Nhật · Nếu Gặp Tình Huống Phi Lý Hãy Tắt Chế Độ Bỏ Nhân Vật Chính, Vẫn Không Được Thì Tìm Tôi Lấy Worldbook)",
+    "title": "Quy Tắc GalGame Bẻ Cong Giới Tính (Bản Cập Nhật · Nếu Gặp Tình Huống Phi Lý Hãy Tắt Chế Độ Bỏ Nhân Vật Chính, Vẫn Không Được Thì Tìm Tôi Lấy Worldbook)",
+    "intro": "Mọi nhân vật nam và nữ đều sẽ mặc định rằng bạn cùng giới tính với họ, rồi nhiệt tình công lược bạn để làm anh em tốt (chị em tốt) của họ, còn bản thân bạn thì hoàn toàn không biết mình đang mang ô nhiễm meme; phù hợp với ai thích chơi kiểu tấu hài và anime hài hước",
+    "coverUrl": "/api/presets/6afd79d1-c21f-4723-aa7a-ab053559d753/cover",
+    "className": "Nguồn Lây Nhiễm Meme",
+    "race": "Thiết Bị Đầu Cuối GAL · Nguồn Ô Nhiễm Meme",
+    "tags": [
+      "Chơi ý tưởng",
+      "Anime hài",
+      "Ô nhiễm meme",
+      "Hơi 18+"
+    ],
+    "likes": 2,
+    "liked": false,
+    "downloads": 49,
+    "status": "published",
+    "createdAt": "2026-09-24 15:45:25",
+    "updatedAt": "2026-09-25 11:48:14",
+    "lastLikedAt": "2026-12-02 15:31:42",
+    "lastDownloadedAt": "2026-12-02 15:38:08",
+    "activityAt": "2026-12-02 15:38:08",
+    "presetData": {
+      "name": "",
+      "class": "Nguồn Lây Nhiễm Meme",
+      "customClassName": "Nguồn Lây Nhiễm Meme",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Thiết Bị Đầu Cuối GAL · Nguồn Ô Nhiễm Meme"
+      },
+      "customClassStyle": "Ghi đè nhận thức đồng giới / Cưỡng chế chọn nhánh / Độ hảo cảm xã giao tụt dốc nhân quả",
+      "backstory": "Bản chất của thực thể sở hữu meme này đã bị thực tại cao chiều cưỡng chế đồng hóa thành một thiết bị đầu cuối vận hành tầng đáy của trò chơi hẹn hò mỹ thiếu nữ sống. Mọi quy luật thực tại phát sinh tương tác vật lý hoặc xã giao với thực thể này đều bị cưỡng chế biên dịch thành lệch pha nhận thức bộ lọc đồng giới hai chiều, lựa chọn nhánh hẹn hò bắt buộc và phản phệ từ giấy ghi chú sở thích thật giả. Bản thân vật chủ hoàn toàn nằm trong vùng mù thông tin tuyệt đối, chẳng hề hay biết thế giới và phương thức tương tác trong mắt người khác dưới ảnh hưởng của mình đã sụp đổ triệt để, là hạt nhân nhân quả duy nhất trong cơn meme phi lý toàn cục này.",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/6afd79d1-c21f-4723-aa7a-ab053559d753/file"
+  }
+}

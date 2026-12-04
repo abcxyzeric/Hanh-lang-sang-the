@@ -18,13 +18,13 @@
       "Ép địch qua kiểm định",
       "Duy trì"
     ],
-    "likes": 2,
+    "likes": 4,
     "liked": false,
-    "downloads": 8,
+    "downloads": 17,
     "status": "published",
     "createdAt": "2026-03-19 14:50:09",
     "updatedAt": "2026-05-13 10:29:17",
-    "lastLikedAt": "",
+    "lastLikedAt": "2026-06-30 12:05:17",
     "presetData": {
       "name": "Sirius",
       "gender": "Nam",
@@ -398,6 +398,8 @@
         }
       }
     },
-    "downloadUrl": "/api/presets/a85814e9-f3ff-47f1-94e0-2b8bbf2f1f48/file"
+    "downloadUrl": "/api/presets/a85814e9-f3ff-47f1-94e0-2b8bbf2f1f48/file",
+    "lastDownloadedAt": "2026-10-31 16:42:01",
+    "activityAt": "2026-10-31 16:42:01"
   }
 }

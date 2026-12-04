@@ -9,7 +9,7 @@
     "updatedAt": 1774214461248,
     "data": {
       "name": "Cid Kagenou",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 16,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới thành phố vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Shadow",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Shadow",
       "customClassStyle": "Trước khi chuyển sinh, Shadow-sama đã học võ thuật, piano và rất nhiều tri thức khác để trở thành kẻ mạnh trong bóng tối. Sau khi chuyển sinh, cách cậu hiểu ma lực khác hẳn người thường; cậu phát triển kỹ thuật nén ma lực và không ngừng rèn luyện nó, bắt đầu luyện ma lực ngay từ khi chào đời, đến mức có thể dựa vào ma lực để không cần ngủ mà vẫn luyện tập mỗi ngày. Kết hợp tri thức kiếp trước với quá trình tự rèn luyện, cậu sở hữu các năng lực sau:\n1. Thể chất mạnh mẽ, được tôi luyện từ nhỏ tới lớn và cải tạo bằng ma lực.\n2. Kiếm kỹ cường đại, từng được Võ Thần đánh giá là giống mưa tự nhiên: ở ngay bên cạnh nhưng gần như không thể cảm nhận; cùng võ thuật dùng dây thép, thánh kiếm vật lý - xà beng, tay chân cận chiến và nhiều phương thức khác.\n3. Lượng ma lực tinh luyện khổng lồ và chất lượng cao, đạt được thông qua kỹ thuật nén ma lực.\n4. Slime: vật liệu có độ dẫn ma lực lên tới 99%. Chỉ cần rót ma lực vào là có thể thao túng tự do, biến thành quần áo, kiếm và nhiều hình thái khác.\n5. Điều khiển ma lực: có thể dùng ma lực thực hiện đủ loại thao tác, ví dụ trị thương cho bản thân hoặc người khác, chữa chứng quỷ ám như từng làm với Alpha, cũng như chữa tình trạng hóa ma cà rồng cho cả một thành phố. Cậu có thể dùng ma lực để bay, tạo lá chắn bảo vệ hành tinh, điều khiển độ cứng của dây thép và slime, hoặc cải tạo cơ thể của mình và người khác. Nổi tiếng nhất là I Am Atomic, mô phỏng vụ nổ hạt nhân bằng cách phóng thích lượng ma lực tinh luyện khổng lồ và chất lượng cao; kẻ địch sẽ bị bốc hơi dưới đòn tấn công, địa hình cũng bị phá hủy.\nTrong anime, cảnh nổ hạt nhân có sức thể hiện mạnh nhất hiện tại là lúc Shadow-sama tạo lá chắn ma lực bảo vệ hành tinh ngoài không gian rồi phóng thích vụ nổ hạt nhân, khiến năng lượng khổng lồ chiếu sáng cả tinh hệ.",
       "customClassWeapon": "Ma lực",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Nén Ma Lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nền tảng mà Shadow tu luyện cả đời cũng là kỹ thuật mạnh nhất: nén ma lực trong cơ thể một cách cực kỳ thô bạo, tăng mạnh uy lực và năng lực phán đoán của toàn bộ chiêu thức tiếp theo.",
             "特殊效果": {
               "1": "Sau khi bật, kiểm định Sức mạnh và Nhanh nhẹn +1, sát thương cuối cùng của mọi kỹ năng chủ động +5%, kéo dài 2 vòng.",
@@ -55,11 +55,11 @@
               "14": "Sau khi bật, kiểm định Sức mạnh và Nhanh nhẹn +4, sát thương cuối cùng của mọi kỹ năng chủ động +45%, kéo dài 5 vòng. Trong thời gian này, mọi kháng pháp thuật +2.",
               "15": "Sau khi bật, kiểm định Sức mạnh và Nhanh nhẹn +5, sát thương cuối cùng của mọi kỹ năng chủ động +50%, kéo dài 5 vòng. Trong thời gian này, bước vào trạng thái tập trung cực độ: mọi công kích của bản thân tự động nhận lợi thế kiểm định trúng đòn, đồng thời miễn nhiễm mọi hiệu ứng giảm tốc hoặc giảm thuộc tính đặt lên bản thân."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Dây Thép Bóng Tối",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Quất ra những sợi dây thép gần như không thể nhìn thấy đã được rót ma lực, cắt xé và quấn trói kẻ địch phía trước. Đây là thủ đoạn mở đầu gom quái kín đáo nhất của lưu phái bóng tối.",
             "特殊效果": {
               "1": "Sau khi trúng, buộc mục tiêu đơn lẻ miễn trừ Nhanh nhẹn; nếu thất bại thì bị kéo về phía bạn 1 ô và bị gắn [Dấu Ấn Bóng Tối] trong 2 vòng.",
@@ -78,11 +78,11 @@
               "14": "Toàn bộ kẻ địch trong vùng nón thất bại miễn trừ đều bị kéo về phía bạn 2 ô, bị [Trói buộc] 1 vòng và bị gắn dấu ấn. Sát thương cuối cùng của đòn này +45%.",
               "15": "Phạm vi tấn công mở rộng thành vùng nón góc rộng phía trước. Toàn bộ kẻ địch thất bại miễn trừ bị kéo về phía bạn 2 ô, bị [Trói buộc] 1 vòng và bị gắn dấu ấn. Nếu mục tiêu đã có [Dấu Ấn Bóng Tối], mục tiêu chịu thêm một lần sát thương xé rách như máy xay thịt; sát thương cuối cùng của sát thương bổ sung này tăng 30%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Ảnh Thức · Yến Phản",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kiếm kỹ cơ bản của lưu phái bóng tối. Hai nhát chém trông tùy ý nhưng không có bất kỳ động tác thừa nào, hòa hợp hoàn hảo với cảm giác tự nhiên như mưa rơi.",
             "特殊效果": {
               "1": "Phát động hai nhát chém nhanh liên tiếp. Nếu mục tiêu mang [Dấu Ấn Bóng Tối], sát thương cuối cùng của đòn này +5%.",
@@ -101,13 +101,13 @@
               "14": "Chuỗi chém nâng cấp thành ba đoạn. Nếu mục tiêu mang [Dấu Ấn Bóng Tối], kiểm định trúng đòn của đòn này +3, sát thương cuối cùng +50%, đồng thời khiến tốc độ của mục tiêu -2 ô trong 1 vòng.",
               "15": "Chuỗi chém nâng cấp thành ba đoạn tàn ảnh hoàn mỹ. Không chỉ sát thương cuối cùng +60%, kiểm định trúng đòn +3 và tốc độ mục tiêu -2 ô, mà sau khi trúng còn trực tiếp làm mới thời lượng [Dấu Ấn Bóng Tối] trên mục tiêu, đồng thời ép kiểm định tấn công kế tiếp của mục tiêu chịu bất lợi."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Bước Bóng Tối",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hóa thành một cụm bóng đen không thể quan sát, lập tức xuất hiện từ góc mù trong tầm nhìn của mục tiêu và phát động tập kích. Gắn dấu ấn để nối chuỗi liên chiêu.",
             "特殊效果": {
               "1": "Dịch chuyển tức thời tới sau lưng một kẻ địch trong phạm vi 15 ft và phát động chém kích, gắn [Dấu Ấn Bóng Tối] trong 2 vòng.",
@@ -126,20 +126,20 @@
               "14": "Dịch chuyển tức thời tới sau lưng một kẻ địch trong phạm vi 35 ft và phát động chém kích, sát thương cuối cùng +50%, gắn [Dấu Ấn Bóng Tối] trong 4 vòng. Cấp né tránh của bản thân tạm thời +2 trong 1 vòng.",
               "15": "Dịch chuyển tức thời tới sau lưng bất kỳ kẻ địch nào trong tầm nhìn, xa nhất 50 ft, rồi trọng kích và gắn [Dấu Ấn Bóng Tối Tuyệt Đối] không thể bị xua tan trong 4 vòng. Phạm vi bạo kích của đòn này mở rộng tới 18-20; nếu dùng kỹ năng này giết mục tiêu, lập tức nhận một cơ hội dịch chuyển bổ sung không tốn hành động."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Vũ Trang Slime",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Áo ngoài và vũ khí chuyên dụng được tạo từ slime có độ dẫn ma lực 99%. Đây là lớp ngụy trang tối cao: nhẹ, có thể biến hình, phòng ngự cực cao và hoàn toàn không hạn chế dòng chảy ma lực.",
             "特殊效果": {
               "1": "Nhận hình thái thường trú: áo ngoài của bạn tương đương giáp nhẹ sử thi cấp phòng cụ +3, không chỉ không hạn chế thi pháp bằng Nhanh nhẹn mà còn khiến sát thương cuối cùng từ đòn vật lý phi ma pháp bạn chịu giảm 15%. Vũ khí slime trong tay bạn có thể tùy ý chuyển giữa trường kiếm/xà beng/trường tiên mà không tốn hành động, đồng thời mọi đòn cận chiến đều được xem là công kích ma pháp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Ảnh Thức · Nguyệt Kiêu",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kiếm kỹ hất tung chém từ dưới lên, vung ra kiếm khí đen kịt như cánh cú vỗ, cắt ngang tiết tấu tiến công của kẻ địch.",
             "特殊效果": {
               "1": "Sau khi trúng, mục tiêu phải miễn trừ Thể chất; nếu thất bại thì bị [Hất tung], xem như mất thăng bằng, trong 1 vòng.",
@@ -158,13 +158,13 @@
               "14": "Sau khi trúng, mục tiêu phải miễn trừ Thể chất; nếu thất bại thì bị [Hất tung] 1 vòng và bị thêm hiệu ứng [Ngã xuống] khi kết thúc vòng. Sát thương cuối cùng +55%; trong lúc bị hất tung, mục tiêu không thể thực hiện phản ứng.",
               "15": "Chém ra kiếm khí cú khổng lồ. Người bị đánh trúng chịu bất lợi khi miễn trừ Thể chất; nếu thất bại thì trực tiếp rơi vào trạng thái [Hất tung] mạnh, xem như lơ lửng giữa không trung và bị câm lặng, trong 1 vòng. Sau khi rơi xuống, mục tiêu bị [Ngã xuống] nặng nề và bị giảm tốc thêm 1 vòng. Sát thương cuối cùng tăng vọt 70%, đồng thời bỏ qua khiên của mục tiêu có dấu ấn."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Làm Loãng Hiện Diện",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Ẩn giấu hoàn hảo dao động ma lực và khí tức của bản thân, mờ nhạt như một người qua đường. Dùng để thoát thù hận trong giao chiến dữ dội và tạo cửa sổ lợi thế tuyệt đối cho đòn chí mạng tiếp theo.",
             "特殊效果": {
               "1": "Chủ động bật, kiểm định ẩn nấp bằng Nhanh nhẹn của bản thân nhận lợi thế trong 1 vòng. Đòn đầu tiên sau khi phá ẩn có sát thương cuối cùng +5%.",
@@ -178,11 +178,11 @@
               "9": "Chủ động bật, trực tiếp bước vào trạng thái [Ẩn hình] trong 3 vòng. Đòn đầu tiên sau khi phá ẩn có kiểm định trúng đòn +2, sát thương cuối cùng +32%.",
               "10": "Chủ động bật, bước vào trạng thái [Ẩn hình cao cấp], tức dù tấn công cũng không lập tức hiện hình, duy trì tới hết vòng hiện tại, kéo dài 3 vòng. Đòn phá ẩn có kiểm định trúng đòn +2, sát thương cuối cùng +38%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Trận Gai Slime",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trong nháy mắt biến chiến y slime bao quanh toàn thân thành vô số gai nhọn đen kịt, đâm xuyên ra bốn phía. Kế tiếp pha cắt vào đám địch bằng Bước Bóng Tối để áp chế không góc chết.",
             "特殊效果": {
               "1": "Bộc phát gai nhọn đâm xuyên trong phạm vi 10 ft. Kẻ địch trong phạm vi chịu bất lợi khi miễn trừ Nhanh nhẹn; nếu thất bại thì chịu sát thương, sát thương cuối cùng +5%.",
@@ -196,11 +196,11 @@
               "9": "Bộc phát gai nhọn đâm xuyên trong phạm vi 15 ft. Kẻ địch trong phạm vi chịu bất lợi khi miễn trừ Nhanh nhẹn; nếu thất bại thì chịu sát thương, sát thương cuối cùng +28%; tốc độ di chuyển của nạn nhân giảm 2 ô, sát thương truy kích lên kẻ địch có dấu ấn +10%.",
               "10": "Bộc phát trận gai giảo sát trong phạm vi 18 ft. Mọi kẻ địch chịu bất lợi khi miễn trừ Nhanh nhẹn; nếu thất bại thì bị đóng đinh tại chỗ, tức [Giam giữ] 1 vòng. Sát thương cuối cùng +35%; với kẻ địch có dấu ấn, gây thêm xé rách và tạm thời đưa kháng chảy máu của mục tiêu về 0."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Ảnh Thức · Tàn Nguyệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Xoay người vung ra một luồng kiếm khí hình cung đen kịt nuốt mất ánh sáng xung quanh. Trông mộc mạc không hoa mỹ, nhưng thực tế có thể xé rách không gian và cưỡng ép đẩy lùi đám địch đang áp sát.",
             "特殊效果": {
               "1": "Vung ra kiếm khí hình quạt, gây sát thương cho kẻ địch trong phạm vi 15 ft phía trước, sát thương cuối cùng +5%, đồng thời đẩy lùi người thất bại miễn trừ 1 ô.",
@@ -214,13 +214,13 @@
               "9": "Vung ra kiếm khí hình quạt, gây sát thương cho kẻ địch trong phạm vi 20 ft phía trước, sát thương cuối cùng +32%, đẩy lùi người thất bại miễn trừ 2 ô. Khi va vào chướng ngại, mục tiêu chịu sát thương va đập cùn.",
               "10": "Kiếm khí Tàn Nguyệt thực thể hóa. Gây sát thương cho kẻ địch trong phạm vi 25 ft phía trước, sát thương cuối cùng +38%, đẩy lùi 2 ô. Nếu va vào tường, chắc chắn gắn [Choáng] 1 vòng; nếu mục tiêu mang [Dấu Ấn Bóng Tối], kiếm khí sẽ sinh ra một vụ nổ nhỏ."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Kết Giới Ma Lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng ma lực mật độ cực cao dựng nên lá chắn tuyệt đối quanh thân. Nó không chỉ chống đỡ được đòn hủy diệt, mà ma lực thuần khiết còn có thể thanh tẩy và chữa trị mọi dị thường, cũng như chứng phụ thể trong cơ thể.",
             "特殊效果": {
               "1": "Tiêu hao một lượng nhỏ ma lực để tạo khiên, nhận sinh mệnh tạm thời bằng 10% sinh mệnh tối đa, kéo dài 2 vòng.",
@@ -231,11 +231,11 @@
               "6": "Mật độ khiên tăng lên, nhận sinh mệnh tạm thời bằng 22% sinh mệnh tối đa. Khi khiên còn tồn tại, mọi kiểm định miễn trừ thuộc tính của bản thân +1. Kéo dài 3 vòng.",
               "7": "Mật độ khiên tăng lên, nhận sinh mệnh tạm thời bằng 25% sinh mệnh tối đa. Khi khiên còn tồn tại, mọi kiểm định miễn trừ thuộc tính của bản thân +1. Kéo dài 3 vòng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Ảnh Thức · Vô Minh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thu kiếm vào vỏ, nén ma lực tới cực hạn trong vỏ kiếm, rồi rút đao với tốc độ thần tốc. Ngay cả động tác xuất kiếm cũng không thể bị quan sát; đây là kỹ thuật đơn mục tiêu mạnh nhất để kích nổ dấu ấn và kết liễu sinh mạng.",
             "特殊效果": {
               "1": "Phát động rút đao cực tốc lên mục tiêu đơn lẻ trong phạm vi cận chiến, sát thương cuối cùng +10%.",
@@ -246,11 +246,11 @@
               "6": "Trước khi rút đao, có thể đột tiến tối đa 10 ft. Sát thương cuối cùng của nhát chém +32%; nếu mục tiêu mang dấu ấn, phạm vi bạo kích mở rộng (19-20).",
               "7": "Trước khi rút đao, có thể đột tiến tối đa 10 ft. Sát thương cuối cùng của nhát chém +36%; nếu mục tiêu mang dấu ấn, phạm vi bạo kích mở rộng (19-20)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Lồng Giam Slime",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Quất ra lượng lớn slime, hóa thành mái vòm nhà tù chết chóc đen kịt, ngăn cách ma lực của kẻ bị nhốt với thế giới bên ngoài. Đây là khống chế quần thể cực kỳ bá đạo, tạo bãi mục tiêu hoàn hảo cho các đại chiêu hạt nhân tiếp theo.",
             "特殊效果": {
               "1": "Ném slime bao phủ khu vực 10 ft. Nếu kẻ địch thất bại miễn trừ Nhanh nhẹn, họ bị nhốt trong lồng giam 1 vòng; trong thời gian đó tốc độ di chuyển giảm một nửa.",
@@ -261,13 +261,13 @@
               "6": "Slime tăng sinh. Bao phủ khu vực 12 ft, kéo dài 2 vòng. Kẻ địch bị nhốt giảm tốc, tầm nhìn bị nén, đầu mỗi vòng chịu sát thương ép liên tục với sát thương cuối cùng +10%.",
               "7": "Slime tăng sinh. Bao phủ khu vực 15 ft, kéo dài 2 vòng. Kẻ địch bị nhốt giảm tốc, tầm nhìn bị nén, đầu mỗi vòng chịu sát thương ép liên tục với sát thương cuối cùng +15%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Ảnh Thức · Thiên Nhận",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dựa vào thân thể và cường hóa ma lực vượt xa người thường, lập tức hóa thành tia sáng đen xuyên qua trận địch và chém ra vô số kiếm ảnh. Dùng thể thuật và kiếm kỹ cực hạn để lăng trì đối thủ, phô bày quyền thống trị cận chiến cao nhất.",
             "特殊效果": {
               "1": "Liên tục xuyên qua và chém 3 mục tiêu khác nhau trong phạm vi 15 ft; mỗi nhát chém có sát thương cuối cùng +15%.",
@@ -276,11 +276,11 @@
               "4": "Liên tục xuyên qua và chém 4 mục tiêu trong phạm vi 20 ft; mỗi nhát chém có sát thương cuối cùng +30%.",
               "5": "Liên tục xuyên qua và chém 5 mục tiêu trong phạm vi 25 ft. Nếu số lượng mục tiêu không đủ, có thể chém lặp lại cùng một mục tiêu, nhưng sát thương các đòn sau suy giảm 30%; sát thương cuối cùng tổng thể +35%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "I Am Atomic Sword",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thu lượng ma lực khổng lồ mô phỏng vụ nổ hạt nhân vào lưỡi kiếm. Đây không phải vụ nổ diện rộng, mà là sự nội liễm cực hạn, chém ra một vệt sáng hủy diệt đủ bổ đôi trời đất.",
             "特殊效果": {
               "1": "Hội tụ ma lực vào thân kiếm, vung ra kiếm quang xuyên thấu một đường thẳng dài 30 ft. Sát thương cuối cùng +20%.",
@@ -289,11 +289,11 @@
               "4": "Hội tụ ma lực vào thân kiếm, vung ra kiếm quang xuyên thấu một đường thẳng dài 35 ft. Sát thương cuối cùng +35%.",
               "5": "Kiếm quang được nén tới cực độ. Vung ra lưỡi hủy diệt dài 40 ft, rộng 5 ft. Sát thương cuối cùng +45%; gây tổn hại gấp đôi lên toàn bộ tạo vật ma pháp và lá chắn trên đường thẳng."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "I Am Atomic Rain",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhảy lên đỉnh trời đêm, biến ma lực tinh thuần đã nén tới giới hạn thành vô số tia sáng rơi xuống. Mỗi giọt mưa ánh sáng giống như một quả bom hạt nhân thu nhỏ, dấy lên chuỗi kích nổ bừa bãi quét sạch trận địa địch.",
             "特殊效果": {
               "1": "Lơ lửng trên không và giáng chùm sáng oanh tạc xuống khu vực chỉ định 20 ft, tạo vụ nổ phạm vi kéo dài 1 vòng. Sát thương cuối cùng của oanh tạc +20%.",
@@ -302,14 +302,14 @@
               "4": "Lơ lửng trên không và giáng chùm sáng oanh tạc xuống khu vực chỉ định 25 ft, tạo vụ nổ phạm vi kéo dài 1 vòng. Sát thương cuối cùng của oanh tạc +35%.",
               "5": "Mưa ma lực tăng cường. Khu vực oanh tạc mở rộng thành 30 ft, kéo dài 2 vòng. Sát thương cuối cùng của oanh tạc +45%; người thi pháp ở trong cơn mưa mỗi vòng đều phải kiểm định tập trung, nếu không pháp thuật sẽ gián đoạn."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "I Am Atomic",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "“Tên ta là Shadow. Kẻ ẩn mình trong bóng tối, săn lùng bóng tối.” Đây là tuyệt chiêu tuyệt đối tuyên cáo sự tồn tại của bản thân. Nén lượng ma lực khổng lồ thành một kỳ điểm mà ngay cả mắt thường cũng không thể quan sát, rồi bộc phát thành kết giới ma lực cấp nổ hạt nhân đủ hủy diệt thị trấn.",
             "特殊效果": {
               "1": "Mỗi trận 1 lần. Shadow phóng thích một kết giới ma lực màu tím cực nhanh quanh bản thân, bán kính 100 ft, lập tức nuốt chửng mọi thứ trong phạm vi. Toàn bộ mục tiêu địch phải thực hiện miễn trừ kép Thể chất và Nhanh nhẹn với DC cực cao. Kẻ thất bại chịu sát thương nguyên tử tan rã không thể diễn tả, trực tiếp xóa sạch mọi giáp trụ và kháng ma pháp dưới cấp truyền thuyết. Nếu mục tiêu mang [Dấu Ấn Bóng Tối], kết giới này không chỉ cưỡng ép bốc hơi 30% sinh mệnh của mục tiêu, áp dụng với tồn tại ngoài cấp thần thoại, mà sau vụ nổ còn để lại tàn ảnh cực quang tím tuyệt đẹp, khiến người sống sót rơi vào trạng thái [Kính sợ] và [Chấn nhiếp] sâu, không thể hành động trong 1 vòng trọn vẹn. Mỹ học bạo lực thuần túy và hoa lệ.",
@@ -321,8 +321,8 @@
         "觉醒二": [
           {
             "名称": "I Am All-Range Atomic",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Vụ nổ hạt nhân toàn hướng, toàn lĩnh vực, không góc chết. Shadow không còn nén lượng ma lực khổng lồ tới cực điểm vào một điểm duy nhất, mà trực tiếp trải nó như sóng thần phủ kín toàn bộ không gian chiến đấu trong tầm nhìn, sau đó kích phát vụ nổ khái niệm của cả không gian, không phân biệt địch ta.",
             "特殊效果": {
               "1": "Mỗi trận 1 lần. Sau khi kích hoạt, mọi không gian dài tới 300 ft trên chiến trường đều bị ma lực đen kịt của Shadow bao phủ. Trong khoảnh khắc đó, năng lực điều khiển ma lực của Shadow được thể hiện tới cực hạn: toàn bộ đơn vị phe ta trong phạm vi không chỉ không hề hấn gì, thậm chí còn được ma lực tinh thuần chữa trị, hồi 30% sinh mệnh tối đa và thanh tẩy mọi trạng thái bất lợi; còn toàn bộ mục tiêu địch sẽ chịu sát thương nghiền ép vô sai biệt, không nơi lẩn trốn. Lần gieo sát thương này trực tiếp cưỡng chế lấy toàn bộ giá trị tối đa, đồng thời không thể bị bất kỳ vật che chắn, dịch chuyển hay nhảy không gian nào né tránh. Đòn này triệt để thay đổi hệ sinh thái chiến trường, khiến mọi chiến thuật hoa mỹ của kẻ địch hóa thành hư vô trước sức mạnh tuyệt đối.",
@@ -333,8 +333,8 @@
         "觉醒三": [
           {
             "名称": "I Am Universal Atomic",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "“Chân lý của vũ trụ nằm ngay tại đây.” Thoát khỏi ràng buộc của mặt đất, Shadow bay ra ngoài tinh không, lấy lá chắn ma lực khổng lồ bao phủ cả hành tinh làm điểm tựa để phóng thích vụ nổ hạt nhân khái niệm tối thượng xuống chiến trường. Lượng ma lực khổng lồ thậm chí chiếu sáng cả tinh hệ.",
             "特殊效果": {
               "1": "Mỗi chiến dịch 1 lần, thuộc kỳ tích thần thoại tạm thời vặn xoắn pháp tắc thế giới. Shadow thoát khỏi lưới chiến đấu hiện tại và tiến vào không gian, nhận 1 vòng vô địch và ẩn hình. Ở vòng kế tiếp, một luồng cực quang xuyên trời oanh kích toàn trường. Dưới ánh sáng đó, kiểm định phòng ngự của phàm nhân không còn ý nghĩa; khái niệm tồn tại của toàn bộ kẻ địch không phải thủ lĩnh trên chiến trường bị tước đoạt trực tiếp, tức chết ngay. Với thủ lĩnh cấp truyền kỳ hoặc thần thoại, ánh sáng sẽ bỏ qua mọi cơ chế vô địch, miễn dịch khái niệm và pháp tắc giảm sát thương, cưỡng chế cắt giảm 50% sinh mệnh hiện tại của họ, đồng thời tước đoạt vòng hành động trọn vẹn kế tiếp. Sau đòn này, vì phóng thích năng lượng khổng lồ như vũ trụ sơ khai, địa hình chiến trường xung quanh sẽ vĩnh viễn biến thành một hố thiên thạch phát sáng sâu không thấy đáy, phô bày cảnh giới làm màu chí cao vô thượng của kẻ mạnh trong bóng tối."
@@ -659,7 +659,7 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Khách dị giới"
+        "Lữ Khách Dị Giới"
       ],
       "customTraits": [
         {

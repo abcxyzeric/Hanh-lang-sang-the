@@ -16,13 +16,13 @@
       "Minh ước",
       "Sinh tồn"
     ],
-    "likes": 6,
+    "likes": 7,
     "liked": false,
-    "downloads": 51,
+    "downloads": 80,
     "status": "published",
     "createdAt": "2026-03-22 04:01:57",
-    "updatedAt": "2026-05-25 08:07:12",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 09:06:28",
+    "lastLikedAt": "2026-07-26 17:26:41",
     "presetData": {
       "name": "Sứ đồ Minh Ước",
       "class": "Sứ đồ Minh Ước",
@@ -35,6 +35,8 @@
       "backstory": "Không phải chiến binh, mà là sứ đồ. Từ ngày thức tỉnh đã hiểu rằng trong thế giới Disboard, đao kiếm không sắc bén bằng minh ước, ma pháp không sâu xa bằng quy tắc. Khoảnh khắc Tetto gấp Arad vào vực sâu, từ gợn sóng của pháp tắc thế giới đã sinh ra tồn tại này: không cầm binh khí, không thi triển ma pháp, chỉ lấy khế ước và trò chơi làm vũ khí. Đi giữa mười sáu chủng tộc, chứng kiến thắng bại của từng trò chơi, trọng tài cho từng lần thực hiện khế ước. Khi người khác xây tháp cao, rèn đao kiếm, cô đang dệt một tấm lưới khế ước bao phủ toàn bộ Disboard.",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/931e41b6-73aa-4d44-8c21-c568c0d7568e/file"
+    "downloadUrl": "/api/presets/931e41b6-73aa-4d44-8c21-c568c0d7568e/file",
+    "lastDownloadedAt": "2026-10-20 15:37:18",
+    "activityAt": "2026-10-20 15:37:18"
   }
 }

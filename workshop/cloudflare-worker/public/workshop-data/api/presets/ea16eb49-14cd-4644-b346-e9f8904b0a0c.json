@@ -13,13 +13,13 @@
     "className": "“Con Đường Bình Phàm”",
     "race": "Chủng Nghịch Lý",
     "tags": [],
-    "likes": 0,
+    "likes": 2,
     "liked": false,
-    "downloads": 19,
+    "downloads": 32,
     "status": "published",
     "createdAt": "2026-04-23 08:26:55",
-    "updatedAt": "2026-05-21 19:07:37",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-06 06:09:42",
+    "lastLikedAt": "2026-12-02 07:36:13",
     "presetData": {
       "name": "Nguyên Thấm",
       "class": "“Con Đường Bình Phàm”",
@@ -32,6 +32,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/ea16eb49-14cd-4644-b346-e9f8904b0a0c/file"
+    "downloadUrl": "/api/presets/ea16eb49-14cd-4644-b346-e9f8904b0a0c/file",
+    "lastDownloadedAt": "2026-12-01 18:39:54",
+    "activityAt": "2026-12-02 07:36:13"
   }
 }

@@ -19,11 +19,11 @@
     ],
     "likes": 3,
     "liked": false,
-    "downloads": 11,
+    "downloads": 17,
     "status": "published",
     "createdAt": "2026-03-18 04:39:44",
-    "updatedAt": "2026-04-28 05:09:26",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-08 18:49:26",
+    "lastLikedAt": "2026-03-20 16:15:13",
     "presetData": {
       "name": "",
       "class": "Đại Hán Kỳ Thánh",
@@ -34,6 +34,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/180d255a-ee2f-478c-b4d2-93dc45156289/file"
+    "downloadUrl": "/api/presets/180d255a-ee2f-478c-b4d2-93dc45156289/file",
+    "lastDownloadedAt": "2026-11-27 16:35:07",
+    "activityAt": "2026-11-27 16:35:07"
   }
 }

@@ -9,7 +9,7 @@
     "updatedAt": 1774941828215,
     "data": {
       "name": "",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "Kẻ bại trận vô danh",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới Nhai Thị Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Kamen Rider Faiz",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Kamen Rider Faiz",
       "customClassStyle": "Kamen Rider sử dụng nhiều loại trang bị hỗ trợ để chiến đấu.",
       "customClassWeapon": "Quyền cước",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Bắn bằng điện thoại",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng chế độ súng của Faiz Phone để bắn nhanh, là thủ đoạn cơ bản để kiềm chế và tích lũy năng lượng.",
             "特殊效果": {
               "1": "Khi trúng đích, gắn cho bản thân 1 tầng [máu photon], kéo dài tới khi chiến đấu kết thúc. [Máu photon]: cộng dồn tối đa 10 tầng, kéo dài tới khi chiến đấu kết thúc.",
@@ -55,11 +55,11 @@
               "14": "Khi trúng đích, gắn cho bản thân 1 tầng [máu photon], kéo dài tới khi chiến đấu kết thúc; nếu số tầng [máu photon] của bản thân cao hơn 5, kiểm định trúng đòn của đòn tấn công này nhận lợi thế, đồng thời sát thương cuối cùng tăng 10%. [Máu photon]: cộng dồn tối đa 10 tầng, kéo dài tới khi chiến đấu kết thúc.",
               "15": "Khi trúng đích, gắn cho bản thân 1 tầng [máu photon], kéo dài tới khi chiến đấu kết thúc; nếu số tầng [máu photon] của bản thân cao hơn 5, kiểm định trúng đòn của đòn tấn công này nhận lợi thế, đồng thời sát thương cuối cùng tăng 10%. [Máu photon]: cộng dồn tối đa 10 tầng, kéo dài tới khi chiến đấu kết thúc."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Đấm bằng camera",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Gắn Faiz Shot lên nắm đấm để tung cú đấm nặng. Sau khi trúng đích có thể ổn định thu được năng lượng photon.",
             "特殊效果": {
               "1": "Khi trúng đích, gắn cho bản thân 1 tầng [máu photon], kéo dài tới khi chiến đấu kết thúc. [Máu photon]: cộng dồn tối đa 10 tầng, kéo dài tới khi chiến đấu kết thúc.",
@@ -78,11 +78,11 @@
               "14": "Khi trúng đích, gắn cho bản thân 1 tầng [máu photon], kéo dài tới khi chiến đấu kết thúc; nếu số tầng [máu photon] của bản thân cao hơn 5, sát thương cuối cùng của đòn tấn công này tăng 50%. [Máu photon]: cộng dồn tối đa 10 tầng, kéo dài tới khi chiến đấu kết thúc.",
               "15": "Khi trúng đích, gắn cho bản thân 1 tầng [máu photon], kéo dài tới khi chiến đấu kết thúc; nếu số tầng [máu photon] của bản thân cao hơn 5, sát thương cuối cùng của đòn tấn công này tăng 50%. [Máu photon]: cộng dồn tối đa 10 tầng, kéo dài tới khi chiến đấu kết thúc."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Nạp photon",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tập trung tinh thần, dẫn năng lượng photon chảy khắp cơ thể để chuẩn bị cho trận chiến kế tiếp.",
             "特殊效果": {
               "1": "Gắn trạng thái [nạp photon] cho bản thân, kéo dài 2 hiệp. [Nạp photon]: mọi đòn tấn công của bản thân gây sát thương cuối cùng tăng 5%.",
@@ -101,13 +101,13 @@
               "14": "Gắn trạng thái [nạp photon] cho bản thân, kéo dài 5 hiệp. [Nạp photon]: mọi đòn tấn công của bản thân gây sát thương cuối cùng tăng 25%, kiểm định tấn công +2, và trong thời gian trạng thái kéo dài, mọi động tác tiêu chuẩn đều gắn cho bản thân 1 tầng [máu photon].",
               "15": "Gắn trạng thái [nạp photon] cho bản thân, kéo dài 5 hiệp. [Nạp photon]: mọi đòn tấn công của bản thân gây sát thương cuối cùng tăng 25%, kiểm định tấn công +2, và trong thời gian trạng thái kéo dài, mọi động tác tiêu chuẩn đều gắn cho bản thân 1 tầng [máu photon]."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Chém bằng lưỡi dao",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Rút Faiz Edge ra, chém kẻ địch bằng một nhát chém nhanh gọn.",
             "特殊效果": {
               "1": "Khi tấn công, nếu bản thân có trên 5 tầng [máu photon], phạm vi trọng kích của đòn tấn công này mở rộng tới 19-20.",
@@ -126,31 +126,31 @@
               "14": "Khi tấn công, nếu bản thân có trên 5 tầng [máu photon], phạm vi trọng kích của đòn tấn công này mở rộng tới 17-20, sát thương cuối cùng tăng 40%.",
               "15": "Khi tấn công, nếu bản thân có trên 5 tầng [máu photon], phạm vi trọng kích của đòn tấn công này mở rộng tới 17-20, sát thương cuối cùng tăng 45%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Phân tích chiến thuật",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Khởi động chương trình phân tích chiến đấu, tìm sơ hở của kẻ địch, tạo lợi thế cho đồng đội và chính mình.",
             "特殊效果": {
               "1": "Gắn trạng thái [thấu thị điểm yếu] lên mục tiêu, kéo dài tới khi chiến đấu kết thúc hoặc mục tiêu bị đánh bại. [Thấu thị điểm yếu]: khi bạn và phe bạn thực hiện kiểm định tấn công mục tiêu hiện tại, nhận lợi thế."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Trực giác chiến đấu",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Bản năng của Orphnoch giúp bạn có phản ứng và trực giác vượt xa người thường trong chiến đấu. Không thể nâng cấp.",
             "特殊效果": {
               "1": "Gắn trạng thái [trực giác chiến đấu] lên bản thân, kéo dài tới khi chiến đấu kết thúc. [Trực giác chiến đấu]: khi đòn tấn công của bạn gây trọng kích hoặc né thành công một đòn tấn công, gắn cho bản thân 1 tầng [máu photon]. [Máu photon]: cộng dồn tối đa 10 tầng, kéo dài tới khi chiến đấu kết thúc."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Cú đấm khổng lồ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cắm Faiz Mission Memory vào Faiz Shot rồi tung cú đấm vào kẻ địch. Cần tiêu hao [máu photon] để phát động.",
             "特殊效果": {
               "1": "Tiêu hao 3 tầng [máu photon]. Gây sát thương khổng lồ lên mục tiêu. Nếu mục tiêu đang ở trạng thái [khóa mục tiêu], tiêu hao trạng thái [khóa mục tiêu], khiến sát thương cuối cùng của đòn này tăng 10%. Nếu bản thân đang ở [dạng tăng tốc], đòn tấn công này không thể bị né tránh.",
@@ -164,11 +164,11 @@
               "9": "Tiêu hao 3 tầng [máu photon]. Gây sát thương khổng lồ lên mục tiêu. Nếu mục tiêu đang ở trạng thái [khóa mục tiêu], tiêu hao trạng thái [khóa mục tiêu], khiến sát thương cuối cùng của đòn này tăng 28%. Nếu bản thân đang ở [dạng tăng tốc], đòn tấn công này không thể bị né tránh.",
               "10": "Tiêu hao 3 tầng [máu photon]. Gây sát thương khổng lồ lên mục tiêu. Nếu mục tiêu đang ở trạng thái [khóa mục tiêu], tiêu hao trạng thái [khóa mục tiêu], khiến sát thương cuối cùng của đòn này tăng 30%. Nếu bản thân đang ở [dạng tăng tốc], đòn tấn công này không thể bị né tránh."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Khóa bằng con trỏ",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng Faiz Pointer nhắm chuẩn kẻ địch, đánh dấu mục tiêu để chuẩn bị cho tất sát kỹ.",
             "特殊效果": {
               "1": "Gắn trạng thái [khóa mục tiêu] lên mục tiêu, kéo dài 2 hiệp. [Khóa mục tiêu]: khiến kiểm định AC của mục tiêu -1, khiến sát thương cuối cùng mục tiêu phải chịu tăng 5%.",
@@ -182,11 +182,11 @@
               "9": "Gắn trạng thái [khóa mục tiêu] lên mục tiêu, kéo dài 5 hiệp. [Khóa mục tiêu]: khiến kiểm định AC của mục tiêu -2, khiến sát thương cuối cùng mục tiêu phải chịu tăng 18%, đồng thời mục tiêu chịu bất lợi khi kiểm định tấn công bạn.",
               "10": "Gắn trạng thái [khóa mục tiêu] lên mục tiêu, kéo dài tới khi chiến đấu kết thúc hoặc mục tiêu bị đánh bại. [Khóa mục tiêu]: khiến kiểm định AC của mục tiêu -3, khiến sát thương cuối cùng mục tiêu phải chịu tăng 20%, đồng thời mục tiêu chịu bất lợi khi kiểm định tấn công bạn."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Auto Vajin",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Triệu hồi mô tô hỗ trợ có thể biến hình “Auto Vajin” tới trợ chiến. HP của Auto Vajin là (20 + cấp hiện tại của bạn * 5), AC 15, lực tấn công gây 3d8 sát thương.",
             "召唤物名称": "Auto Vajin",
             "特殊效果": {
@@ -201,13 +201,13 @@
               "9": "Auto Vajin tham gia chiến đấu, kéo dài 7 hiệp. Chuỗi đòn cận chiến của nó có 70% xác suất cung cấp cho Faiz 1 tầng [máu photon], đồng thời có 90% xác suất gắn trạng thái [phá giáp] lên mục tiêu, kéo dài 3 hiệp. Đòn tấn công của nó có thể bỏ qua 25% phòng ngự của mục tiêu. [Phá giáp]: kiểm định AC của mục tiêu -2.",
               "10": "Auto Vajin tham gia chiến đấu tới khi chiến đấu kết thúc. Chuỗi đòn cận chiến của nó có 100% xác suất cung cấp cho Faiz 1 tầng [máu photon], đồng thời có 100% xác suất gắn trạng thái [phá giáp] lên mục tiêu, kéo dài 3 hiệp. Đòn tấn công của nó có thể bỏ qua 30% phòng ngự của mục tiêu. Khi Faiz chịu sát thương chí mạng, Auto Vajin có thể hy sinh bản thân để chặn hoàn toàn sát thương lần đó. [Phá giáp]: kiểm định AC của mục tiêu -2."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Chém lưỡi đỏ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Rót máu photon vào Faiz Edge, phóng thích một đòn quyết định. Cần tiêu hao [máu photon] để phát động.",
             "特殊效果": {
               "1": "Tiêu hao 5 tầng [máu photon]. Gây một nhát chém hủy diệt lên mục tiêu. Nếu bản thân đang ở trạng thái [nạp photon], sát thương cuối cùng của đòn tấn công này tăng 10%. Nếu bản thân đang ở [dạng tăng tốc], đòn tấn công này sẽ thêm một lần kiểm định sát thương lên mục tiêu.",
@@ -218,11 +218,11 @@
               "6": "Tiêu hao 5 tầng [máu photon]. Gây một nhát chém hủy diệt lên mục tiêu. Nếu bản thân đang ở trạng thái [nạp photon], sát thương cuối cùng của đòn tấn công này tăng 28%. Nếu bản thân đang ở [dạng tăng tốc], đòn tấn công này sẽ thêm một lần kiểm định sát thương lên mục tiêu.",
               "7": "Tiêu hao 5 tầng [máu photon]. Gây một nhát chém hủy diệt lên mục tiêu. Nếu bản thân đang ở trạng thái [nạp photon], sát thương cuối cùng của đòn tấn công này tăng 30%. Nếu bản thân đang ở [dạng tăng tốc], đòn tấn công này sẽ thêm một lần kiểm định sát thương lên mục tiêu."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Crimson Smash",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tất sát kỹ biểu tượng của Faiz, dùng năng lượng photon tạo thành mũi khoan hình nón xuyên thủng kẻ địch. Cần tiêu hao [máu photon] để phát động.",
             "特殊效果": {
               "1": "Tiêu hao toàn bộ [máu photon]. Với mỗi 2 tầng tiêu hao, sát thương cuối cùng của đòn tấn công này tăng 8%. Nếu bản thân đang ở [dạng tăng tốc], đòn tấn công này sẽ bỏ qua cộng thêm phòng ngự của mục tiêu.",
@@ -233,11 +233,11 @@
               "6": "Tiêu hao toàn bộ [máu photon]. Với mỗi 2 tầng tiêu hao, sát thương cuối cùng của đòn tấn công này tăng 18%. Nếu bản thân đang ở [dạng tăng tốc], đòn tấn công này sẽ bỏ qua cộng thêm phòng ngự của mục tiêu.",
               "7": "Tiêu hao toàn bộ [máu photon]. Với mỗi 2 tầng tiêu hao, sát thương cuối cùng của đòn tấn công này tăng 20%. Nếu bản thân đang ở [dạng tăng tốc], đòn tấn công này sẽ bỏ qua cộng thêm phòng ngự của mục tiêu."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Chế độ Axel",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Khởi động Faiz Axel, tiến vào trạng thái siêu gia tốc, chiến đấu với tốc độ vượt khỏi lẽ thường.",
             "特殊效果": {
               "1": "Gắn trạng thái [dạng tăng tốc] lên bản thân, kéo dài 1 hiệp. [Dạng tăng tốc]: bạn có thể thực hiện thêm 1 động tác tiêu chuẩn trong lượt của mình.",
@@ -248,13 +248,13 @@
               "6": "Gắn trạng thái [dạng tăng tốc] lên bản thân, kéo dài 1 hiệp. [Dạng tăng tốc]: bạn có thể thực hiện thêm 3 động tác tiêu chuẩn và 2 động tác bổ sung trong lượt của mình; mọi kẻ địch chịu bất lợi khi kiểm định tấn công bạn.",
               "7": "Gắn trạng thái [dạng tăng tốc] lên bản thân, kéo dài 1 hiệp. [Dạng tăng tốc]: bạn có thể thực hiện thêm 3 động tác tiêu chuẩn và 2 động tác bổ sung trong lượt của mình; mọi kẻ địch chịu bất lợi khi kiểm định tấn công bạn, đồng thời đòn tấn công của bạn chắc chắn gây trọng kích."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Chế độ Blaster",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Đổi sang Faiz Blaster, giải phóng toàn bộ sức mạnh, hóa thân thành pháo đài di động.",
             "特殊效果": {
               "1": "Gắn trạng thái [dạng Blaster] lên bản thân, kéo dài 3 hiệp. [Dạng Blaster]: kiểm định Sức mạnh, Nhanh nhẹn, Cảm nhận, AC +1; giới hạn [máu photon] của bạn tăng lên 20 tầng, đồng thời mỗi hiệp nhận 1 tầng [máu photon].",
@@ -263,11 +263,11 @@
               "4": "Gắn trạng thái [dạng Blaster] lên bản thân, kéo dài 4 hiệp. [Dạng Blaster]: kiểm định Sức mạnh, Nhanh nhẹn, Cảm nhận, AC +2; giới hạn [máu photon] của bạn tăng lên 20 tầng, đồng thời mỗi hiệp nhận 4 tầng [máu photon].",
               "5": "Gắn trạng thái [dạng Blaster] lên bản thân, kéo dài tới khi chiến đấu kết thúc. [Dạng Blaster]: kiểm định Sức mạnh, Nhanh nhẹn, Cảm nhận, AC +2; giới hạn [máu photon] của bạn tăng lên 20 tầng, đồng thời mỗi hiệp nhận 5 tầng [máu photon]."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Pháo máu đỏ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trong [dạng Blaster], tập trung năng lượng photon vào pháo vai và phóng ra một phát pháo mạnh.",
             "特殊效果": {
               "1": "Bắt buộc dùng trong [dạng Blaster]. Tiêu hao 3 tầng [máu photon]. Thực hiện một phát pháo năng lượng tầm xa lên mục tiêu; sau khi trúng đích, khiến kiểm định miễn trừ kế tiếp của mục tiêu chịu bất lợi.",
@@ -276,11 +276,11 @@
               "4": "Bắt buộc dùng trong [dạng Blaster]. Tiêu hao 3 tầng [máu photon]. Thực hiện một phát pháo năng lượng tầm xa lên mục tiêu, sát thương cuối cùng tăng 20%; sau khi trúng đích, khiến mọi kiểm định miễn trừ của mục tiêu trong 2 hiệp kế tiếp đều chịu bất lợi.",
               "5": "Bắt buộc dùng trong [dạng Blaster]. Tiêu hao 3 tầng [máu photon]. Thực hiện một phát pháo năng lượng tầm xa lên mục tiêu, sát thương cuối cùng tăng 25%; sau khi trúng đích, gắn trạng thái [ăn mòn năng lượng] lên mục tiêu, kéo dài tới khi chiến đấu kết thúc. [Ăn mòn năng lượng]: vào đầu mỗi hiệp của mục tiêu, mục tiêu chịu sát thương bằng 5% sinh mệnh tối đa của bản thân, đồng thời mọi kiểm định miễn trừ đều chịu bất lợi."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Photon Breaker",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trong [dạng Blaster], chuyển Faiz Blaster sang chế độ kiếm và chém ra lưỡi kiếm năng lượng hủy diệt.",
             "特殊效果": {
               "1": "Bắt buộc dùng trong [dạng Blaster]. Tiêu hao 5 tầng [máu photon]. Quét ngang một lần vào mọi kẻ địch phía trước, sát thương cuối cùng tăng 10%.",
@@ -289,14 +289,14 @@
               "4": "Bắt buộc dùng trong [dạng Blaster]. Tiêu hao 5 tầng [máu photon]. Quét ngang một lần vào mọi kẻ địch phía trước, sát thương cuối cùng tăng 25%; kẻ địch bị đánh trúng phải thực hiện một miễn trừ Thể chất, thất bại thì bị [choáng] 1 hiệp.",
               "5": "Bắt buộc dùng trong [dạng Blaster]. Tiêu hao 5 tầng [máu photon]. Quét ngang một lần vào mọi kẻ địch phía trước, sát thương cuối cùng tăng 30%; kẻ địch bị đánh trúng phải thực hiện một miễn trừ Thể chất, thất bại thì bị [choáng] 1 hiệp. Nếu đòn tấn công này đánh bại ít nhất một kẻ địch, hoàn trả số tầng [máu photon] đã tiêu hao."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Bão đỏ thẫm",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh một",
+            "类型": "特殊",
+            "阶位": "觉醒一",
             "描述": "Đẩy năng lượng photon tới cực hạn, phóng thích cơn bão năng lượng đỏ thẫm đủ để cuốn qua chiến trường.",
             "特殊效果": {
               "1": "Tiêu hao 10 tầng [máu photon]. Gắn trạng thái [thức tỉnh đỏ thẫm] lên bản thân, kéo dài tới khi chiến đấu kết thúc. [Thức tỉnh đỏ thẫm]: mọi tất sát kỹ của bạn (Cú đấm khổng lồ, Chém lưỡi đỏ, Crimson Smash) không còn tiêu hao [máu photon], nhưng mỗi lần sử dụng, kiểm định AC của bạn -1.",
@@ -308,8 +308,8 @@
         "觉醒二": [
           {
             "名称": "Photon Buster",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Trong [dạng Blaster], rót toàn bộ máu photon vào Faiz Blaster và phóng ra pháo chùm sáng tối thượng.",
             "特殊效果": {
               "1": "Bắt buộc dùng trong [dạng Blaster]. Tiêu hao toàn bộ [máu photon], tối thiểu 10 tầng. Phát động một đòn tấn công không thể né tránh vào mục tiêu chỉ định; với mỗi 1 tầng [máu photon] tiêu hao thêm ngoài 10 tầng, sát thương cuối cùng tăng 5%.",
@@ -320,8 +320,8 @@
         "觉醒三": [
           {
             "名称": "Crimson Smash cường hóa",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Nhập mã “5532 ENTER” vào “Faiz Blaster” để khởi động “Faiz Pointer”, dùng “thiết bị nổi Photon Field Floater” bay cao lên không trung rồi lao xuống cực nhanh tung cú đá bay. Khi trúng đích, xoáy máu photon mạnh mẽ sẽ quét sạch xung quanh.",
             "特殊效果": {
               "1": "Bắt buộc dùng trong [dạng Blaster]. Tiêu hao toàn bộ [máu photon], tối thiểu 10 tầng. Thực hiện một đòn tấn công cận chiến đặc biệt lên mục tiêu; đòn này có lợi thế. Nếu trúng, gây lượng lớn sát thương lực trường: cơ sở 10d10 sát thương lực trường; với mỗi 2 tầng [máu photon] tiêu hao thêm ngoài 10 tầng, sát thương này tăng 1d10. [Photon bùng nổ]: khi mục tiêu chính bị cú đá bay đánh trúng, lấy mục tiêu đó làm trung tâm, một cơn bão photon mất khống chế sẽ bùng phát. Mọi kẻ địch khác xung quanh phải thực hiện một kiểm định miễn trừ Nhanh nhẹn; thất bại chịu 5d6 sát thương lực trường, thành công thì sát thương giảm một nửa."
@@ -335,7 +335,7 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Khách dị giới",
+        "Lữ Khách Dị Giới",
         "Trực giác chiến trường"
       ],
       "customTraits": [

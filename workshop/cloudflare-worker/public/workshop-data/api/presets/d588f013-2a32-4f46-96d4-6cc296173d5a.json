@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "d588f013-2a32-4f46-96d4-6cc296173d5a",
+    "ownerId": "1459382615323705444",
+    "ownerName": "轩",
+    "author": "轩",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1459382615323705444/d34e1dda8bbfd38fe95c59f2ebd964af.png?size=128",
+    "name": "Quy tắc quái đàm",
+    "title": "Quy tắc quái đàm",
+    "intro": "Dựa vào việc tạo ra quy tắc quái đàm để thu hoạch kinh nghiệm, kỹ năng tài nguyên và đặc chất.",
+    "coverUrl": "/api/presets/d588f013-2a32-4f46-96d4-6cc296173d5a/cover",
+    "className": "Kẻ Đứng Sau Quái Đàm",
+    "race": "Người Tạo Quái Đàm",
+    "tags": [
+      "Chơi ý tưởng",
+      "Triệu hồi",
+      "Hỗn Loạn Tà Ác"
+    ],
+    "likes": 0,
+    "liked": false,
+    "downloads": 36,
+    "status": "published",
+    "createdAt": "2026-09-21 04:55:03",
+    "updatedAt": "2026-09-21 04:55:03",
+    "lastLikedAt": "",
+    "lastDownloadedAt": "2026-11-23 09:36:18",
+    "activityAt": "2026-11-23 09:36:18",
+    "presetData": {
+      "name": "Hiên",
+      "class": "Kẻ Đứng Sau Quái Đàm",
+      "customClassName": "Kẻ Đứng Sau Quái Đàm",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Người Tạo Quái Đàm"
+      },
+      "customClassStyle": "Dệt Nhân Quả / Hiện Thực Hóa Nhận Thức / Thu Hoạch Sau Màn",
+      "backstory": "Chàng trai trẻ vừa tốt nghiệp đại học không lâu, ngày thường mở một tiệm phục chế sách cũ yên tĩnh khuất nẻo trong con hẻm sâu khu phố cổ Nam Kinh. Tạp dề giặt đến bạc màu, giỏi tính toán chi li chuyện đời thường và nấu các món ăn gia đình Giang Nam, đối đãi mọi người khiêm hòa điềm đạm, ít lời nhưng chừng mực. Trong bóng tối lại là kẻ chủ mưu đứng sau quái đàm siêu chiều vừa thức tỉnh, nắm giữ thiết bị đầu cuối tự truyền thông tách biệt hoàn toàn khỏi cấu trúc mạng toàn cầu [Kho Hồ Sơ Giải Mã Quái Đàm]. Bằng cách biên soạn những chuyện lạ kinh dị hư cấu và truyền thuyết đô thị thành các 'hồ sơ giải mã' như thật rồi đăng tải, dẫn động sụp đổ nhận thức tập thể của công chúng khiến quái đàm từng bước hóa thành thực thể siêu nhiên thật sự ngoài đời, qua đó thu hoạch mảnh nguyên chất và phản hồi nhân quả.",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/d588f013-2a32-4f46-96d4-6cc296173d5a/file"
+  }
+}

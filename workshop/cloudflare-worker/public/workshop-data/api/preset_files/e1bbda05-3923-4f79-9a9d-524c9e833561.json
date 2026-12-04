@@ -9,7 +9,7 @@
     "updatedAt": 1778381744959,
     "data": {
       "name": "Emiya",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 16,
       "race": "__custom__",
       "identity": "__custom__",
@@ -28,7 +28,7 @@
       "selectedSpawnPoint": "Hư Tổ · Phong Vân Đạo Quán Su Nan",
       "selectedAmberSpawn": null,
       "class": "Pháp sư chiếu ảnh",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Pháp sư chiếu ảnh",
       "customClassStyle": "Có thể phân tích và chiếu ảnh những vật từng nhìn thấy. Khi chiếu ảnh sẽ nhận được võ kỹ mà chủ nhân ban đầu sở hữu, phong cách chiến đấu biến hóa đa dạng.",
       "customClassWeapon": "Song kiếm",
@@ -37,7 +37,7 @@
         "基础": [
           {
             "名称": "Ma thuật chiếu ảnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ngưng tụ ma lực để lập tức tạo ra lượng lớn thương kiếm cấp phổ thông rồi phóng đi tấn công. Loạt phóng liên miên cung cấp khả năng khống chế bước đầu.",
             "特殊效果": {
               "1": "Phóng 2 thanh huyễn kiếm trong một lần vào mục tiêu phía trước trong 30 yard; nếu mục tiêu đang mang trạng thái [Phân tích], sát thương cuối cùng của lần đánh này +5%.",
@@ -56,11 +56,11 @@
               "14": "Phóng tổng cộng 8 thanh huyễn kiếm vào nhiều mục tiêu phía trước trong 70 yard; khiến mục tiêu mang [Phân tích] bị ngắt nhịp cưỡng chế trong thời gian ngắn, sát thương cuối cùng +25%.",
               "15": "Giáng xuống cơn mưa dữ dội gồm tối đa 10 thanh huyễn kiếm lên toàn bộ mục tiêu phía trước trong 80 yard; bất kể trạng thái của chúng, cưỡng chế đặt miễn trừ Thể chất vào bất lợi và kích hoạt lùi vị trí sau khi bị đánh trúng. Nếu mục tiêu mang [Phân tích], kỹ năng này gây sát thương cuối cùng +30% lên mục tiêu đó."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Ma thuật cường hóa",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Rót ma lực mật độ cực cao vào vũ khí chỉ định, tạm thời cường hóa độ cứng kết cấu và hiệu năng đả kích của người nhận phép.",
             "特殊效果": {
               "1": "Ban trạng thái [Cường hóa ma thuật] cho một đồng minh trong phạm vi chạm, kéo dài 2 hiệp; trong thời gian đó, kiểm định Sức mạnh và Nhanh nhẹn có lợi thế, sát thương cuối cùng của kỹ năng +3%.",
@@ -79,11 +79,11 @@
               "14": "Ban trạng thái [Cường hóa ma thuật] cho tối đa 5 đồng minh trong 35 yard quanh bản thân, kéo dài 6 hiệp; lợi thế kiểm định, ngưỡng bạo kích -2 (18-20), xuyên thấu +25, AC tạm thời +3, sát thương cuối cùng +20%.",
               "15": "Ban trạng thái [Cường hóa ma thuật] cho toàn bộ đồng minh trong 40 yard quanh bản thân, kéo dài 7 hiệp; cung cấp lợi thế cho mọi kiểm định liên quan tới thuộc tính và ngưỡng bạo kích -2, xuyên kháng vật lý lẫn pháp thuật đều tăng 30 điểm, khi bị tấn công luôn có AC tạm thời +5, sát thương cuối cùng +25%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Phân tích kết cấu",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng ánh mắt để bắt giữ vật chất và khái niệm cốt lõi của mục tiêu, tìm sơ hở chí mạng cho các đòn chiếu ảnh sau đó.",
             "特殊效果": {
               "1": "Chỉ định một mục tiêu trong 30 yard để tiến hành kiểm định đối kháng Trí lực; nếu thành công, đặt lên mục tiêu 1 tầng [Phân tích] kéo dài 2 hiệp, tối đa 3 tầng. Khi phe ta tấn công mục tiêu mang [Phân tích], kiểm định trúng đòn cận chiến và tầm xa +1.",
@@ -102,13 +102,13 @@
               "14": "Chỉ định một mục tiêu trong 65 yard và đặt 1 tầng [Phân tích] kéo dài 6 hiệp, giới hạn 5 tầng. Kiểm định trúng đòn +8, kiểm định miễn trừ -5, ngưỡng bạo kích -1 (19-20), sát thương cuối cùng +15%.",
               "15": "Chỉ định một mục tiêu trong 70 yard và đặt 1 tầng [Phân tích] kéo dài 7 hiệp, giới hạn 5 tầng. Kiểm định trúng đòn +10, kiểm định miễn trừ -6, ngưỡng bạo kích -1 (19-20), sát thương cuối cùng +20%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Chiếu ảnh: Kanshou · Bakuya",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiếu ảnh cặp song kiếm âm dương mang khái niệm hút nhau, dùng tốc độ cực cao để thực hiện vũ điệu cận chiến dịch chuyển hoa mắt.",
             "特殊效果": {
               "1": "Lao 5 yard về phía trước và thực hiện hai nhát chém; nhát cuối đẩy lùi mục tiêu 2 yard, kèm dấu ấn [Dẫn lực âm dương] 1 hiệp.",
@@ -127,11 +127,11 @@
               "14": "Lao 35 yard về phía trước và thực hiện bảy nhát chém; trong lúc chém miễn dịch hiệu ứng khống chế thông thường, đẩy lùi 9 yard, kèm thêm chảy máu, sát thương cuối cùng +25%.",
               "15": "Vượt qua phạm vi 40 yard để tiến hành phán định loạn vũ song kiếm tám đoạn cuồng bạo; trong toàn bộ quá trình thi triển nhận bá thể và miễn dịch nguyên tố cấp thấp. Khi kết thúc, kiếm khí bùng nổ quanh bản thân đẩy bật mọi thứ ra 10 yard, dấu ấn khóa mục tiêu kéo dài tới 5 hiệp, sát thương cuối cùng của kỹ năng tăng lên +30%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Chiếu ảnh: Rho Aias bảy lớp",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Chiếu ảnh trận vòng bảy cánh hoa ánh sáng từng chặn ngọn giáo ném thần thánh; đây là thần tạo hộ thuẫn mang khái niệm phòng ngự vật phóng cao nhất.",
             "召唤物名称": "Hệ thống bảy vòng ánh sáng",
             "特殊效果": {
@@ -151,22 +151,22 @@
               "14": "Triệu hồi trận thể 7 lớp cánh hoa, kéo dài 5 hiệp; giảm sát thương 45%, khi vỡ hóa thành bụi sáng đầy trời, tạo sóng xung kích gây mù phía trước 30 yard, kèm chấn kích dữ dội trong 10 yard và tăng sát thương +25%.",
               "15": "Bảy lớp cánh hoa thần tạo được tái hiện hoàn mỹ có thể triển khai trận thể kết giới tuyệt đối rộng tới 40 yard và tồn tại trọn 6 hiệp; chặn và giảm tới 50% mọi sát thương thuộc tính lẫn thần thánh. Khoảnh khắc trận thể hoàn toàn tan vỡ, vụ phản chấn cấp thần thoại sẽ nghiền nát toàn bộ mục tiêu phía trước không có khiên, khiến chúng thất bại miễn trừ Thể chất không thể cứu vãn và chịu phán định đánh ngã tuyệt đối, kèm tăng sát thương tối thượng +35%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Dung hợp tính chất",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Tận dụng đặc tính đồng điệu của【Chiếu ảnh】để cưỡng ép trộn khái niệm bảo cụ cao cấp đã biết vào võ kỹ chiếu ảnh thông thường.",
             "特殊效果": {
               "1": "Bị động nhận ô [Tích năng dung hợp] (giới hạn 3 lần, đầu mỗi hiệp tự động hồi 1 lần). Khi phóng thích bất kỳ kỹ năng tấn công có bậc là [Chủ động], [Triệu hồi] hoặc [Thức tỉnh], có thể chủ động tiêu hao 1 lần tích năng để cưỡng chế chọn kèm một trong các khái niệm sau: phán định [Gai chết tất trúng]: đòn này hoàn toàn bỏ qua AC hộ thuẫn của mục tiêu, khiến miễn trừ Nhanh nhẹn và né tránh của mục tiêu rơi vào bất lợi vĩnh viễn; phán định [Xoắn ốc xuyên phá]: đòn này nhận 30 điểm xuyên thấu cao, đồng thời kèm [Kết cấu vỡ nát] với mục tiêu có cơ chế phòng ngự vật lý để tăng sát thương cho đòn kế tiếp; phán định [Chuỗi sụp đổ]: cưỡng ép tạo vụ nổ phối hợp quanh điểm mục tiêu hoặc quanh trận thể, mỗi đơn vị tăng thêm quanh mục tiêu trúng đòn sẽ cộng thêm 5% tăng sát thương cuối cùng vụ nổ phạm vi."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Giả · Kiếm xoắn ốc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nén và cải tạo ma kiếm tới cực hạn, biến nó thành một đòn khủng khiếp sinh ra cơn lốc xoắn cấp nghiền nát vạn vật.",
             "特殊效果": {
               "1": "Bắn mũi tên xoắn ốc về phía trước 40 yard, bùng phát luồng khí hút dữ dội trong 10 yard gây xé rách; nếu mục tiêu đang ở trong [Dẫn lực âm dương], miễn trừ Thể chất bất lợi, khoảng kéo tụ quái tăng thêm 2 yard, sát thương cuối cùng lần này +10%.",
@@ -180,11 +180,11 @@
               "9": "Tầm bắn 80 yard, bão rộng 25 yard; mọi kẻ chưa thoát khỏi khí xoáy lập tức chịu phán quyết giảm một nửa xuyên giáp toàn hướng. Bất kể có dấu ấn hay không, lực kéo tụ quái cực nhanh vượt phạm vi 8 yard, sát thương cuối cùng +45%.",
               "10": "Bỏ qua sức cản không khí để bắn ra một cơn lốc xoắn diệt tuyệt xuyên thẳng tới 100 yard và bao phủ trọn phạm vi 30 yard; hoàn toàn tái tạo địa hình cục bộ của chiến trường. Mọi nạn nhân trong luồng khí phải chịu cấp phán định cao nhất của xé rách, hút bám và tụ quái. Không chỉ lập tức kích nổ mọi dấu ấn chúng đang mang để gây nổ tuẫn táng lần hai quy mô lớn, kỹ năng này còn được nâng sát thương cuối cùng lên +50% và để lại vết thương phá giáp tuyệt đối giảm 50 điểm AC cơ bản trong 3 hiệp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Tam liên Hạc Dực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ném ra ba cặp Kanshou-Bakuya liên tiếp rồi lợi dụng lực hút để xoay vòng trở về, thi triển kiếm trận tất sát liền mạch bằng phòng thủ xen kẽ và trọng trảm liên tục.",
             "特殊效果": {
               "1": "Khóa mục tiêu phía trước trong 15 yard và phát động tổng cộng ba đoạn trọng kích; nếu mục tiêu có dấu ấn [Dẫn lực âm dương], cặp song kiếm ném ra chắc chắn gây bạo kích khi quay trở lại ở đoạn thứ hai, sát thương cuối cùng +5%.",
@@ -198,11 +198,11 @@
               "9": "Liên kích trọng trảm xung kích xuyên 35 yard; chỉ cần mục tiêu nằm trên đường quay về, mục tiêu không có dấu ấn cũng phải chịu miễn trừ phòng thủ trúng đòn cực khó, nếu không đều bị lan trúng. Mục tiêu trung tâm bị hất tung mạnh hơn, sát thương cuối cùng +42%.",
               "10": "Dùng thuấn bộ áp sát cực nhanh tới 40 yard và thi triển mê cung kiếm vũ vô hình, ba vòng ném kiếm và chém kiếm đan xen rực rỡ. Bất kể phòng tuyến đối thủ kiên cố tới đâu, mọi kẻ mang [Dẫn lực âm dương] không chỉ phải chịu từng con số nhảy liên tiếp chắc chắn bạo kích, mà ở cú chém rơi tối hậu cuối cùng còn bị trọng kích dữ dội không thể trốn thoát đập xuống đất hất bay, kích hoạt [Choáng] hủy diệt trong 2 hiệp. Tổng sát thương cuối cùng cộng dồn từ toàn bộ quy trình phán định được kéo lên mức tối đa +50%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Sụp đổ ảo tưởng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cưỡng ép rót ma lực mật độ cực hạn vào bảo cụ được chiếu ảnh, khiến kết cấu của nó sụp đổ ngay khoảnh khắc đánh trúng mục tiêu và bộc phát năng lượng hủy diệt quy mô lớn đầy tính nhắm mục tiêu.",
             "特殊效果": {
               "1": "Khóa 1 mục tiêu trong 30 yard và bắn bảo cụ sắp sụp đổ, khi trúng sẽ gây vụ nổ bán kính 10 yard; nếu mục tiêu mang trạng thái [Phân tích], phán định kích nổ sẽ tiêu hao 1 tầng Phân tích, khiến vụ nổ này có sát thương cuối cùng +5%.",
@@ -216,13 +216,13 @@
               "9": "Khóa tối đa 2 mục tiêu trong 50 yard và đồng thời bắn bảo cụ sụp đổ; khe nứt tuẫn nổ phạm vi lớn trực tiếp tước khiên tạm thời và tăng ích của địch, tiêu hao Phân tích khiến sát thương cuối cùng của vụ nổ và tuẫn nổ +35%.",
               "10": "Bất chấp cái giá phải trả, phóng những bảo cụ sụp đổ cấp hủy diệt hoàn toàn vào tối đa 3 mục tiêu trong 60 yard, cuốn lên bão ma lực thuần túy tại nhiều điểm trên vùng rộng bán kính 25 yard. Chỉ cần mục tiêu có [Phân tích] hoặc bất kỳ dấu ấn dẫn lực tụ quái nào, vụ kích nổ không chỉ chuyển hóa toàn bộ dấu ấn thành sụp đổ chân không phạm vi lớn để gây [Choáng] quần thể kéo dài, mà còn đẩy sát thương cuối cùng của cơn bão xóa sổ này lên +45%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Xạ Sát Bách Đầu",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tuyệt kỹ được chiếu ảnh dựa trên truyền thuyết Heracles, hóa thành cung lớn hoặc siêu trọng kiếm để trong khoảnh khắc đồng thời đánh ra chín chùm sáng hoặc nhát chém, tiêu diệt kẻ địch có đặc tính hồi sinh hoặc quần thể.",
             "特殊效果": {
               "1": "Khóa một kẻ địch phía trước đang có trạng thái [Choáng] hoặc [Phân tích], liên tục cực nhanh thực hiện chín lần bắn/chém tàn khốc với phán định độc lập; ngưỡng bạo kích của mỗi lần phán định -1 và có thiên hướng tăng tỷ lệ bạo kích, mỗi đòn tăng sát thương cuối cùng 3%.",
@@ -233,11 +233,11 @@
               "6": "Chín đầu rồng lóe sáng xuyên phá như bão tố; ngưỡng bạo kích không chỉ giảm mà mỗi đòn còn kéo theo tầng suy yếu cộng dồn cho tới khi đánh ngã. Nếu cả chín đòn đều trúng, cưỡng chế đặt trạng thái [Suy yếu] kéo dài 2 hiệp, tăng sát thương từng đoạn +12%.",
               "7": "Diễn dịch thần quang chín liên phát tối thượng của truyền thuyết đồ long, không chỉ áp chế chí mạng thủ lĩnh đơn lẻ mà còn hóa thành chín quang long khổng lồ nuốt trọn cả đường đi. Chỉ cần bắt được vật tế xui xẻo mang [Choáng] hoặc [Phân tích] cực sâu, mỗi lần trong chín kiểm định đều tự mang quyền bạo kích nghiền nát mọi lợi thế né tránh, gây trọng thương trời sập không thể đảo ngược, hoàn thành xử quyết cuồng bạo. Sau chín lần đánh như sấm giáng kết thúc, chắc chắn 100% đặt hiệu ứng xóa sạch toàn kháng và [Suy yếu] hoàn toàn trong 3 hiệp. Chuỗi chín đoạn thu hoạch không thể ngăn cản này khiến sát thương phẫn nộ cuối cùng kèm theo mỗi đoạn bùng tăng tới +15%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Kiếm chế đã mất",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đảo ngược nguyên lý của Vô Hạn Kiếm Chế vốn phải mở rộng ra ngoài, nén cực độ theo dạng mũi tên rồi đưa vào trong cơ thể mục tiêu, phóng thích vụ nổ liên hoàn chí mạng nuốt chửng kết cấu bên trong.",
             "特殊效果": {
               "1": "Phát động truy sát kết liễu lên mục tiêu mang ít nhất 1 tầng [Phân tích], kích nổ nội tạng hoặc khung máy bên trong; tiêu hao hoàn toàn mọi tầng [Phân tích], mỗi tầng bị nuốt khiến sát thương cuối cùng của vụ nổ lõi này +10%, kèm phán định xuyên giáp vật lý bỏ qua chuẩn giáp của mục tiêu.",
@@ -248,11 +248,11 @@
               "6": "Kích nổ nhân quả đảo ngược tuyệt đối tàn nhẫn, đốt cháy toàn bộ kết giới binh trang trong cơ thể mục tiêu; mỗi tầng [Phân tích] bị chuyển hóa và châm cháy cung cấp mức tăng sát thương cuối cùng bùng nổ +22%. Kiểu phá hủy từ trong ra ngoài này bỏ qua cả kháng phòng bên ngoài tưởng như tối cao, cưỡng chế đặt sụp đổ Thể chất độ khó cực cao.",
               "7": "Như quyền năng thần uy tối đen nhét cả thế giới vào đầu kim rồi đẩy vào yết hầu để xử quyết. Khoảnh khắc bắn vào thân thể, nó khóa định án vô hạn và bùng ra hàng trăm hàng ngàn thanh kiếm thép ngược gai xuyên phá, căng rách mục tiêu hoàn toàn từ trong ra ngoài. Bằng cách thiêu rụi toàn bộ dấu ấn [Phân tích] mà mục tiêu đang gánh, đòn này thực hiện xóa sổ chung cuộc; mỗi tầng Phân tích bị đốt đều phản hồi cho cuộc xử quyết kinh thế này sát thương hủy diệt tối thượng tới +25%. Đồng thời mục tiêu bị ăn mòn từ bên trong không chỉ bị cưỡng chế đóng đinh mọi thuộc tính vào địa ngục bất lợi tuyệt đối sâu nặng nhất, mà còn bị khắc ấn [Hoại tử vĩnh hằng] kéo dài 5 vòng luân chuyển, không thể hồi phục sinh mệnh và cũng không thể mượn trang bị để miễn trừ."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Vô Hạn Kiếm Chế",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cụ hiện thế giới tâm tượng của bản thân trong phạm vi nhỏ và thời gian ngắn, dùng ma lực viết lại rồi phủ lên hiện thực xung quanh, triển khai lĩnh vực kết giới pháp thuật đầy vô số kiếm trận tuyệt sát.",
             "特殊效果": {
               "1": "Tiêu hao ma lực cực cao để triển khai [Kết giới cố hữu] ngắn hạn bán kính 20 yard quanh bản thân, kéo dài 2 hiệp; mọi phán định tấn công bằng vũ khí cận chiến hoặc tầm xa trong kết giới đều nhận 1 lần bù trừ ưu thế cho kiểm định trúng đòn (tung hai xúc xắc lấy cao), phe ta trong kết giới thi triển kỹ năng chủ động có sát thương cuối cùng +5%.",
@@ -263,13 +263,13 @@
               "6": "Triển khai [Kết giới cố hữu] bán kính 35 yard, kéo dài 4 hiệp; kiếm khí lơ lửng trong trận khiến pháp sư phe địch bị kẹp vây có nguy cơ chịu cưỡng chế ngắt thi pháp, toàn quân phe ta phản ứng bạo kích nhạy bén hơn khiến ngưỡng bạo kích cưỡng chế -1 (19-20), toàn bộ kỹ năng chủ động có sát thương cuối cùng +22%.",
               "7": "Dốc toàn bộ ma lực cưỡng ép đoạt lấy khái niệm địa hình, cụ hiện [Kết giới cố hữu] áp đảo rộng tới 40 yard và lưu lại 5 hiệp; bên trong kết giới hoàn toàn được viết lại thành sân nhà vô địch của người thi pháp. Mọi kẻ địch ở trong đó không chỉ rơi vào kiểm định Nhanh nhẹn và Sức mạnh bất lợi sâu nhất, chịu uy áp im lặng thi pháp thường trực không thể giải trừ, mà toàn bộ đồng minh trong kết giới còn được thần uy che chở để có ngưỡng bạo kích -2 và 30 điểm xuyên song kháng rất cao. Mọi đòn chủ động tuyệt sát của phe ta trong lãnh vực này được nâng sát thương cuối cùng vô điều kiện lên +30%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Chiếu ảnh: Kiếm Đá Quý",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiếu ảnh lễ trang giới hạn thuộc sở hữu của Đệ Nhị Ma Pháp Sứ, mượn danh Zelretch để trực tiếp nạy động đứt gãy không gian song song, mang đến ma lực vĩnh động và kiếm áp chém rách thứ nguyên.",
             "特殊效果": {
               "1": "Vung kiếm cắt rách không gian trong 15 yard quanh bản thân, cưỡng chế tạo [Đứt gãy không gian] đầy loạn lưu kéo dài 1 hiệp; mọi kẻ địch trong đứt gãy tự động chịu miễn trừ Nhanh nhẹn bất lợi và khổ sở vì dịch chuyển. Do phản ứng truy kích từ mặt gương không gian, trong cửa sổ ngắn này mọi kỹ năng do phe ta phát động đều được hưởng thêm một lần phán định cắt đứt gãy nối đòn, sát thương cuối cùng của kỹ năng +10%.",
@@ -278,11 +278,11 @@
               "4": "Lãnh vực bị chém mở kéo dài tới 35 yard, sinh ra sức nghiến ép vũ trụ song song trong 3 hiệp; bất kỳ đối thủ nào mưu toan phát động ma pháp hoặc kỹ năng trong ma trận khe nứt đều trực tiếp nuốt đau đớn phản chấn cao, đồng thời bị bóc bỏ lượng lớn AC kháng phòng, sát thương cuối cùng nhận mức +25% rất cao.",
               "5": "Trút vô hạn ma lực và không gian song song gấp nếp vào trung tâm chiến trường một cách bất chấp để kích nổ dị tượng toàn cảnh tan vỡ rộng tới 45 yard, trường tồn 3 hiệp. Mọi kẻ địch bị kẹt trong vực sâu không gian cắt vụn và ghép lại vô cùng vô tận này chẳng khác nào mặc người xẻ thịt: thần kinh Nhanh nhẹn đứt đoạn hoàn toàn, tê liệt và không còn khả năng né tránh. Chừng nào dải sáng tai kiếp ấy còn lóe lên, mỗi đòn đánh người thi pháp tung ra đều như cộng hưởng với bầu trời sao vô ngần, mượn hình chiếu phản ảnh từ thứ nguyên khác để gây phản hồi truy kích tốc độ cực nhanh và sát thương cao liên hoàn chí tử, khiến một kiếm khuynh thế chém nát vận mệnh này độc hưởng tăng ích sát thương cuối cùng cực thịnh +30%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Chiếu ảnh: Thánh kiếm Tinh Tú",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đánh đổi bằng mạch ma thuật gần như tự hủy để chiếu ảnh lưỡi thần thoại thần tạo cháy rực như cực quang - Excalibur, quét sạch toàn bộ đường chân trời phía trước.",
             "特殊效果": {
               "1": "Giải phóng chân danh, bắn ra một dòng lũ ánh sáng pháo khổng lồ dài 100 yard, rộng 10 yard xuyên ngang chiến trường; nếu quân địch trên đường pháo sáng trước đó đã nhận [Cường hóa ma thuật] gây suy yếu kháng tính hoặc tích lũy sơ hở [Phân tích], đòn xóa sổ này hoàn toàn bỏ qua mọi lá chắn sinh mệnh tạm thời và kiểm định đỡ gạt cộng thêm mà chúng đã chồng lên, sát thương ánh sáng cuối cùng tăng vọt +20%.",
@@ -291,11 +291,11 @@
               "4": "Tầng đứt gãy hoàng kim hủy diệt rộng 20 yard, tầm bắn lan tới 120 yard; nó không chỉ bốc hơi kẻ địch và địa hình ngay khi chạm vào mà còn gây dọn sạch khu vực không phân biệt. Nếu tồn tại mục tiêu có khắc dấu ấn lõi của phe ta, mục tiêu đó lập tức bị ánh thánh đánh xuyên đầu, chịu mù lòa không thể phòng thủ quay lại, sát thương trọng thương cuối cùng tăng cực lớn +50%.",
               "5": "Bất chấp sinh tử, dẫn ánh thánh hoàng kim tuyệt niệm vạn thế này tới đỉnh cao cắt đứt vạn tượng, vung trào thành nghi thức quét sạch bằng cực quang diệt đỉnh dài vô ngần 150 yard và rộng 20 yard như vách vực. Các hạt sáng thần thánh chí cường chí liệt mang theo cơ chế tu chỉnh thế giới, cưỡng chế bóc tách rồi thiêu xuyên kháng tính cơ bản và màn chắn thể năng của toàn bộ sinh vật trên sân; những kẻ rơi vào dấu ấn [Phân tích] bị ép đối diện với sự sụp đổ Thể chất toàn diện và trọng kích tinh thần, không thể may mắn trốn thoát bằng ẩn thân, khiên chắn hay hệ thống chia sẻ sát thương. Như đoạn kết quang trảm cứu rỗi tối hậu, lần đại thanh tẩy tuyệt đối này được đội thêm gia trì hủy diệt vô song chấn động cả trời đất thần minh, mang tới bạo tăng sát thương cuối cùng không gì sánh nổi +60%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Chiếu ảnh: Vô Nguyên Kiếm Chế",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thử tinh luyện mọi khái niệm kiếm từng nhìn thấy và từng giải phẫu tới cực hạn thuần túy, tạm thời cụ hiện trong hiện thế một quỹ tích ngụy thần có thể một kiếm chém đôi mọi thứ, kể cả không gian và bản thân pháp tắc.",
             "特殊效果": {
               "1": "Tích tụ ma lực rồi vung ra một vết kiếm không gian dài 30 yard, rộng 2 yard về phía trước; trực tiếp xem mọi sinh mệnh tạm thời thông thường và khiên vật lý hạ vị như không tồn tại. Khi tấn công mục tiêu có AC cực cao, bản thân nhận lợi thế kiểm định Sức mạnh, sát thương cuối cùng của chiêu thức +10%.",
@@ -304,15 +304,15 @@
               "4": "Chém ra vực sâu hư không chân lý chết chóc kéo dài 50 yard, rộng 5 yard; đoạn tuyến này lưu lại 1 hiệp và trở thành giới cách không thể vượt qua. Kẻ cưỡng ép băng qua sẽ chịu đau đớn bị khe nứt cắt xé và bị xóa sạch toàn bộ tốc độ di chuyển cơ bản. Sau khi trúng đòn, mục tiêu còn chịu hòa tan phá hủy toàn giáp siêu mạnh, khiến sát thương cuối cùng +25%.",
               "5": "Thu nhiếp mọi chiêu thức rườm rà thành một tia sáng chỉ còn lại duy nhất con đường chém đứt, kinh thiên động địa. Từ tầm mắt nhìn thấy, nó cắt mở không thương tiếc một hào sâu không gian rộng 10 yard, kéo dài 60 yard, nơi hư thực cùng sinh. Một kiếm này không cần điểm rơi hoa mỹ mà cưỡng chế tước miễn trừ và áp đặt định mệnh tất trúng không thể chống trái. Bất kỳ tử địch nào bị [Chậm chạp] hoặc rơi vào sơ hở [Phân tích] sẽ thấy cả kết giới bảo mệnh mạnh nhất hay trạng thái bất khả chiến bại đều đứt gãy, bong tróc như giấy mỏng và tụt xuống mức kháng âm, kèm trọng thương xé hồn sâu nhất, đổi lấy sát thương cuối cùng như thần phạt chưa từng có +35%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Vô Hạn Kiếm Chế · Hoang dã",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giải phóng hoàn toàn bão tâm tượng trong cơ thể, viết lại chiến trường hiện tại thành kết giới hoang dã cắm đầy vô tận đoạn nhận. Vô số kiếm kích bay lên như mưa bão rồi rơi xuống trận địa địch chỉ định không chút khoan nhượng, hình thành chuỗi chém hủy diệt như cày sạch mặt đất.",
-            "阶位": "Thức tỉnh một",
+            "阶位": "觉醒一",
             "特殊效果": {
               "1": "Lập tức triển khai kết giới hoang dã bán kính 50 yard, cưỡng chế viết lại địa hình trong 3 hiệp; khoảnh khắc kết giới mở, phóng vạn ngàn kiếm vũ lên toàn bộ quân địch trong trận, kích hoạt đối kháng miễn trừ Nhanh nhẹn. Kẻ thất bại rơi vào [Chậm chạp] và suy giảm Sức mạnh. Nếu mục tiêu mang [Phân tích] hoặc [Dẫn lực âm dương], từng thanh kiếm rơi xuống sẽ bị kéo tới thân thể chúng rồi phát nổ, khiến sát thương cuối cùng từng đoạn kiếm vũ của kỹ năng này +15%.",
               "2": "Phạm vi kết giới hoang dã mở rộng tới 60 yard và tồn tại 4 hiệp; ngoài lễ rửa xuyên phá của kiếm vũ dày đặc, các đoạn kiếm rơi xuống đất sẽ tạo thành bẫy lưỡi kiếm kéo dài. Mỗi khi kẻ địch di chuyển 1 yard trong kết giới đều phải chịu kiểm định xé Thể chất rất nhỏ dẫn tới mất máu. Cơn kiếm vũ chuyên nhắm vào mục tiêu mang dấu ấn tăng dữ dội, đồng thời xóa sạch khiên sinh mệnh tạm thời của chúng, sát thương cuối cùng +25%.",
@@ -323,9 +323,9 @@
         "觉醒二": [
           {
             "名称": "Vô Nguyên Kiếm Chế · Tsumukari",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dung hợp kỹ nghệ của Emiya Shirou và Sengo Muramasa. Nấu chảy tính chất của vô hạn mảnh đao kiếm, loại bỏ mọi phần dư thừa, chỉ giữ lại khái niệm 'chém đứt'. Có thể coi mọi phòng ngự như không tồn tại; rèn đúc vượt cả Thần Đại, một kiếm khai mở.",
-            "阶位": "Thức tỉnh hai",
+            "阶位": "觉醒二",
             "特殊效果": {
               "1": "Rút lấy toàn bộ ma lực và tiềm năng sinh mệnh, nấu chảy vạn kiếm trong lòng bàn tay để hiện hóa thành một thanh thái đao cứu cực duy nhất, chém ngang về phía trước theo cung quỹ đạo dài 100 yard, rộng 10 yard bằng một tia đoạn diệt có thể san phẳng cả số mệnh. Thanh kiếm này cưỡng chế và tuyệt đối bỏ qua mọi cộng thêm AC, cơ chế miễn dịch kháng tính, thậm chí cả nhân quả cấp thấp của hồi sinh tái sinh. Khi đối mặt kẻ đã bị [Phân tích] phá phòng nặng, ngưỡng bạo kích của chiêu này giảm thêm 1 điểm (mở rộng tới 19-20), phép chém đứt pháp tắc mang lại sát thương cuối cùng vô song +30%.",
               "2": "Thăng hoa hoàn toàn chân ý mang tên khai mở và kết thúc này: tầng đứt gãy khái niệm thuần túy do thái đao vung ra lan dài tới 150 yard, rộng như một khe vực thần thánh. Ngoài việc tuyệt đối bỏ qua tuyến phòng thủ Thể chất và hoàn toàn chém rách mọi nơi trú ẩn pháp thuật nằm dưới bề dày thế giới quan hiện tại, nó còn muốn cưỡng ép cắt đứt bản nguyên của 'sự sống'. Mọi tử địch đang bị kết giới trấn áp hoặc có bất kỳ bất lợi trạng thái khống chế nào đều kích hoạt xung kích tuyệt phạt của khái niệm tất tử, khiến toàn bộ khiên sinh mệnh tạm thời của chúng bốc hơi sạch. Một nhát chém phá tuyệt khai thiên này, bằng quyền thống trị tuyệt đối của nó, hưởng bạo tăng sát thương hủy diệt tối thượng tới +50%."
@@ -335,9 +335,9 @@
         "觉醒三": [
           {
             "名称": "Avalon",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Giải phóng hoàn toàn khái niệm thánh di vật vỏ kiếm vốn ẩn giấu, triển khai “Vùng Đất Lý Tưởng Xa Xôi”, cắt đứt mọi can thiệp vật lý và ma pháp từ bên ngoài, thậm chí cả Ngũ Đại Ma Pháp, đạt tới sự vô địch hoàn mỹ tuyệt đối.",
-            "阶位": "Thức tỉnh ba",
+            "阶位": "觉醒三",
             "特殊效果": {
               "1": "Trong trọn một vòng tuần hoàn thời tự sau khi phát động, hiệu ứng cưỡng chế có hiệu lực lên bản thân và toàn bộ đồng minh cốt lõi ở cực gần trong phạm vi 5 yard quanh bản thân. Phe ta hoàn toàn thoát khỏi ràng buộc vật lý và chiều không gian của thời không hiện tại, lẩn vào Nội Hải Tinh Cầu; trong thời gian đó miễn dịch mọi sát thương và khống chế trực tiếp hoặc gián tiếp đã biết lẫn chưa biết, bao gồm hủy diệt thần tạo và khóa chết tức tử. Khi giải trừ cách tuyệt và trở về trần thế, kỹ năng lạnh lùng hấp thu rồi chuyển hóa toàn bộ động năng tai ách ập tới trong khoảng trống nhân quả đó, bổ sung năng lượng sinh mệnh cho toàn phe ta, ban một lá chắn sinh mệnh tạm thời khổng lồ, đồng thời gột sạch và đảo ngược mọi bất lợi kiểm định vận mệnh do dị thường vực sâu gây ra, chúc phúc toàn bộ đồng đội để trong ba lần đánh cược tuyệt cảnh liên tiếp kế tiếp đạt lợi thế phán định tuyệt đối."
             }
@@ -666,10 +666,10 @@
       ],
       "customTeammate": null,
       "selectedTraits": [
-        "Mồm quạ",
-        "Mềm lòng",
+        "Miệng Quạ Đen",
+        "Mềm Lòng",
         "Ác mộng của cựu binh",
-        "Khách đến từ dị giới"
+        "Lữ Khách Dị Giới"
       ],
       "customTraits": [
         {

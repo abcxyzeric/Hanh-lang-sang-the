@@ -17,13 +17,13 @@
       "Duy trì",
       "Sinh tồn"
     ],
-    "likes": 11,
+    "likes": 19,
     "liked": false,
-    "downloads": 125,
+    "downloads": 244,
     "status": "published",
     "createdAt": "2026-03-19 06:08:56",
-    "updatedAt": "2026-05-25 00:46:54",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 14:34:42",
+    "lastLikedAt": "2026-11-18 16:54:15",
     "presetData": {
       "name": "Firefly",
       "class": "Kỵ Binh Tinh Hỏa",
@@ -36,6 +36,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/59c4fa5a-4db7-4898-b7d4-c6223b4b0c23/file"
+    "downloadUrl": "/api/presets/59c4fa5a-4db7-4898-b7d4-c6223b4b0c23/file",
+    "lastDownloadedAt": "2026-11-28 17:19:21",
+    "activityAt": "2026-11-28 17:19:21"
   }
 }

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "c32b0f44-782f-4662-ab8f-90249e331f4c",
+    "ownerId": "802472517633703946",
+    "ownerName": "喜多喜多喜",
+    "author": "喜多喜多喜",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/802472517633703946/eaa516e53035fe42cbba4f6f2465cd14.png?size=128",
+    "name": "【Tôi Mở Hội Sở Ở Dị Giới】",
+    "title": "【Tôi Mở Hội Sở Ở Dị Giới】",
+    "intro": "Lối chơi kiểu thanh lâu/hội sở, làm dựa trên Chủ Nhà Thứ Nguyên.\nChiêu mộ nhân viên từ các bộ anime/game nổi tiếng (không phân biệt nam nữ), sau đó để nhân viên tiếp đón khách từ thế giới hiện tại hoặc các thế giới khác (cũng không phân biệt nam nữ) để nhận phần thưởng.\nVề bản chất là card thuần giải trí 18+, không thiết kế năng lực chiến đấu; chiến đấu có thể dựa vào nhân viên hoặc đồng hành.",
+    "coverUrl": "/api/presets/c32b0f44-782f-4662-ab8f-90249e331f4c/cover",
+    "className": "Hội Sở Thứ Nguyên",
+    "race": "Hội Sở Thứ Nguyên",
+    "tags": [
+      "Kinh doanh",
+      "Nội dung gợi dục",
+      "18+"
+    ],
+    "likes": 18,
+    "liked": false,
+    "downloads": 727,
+    "status": "published",
+    "createdAt": "2026-09-05 17:57:49",
+    "updatedAt": "2026-09-06 06:55:35",
+    "lastLikedAt": "2026-12-02 17:40:49",
+    "lastDownloadedAt": "2026-12-02 17:40:45",
+    "activityAt": "2026-12-02 17:40:49",
+    "presetData": {
+      "name": "Rin",
+      "class": "Hội Sở Thứ Nguyên",
+      "customClassName": "Hội Sở Thứ Nguyên",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Hội Sở Thứ Nguyên"
+      },
+      "customClassStyle": "",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/c32b0f44-782f-4662-ab8f-90249e331f4c/file"
+  }
+}

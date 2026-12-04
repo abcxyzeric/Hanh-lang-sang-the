@@ -16,13 +16,13 @@
       "Làm trò",
       "Không cây kỹ năng"
     ],
-    "likes": 5,
+    "likes": 14,
     "liked": false,
-    "downloads": 223,
+    "downloads": 457,
     "status": "published",
     "createdAt": "2026-03-20 01:42:21",
-    "updatedAt": "2026-05-24 11:23:25",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 12:04:54",
+    "lastLikedAt": "2026-10-25 03:21:18",
     "presetData": {
       "name": "Rimuru Tempest",
       "class": "Ma Vương · Rimuru",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/bf27ab48-3227-42b6-a121-b1176f8b2993/file"
+    "downloadUrl": "/api/presets/bf27ab48-3227-42b6-a121-b1176f8b2993/file",
+    "lastDownloadedAt": "2026-12-01 10:16:19",
+    "activityAt": "2026-12-01 10:16:19"
   }
 }

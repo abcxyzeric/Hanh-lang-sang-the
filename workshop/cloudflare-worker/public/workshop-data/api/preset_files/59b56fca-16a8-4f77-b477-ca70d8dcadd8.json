@@ -9,7 +9,7 @@
     "updatedAt": 1777462003806,
     "data": {
       "name": "Lâm Mạc",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 20,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": 1,
       "selectedSpawnPoint": "Tầng dưới thành ven vực Cảng Hoàn Uyên · bờ biển vòng ngoài",
       "class": "Kamen Rider Zeztz (Đặc vụ)",
-      "selectedBaseClass": "Nghề nghiệp tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Kamen Rider Zeztz (Đặc vụ)",
       "customClassStyle": "",
       "customClassWeapon": "ZZZ Driver / nắm đấm, chân",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Bộ điều khiển Viên Mộng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Zeztz Driver đeo bên hông có thể lắp và chuyển đổi nhiều loại Viên Mộng khác nhau. Chuyển đổi là hành động tự do, tối đa một lần mỗi lượt. Lv.1~9 chỉ dùng được Viên Mộng Xung Kích; Lv.10 mở khóa Hình Chiếu Công Nghệ; Lv.15 mở khóa Hồi Phục.",
             "特殊效果": {
               "1": "Viên Mộng Xung Kích: Sức mạnh+3. đấm/đását thươngthêmx 1.1(vùng nhân riêng). tăng sát thương gấp đôi: Quyền Kỵ Sĩ và Cước Kỵ Sĩsát thương cuối cùngx 2.",
@@ -55,11 +55,11 @@
               "14": "Xung Kích Sức mạnh+10; Hình Chiếu Công Nghệ Nhanh nhẹn+5.",
               "15": "mở khóa Viên Mộng Hồi Phục. Xung Kích Sức mạnh+10; Hình Chiếu Công Nghệ Nhanh nhẹn+6; hồi phục: Thể chất+3, mỗi lượt hồi phụcsinh mệnh tối đa 10%, tất cảgiảm trừ sát thương 20%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Quyền Kỵ Sĩ · Xung Kích Phá",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng Driver dồn năng lượng Viên Mộng vào cổ tay, rồi tung một cú toàn lực đúng khoảnh khắc vận hành đạt đỉnh. Hệ số 150%~400%. Khi lắp viên Xung Kích, sát thương cuối cùng x2.",
             "特殊效果": {
               "1": "2d 8+Sức mạnh, hệ số 170%. Sức mạnh D C miễn trừ=8+Sức mạnhđiều chỉnh, thất bại thìđẩy lùi+mất thăng bằng(tấn côngbất lợi 1 lượt).",
@@ -78,11 +78,11 @@
               "14": "6d 12+Sức mạnh, hệ số 350%. D C miễn trừ+3.",
               "15": "7d 12+Sức mạnh, hệ số 400%. đòn kép: mục tiêu chínhsát thương toàn phần, sau đó Xung Kíchsóngxuyên thấu mục tiêu khác kề bên(xúc xắc sát thươnggiảm một nửa)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Cước Kỵ Sĩ · Băng Diệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhảy lên tụ lực, dồn năng lượng vào chân và tung một cú đá chí mạng giữa không trung. Hệ số 180%~450%. Khi lắp viên Xung Kích, sát thương cuối cùng x2.",
             "特殊效果": {
               "1": "2d 10+Sức mạnh, hệ số 180%. xuyên thấu lá chắn 50%, đẩy lùi.",
@@ -101,31 +101,31 @@
               "14": "7d 12+Sức mạnh, hệ số 400%. lan sát thương 30 thước.",
               "15": "8d 12+Sức mạnh, hệ số 450%. phá diệtmộtkích: lá chắn vỡ vụn, xuyên thấu 100%+đã mất HPx 1.5thêm sát thương."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Xung Kích Khu Động · Bộc Phát Duy Tâm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Sức mạnh chỉ thật sự bùng nổ khi kỵ sĩ rơi vào tuyệt cảnh. Tự kích hoạt khi HP thấp hơn 20%, kéo dài 3 lượt. Hồi chiêu nửa ngày.",
             "特殊效果": {
               "1": "nhận 40% mọi giảm trừ sát thương(với viên Hồi Phụcnhân chồng). mỗi lượt nhận điều chỉnh Thể chấtx 5lá chắn tạm thời. Quyền Kỵ Sĩ gây mất thăng bằng/Cước Kỵ Sĩ xuyên thấuchắc chắnkích hoạt. hồi chiêunửa ngày."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Thức Tỉnh Của Mộng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Sau khi đồng bộ sâu với Viên Mộng, cơ thể sẽ theo bản năng tìm ra đường tấn công và nhịp học tập tối ưu.",
             "特殊效果": {
               "1": "mọi đòn tấn công cận chiếnphán định trúng đòn+5. kinh nghiệm chiến đấu nhận được+30%(vùng nhân riêng)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Cước Kỵ Sĩ · Băng Diệt (bản cường hóa)",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dựa trên Cước Kỵ Sĩ ban đầu, năng lượng được nén qua dòng chất lưu thứ nguyên kép. Kênh cường hóa ở chân phun ra vệt năng lượng, giữa không trung mở ba vòng xoáy ZZZ chồng nhau. Hệ số 500%~1000%. Khi lắp viên Xung Kích, sát thương x2.",
             "特殊效果": {
               "1": "5d 12+Sức mạnh, hệ số 500%. xuyên thấu lá chắn 60%; đẩy lùi; lan sát thương 20 thước. mỗi trận giới hạn một  lần.",
@@ -144,13 +144,13 @@
               "14": "10d 12+Sức mạnh, hệ số 950%.",
               "15": "10d 12+Sức mạnh, hệ số 1000%. ba vòng xoáysát thươngtăng lên 4d 10; xuyên thấu lá chắn+đã mất HPx 2thêm sát thương chuẩn. mỗi trậncó thể dùng 2  lần."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Viên Mộng Plasma",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Khi chuyển sang Viên Mộng Plasma, toàn thân phủ những đường sét vàng bạc, sở hữu năng lực di chuyển siêu tốc và phóng điện. Sát thương sét của viên Plasma x1.5 (tất sát Cung Bộc Phá Sấm Chớp x2).",
             "特殊效果": {
               "1": "Nhanh nhẹn+2; plasma hóadi chuyển(bỏ qua cản trở địa hình); tấn côngkèm 1d 6sát thương sấm sét.",
@@ -169,11 +169,11 @@
               "14": "Nhanh nhẹn+6; tỷ lệ né tránh+20%.",
               "15": "Nhanh nhẹn+6; sát thương sấm séttăng lên 6d 6; có thể xuyên quakẻ địchcơ thể(kích hoạtmiễn phísát thương sấm sétphán định)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Cung Bộc Phá Sấm Chớp · Plasma Lôi Kích",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vũ trang mở rộng của viên Plasma. Chế độ cung bắn tên sét nén mật độ cao; mỗi lần trúng đòn cộng dồn [dấu ấn sấm chớp] (giới hạn 5~8 tầng). Tất sát “Plasma Lightning Destroyer” kích nổ toàn bộ dấu ấn, mỗi tầng gây 2d12+Nhanh nhẹn sát thương sét và làm mục tiêu tê liệt một lượt. Hệ số 1500%~2500%.",
             "特殊效果": {
               "1": "3d 10+Nhanh nhẹn, hệ số 1500%. giới hạn dấu ấn 5 tầng; có thểnảy sang mục tiêu khác 1  lần.",
@@ -192,11 +192,11 @@
               "14": "8d 12+Nhanh nhẹn, hệ số 2400%.",
               "15": "8d 12+Nhanh nhẹn, hệ số 2500%. giới hạn dấu ấn 8 tầng; nảy sang mục tiêu kháckhông còngiảm sát thương."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Cước Kỵ Sĩ Sấm Chớp · Lôi Giáng Băng Diệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu mây đen và sấm chớp, hút một tia sét bám vào chân phải rồi hóa thành sao băng vàng lao xuống xuyên qua mục tiêu. Hệ số 2000%~3000%. Đây là kỹ năng độc quyền của viên Plasma, không hưởng tăng gấp đôi từ viên Xung Kích. Mỗi trận dùng một lần.",
             "特殊效果": {
               "1": "5d 12+Nhanh nhẹn, hệ số 2000%. xuyên thấu 70%; lan sát thương 10 thước(40%); bồi thêm 3d 10sát thương sấm sét.",
@@ -215,13 +215,13 @@
               "14": "10d 12+Nhanh nhẹn, hệ số 2900%.",
               "15": "10d 12+Nhanh nhẹn, hệ số 3000%. xuyên thấu 150%(phần vượt chuyển thành sát thương chuẩn); lan sát thương 30 thước; toàn sân bồi thêmtrường sét 2 lượt."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Viên Mộng Kép · Song Hạch Băng Hoại Và Trật Tự",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Viên Mộng Song Ác Mộng phong nhập hai lõi sức mạnh biến ước mơ thành hiện thực: Băng Hoại và Trật Tự. Chuyển hình thái là hành động tự do, tối đa một lần mỗi lượt.",
             "特殊效果": {
               "1": "Tai Ách: Quyền Kỵ Sĩ và Cước Kỵ Sĩ hưởng Xung Kích cùng kiểu tăng sát thương gấp đôi(loại trừ lẫn nhau). mỗi lần trúng đòn tự cộng dồn [Băng Hoại] dấu ấn(giới hạn 5 tầng), mỗi tầngmỗi lượt 2d 6sát thương tuyệt đối. Trật Tự: sử dụng Trật Tựmệnh lệnh 2 lần/trậnkhống chếchiếntrận(tái cấu trúc địa hình/buff bản thân).",
@@ -240,11 +240,11 @@
               "14": "Băng Hoại mỗi tầng 4d 10, giới hạn 7 tầng. mệnh lệnh 7 lần/trận.",
               "15": "Băng Hoại mỗi tầng 4d 10, giới hạn 7 tầng; đầy tầngmiễn trừ Thể chất(D C=8+Sức mạnh), thất bại thìduy trìđầy tầng. mệnh lệnh 8 lần/trận; buff bản thânkhông tiêu haosố lần mệnh lệnh."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Viên Mộng Kép · Cước Tai Ách Băng Diệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kỹ năng độc quyền hình thái Tai Ách. Triệu con thú cưỡi ác mộng khổng lồ Băng Diệt Khung Chu nhảy lên không, rồi lao xuống tung Cước Kỵ Sĩ với lực phá hoại cực đại. Hệ số 3000%~5000%. Mỗi trận một lần (Lv.15 hai lần).",
             "特殊效果": {
               "1": "8d 12+Sức mạnh, hệ số 3000%. xuyên thấu 80%; lan sát thương 20 thước(30%); Băng Hoạisố tầng+3.",
@@ -263,11 +263,11 @@
               "14": "13d 12+Sức mạnh, hệ số 4850%. Băng Hoại giảm trừ giáp 30%; sát thương động đấttăng lên 5d 10.",
               "15": "14d 12+Sức mạnh, hệ số 5000%. xuyên thấu 150%(phần vượt chuyển thành sát thương chuẩn); lan sát thương 50%; đầy tầng Băng Hoạitrực tiếp kích hoạtmột lần Băng Hoạisát thương. mỗi trậncó thể dùng 2  lần."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Tam Trọng Tuyệt Pháo · Chung Kết Nghiền Nát Ba Lần",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vũ khí độc quyền hình thái Tai Ách. Lần lượt nạp ba viên mộng kỵ sĩ, bóp cò bắn ra quang đạn phá hoại siêu mạnh. Hệ số 3000%~4000%. Mỗi trận một lần (từ Lv.10 trở đi hai lần).",
             "特殊效果": {
               "1": "6d 12+Sức mạnh, hệ số 3000%. xuyên thấu 80%; lan sát thương 20 thước; Băng Hoại+2 tầng/tê liệtphán định/mệnh lệnh+1  lần.",
@@ -286,13 +286,13 @@
               "14": "12d 12+Sức mạnh, hệ số 4000%. lan sát thươngtỷ lệ 50%.",
               "15": "13d 12+Sức mạnh, hệ số 4000%. Ultimate·Over·Finishhệ sốx 1.5; toàn bộ đoạnbỏ quagiảm sát thương. mỗi trậncó thể dùng 2  lần."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Siêu Mộng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Hiện thân cuối cùng của giấc mộng tối thượng. Hóa thành hình thái Siêu Mộng, mọi giới hạn hình thái được gỡ bỏ. Lĩnh vực Siêu Mộng có thể thao túng môi trường xung quanh, đòn tấn công của địch chịu bất lợi (Lv.15 bất lợi kép).",
             "特殊效果": {
               "1": "Sức mạnh+2, Nhanh nhẹn+2, Cảm nhận+3. lĩnh vực Siêu Mộng: hành động tự do thay đổiđịa hình; đòn tấn công của phe địch bất lợi.",
@@ -311,11 +311,11 @@
               "14": "thuộc tính giống cấp 13.",
               "15": "Sức mạnh+6, Nhanh nhẹn+6, Cảm nhận+9. đòn tấn công của phe địch bất lợi kép(lấy kết quả thấp nhất)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Cước Kỵ Sĩ Trật Tự · Kiến Tạo Băng Diệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đòn tối thượng của sức mạnh Trật Tự trong hình thái Siêu Mộng. Thao túng trọng lực bay lên không, chồng nhiều buff dùng một lần rồi lao xuống xuyên qua mục tiêu. Hệ số 3000%~5000%. Mỗi trận chỉ một lần.",
             "特殊效果": {
               "1": "15d 12+Sức mạnh, hệ số 3000%. bỏ qua 100% lá chắn và kháng tính; hệ số sát thươngthêmx 1.5; mục tiêukhông thể phản ứng/không miễn trừ; lan sát thương 25 thước(80% tỷ lệ).",
@@ -334,11 +334,11 @@
               "14": "21d 12+Sức mạnh, hệ số 4600%.",
               "15": "22d 12+Sức mạnh, hệ số 5000%. Siêu Mộngquá tảivùng nhân riêngtăng lênx 2.0; lan sát thươngtoàn màn hình; thanh tẩyđịa hình hồi phục 8d 6."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Dung Hợp Siêu Mộng · Khả Năng Vô Hạn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dựa trên hình thái Paradigm Wonder. Giải phóng quyền hạn cuối của Siêu Mộng Driver, cộng hưởng giấc mộng với toàn bộ đơn vị đồng minh. Mỗi trận chỉ một lần.",
             "特殊效果": {
               "1": "toàn độicộng hưởng 3 lượt: tấn công+30%, giảm sát thương+30%, mỗi lượt hồi phục 15% sinh mệnh. bản thândung hợp Siêu Mộng 2 lượt: có thể dùngbất kỳ kỹ năng viên nàokỹ năngkhông hồi chiêu, 15% trúng tuyệt đối. kết liễutức tửphán định 20% trở xuống.",
@@ -346,14 +346,14 @@
               "10": "hiệu ứng tăng íchtấn công+50%, giảm sát thương+50%, hồi phục 25%. kết liễungưỡng tức tử 30%. bản thânmọi thuộc tính+3.",
               "15": "hiệu ứng tăng íchtấn công+60%, giảm sát thương+60%, hồi phục 30%. kết liễungưỡng tức tửduy trì 30%(Bosssát thương 35%). bản thânmọi thuộc tính+5; trúng tuyệt đốixác suất 25%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Dung Hợp Ba Lần · Quá Tải Kỳ Tích",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh một",
+            "类型": "特殊",
+            "阶位": "觉醒一",
             "描述": "Ba viên mộng cùng loại cộng hưởng dung hợp. Hai viên sau hóa thành năng lượng thuần túy truyền vào viên đầu tiên, thăng hoa thành viên dung hợp ba lần. Hệ số 2000%. Chủ động quá tải mỗi trận một lần.",
             "特殊效果": {
               "1": "ba tầng Xung Kích: Sức mạnh+10/Thể chất+10; bốnlầntăng sát thương(Quyền Kỵ Sĩ/Cước Kỵ Sĩx 4); tấn côngkèm Băng Hoại Xung Kíchsónglan sát thương 50%. chủ động quá tải 2 lượt: thuộc tínhtăng gấp đôi, trúng tuyệt đốilấy giá trị lớn nhấtsát thương. hồi chiêu 2 lượt."
@@ -363,8 +363,8 @@
         "觉醒二": [
           {
             "名称": "Lĩnh Vực Mộng Cảnh · Đêm Dài Minh Tỉnh",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Giải phóng quyền hạn cuối của lucid dream, kéo mọi đơn vị trên sân vào Lĩnh Vực Mộng Minh Tỉnh do bạn hoàn toàn khống chế. Hệ số 3000%. Mỗi trận chỉ một lần.",
             "特殊效果": {
               "1": "lĩnh vực thời gian vô hạn; môi trườnghoàn toànchi phối; bay+dịch chuyển toàn vùng; kỹ nănghồi chiêugiảm một nửa; bịđơn vị bị kéo vàokhông thể thoát khỏi; bản thânbịđánh gụcthìlĩnh vựcsụp đổ rồi hôn mê 2 lượt; lĩnh vựctrongdung hợp Siêu Mộng/quá tải kỳ tíchkéo dàităng gấp đôi; Cước Kỵ Sĩsau khi trúng đònmục tiêukhông thểhồi phụcsinh mệnh."
@@ -374,8 +374,8 @@
         "觉醒三": [
           {
             "名称": "Thần · Mộng Cảnh Chính Là Hiện Thực",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "Cảnh giới tối thượng của lucid dream, nơi mộng cảnh trực tiếp phủ lên hiện thực. Hệ số 4000%. Luôn có hiệu lực, chỉ tạm lắng khi hoàn toàn hôn mê.",
             "特殊效果": {
               "1": "khống chế môi trường tầm nhìn toàn khu vựctự doviết lại; đòn tấn công của phe địch bất lợi ba tầng+tự động nélần đầuđòn gần/xa; miễn nhiễmtoàn bộkhống chế/bất lợitrạng thái; dịch chuyển tức thờichịu sát thương thay đồng minh; 60 thướchào quangđồng minhcùng hưởnggiảm sát thương 30%/trúng đòn+3/mỗi lượt hồi phục 8%."

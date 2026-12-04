@@ -15,11 +15,11 @@
     "tags": [],
     "likes": 1,
     "liked": false,
-    "downloads": 47,
+    "downloads": 90,
     "status": "published",
     "createdAt": "2026-03-29 11:09:57",
-    "updatedAt": "2026-05-24 05:53:10",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-08 15:26:52",
+    "lastLikedAt": "2026-04-14 06:33:46",
     "presetData": {
       "name": "Mặc Mặc",
       "class": "Slime",
@@ -32,6 +32,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/dbd014e6-af5d-4d39-9a0e-093fcb6e9e44/file"
+    "downloadUrl": "/api/presets/dbd014e6-af5d-4d39-9a0e-093fcb6e9e44/file",
+    "lastDownloadedAt": "2026-11-13 20:40:45",
+    "activityAt": "2026-11-13 20:40:45"
   }
 }

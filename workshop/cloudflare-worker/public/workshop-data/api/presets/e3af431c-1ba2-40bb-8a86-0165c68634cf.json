@@ -3,8 +3,8 @@
   "preset": {
     "id": "e3af431c-1ba2-40bb-8a86-0165c68634cf",
     "ownerId": "1485647689151414377",
-    "ownerName": "Tôi không muốn đi làm",
-    "author": "Tôi không muốn đi làm",
+    "ownerName": "我卜想上班",
+    "author": "我卜想上班",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1485647689151414377/3a1e2ad03822b82463aaeeb6d91cd5fe.png?size=128",
     "name": "Con của sao",
     "title": "Con của sao",
@@ -19,13 +19,13 @@
       "Bộc phát",
       "Khống chế"
     ],
-    "likes": 1,
+    "likes": 12,
     "liked": false,
-    "downloads": 78,
+    "downloads": 301,
     "status": "published",
     "createdAt": "2026-04-26 03:27:44",
-    "updatedAt": "2026-05-25 08:07:22",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-13 14:11:21",
+    "lastLikedAt": "2026-10-03 00:42:50",
     "presetData": {
       "name": "Mộc Hâm",
       "class": "Pháp sư Tinh Tú",
@@ -38,6 +38,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/e3af431c-1ba2-40bb-8a86-0165c68634cf/file"
+    "downloadUrl": "/api/presets/e3af431c-1ba2-40bb-8a86-0165c68634cf/file",
+    "lastDownloadedAt": "2026-12-02 08:15:29",
+    "activityAt": "2026-12-02 08:15:29"
   }
 }

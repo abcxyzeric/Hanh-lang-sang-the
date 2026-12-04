@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "c2637fa5-6188-4342-9bd8-20b709ce3313",
+    "ownerId": "1466649975227154432",
+    "ownerName": "Lianka",
+    "author": "Lianka",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1466649975227154432/353c96e5e420daa07dff605dae22ad29.png?size=128",
+    "name": "Đồng đội tùy chỉnh - Tịch",
+    "title": "Đồng đội tùy chỉnh - Tịch",
+    "intro": "Sau khi nhập preset này, cấu hình đồng đội sẽ được lưu cục bộ; bạn có thể chuyển sang preset khác để chơi ngay.",
+    "coverUrl": "/api/presets/c2637fa5-6188-4342-9bd8-20b709ce3313/cover",
+    "className": "Ảnh Hồn Tuyệt Nhận",
+    "race": "Chúng Sinh Phàm Trần",
+    "tags": [
+      "Bộc phát",
+      "Triệu hồi",
+      "Tịch"
+    ],
+    "likes": 11,
+    "liked": false,
+    "downloads": 293,
+    "status": "published",
+    "createdAt": "2026-09-09 12:21:20",
+    "updatedAt": "2026-09-23 17:53:42",
+    "lastLikedAt": "2026-11-30 02:47:52",
+    "lastDownloadedAt": "2026-12-03 19:11:49",
+    "activityAt": "2026-12-03 19:11:49",
+    "presetData": {
+      "name": "Cain",
+      "class": "Ảnh Hồn Tuyệt Nhận",
+      "customClassName": "Ảnh Hồn Tuyệt Nhận",
+      "race": "Chúng Sinh Phàm Trần",
+      "customRace": null,
+      "customClassStyle": "Phong cách DND, tham khảo Tome of Battle của DND3.5E, trường phái Cửu Kiếm, sử dụng Ảnh Thủ Lưu và Cương Hồn Lưu. Phong cách chiến đấu là phủ ảnh nhận sắc bén lên lưỡi kiếm, linh hoạt dịch chuyển qua bóng tối để du tẩu tìm cơ hội, đồng thời chớp thời cơ dùng kiếm thuật Cương Hồn Lưu đỡ gạt mọi đòn tấn công. Thuộc tính ưu thế là Cảm nhận và Nhanh nhẹn, tinh thần cường hãn đến cực điểm thậm chí có thể tạo ra hiệu quả tựa như ngưng đọng thời gian.",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/c2637fa5-6188-4342-9bd8-20b709ce3313/file"
+  }
+}

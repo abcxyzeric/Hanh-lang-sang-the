@@ -13,13 +13,13 @@
     "className": "Royal Assassin",
     "race": "Nhân loại",
     "tags": [],
-    "likes": 0,
+    "likes": 3,
     "liked": false,
-    "downloads": 0,
+    "downloads": 23,
     "status": "published",
     "createdAt": "2026-06-06 18:04:25",
     "updatedAt": "2026-06-06 18:04:25",
-    "lastLikedAt": "",
+    "lastLikedAt": "2026-08-28 20:56:53",
     "presetData": {
       "name": "Corvo Attano",
       "class": "Royal Assassin",
@@ -32,6 +32,8 @@
       "backstory": "Corvo Attano, sát thủ đến từ dị giới. Ông sinh tại Karnaca, thành phố cảng phía nam lục địa Serkonos, một quốc gia vốn không tồn tại trong vùng trời đất này. Ông từng là hộ vệ trưởng của nữ hoàng, xuất thân từ Đại Cận Vệ Quân Serkonos; trong một cuộc chính biến được mưu tính kỹ càng, ông bị vu cáo thí quân, bị ném vào nhà tù Coldridge và chịu sáu tháng cực hình. Sau khi vượt ngục, ông đeo chiếc mặt nạ đầu lâu do Piero chế tạo, dùng sức mạnh siêu nhiên The Outsider ban cho để lần lượt diệt trừ những kẻ soán vị. Sau khi phục thù hoàn tất, trong một lần xuyên qua hư không, ông bị khe nứt nuốt lấy và rơi vào một dị thế xa lạ: Disboard. Mọi thứ nơi đây hoàn toàn khác với đế quốc ông quen thuộc, nhưng âm ảnh, thời gian, hư không, các sức mạnh này ở đâu cũng hữu dụng. Corvo ít nói, hành sự lạnh lùng hiệu quả, ấn ký The Outsider trên tay trái vẫn đang nhảy nhót. Dù ở nơi nào, ông cũng là lưỡi đao sắc bén nhất.",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/d0fdbe13-d66e-426b-9b7a-1cdc56aed248/file"
+    "downloadUrl": "/api/presets/d0fdbe13-d66e-426b-9b7a-1cdc56aed248/file",
+    "lastDownloadedAt": "2026-10-27 18:28:36",
+    "activityAt": "2026-10-27 18:28:36"
   }
 }

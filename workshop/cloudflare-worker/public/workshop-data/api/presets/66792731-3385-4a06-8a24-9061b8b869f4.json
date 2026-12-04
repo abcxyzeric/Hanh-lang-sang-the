@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "66792731-3385-4a06-8a24-9061b8b869f4",
+    "ownerId": "1337776417454424075",
+    "ownerName": "余心",
+    "author": "余心",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1337776417454424075/f7cda6504b7d84101001629ba1c83a68.png?size=128",
+    "name": "Ninja Uchiha",
+    "title": "Ninja Uchiha",
+    "intro": "Haiz, lũ nhóc Uchiha tà ác bẩm sinh",
+    "coverUrl": "/api/presets/66792731-3385-4a06-8a24-9061b8b869f4/cover",
+    "className": "Ninja",
+    "race": "Gia tộc Uchiha",
+    "tags": [
+      "Uchiha",
+      "Sharingan"
+    ],
+    "likes": 2,
+    "liked": false,
+    "downloads": 38,
+    "status": "published",
+    "createdAt": "2026-07-12 13:49:16",
+    "updatedAt": "2026-07-12 13:49:16",
+    "lastLikedAt": "2026-09-17 09:00:34",
+    "lastDownloadedAt": "2026-11-26 14:44:05",
+    "activityAt": "2026-11-26 14:44:05",
+    "presetData": {
+      "name": "Uchiha",
+      "class": "Ninja",
+      "customClassName": "Ninja",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Gia tộc Uchiha"
+      },
+      "customClassStyle": "Ninja gia tộc Uchiha tinh thông Hỏa Độn và tấn công ảo thuật, có thể vận dụng Sharingan",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/66792731-3385-4a06-8a24-9061b8b869f4/file"
+  }
+}

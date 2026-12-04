@@ -9,7 +9,7 @@
     "updatedAt": 1773167626627,
     "data": {
       "name": "",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "Kẻ bại trận vô danh",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo nổi Trung Ương · hẻm sau thành bang Bạch Thạch",
       "class": "Cuồng Đồ",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Cuồng Đồ",
       "customClassStyle": "Kỹ năng cận chiến và tầm xa có những kiểu liên động khác nhau.",
       "customClassWeapon": "Thương kiếm",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Ảnh Tập",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hóa thành bóng tối lao tới, dùng phần lưỡi của thương kiếm cắt nhanh kẻ địch trong cận chiến, chuẩn bị nền cho chuỗi bộc phát cận chiến sau đó.",
             "特殊效果": {
               "1": "Sau khi trúng, tự đặt 1 tầng trạng thái [chuẩn bị tấn công]; mỗi tầng tăng 5% sát thương cuối cùng của kỹ năng cận chiến, kéo dài 3 hiệp, tối đa cộng dồn 3 tầng.",
@@ -55,11 +55,11 @@
               "14": "Mỗi tầng [chuẩn bị tấn công] tăng 15% sát thương cuối cùng của kỹ năng cận chiến.",
               "15": "Mỗi tầng [chuẩn bị tấn công] tăng 30% sát thương cuối cùng của kỹ năng cận chiến; khi đạt 3 tầng, tấn công cận chiến nhận lợi thế."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Dấu Ấn Tử Vong",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Khắc dấu ấn tử vong bằng máu và ma lực trên đầu mục tiêu, khiến sơ hở của nó lộ ra khắp nơi. Kỹ năng này dùng để phối hợp với chuỗi ám sát tầm xa.",
             "特殊效果": {
               "1": "Gắn trạng thái [dấu ấn tử vong] lên mục tiêu, kéo dài 3 hiệp. Trong thời gian này, cấp giáp (AC) của mục tiêu giảm 1 điểm, sát thương cuối cùng phải chịu tăng 10%.",
@@ -78,11 +78,11 @@
               "14": "Gắn trạng thái [dấu ấn tử vong] lên mục tiêu, kéo dài 5 hiệp. Trong thời gian này, cấp giáp (AC) của mục tiêu giảm 3 điểm, sát thương cuối cùng phải chịu tăng 140%.",
               "15": "Gắn trạng thái [dấu ấn tử vong] lên mục tiêu, kéo dài 5 hiệp. Trong thời gian này, cấp giáp (AC) của mục tiêu giảm 3 điểm, sát thương cuối cùng phải chịu tăng 150%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Bắn Súng Lục",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Rút bộ phận súng hỏa mai của thương kiếm ra, bắn điểm xạ chính xác vào kẻ địch ở xa, chuẩn bị nền cho chuỗi bộc phát tầm xa sau đó.",
             "特殊效果": {
               "1": "Sau khi trúng, tự đặt 1 tầng trạng thái [chuẩn bị bắn]; mỗi tầng tăng 5% sát thương cuối cùng của kỹ năng tầm xa, kéo dài 3 hiệp, tối đa cộng dồn 3 tầng.",
@@ -101,13 +101,13 @@
               "14": "Mỗi tầng [chuẩn bị bắn] tăng 15% sát thương cuối cùng của kỹ năng tầm xa.",
               "15": "Mỗi tầng [chuẩn bị bắn] tăng 30% sát thương cuối cùng của kỹ năng tầm xa; khi đạt 3 tầng, tấn công tầm xa nhận lợi thế."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Đâm Mạnh Bằng Quân Đao",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng tốc độ cực nhanh liên tục đâm vào yếu hại kẻ địch. Khi phối hợp với Loạn Vũ Lưỡi Kiếm, đòn này có thể tạo sát thương quần thể hủy diệt, hoặc dùng để kích nổ gai xương.",
             "特殊效果": {
               "1": "Khi trúng, nếu trong cơ thể mục tiêu có [gai xương], kích nổ toàn bộ gai xương; mỗi gai xương thêm 1 lần kiểm định sát thương.",
@@ -126,11 +126,11 @@
               "14": "Khi kích nổ [gai xương], buộc mục tiêu thực hiện miễn trừ Thể chất; thất bại thì rơi vào trạng thái [chảy máu] trong 2 hiệp.",
               "15": "Nếu thi triển trong trạng thái [loạn vũ], hiệu quả kích nổ sẽ lan tới mọi kẻ địch trong phạm vi cận chiến."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Loạn Vũ Lưỡi Kiếm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bước vào tư thế loạn vũ cuồng nhiệt, biến đòn cận chiến đơn mục tiêu thành cơn mưa chém cắt nhiều mục tiêu. Phối hợp với Đâm Mạnh Bằng Quân Đao có thể gây sát thương diện rộng hủy diệt.",
             "特殊效果": {
               "1": "Nhận trạng thái [loạn vũ], kéo dài 3 hiệp. Trong thời gian này, tấn công cận chiến đánh trúng thêm 1 mục tiêu, hệ số sát thương bạo kích cận chiến tăng 10%.",
@@ -149,22 +149,22 @@
               "14": "Nhận trạng thái [loạn vũ], kéo dài 5 hiệp. Trong thời gian này, tấn công cận chiến đánh trúng thêm mọi mục tiêu trong phạm vi cận chiến mục tiêu, hệ số sát thương bạo kích cận chiến tăng 90%.",
               "15": "Nhận trạng thái [loạn vũ], kéo dài 5 hiệp. Trong thời gian này, tấn công cận chiến đánh trúng thêm mọi mục tiêu trong phạm vi cận chiến mục tiêu, hệ số sát thương bạo kích cận chiến tăng 100%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Xúc Xắc Xương Số Mệnh",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Tung viên xúc xắc số mệnh được khắc từ xương hải yêu cổ xưa, giao cục diện chiến đấu cho vận may khó lường.",
             "特殊效果": {
               "1": "Sau khi chủ động sử dụng, tung một xúc xắc sáu mặt. Dựa trên kết quả xúc xắc, ngẫu nhiên nhận 1-6 trạng thái trong 6 trạng thái sau, kéo dài đến khi chiến đấu kết thúc: 1. Kho báu chôn giấu (kẻ địch nhận bất lợi khi tấn công bạn); 2. Liên kích cường thế (kết quả xúc xắc vũ khí của đòn cận chiến nhân đôi); 3. Đại hỗn chiến (sát thương cuối cùng tăng 30%); 4. Chuẩn xác tàn nhẫn (toàn bộ kỹ năng tầm xa tăng 100% sát thương cuối cùng); 5. Cờ đen đầu lâu (phạm vi bạo kích mở rộng thành 15-20); 6. Định vị chuẩn xác (nhận lợi thế khi tấn công)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Ngay Giữa Mi Tâm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhắm bắn vào điểm yếu chí mạng của kẻ địch. Tiêu hao số tầng chuẩn bị bắn để gây hiệu quả khống chế mạnh.",
             "特殊效果": {
               "1": "Tiêu hao toàn bộ số tầng [chuẩn bị bắn]; mỗi tầng tiêu hao khiến DC miễn trừ Thể chất của mục tiêu +1, thất bại thì rơi vào [choáng] 1 hiệp.",
@@ -178,11 +178,11 @@
               "9": "Tiêu hao toàn bộ số tầng [chuẩn bị bắn]; mỗi tầng tiêu hao khiến DC miễn trừ Thể chất của mục tiêu +1, thất bại thì rơi vào [choáng] 1 hiệp; nếu tiêu hao đủ 3 tầng, đòn này chắc chắn bạo kích.",
               "10": "Tiêu hao toàn bộ số tầng [chuẩn bị bắn]; mỗi tầng tiêu hao thêm 1 lần kiểm định sát thương, và nếu mục tiêu thất bại miễn trừ Thể chất thì rơi vào [choáng] 2 hiệp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Gai Xương Răng Cưa",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Gắn ma pháp gai ngược tàn nhẫn lên vũ khí, khiến mỗi lần tấn công đều để lại hiểm họa chí mạng trong cơ thể kẻ địch. Dùng để phối hợp với Đâm Mạnh Bằng Quân Đao nhằm kích nổ.",
             "特殊效果": {
               "1": "Nhận trạng thái [chuẩn bị gai xương], kéo dài 3 hiệp. Trong thời gian này, mỗi lần tấn công cận chiến trúng sẽ tạo 1 tầng [gai xương] trong cơ thể mục tiêu (mỗi hiệp gây sát thương chảy máu bằng 5% sát thương cuối cùng của bạn); mỗi khi có 1 tầng [gai xương], sát thương cuối cùng của bạn tăng 3%.",
@@ -196,11 +196,11 @@
               "9": "Nhận trạng thái [chuẩn bị gai xương], kéo dài 5 hiệp. Trong thời gian này, mỗi lần tấn công cận chiến trúng sẽ tạo 1 tầng [gai xương] trong cơ thể mục tiêu (mỗi hiệp gây sát thương chảy máu bằng 45% sát thương cuối cùng của bạn); mỗi khi có 1 tầng [gai xương], sát thương cuối cùng của bạn tăng 27%.",
               "10": "Nhận trạng thái [chuẩn bị gai xương], kéo dài 5 hiệp. Trong thời gian này, mỗi lần tấn công cận chiến trúng sẽ tạo 1 tầng [gai xương] trong cơ thể mục tiêu (mỗi hiệp gây sát thương chảy máu bằng 50% sát thương cuối cùng của bạn); mỗi khi có 1 tầng [gai xương], sát thương cuối cùng của bạn tăng 30%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Dư Âm Quở Trách",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dẫn cộng hưởng huyền bí, nén ma lực đến cực hạn, trao cho đòn tấn công kế tiếp sức mạnh hủy diệt và đặc tính cướp đoạt sinh mệnh.",
             "特殊效果": {
               "1": "Khiến kỹ năng kế tiếp của bạn tăng 20% sát thương cuối cùng, chắc chắn bạo kích, kèm hiệu quả hút máu 10%.",
@@ -214,13 +214,13 @@
               "9": "Khiến kỹ năng kế tiếp của bạn tăng 180% sát thương cuối cùng, chắc chắn bạo kích, kèm hiệu quả hút máu 50%.",
               "10": "Khiến kỹ năng kế tiếp của bạn tăng 200% sát thương cuối cùng, chắc chắn bạo kích, kèm hiệu quả hút máu 50% và đòn tấn công này phớt lờ toàn bộ kháng tính của mục tiêu."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Tử Vong Từ Trên Trời",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhảy vọt lên cao rồi mang thế nặng ngàn cân giáng xuống khu vực mục tiêu, gây sát thương cận chiến phạm vi lớn. Đây là kỹ năng thu hoạch tối thượng của lối đánh cận chiến.",
             "特殊效果": {
               "1": "Gây sát thương cho mọi kẻ địch trong phạm vi 2 ô quanh khu vực mục tiêu; mục tiêu ở trung tâm chịu thêm 1 lần kiểm định sát thương.",
@@ -231,11 +231,11 @@
               "6": "Nếu thi triển trong trạng thái [người bị mệnh trói], khi đáp đất sẽ cưỡng chế kích hoạt một lần phán định hiệu ứng số chẵn.",
               "7": "Khi đánh trúng mục tiêu mang [gai xương], phớt lờ 50% cấp giáp (AC) của mục tiêu."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Bàn Tay Số Mệnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Buộc đòn tấn công của bản thân sâu hơn vào xúc xắc số mệnh, múa trên rìa xác suất để đổi lấy bộc phát vượt khỏi thường lý.",
             "特殊效果": {
               "1": "Nhận trạng thái [người bị mệnh trói], kéo dài 3 hiệp. Mỗi lần gây sát thương, kiểm tra xúc xắc d20 hiện tại: số lẻ khiến sát thương cuối cùng lần này tăng 10%, số chẵn khiến sát thương cuối cùng của đòn kế tiếp tăng 20%. Nếu xúc xắc của lần tấn công thứ hai có tính chẵn lẻ giống lần trước, đòn này chắc chắn bạo kích.",
@@ -246,11 +246,11 @@
               "6": "Nhận trạng thái [người bị mệnh trói], kéo dài 5 hiệp. Mỗi lần gây sát thương, kiểm tra xúc xắc d20 hiện tại: số lẻ khiến sát thương cuối cùng lần này tăng 40%, số chẵn khiến sát thương cuối cùng của đòn kế tiếp tăng 80%. Nếu xúc xắc của lần tấn công thứ hai có tính chẵn lẻ giống lần trước, đòn này chắc chắn bạo kích.",
               "7": "Nhận trạng thái [người bị mệnh trói], kéo dài 5 hiệp. Mỗi lần gây sát thương, kiểm tra xúc xắc d20 hiện tại: số lẻ khiến sát thương cuối cùng lần này tăng 50%, số chẵn khiến sát thương cuối cùng của đòn kế tiếp tăng 100%. Nếu xúc xắc của lần tấn công thứ hai có tính chẵn lẻ giống lần trước, đòn này chắc chắn bạo kích."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Bão Tố Sát Lục",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bước vào thời gian sát lục tuyệt đối tập trung, hóa thành pháo đài tầm xa vô tình, trút xuống màn đạn che trời phủ đất.",
             "特殊效果": {
               "1": "Nhận trạng thái [thời gian sát lục], kéo dài 2 hiệp. Trong thời gian này, bạn chỉ có thể dùng kỹ năng tầm xa, nhưng kỹ năng tầm xa của bạn không còn hồi chiêu và chắc chắn trúng, sát thương cuối cùng tăng 20%.",
@@ -261,13 +261,13 @@
               "6": "Nhận trạng thái [thời gian sát lục], kéo dài 4 hiệp. Trong thời gian này, bạn chỉ có thể dùng kỹ năng tầm xa, nhưng kỹ năng tầm xa của bạn không còn hồi chiêu và chắc chắn trúng, sát thương cuối cùng tăng 70%.",
               "7": "Nhận trạng thái [thời gian sát lục], kéo dài 4 hiệp. Trong thời gian này, bạn chỉ có thể dùng kỹ năng tầm xa, nhưng kỹ năng tầm xa của bạn không còn hồi chiêu và chắc chắn trúng, sát thương cuối cùng tăng 80% và trong thời gian này, xúc xắc vũ khí lấy giá trị tối đa."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Bước Nhảy Bóng Ảnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Để lại vô số tàn ảnh trên chiến trường, xuyên qua nhiều mục tiêu bằng những đòn cận chiến hoa mắt rối loạn.",
             "特殊效果": {
               "1": "Có thể chọn tối đa 3 mục tiêu để xuyên toa tấn công; sau mỗi lần đánh có thể tự do di chuyển 1 ô và không kích hoạt tấn công cơ hội.",
@@ -276,11 +276,11 @@
               "4": "Mỗi lần xuyên toa tấn công trúng, tự động gắn 1 tầng [gai xương] lên mục tiêu.",
               "5": "Sau khi xuyên toa tấn công kết thúc, nếu mục tiêu đồng thời có [dấu ấn tử vong] và [gai xương], khiến mục tiêu rơi vào [tê liệt] 1 hiệp."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Đạn Thí Quân",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nạp đạn luyện kim đặc chế, bắn một phát hủy diệt không thể cứu vãn vào đơn mục tiêu. Đây là chiêu kết liễu tối thượng của lối đánh tầm xa.",
             "特殊效果": {
               "1": "Mỗi khi mục tiêu mất 1% sinh mệnh, kỹ năng này tăng 1% sát thương cuối cùng.",
@@ -289,11 +289,11 @@
               "4": "Nếu thi triển trong trạng thái [thời gian sát lục], kỹ năng này sẽ xuyên thủng mục tiêu, gây sát thương ngang bằng lên mọi kẻ địch trên đường thẳng.",
               "5": "Khi đánh trúng mục tiêu mang [dấu ấn tử vong], nếu sinh mệnh của mục tiêu thấp hơn 20%, trực tiếp kích hoạt hiệu quả xử quyết (thất bại miễn trừ Thể chất thì chết ngay)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Chờ Thời Cơ",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bước vào trạng thái vượt giới hạn, phá vỡ cực hạn thân thể phàm nhân để chuẩn bị cho chuỗi bộc phát dồn dập kế tiếp. Phối hợp với Bước Nhảy Bóng Ảnh hoặc Đạn Thí Quân để oanh tạc liên tục không hồi chiêu.",
             "特殊效果": {
               "1": "Nhận trạng thái [vượt giới hạn], Sức mạnh và Nhanh nhẹn +2 (có thể vượt giới hạn thuộc tính), kéo dài 1 hiệp. Trong thời gian này, kỹ năng được phóng thích không còn thời gian hồi chiêu.",
@@ -302,14 +302,14 @@
               "4": "Nhận trạng thái [vượt giới hạn], Sức mạnh và Nhanh nhẹn +8 (có thể vượt giới hạn thuộc tính), kéo dài 2 hiệp. Trong thời gian này, kỹ năng được phóng thích không còn thời gian hồi chiêu.",
               "5": "Nhận trạng thái [vượt giới hạn], Sức mạnh và Nhanh nhẹn +10 (có thể vượt giới hạn thuộc tính), kéo dài 3 hiệp. Trong thời gian này, kỹ năng được phóng thích không còn thời gian hồi chiêu."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Vòng Quay Số Mệnh",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Triệu hồi vòng quay số mệnh khổng lồ che phủ bầu trời, giáng các đòn hủy diệt ngẫu nhiên lên toàn bộ kẻ địch, đồng thời cưỡng chế kích hoạt đủ 6 loại tăng ích của Xúc Xắc Xương Số Mệnh, đẩy chiến cuộc lên cao trào.",
             "特殊效果": {
               "1": "Không"
@@ -319,8 +319,8 @@
         "觉醒二": [
           {
             "名称": "Đạn Thí Thần",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Nén toàn bộ [chuẩn bị bắn] và [chuẩn bị tấn công] vào một viên đạn thí thần, bắn ra đòn tối hậu xuyên thủng vị diện, phớt lờ mọi pháp tắc và miễn nhiễm, xóa bỏ sự tồn tại của mục tiêu.",
             "特殊效果": {
               "1": "Không"
@@ -330,8 +330,8 @@
         "觉醒三": [
           {
             "名称": "Số Mệnh Sinh Thành Và Chung Kết",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Nắm giữ sợi tơ số mệnh, dẫn số mệnh của toàn bộ kẻ địch trong sân về chung kết tuyệt đối. Kết hợp tàn ảnh cắt xé của cận chiến và màn đạn không góc chết của tầm xa để diễn một màn hạ màn hoa lệ mà tàn khốc.",
             "特殊效果": {
               "1": "Không"

@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Khu khay tán cây · Hành lang Lá Xanh",
       "class": "Kẻ Nhiễu Động Meme",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Kẻ Nhiễu Động Meme",
       "customClassStyle": "",
       "customClassWeapon": "Vũ khí kỳ diệu tự chế",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Thiết Sơn Kháo Hai Năm Rưỡi",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trong hư không đột nhiên vang lên một đoạn BGM sôi động của \"Chỉ Vì Ngươi Quá Đẹp\", tồn tại chỉ vì vậy. Bạn quay lưng về phía kẻ địch, nhún vai theo một nhịp điệu kỳ dị rồi nghiêng người phát động cú va chạm phi lý.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp bản thân*10%]. Gây sát thương vật lý phạm vi và kèm hiệu quả \"hất bay\" tuyệt đối. Kỹ năng này có thể phóng thích lặp lại nhiều lần trong một vòng, đồng thời tăng liên tục theo hệ số [100%+cấp bản thân*10%]. Chỉ cần trúng chiêu này, sau khi rơi xuống đất, kẻ địch sẽ bị cưỡng ép tước quyền hành động trong 2 vòng tiếp theo, phải đứng tại chỗ làm động tác chơi bóng rổ và nhảy múa.",
@@ -63,7 +63,7 @@
           },
           {
             "名称": "??? Tự Mang BGM",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bạn móc một chiếc loa từ trong hư không ra, bật lên giai điệu sôi sục và cực kỳ tẩy não. Phóng thích không cần [hành động], ban tăng ích cho toàn bộ phe ta, kéo dài tới khi chiến đấu kết thúc.",
             "特殊效果": {
               "1": "【Thời Gian Nhạc Xử Hình】: trong thời gian Buff duy trì, [lực tấn công cơ bản] của toàn bộ phe ta tăng [tổng giá trị điều chỉnh toàn thuộc tính của bản thân ×2]. 【Cả Sân Chú Ý】: toàn bộ mục tiêu phe ta nhận hào quang \"nhóm nhân vật chính\", toàn kiểm định +3. 【Đảo Ngược Phím Bấm】: chỉ lệnh của toàn bộ mục tiêu phe địch bị đảo ngược; \"tấn công\" biến thành \"di chuyển\", hướng di chuyển đảo ngược, v.v.",
@@ -90,7 +90,7 @@
           },
           {
             "名称": "Vấp Ngã Trên Nền Phẳng Tuyệt Đối",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng sự vụng về cấp luật nhân quả để cưỡng ép nhiễu động trọng tâm của phe địch.",
             "特殊效果": {
               "1": "Hiệu lực cố định. Kích hoạt khi kẻ địch phát động tấn công cận chiến vào bạn. Mục tiêu phải thực hiện một lần miễn trừ Nhanh nhẹn (DC 12); nếu thất bại thì bất chấp địa hình, \"chân trái vấp chân phải\" và ngã tại chỗ (trạng thái biến thành \"ngã xuống\" và hủy lần tấn công này), gây [sinh mệnh hiện tại của mục tiêu × 10%] sát thương tinh thần chuẩn. Sau khi kẻ địch đứng dậy, có 50% xác suất lại trượt ngã. Kẻ địch xung quanh chứng kiến cảnh này cần thực hiện miễn trừ Cảm nhận có độ khó cùng cấp với miễn trừ Nhanh nhẹn; nếu thất bại sẽ rơi vào trạng thái \"cười điên\" (không thể thực hiện động tác tấn công) trong 1 vòng.",
@@ -117,7 +117,7 @@
           },
           {
             "名称": "Parkour Trong Không Khí",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Bạn có thể dậm chân tại chỗ hoặc chạy trong không trung. Nhận số lần nhảy hai bước vô hạn, có thể đi trên tường hoặc trần nhà, hoàn toàn miễn dịch sát thương rơi.",
             "特殊效果": {
               "1": "Chỉ cần bạn không nghĩ tới chuyện trọng lực, bạn sẽ không rơi xuống; đồng đội cũng có thể chia sẻ hiệu quả này. Khi ở trong không trung, AC của bạn tăng thêm [giá trị điều chỉnh Nhanh nhẹn]."
@@ -125,7 +125,7 @@
           },
           {
             "名称": "Tôi Nghĩ Cái Này Dùng Được",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Bạn có thể dùng bất kỳ vật phẩm nào như keo đa năng, sắt vụn, nguyên liệu quái vật và vài món đồ sinh hoạt kỳ quặc, rồi cưỡng ép ghép chúng lại với nhau. Chỉ cần chủ quan tin chắc \"nó dùng được\", mã nền của thế giới sẽ nhượng bộ bạn.",
             "特殊效果": {
               "1": "Tiêu hao 2-3 món bất kỳ như nguyên liệu, trang bị hoặc vật phẩm khác, rồi thực hiện một lần kiểm định Trí lực (Công trình). Dựa trên kết quả kiểm định, chế tạo ra một món 【trang bị kỳ diệu】. Các trang bị này thường có hiệu quả kỳ lạ, phi lý và cực kỳ nhắm mục tiêu. Nếu tổng kiểm định ≥ DC+15 (kích hoạt kiệt tác), vật phẩm này sẽ bất chấp lẽ thường để vượt qua giới hạn phẩm chất, trở thành đạo cụ cấp \"ô nhiễm meme\"."
@@ -135,7 +135,7 @@
         "转职": [
           {
             "名称": "\"Ta Không Làm Người Nữa!\"",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Đeo một chiếc mặt nạ gargoyle quái dị hoặc nuốt xuống một quả trái cây kỳ lạ, triệt để vứt bỏ logic. Hiệu quả kéo dài tới khi chiến đấu kết thúc (hoặc tới khi bạn biến về nguyên dạng).",
             "特殊效果": {
               "1": "Mô hình của bạn ngẫu nhiên biến thành một trong các dạng sau: một meme biết đi ngẫu nhiên, một anh cơ bắp triết học đầy đặn, hoặc một cầu thủ bóng rổ mặc quần yếm. Sát thương cuối cùng tăng 100%, nhưng phán định Trí lực bắt buộc trở thành 1. Mỗi vòng, kẻ địch trong phạm vi 10 mét xung quanh phải thực hiện một lần miễn trừ Ý chí (DC 15), nếu không sẽ mất ham muốn tấn công vì ô nhiễm tinh thần mãnh liệt."
@@ -143,7 +143,7 @@
           },
           {
             "名称": "Di Ngôn Vật Lý Học",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Bạn vung một tấm ván quan tài khổng lồ khắc chữ \"vạn vật hấp dẫn\" quét ngang toàn trường, gây sát thương AOE phạm vi lớn.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp bản thân*20%]. Sau khi trúng đích, gây sát thương vật lý; bỏ qua thể hình, đặc tính, v.v., cưỡng ép hất mục tiêu bay về sau hoặc bay thẳng lên trời [cấp của bạn × 20] mét. Mục tiêu sẽ không giảm tốc vì lực cản không khí trong quá trình bị hất bay, cho tới khi va vào vật cản hoặc rơi xuống đất. Khi va chạm, kết toán \"sát thương quán tính\" theo quãng đường bị hất bay; mỗi 10 mét cộng thêm [1% sinh mệnh tối đa của mục tiêu] (tối đa 20%) sát thương chuẩn.",
@@ -170,7 +170,7 @@
           },
           {
             "名称": "Thùng Giấy Chiến Thuật",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Lập tức tiến vào trạng thái \"ẩn thân tuyệt đối\", có thể chia sẻ với toàn bộ đồng đội. Chỉ cần bạn ngồi xổm trong thùng giấy, bạn sẽ bị cưỡng ép phán định là \"vật nền môi trường\", dù bạn đi ngang ngay dưới chân họ. Bạn có thể đội thùng giấy đi ngang ở bất kỳ đâu, NPC chỉ cảm thấy \"hôm nay cái thảm/thùng rác này trông thật khác lạ\".",
             "特殊效果": {
               "1": "Khi ở trạng thái \"ẩn thân tuyệt đối\", nhận hiệu quả \"xuyên tường\" và bỏ qua mọi cấm chế như ma thuật giám sát hoặc kết giới. Sau khi tấn công, ẩn thân bị giải trừ, chắc chắn gây 200% sát thương bạo kích \"hù dọa\".",
@@ -197,7 +197,7 @@
           },
           {
             "名称": "Đũng Quần Bốn Chiều",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "\"Doraemon?\"",
             "特殊效果": {
               "1": "Bạn có thể móc từ trong đũng quần ra bất kỳ đạo cụ nào không tồn tại theo logic nhưng cốt truyện hoặc bản thân cần. Ví dụ: trước cánh cửa vực sâu bị khóa chết, móc ra một chiếc kìm mở khóa ghi \"thầy Vương\"; trước NPC đói bụng, móc ra một con gà nướng Orleans nóng hổi. Chỉ cần động tác của bạn đủ buồn cười và không ai nhìn rõ bạn móc nó từ đâu ra, kích thước và trọng lượng của vật thể sẽ không thành vấn đề."
@@ -205,7 +205,7 @@
           },
           {
             "名称": "Vui Lòng Chứng Minh Bạn Không Phải Robot",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Toàn bộ chiến trường lập tức bị tái cấu trúc thành một bàn nhảy chín ô màu neon khổng lồ (hoặc bàn cờ vua). Kẻ địch bị cưỡng ép giam tại ô xuất phát (bỏ qua mọi quy tắc, bậc vị, cơ chế, miễn dịch), mất toàn bộ năng lực tấn công thông thường và bị cưỡng ép tiến vào chế độ \"minigame QTE\". Hệ thống sẽ tô sáng một \"ô an toàn\" trong tầm nhìn của kẻ địch, rồi đếm ngược 3 giây yêu cầu chúng di chuyển.",
             "特殊效果": {
               "1": "Một khi kẻ địch đi sai ô, hoặc không thể di chuyển trong vòng 3 giây, sẽ chịu trừng phạt nghiêm khắc từ tầng nền hệ thống. Tỷ lệ tha thứ tối đa chỉ là 3 lần: ❌ Sai lần đầu (cảnh cáo): lập tức trừ 30% giới hạn sinh mệnh tối đa của mục tiêu (sát thương chuẩn, bỏ qua khiên và kháng tính). ❌ Sai lần hai (cảnh cáo nghiêm trọng): lại trừ 30% giới hạn sinh mệnh tối đa của mục tiêu. ❌ Sai lần ba (xóa bỏ triệt để): bỏ qua lượng máu còn lại, trực tiếp xóa sạch giới hạn sinh mệnh!"
@@ -216,7 +216,7 @@
           {
             "名称": "Chính Nghĩa Từ Trời Rơi · Đe Sắt Triệu Tấn",
             "描述": "Bạn đột nhiên ngừng mọi động tác chiến đấu, ngẩng đầu chỉ lên trời và huýt sáo. Dù ở hoang nguyên lộ thiên hay sâu dưới vực thẳm, ngay phía trên khu vực mục tiêu sẽ rơi xuống từ hư không một chiếc đe sắt đen khổng lồ có dòng chữ \"1000000T\".",
-            "类型": "Chủ động",
+            "类型": "主动",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp bản thân*20%], gây sát thương vật lý 【chắc chắn trúng】 lên kẻ địch trong phạm vi lớn. Kẻ địch trong khu vực cần thực hiện miễn trừ Nhanh nhẹn (DC 20); nếu thất bại sẽ bị đập thành một texture 2D dán trên mặt đất, sát thương nhân đôi và không thể tấn công hay di chuyển trong 1 vòng tiếp theo.",
               "2": "Nhận thêm hệ số kỹ năng [cấp bản thân*20%], gây sát thương vật lý 【chắc chắn trúng】 lên kẻ địch trong phạm vi lớn. Kẻ địch trong khu vực cần thực hiện miễn trừ Nhanh nhẹn (DC 20); nếu thất bại sẽ bị đập thành một texture 2D dán trên mặt đất, sát thương nhân đôi và không thể tấn công hay di chuyển trong 1 vòng tiếp theo.",
@@ -238,14 +238,14 @@
           {
             "名称": "Keo Đa Năng",
             "描述": "\"Không có hư hỏng nào mà băng keo trong không xử lý được; nếu có, dán thêm một cuộn nữa.\"",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "特殊效果": {
               "1": "Nếu đồng đội của bạn bị chặt đứt chi thể, hoặc máy móc, cơ giáp, đạo cụ bị hỏng, bạn chỉ cần lấy ra một cuộn băng keo trong rồi quấn điên cuồng vài vòng. Nếu mục tiêu là sinh vật, hồi phục 30% giới hạn sinh mệnh tối đa cho mục tiêu. Có thể sửa chữa bất kỳ đạo cụ hư hỏng nào; chỉ cần có băng keo, dù thứ đó đã vỡ thành bột cũng có thể cưỡng ép dán lại và khôi phục 100% chức năng. Sau khi sửa như mới có thể bóc băng keo ra."
             }
           },
           {
             "名称": "Đốt Kinh Phí",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chất lượng hình ảnh của bạn lập tức tăng từ 360P lên 16K Blu-ray, số khung hình tăng vọt gấp mười lần. Mỗi khung động tác đều đầy hiệu ứng và ánh sáng cấp độ tụt khung hình, hơn nữa số khung động tác của bạn quá cao khiến thị lực động của kẻ địch không thể bắt kịp.",
             "特殊效果": {
               "1": "Mỗi vòng tăng thêm 1 hành động, AC+10, đồng thời đòn tấn công không thể bị 【đoạt công】 và 【phản kích】. Đòn tấn công của bạn sẽ kèm \"rung màn hình\" và \"ánh trắng khi va chạm\" cực kỳ phóng đại; mọi đòn tấn công gây thêm sát thương chuẩn bằng 50% sát thương gốc.",
@@ -274,7 +274,7 @@
         "必杀": [
           {
             "名称": "Tiếp Hóa Phát · Năm Roi Chớp Liên Hoàn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bạn dùng dáng vẻ cực kỳ thả lỏng, hoàn toàn không có chương pháp, vung năm đòn mềm oặt vào kẻ địch.",
             "特殊效果": {
               "1": "Chỉ gây 1 điểm sát thương vật lý yếu ớt, nhưng phán định Trí lực của kẻ địch sẽ trực tiếp về 0 trong vòng kế tiếp, rơi vào \"hỗn loạn\" sâu - chúng bắt đầu nghi ngờ hệ thống võ đạo và ma pháp của mình, chắc chắn lập tức thi triển kỹ năng tất sát có sát thương cao nhất lên bản thân hoặc đồng đội của mình, đồng thời sát thương cuối cùng của lần tấn công này tăng 300%.",
@@ -291,7 +291,7 @@
           },
           {
             "名称": "Dạ Dày Vô Địch · Ợ Một Cái",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Đối mặt với bất kỳ sát thương năng lượng AOE hủy thiên diệt địa nào, thậm chí là đả kích khái niệm, bạn không chút sợ hãi mà há chiếc miệng vực sâu ra, nuốt một hơi khối năng lượng ấy vào bụng.",
             "特殊效果": {
               "1": "Bụng của bạn sẽ phồng lên tức thì như quả bóng, to gấp ba lần, phát ra một tiếng nổ trầm đục (\"Ầm!\"), rồi bạn há miệng nhả ra một làn khói đen. Bạn miễn dịch hoàn hảo với đòn hủy diệt lần này, chỉ trừ đúng 1 điểm HP."
@@ -299,7 +299,7 @@
           },
           {
             "名称": "Canh Gà Đến Đây!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Bạn bưng một bát \"canh gà bí chế\" phát sáng kỳ dị và sôi ùng ục, đột nhiên dịch chuyển tới trước mặt kẻ địch, cưỡng ép banh miệng đối phương ra rồi đổ vào.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp bản thân*20%]. Kẻ địch cần thực hiện kiểm định miễn trừ Thể chất (DC 20). Nếu kiểm định thành công thì trực tiếp gây sát thương độc tố; nếu thất bại thì phán định là \"uống phải canh gà độc\", bỏ qua mọi giảm sát thương ma pháp và miễn dịch độc tố, đồng thời sát thương nhân đôi. Sau đó kẻ địch ôm bụng ngã xuống đất, rơi vào trạng thái \"ngã xuống\".",
@@ -318,7 +318,7 @@
         "奥义": [
           {
             "名称": "Áo Nghĩa: Quả Dưa Này Chín Chắc Không?",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cưỡng ép tiến vào đoạn CG 【Đối Đầu Mua Dưa】, bỏ qua thể hình và bậc vị của mục tiêu, cưỡng ép gán cho mục tiêu khái niệm \"chủ sạp dưa\" và kích hoạt xử quyết hội tụ tuyến thế giới.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp bản thân*20%]. Cưỡng ép gián đoạn hành động của mục tiêu và mở CG. Mục tiêu cần thực hiện miễn trừ Trí lực DC12; nếu thành công thì chịu sát thương; nếu thất bại thì chịu thêm [10% sinh mệnh tối đa] sát thương chuẩn, phe địch xung quanh hô lớn \"Sa Ri Lang\" và rơi vào hỗn loạn 1 vòng.",
@@ -335,7 +335,7 @@
           },
           {
             "名称": "Ping 999ms",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Màn hình đột nhiên xuất hiện hiện tượng \"nhảy khung\" rõ rệt. Chuỗi động tác của kẻ địch bắt đầu lặp lại 0,5 giây đầu tiên (lặp kiểu giật meme). Di chuyển và động tác của bạn sẽ diễn ra bằng quỹ đạo đứt đoạn như \"dịch chuyển tức thời\" (bỏ qua các khung hoạt ảnh).",
             "特殊效果": {
               "1": "Trong 1 vòng tiếp theo, toàn bộ phe địch bị khóa tại chỗ, bỏ qua lượt, không thể thực hiện bất kỳ hành động nào. Tất cả đòn tấn công của bạn trong 1 vòng được [cưỡng chế phán định bạo kích], [kết toán lực tấn công cơ bản nhân đôi và cưỡng chế lấy giá trị tối đa]."
@@ -343,7 +343,7 @@
           },
           {
             "名称": "Can Thiệp UI · Tẩy Thanh Máu",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Bạn móc ra một cục tẩy, dùng sức chà lên UI thanh HP của kẻ địch trong tầm nhìn.",
             "特殊效果": {
               "1": "Mục tiêu phải thực hiện miễn trừ Ý chí (DC= 20). Miễn trừ thành công sẽ chịu sát thương kỹ năng bình thường; thất bại thì giới hạn sinh mệnh tối đa (Max HP) của mục tiêu trực tiếp vĩnh viễn giảm 20%.",
@@ -359,8 +359,8 @@
         "觉醒一": [
           {
             "名称": "Màn Diễn Giáng Chiều · Đội Chuyên Nghiệp",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Cưỡng ép tiến vào đoạn CG 【Đội Khiêng Quan Tài】, mọi điểm trái khoáy đều sẽ được hợp lý hóa. Mục tiêu bị đặt vào quan tài đen; bạn có thể cùng đồng đội đeo kính râm lên sân khấu biểu diễn. Khi nhạc điện tử vang lên, tuyến thế giới hội tụ thành tang lễ của mục tiêu. Toàn bộ phe địch trên sân bắt buộc dừng tấn công để mặc niệm.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp bản thân*20%]. Gây sát thương đơn mục tiêu và kèm [10% sinh mệnh tối đa của mục tiêu] sát thương chuẩn; nếu HP mục tiêu thấp hơn 30% thì trực tiếp xử quyết.",
@@ -374,8 +374,8 @@
         "觉醒二": [
           {
             "名称": "Cho Cơ Hội Mà Ngươi Không Dùng Được",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "Cưỡng ép tiến vào đoạn CG 【Cho cơ hội mà ngươi không dùng được】. Tuyến thế giới hội tụ thành: mọi đòn tấn công của kẻ địch đều bị phán định là \"vi phạm phi pháp\" và kích hoạt phản phệ.",
             "特殊效果": {
               "1": "Sau khi chủ động mở, trong 1 vòng, mọi đòn tấn công của tất cả kẻ địch đều bị vô hiệu hóa (bất kỳ hành động nào cũng bị cưỡng chế gián đoạn), bỏ qua hiệu quả bị động và đặc tính, đồng thời cưỡng ép tịch thu toàn bộ vũ khí, trang bị của mục tiêu tấn công (phán định là chiến lợi phẩm). Ngoài ra, mọi kỹ năng của kẻ địch (bao gồm đánh thường) bị cưỡng ép tiến vào thời gian hồi chiêu 99 vòng.",
@@ -389,8 +389,8 @@
         "觉醒三": [
           {
             "名称": "??? Không Bao Giờ Quay Đầu Nhìn Vụ Nổ",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Bạn quay lưng về phía kẻ địch và bước đi trong chuyển động chậm; phía sau sẽ sinh ra một chuỗi nổ khái niệm khổng lồ không hề có logic.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp bản thân*20%]. Vụ nổ gây sát thương lửa và kèm sát thương chuẩn toàn trường bằng [sinh mệnh tối đa của mục tiêu × (tổng giá trị điều chỉnh toàn thuộc tính×2)%], nhưng bạn và đồng đội của bạn (chỉ cần họ cũng quay lưng thật ngầu về phía hiện trường cùng bạn) hoàn toàn miễn dịch.",

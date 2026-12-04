@@ -9,7 +9,7 @@
     "updatedAt": 1777978266813,
     "data": {
       "name": "J",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 25,
       "race": "__custom__",
       "identity": "__custom__",
@@ -28,7 +28,7 @@
       "selectedSpawnPoint": "Hư Tổ · Võ quán Phong Vân Su Nam",
       "selectedAmberSpawn": null,
       "class": "Võ tu",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Võ tu",
       "customClassStyle": "Dựa vào lượng lớn kỹ năng bị động và một ít kỹ năng chủ động; mỗi lần phóng thích kỹ năng chủ động đều tích lũy [khí] để cường hóa bản thân.",
       "customClassWeapon": "Các loại vũ khí",
@@ -37,7 +37,7 @@
         "基础": [
           {
             "名称": "Chân Khí Hộ Thể",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dẫn chân khí phủ khắp toàn thân, hình thành tư thế phòng ngự cực kỳ dẻo dai trong chiến đấu, chống chịu xung kích lớn trong thời gian ngắn.",
             "特殊效果": {
               "1": "Thường trực, sau khi vào chiến đấu kéo dài 3 vòng; trong thời gian duy trì nhận sinh mệnh tạm thời (bằng cấp nhân vật × 10), hiệu chỉnh giảm sát thương vật lý +5%.",
@@ -56,11 +56,11 @@
               "14": "Thường trực, sau khi vào chiến đấu kéo dài 7 vòng; trong thời gian duy trì nhận sinh mệnh tạm thời (bằng cấp nhân vật × 28), hiệu chỉnh giảm sát thương vật lý +20%.",
               "15": "Thường trực, sau khi vào chiến đấu kéo dài 8 vòng; trong thời gian duy trì nhận sinh mệnh tạm thời (bằng cấp nhân vật × 30), hiệu chỉnh giảm sát thương vật lý +25%.; trong thời gian đó miễn dịch một lần trạng thái hôn mê do thất bại kiểm định miễn trừ Thể chất gây ra."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Liên Kích Toái Phong",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ba đòn liên kích cực nhanh, động tác mau lẹ như gió; dùng làm thức mở đầu chuỗi đòn có thể áp chế kẻ địch hiệu quả.",
             "特殊效果": {
               "1": "Nhận 1 điểm 【Chân khí】; sát thương cuối cùng +10%.",
@@ -79,11 +79,11 @@
               "14": "Nhận 3 điểm 【Chân khí】; kiểm định trúng đích +2; nếu dùng làm liên kích thứ nhất tiếp sau thì kiểm định trúng đích +5, nếu dùng làm liên kích thứ hai thì kiểm định trúng đích +8; sát thương cuối cùng +40%.",
               "15": "Nhận 4 điểm 【Chân khí】; kiểm định trúng đích +2; nếu dùng làm liên kích thứ nhất tiếp sau thì kiểm định trúng đích +5, nếu dùng làm liên kích thứ hai thì kiểm định trúng đích +8; sát thương cuối cùng +30%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Tấn Bộ Xuyên Mây",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Quán khí vào lòng bàn chân rồi lao mạnh về phía trước, xuyên qua khoảng cách 6 yard và để lại một vết chém khí nhận trên đường đi.",
             "特殊效果": {
               "1": "Sau khi trúng mục tiêu, áp đặt [sơ hở] trong 1 vòng; lần tấn công kế tiếp lên mục tiêu [sơ hở] có sát thương cuối cùng +5%.",
@@ -102,13 +102,13 @@
               "14": "Sau khi trúng mục tiêu, áp đặt [sơ hở] trong 5 vòng; lần tấn công kế tiếp lên mục tiêu [sơ hở] có sát thương cuối cùng +28%.",
               "15": "Sau khi trúng mục tiêu, áp đặt [sơ hở] trong 6 vòng; lần tấn công kế tiếp lên mục tiêu [sơ hở] có sát thương cuối cùng +30%.; quá trình dịch chuyển không chịu ảnh hưởng của tấn công mượn cơ hội."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Khí Nhận Cộng Minh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chân khí đậm đặc, nội tức phóng ra ngoài, vũ khí phủ thêm một tầng khí tức chân khí.",
             "特殊效果": {
               "1": "Thường trực: sau khi vào chiến đấu, mỗi vòng nhận 1 điểm 【Chân khí】; đòn tấn công của bạn kèm phụ thương sát thương cuối cùng bằng (1×số lượng 【Chân khí】)%.",
@@ -127,20 +127,20 @@
               "14": "Thường trực: sau khi vào chiến đấu, mỗi vòng nhận 14 điểm 【Chân khí】; đòn tấn công của bạn kèm phụ thương sát thương cuối cùng bằng (1×số lượng 【Chân khí】)%.",
               "15": "Thường trực: sau khi vào chiến đấu, mỗi vòng nhận 15 điểm 【Chân khí】; đòn tấn công của bạn kèm phụ thương sát thương cuối cùng bằng (1×số lượng 【Chân khí】)%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Dòng Tâm Võ Đức",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "【Bắt buộc chọn】Đây là nhịp hô hấp cốt lõi mà võ tu nắm giữ sau bao tôi luyện. Nó chuyển tiết tấu chiến đấu thành năng lượng thực chất.",
             "特殊效果": {
               "1": "Toàn bộ 【Chân khí】 nhận được đều được giữ vĩnh viễn, mỗi luồng chân khí đều cường hóa bản thân; sát thương bạo kích cơ bản là 1.2 + (0.01 × số lượng 【Chân khí】); ngưỡng bạo kích của bạn -0.02 × số lượng 【Chân khí】 (đạt 12 thì chạm trần), làm tròn lên."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Bạt Đao Phá Không",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Bắt buộc chọn】Sau khi tích lực, vung vũ khí theo hình bán nguyệt về phía trước; ánh đao hoặc bóng quyền cuốn theo luồng khí cắt xé kẻ địch trong phạm vi phía trước. Trạng thái [phá giáp] (có thể cộng dồn): mỗi tầng AC-1, lực phòng ngự -5%.",
             "特殊效果": {
               "1": "Nhận 1 điểm 【Chân khí】; áp đặt một tầng trạng thái [phá giáp]; trúng đích +1; sát thương cuối cùng +15%.",
@@ -159,13 +159,13 @@
               "14": "Nhận 14 điểm 【Chân khí】; áp đặt một tầng trạng thái [phá giáp]; trúng đích +3; nếu dùng làm liên kích thì trúng đích +6; sát thương cuối cùng +30%.",
               "15": "Nhận 15 điểm 【Chân khí】; áp đặt một tầng trạng thái [phá giáp]; trúng đích +3; nếu dùng làm liên kích thì trúng đích +6; sát thương cuối cùng +30%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Liên Hoàn Băng Chưởng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Bắt buộc chọn】Không câu nệ bất kỳ khí cụ nào; quán khí trầm mãnh vào vũ khí để phát động công kích hung bạo. Trạng thái [mất thăng bằng]: trúng đích -3, AC-1, sát thương cuối cùng gây ra -15%. [Sơ hở]: chịu thêm sát thương chuẩn bằng 15% tổng sát thương. Trạng thái [phá giáp] (có thể cộng dồn): mỗi tầng AC-1, lực phòng ngự -5%.",
             "特殊效果": {
               "1": "Dù có trúng đích hay không, áp đặt một tầng trạng thái [phá giáp] tới khi chiến đấu kết thúc; nhận 1 điểm 【Chân khí】; sát thương cuối cùng tăng 10%; sau khi trúng đích, áp đặt trạng thái [sơ hở] trong một vòng.",
@@ -179,11 +179,11 @@
               "9": "Dù có trúng đích hay không, áp đặt ba tầng trạng thái [phá giáp] tới khi chiến đấu kết thúc; nhận 9 điểm 【Chân khí】; sát thương cuối cùng tăng 10%; sau khi tấn công trúng đích, áp đặt trạng thái [mất thăng bằng] trong hai vòng; sau khi trúng đích, áp đặt trạng thái [sơ hở] trong hai vòng.",
               "10": "Dù có trúng đích hay không, áp đặt bốn tầng trạng thái [phá giáp] tới khi chiến đấu kết thúc; nhận 10 điểm 【Chân khí】; sát thương cuối cùng tăng 10%; sau khi tấn công trúng đích, áp đặt trạng thái [mất thăng bằng] trong hai vòng; sau khi trúng đích, áp đặt trạng thái [sơ hở] trong hai vòng."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Thương Long Thám Trảo",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ngưng tụ chân khí thành trường hấp lực vô hình, cưỡng ép kéo kẻ địch trong phạm vi phía trước tới trước mặt, phá hoại trọng tâm của chúng để tiện nối tiếp liên kích.",
             "特殊效果": {
               "1": "Nhận 3 điểm 【Chân khí】; cưỡng ép dịch chuyển mục tiêu trong phạm vi 8 yard phía trước tới trước mặt và thực hiện miễn trừ Sức mạnh; nếu miễn trừ thất bại thì áp đặt [mất thăng bằng] 1 vòng; sát thương cuối cùng +10%.",
@@ -197,11 +197,11 @@
               "9": "Nhận 9 điểm 【Chân khí】; cưỡng ép dịch chuyển mục tiêu trong phạm vi 12 yard phía trước tới trước mặt và thực hiện miễn trừ Sức mạnh; nếu miễn trừ thất bại thì áp đặt [mất thăng bằng] 3 vòng; sát thương cuối cùng +28%.",
               "10": "Nhận 10 điểm 【Chân khí】; cưỡng ép dịch chuyển mục tiêu trong phạm vi 12 yard phía trước tới trước mặt và thực hiện miễn trừ Sức mạnh; nếu miễn trừ thất bại thì áp đặt [mất thăng bằng] 3 vòng; sát thương cuối cùng +30%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Băng Sơn Trụy Xung",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhảy vọt lên cao rồi như thiên thạch lao mạnh xuống mặt đất, nghiền nát đại địa và tạo ra sóng xung kích chân khí có sức phá hoại mãnh liệt.",
             "特殊效果": {
               "1": "Nhận 2 điểm 【Chân khí】; gây đả kích phạm vi trong bán kính 5 yard quanh điểm rơi; khi trúng mục tiêu [sơ hở], sát thương cuối cùng tăng thêm +5%; sát thương cuối cùng cơ bản +10%.",
@@ -215,13 +215,13 @@
               "9": "Nhận 11 điểm 【Chân khí】; gây đả kích phạm vi trong bán kính 8 yard quanh điểm rơi; khi trúng mục tiêu [sơ hở], sát thương cuối cùng tăng thêm +28%; sát thương cuối cùng cơ bản +35%.",
               "10": "Nhận 12 điểm 【Chân khí】; gây đả kích phạm vi trong bán kính 8 yard quanh điểm rơi; khi trúng mục tiêu [sơ hở], sát thương cuối cùng tăng thêm +30%; sát thương cuối cùng cơ bản +40%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Bách Liệt Kích Ảo Ảnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Bắt buộc chọn】Đẩy thân thể tới bộc phát cực hạn, trong thời gian ngắn cuồng loạn chém giận hoặc oanh kích liên hoàn vào đơn mục tiêu phía trước, hư ảnh và chân thân đan xen. Trạng thái [mất thăng bằng]: trúng đích -3, AC-1, sát thương cuối cùng gây ra -15%. Trạng thái [sơ hở]: chịu thêm sát thương chuẩn bằng 15% tổng sát thương. Trạng thái [phá giáp] (có thể cộng dồn): mỗi tầng AC-1, lực phòng ngự -5%.",
             "特殊效果": {
               "1": "Dù có trúng đích hay không, áp đặt một tầng trạng thái [phá giáp] tới khi chiến đấu kết thúc; nhận 5 điểm 【Chân khí】; sát thương cuối cùng +(0.1×số lượng 【Chân khí】)%; sau khi tấn công trúng đích, áp đặt trạng thái [mất thăng bằng] và [sơ hở] trong một vòng.",
@@ -232,11 +232,11 @@
               "6": "Dù có trúng đích hay không, áp đặt sáu tầng trạng thái [phá giáp] tới khi chiến đấu kết thúc; nhận 30 điểm 【Chân khí】; sát thương cuối cùng tăng 35%; sau khi tấn công trúng đích, áp đặt trạng thái [mất thăng bằng] trong hai vòng.",
               "7": "Dù có trúng đích hay không, áp đặt bảy tầng trạng thái [phá giáp] tới khi chiến đấu kết thúc; nhận 35 điểm 【Chân khí】; sát thương cuối cùng tăng 40%; sau khi tấn công trúng đích, áp đặt trạng thái [mất thăng bằng] trong hai vòng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Chân Tức Lưu Chuyển",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "【Bắt buộc chọn】Chân khí của bạn đã quán thông trong ngoài, hùng hồn vô cùng; chân khí cường hoành mang đến cho võ tu sức phá hoại và độ chính xác vô song.",
             "特殊效果": {
               "1": "Thường trực: đòn tấn công của bạn nhận thêm 10 điểm 【Chân khí】; đòn tấn công của bạn kèm phụ thương sát thương cuối cùng bằng (1×số lượng 【Chân khí】)%.",
@@ -247,11 +247,11 @@
               "6": "Thường trực: đòn tấn công của bạn nhận thêm 30 điểm 【Chân khí】; đòn tấn công của bạn kèm phụ thương sát thương cuối cùng bằng (1.3×số lượng 【Chân khí】)%. Trúng đích của bạn nhận cộng thêm (0.01×số lượng 【Chân khí】); đòn tấn công của bạn bỏ qua (0.1×số lượng 【Chân khí】)% phòng ngự và giảm thương, tối đa 100%.",
               "7": "Thường trực: đòn tấn công của bạn nhận thêm 30 điểm 【Chân khí】; đòn tấn công của bạn kèm phụ thương sát thương cuối cùng bằng (1.5×số lượng 【Chân khí】)%. Trúng đích của bạn nhận cộng thêm (0.01×số lượng 【Chân khí】); đòn tấn công của bạn bỏ qua (0.1×số lượng 【Chân khí】)% phòng ngự và giảm thương, tối đa 100%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Long Quyển Xuyên Không Cước",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng chân khí bao bọc hai chân, cuốn lên đòn phản kích thăng long như bão tố về phía trước; đối với kẻ địch đã bị phá trọng tâm, nó có uy thế đặc công nghiền ép.",
             "特殊效果": {
               "1": "Nhận 10 điểm 【Chân khí】; nếu mục tiêu bị đánh đang trong trạng thái [mất thăng bằng], ngưỡng bạo kích của lần tấn công này -1; sát thương cuối cùng +15%.",
@@ -262,13 +262,13 @@
               "6": "Nhận 22 điểm 【Chân khí】; nếu mục tiêu bị đánh đang trong trạng thái [mất thăng bằng], ngưỡng bạo kích của lần tấn công này -4; sau khi trúng đích, kéo dài trạng thái [mất thăng bằng] của mục tiêu thêm 1 vòng và áp đặt một lượt [sơ hở] mới trong 1 vòng; sát thương cuối cùng +40%.",
               "7": "Nhận 25 điểm 【Chân khí】; nếu mục tiêu bị đánh đang trong trạng thái [mất thăng bằng], ngưỡng bạo kích của lần tấn công này -4; sau khi trúng đích, kéo dài trạng thái [mất thăng bằng] của mục tiêu thêm 2 vòng và áp đặt một lượt [sơ hở] mới trong 2 vòng; sát thương cuối cùng +45%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Thân Võ Thần",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "【Bắt buộc chọn】Thiêu đốt xiềng xích chân khí tới cực hạn, tạm thời thăng hoa thân thể thành trạng thái Võ Thần. Trên bề mặt cơ bắp có cương khí màu vàng lưu chuyển.",
             "特殊效果": {
               "1": "Thường trực: bạn nhận thêm sinh mệnh bằng (1 × cấp × số lượng 【Chân khí】), sinh mệnh bổ sung tồn tại vĩnh viễn và hồi đầy sau mỗi 24 giờ; bạn nhận (0.1×số lượng 【Chân khí】)% giảm sát thương vật lý và ma pháp; mỗi vòng bạn có thể hồi phục (0.1×số lượng 【Chân khí】)% sinh mệnh tối đa; kiểm định toàn thuộc tính của bạn +2.",
@@ -277,11 +277,11 @@
               "4": "Thường trực: bạn nhận thêm sinh mệnh bằng (1.6 × cấp × số lượng 【Chân khí】), sinh mệnh bổ sung tồn tại vĩnh viễn và hồi đầy sau mỗi 24 giờ; bạn nhận (0.1×số lượng 【Chân khí】)% giảm sát thương vật lý và ma pháp; mỗi vòng bạn có thể hồi phục (0.1×số lượng 【Chân khí】)% sinh mệnh tối đa; kiểm định toàn thuộc tính của bạn +3. Bạn miễn dịch [chết ngay], [trọng thương], [chảy máu], [trúng độc].",
               "5": "Thường trực: bạn nhận thêm sinh mệnh bằng (2 × cấp × số lượng 【Chân khí】), sinh mệnh bổ sung tồn tại vĩnh viễn và hồi đầy sau mỗi 24 giờ; bạn nhận (0.1×số lượng 【Chân khí】)% giảm sát thương vật lý và ma pháp; mỗi vòng bạn có thể hồi phục (0.1×số lượng 【Chân khí】)% sinh mệnh tối đa; kiểm định toàn thuộc tính của bạn +4. Bạn miễn dịch mọi hiệu quả bất lợi."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Bá Vương Toàn Phong Liệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Bắt buộc chọn】Như cuồng phong quét qua, gây trọng kích xoay vòng lên kẻ địch trong phạm vi 5 yard xung quanh, ngưng tụ chân khí tản mạn thành luồng khí xoáy có sức phá hoại cực mạnh. Trạng thái [phá giáp] (trạng thái này có thể cộng dồn): mỗi tầng AC-1, lực phòng ngự -5%.",
             "特殊效果": {
               "1": "Mỗi lần trúng đích nhận 10 điểm 【Chân khí】; dù có trúng đích hay không, áp đặt một tầng trạng thái [phá giáp] (có thể cộng dồn) lên kẻ địch trong phạm vi tới khi chiến đấu kết thúc; sát thương cuối cùng +15%.",
@@ -290,11 +290,11 @@
               "4": "Mỗi lần trúng đích nhận 40 điểm 【Chân khí】; dù có trúng đích hay không, áp đặt bốn tầng trạng thái [phá giáp] (có thể cộng dồn) lên kẻ địch trong phạm vi tới khi chiến đấu kết thúc; sát thương cuối cùng +30%.",
               "5": "Mỗi lần trúng đích nhận 50 điểm 【Chân khí】; dù có trúng đích hay không, áp đặt năm tầng trạng thái [phá giáp] (có thể cộng dồn) lên kẻ địch trong phạm vi tới khi chiến đấu kết thúc; sát thương cuối cùng +40%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Lục Hợp Chân Khí Phân Thân",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Cụ thể hóa chân khí tràn ra, ngưng tụ bên cạnh thành một hư ảnh chân khí hiệp đồng tác chiến; không chỉ tăng số đoạn đả kích lên nhiều lần, mà còn hỗ trợ tích lũy chân khí cực nhanh.",
             "召唤物名称": "Phân thân chân khí",
             "特殊效果": {
@@ -304,14 +304,14 @@
               "4": "Kéo dài 4 vòng; trong thời gian đó, khi bản thể phát động kỹ năng chủ động, phân thân chân khí sẽ đi theo hiệp đồng tấn công; mỗi lần tấn công trúng đích hồi thêm cho bạn 8 điểm 【Chân khí】, đồng thời khiến miễn trừ cường tráng của mục tiêu -2; đòn hiệp đồng của phân thân gây sát thương bằng 25% sát thương cuối cùng của bản thể.",
               "5": "Kéo dài 5 vòng; trong thời gian đó, khi bản thể phát động kỹ năng chủ động, phân thân chân khí sẽ đi theo hiệp đồng tấn công; mỗi lần tấn công trúng đích hồi thêm cho bạn 10 điểm 【Chân khí】, khiến miễn trừ cường tráng của mục tiêu -2 và áp đặt 1 tầng [phá giáp]; đòn hiệp đồng của phân thân gây sát thương bằng 30% sát thương cuối cùng của bản thể."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Cực Ý · Liệt Thiên Cuồng Băng",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Nén chân khí tích lũy tới cực điểm, bộc phát một đòn hủy thiên diệt địa vào phạm vi rộng phía trước (10-40 yard). Sau khi phóng thích, dẫn nổ toàn bộ dấu [sơ hở], [phá giáp] và [mất thăng bằng] trên người mục tiêu để tạo sát thương chuẩn.",
             "特殊效果": {
               "1": "Sát thương gây ra lần này là sát thương chuẩn; dẫn nổ toàn bộ trạng thái [sơ hở], [phá giáp] và [mất thăng bằng], mỗi trạng thái bị dẫn nổ sẽ khiến sát thương kỹ năng lần này lặp thêm một lần; sát thương cuối cùng + (số lượng 【Chân khí】×cấp)%; nhận 25 điểm 【Chân khí】.",
@@ -323,8 +323,8 @@
         "觉醒二": [
           {
             "名称": "Vô Cực · Quy Nguyên Chân Võ",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "Cụ thể hóa ý cảnh võ đạo thành lĩnh vực tuyệt đối chi phối chiến trường. Uy áp chân khí tản ra khiến trời đất biến sắc; chân khí hùng hồn nối liền trời đất, có thể bắt giết thần ma.",
             "特殊效果": {
               "1": "Chủ động mở, kéo dài 10 vòng; kỹ năng không có hồi chiêu, giới hạn liên kích tăng lên sáu lần; toàn bộ kẻ địch trong lĩnh vực tiến vào trạng thái [chấn nhiếp] không thể hành động; mọi kiểm định bắt buộc kết toán theo ưu thế; số lượng 【Chân khí】 của bạn được tính gấp 2 lần; mọi đòn tấn công của bạn chắc chắn trúng đích và bạo kích.",
@@ -335,8 +335,8 @@
         "觉醒三": [
           {
             "名称": "Tận Cùng Võ Đạo · Vạn Tượng Đều Không",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Kỹ năng cực cảnh cuối cùng của võ tu. Gạt bỏ phức tạp, trở về thuần chân. Hóa toàn bộ tiềm năng sinh mệnh và chân khí thành sức mạnh thuần túy, dùng một đòn không thể nhìn thấy để kết thúc mọi tranh chấp.",
             "特殊效果": {
               "1": "Chân khí của bạn đã giao hòa với trời đất; trời đất bất diệt thì bạn bất diệt. Sức mạnh của bạn đại diện cho thiên phạt, còn cao hơn cả thiên phạt."
@@ -597,7 +597,7 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Miệng quạ",
+        "Miệng Quạ Đen",
         "Thể chất mắc nợ",
         "PTSD cường hóa"
       ],

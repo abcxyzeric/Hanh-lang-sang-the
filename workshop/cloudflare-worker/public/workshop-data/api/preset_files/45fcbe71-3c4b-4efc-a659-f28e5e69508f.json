@@ -9,7 +9,7 @@
     "updatedAt": 1774629169219,
     "data": {
       "name": "Nakakura Tomoya",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo nổi trung tâm · hẻm sau thành bang Bạch Thạch",
       "class": "Lính đánh thuê đặc nhiệm",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Lính đánh thuê đặc nhiệm",
       "customClassStyle": "Một lính đánh thuê sống sót trong Đặc khu kinh tế Norvinsk bị phong tỏa, thành thạo nhiều loại súng, nắm vững nhiều kỹ năng quân sự và kỹ năng sinh tồn.",
       "customClassWeapon": "Súng hiện đại",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Bắn nhanh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hy sinh một chút độ chính xác để bắn liên tiếp với tốc độ cao, áp chế mục tiêu.",
             "特殊效果": {
               "1": "Bắn một phát vào mục tiêu; kiểm định tấn công lần này -1, nhưng sát thương cuối cùng +5%.",
@@ -55,11 +55,11 @@
               "14": "Bắn một phát vào mục tiêu, sát thương cuối cùng +45%. Nếu mục tiêu mang [đánh dấu], kiểm định tấn công đổi thành nhận +2 cộng thêm.",
               "15": "Bắn hai phát vào mục tiêu, mỗi phát có sát thương cuối cùng +25%. Nếu mục tiêu mang [đánh dấu], kiểm định tấn công của cả hai phát đều đổi thành nhận +2 cộng thêm."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Chợ trời",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kết nối với mạng chợ đen qua kênh mã hóa để mua đủ loại vật tư quân sự. Kỹ năng này có thể dùng cả trong và ngoài chiến đấu.",
             "特殊效果": {
               "1": "Mở một giao diện đặc biệt, có thể dùng tiền mua một loạt vật tư quân sự và vật phẩm tiêu hao phi ma pháp. Kỹ năng này có thể dùng cả trong và ngoài chiến đấu. Kỹ năng này không thể nâng cấp."
@@ -67,9 +67,9 @@
           },
           {
             "名称": "Né tránh chiến thuật",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Phản ứng tức thời dựa trên kinh nghiệm chiến trường, giúp bạn tìm được một đường sống trong mưa bom bão đạn. Đây là kỹ xảo sinh tồn cơ bản nhưng cực kỳ quan trọng.",
-            "阶位": "Cơ bản",
+            "阶位": "基础",
             "特殊效果": {
               "1": "Sau khi chủ động kích hoạt, lần kiểm định tấn công kế tiếp nhắm vào bạn sẽ chịu bất lợi.",
               "2": "Sau khi chủ động kích hoạt, lần kiểm định tấn công kế tiếp nhắm vào bạn sẽ chịu bất lợi; khi chống lại hiệu ứng phạm vi do đòn tấn công này gây ra, kiểm định miễn trừ Nhanh nhẹn của bạn +1.",
@@ -90,7 +90,7 @@
           },
           {
             "名称": "Bắn chính xác",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dành một khoảnh khắc để ngắm chuẩn xác, tấn công vào điểm yếu của mục tiêu và mở đường cho Dead Eye cùng Bắn khóa mục tiêu về sau.",
             "特殊效果": {
               "1": "Thực hiện một lần kiểm định tấn công. Nếu trúng, mục tiêu bị áp [đánh dấu]. Đòn tấn công kế tiếp của bạn nhắm vào mục tiêu mang [đánh dấu] sẽ tăng sát thương cuối cùng 5%.",
@@ -109,22 +109,22 @@
               "14": "Thực hiện một lần kiểm định tấn công. Nếu trúng, mục tiêu bị áp [đánh dấu], đồng thời mục tiêu chịu bất lợi trong lần kiểm định miễn trừ kế tiếp. Đòn tấn công kế tiếp của bạn nhắm vào mục tiêu đó nhận kiểm định tấn công +3 và tăng sát thương cuối cùng 40%.",
               "15": "Thực hiện một lần kiểm định tấn công; phạm vi chí mạng của đòn này mở rộng (19-20). Nếu trúng, mục tiêu bị áp [đánh dấu], đồng thời mục tiêu chịu bất lợi trong lần kiểm định miễn trừ kế tiếp. Đòn tấn công kế tiếp của bạn nhắm vào mục tiêu đó nhận kiểm định tấn công +3 và tăng sát thương cuối cùng 50%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Gọi: tiểu đội SCAV",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Dùng tín hiệu đặc biệt để gọi một tiểu đội SCAV lang thang trong đặc khu đến hỗ trợ; trang bị của họ đơn sơ nhưng rất quen địa hình.",
             "特殊效果": {
               "1": "Triệu hồi 2 đồng minh SCAV chiến đấu cho bạn, kéo dài đến khi chiến đấu kết thúc hoặc họ bị đánh bại. Họ có thuộc tính và lượt hành động độc lập. Mỗi trận chỉ có thể dùng 1 lần."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Gọi: ụ súng máy hạng nặng",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Bắn pháo sáng, gọi chi viện hậu cần thả dù triển khai một ụ súng máy hạng nặng tự động tìm mục tiêu, dựng vùng áp chế để phối hợp pháo kích cối và hỏa lực chéo.",
             "召唤物名称": "Ụ súng máy tự động NSV",
             "特殊效果": {
@@ -144,11 +144,11 @@
               "14": "Ụ súng áp chế hỏa lực khu vực hình quạt, khiến kẻ địch trong khu vực giảm tốc độ di chuyển 4.5 mét, đồng thời kiểm định miễn trừ Nhanh nhẹn -3. Kẻ địch rời khỏi khu vực này sẽ chịu một lần quét bắn cơ hội từ ụ súng, đồng thời sát thương cuối cùng do ụ súng gây ra +20%.",
               "15": "Ụ súng tiến hành áp chế hỏa lực tuyệt đối lên khu vực hình quạt; kẻ địch trong khu vực bắt buộc thực hiện miễn trừ Sức mạnh, thất bại sẽ rơi vào trạng thái [áp chế] (không thể phản ứng, tốc độ bị ép về 0) cho đến khi thoát khỏi khu vực này; mọi kẻ địch bị ụ súng bắn trúng sẽ chịu thêm 15% sát thương cuối cùng từ các đòn tấn công sau đó của bạn."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Dead Eye",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bước vào trạng thái chiến thuật tập trung cực độ, thời gian như chậm lại, cho phép bạn đánh dấu mọi con mồi trong tầm mắt như tử thần.",
             "特殊效果": {
               "1": "Sau khi chủ động kích hoạt, trong 10 phút tiếp theo, bạn có thể áp [đánh dấu] lên một kẻ địch trong tầm mắt; kiểm định tấn công của bạn đối với mục tiêu [đánh dấu] +1.",
@@ -167,13 +167,13 @@
               "14": "Sau khi chủ động kích hoạt, trong 10 phút tiếp theo, mọi sinh vật thù địch đi vào tầm mắt của bạn tự động nhận [đánh dấu]; kiểm định tấn công của bạn đối với mục tiêu [đánh dấu] +3, sát thương cuối cùng +26%.",
               "15": "Sau khi chủ động kích hoạt, trong 10 phút tiếp theo, mọi sinh vật thù địch đi vào tầm mắt của bạn tự động nhận [đánh dấu]; kiểm định tấn công của bạn đối với mục tiêu [đánh dấu] +3, sát thương cuối cùng +30%; đồng thời kẻ địch mang [đánh dấu] sẽ tự động thất bại trong kiểm định ẩn nấp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Kỹ thuật hạ sát cự ly gần",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Khi kẻ địch áp sát, dùng súng và kỹ thuật cận chiến để phản kích nhanh, đẩy lùi hoặc khống chế chúng.",
             "特殊效果": {
               "1": "Dùng lên đơn vị liền kề. Sau khi trúng, mục tiêu cần thực hiện miễn trừ Sức mạnh; thất bại sẽ bị đẩy lùi 3 mét.",
@@ -187,11 +187,11 @@
               "9": "Mục tiêu thất bại miễn trừ sẽ bị đẩy lùi và [ngã xuống] 1 hiệp.",
               "10": "Mục tiêu thất bại miễn trừ sẽ bị đẩy lùi và [ngã xuống] 1 hiệp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Trượt xoạc chiến thuật",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trượt nhanh trên mặt đất để né đòn, đồng thời bắn kẻ địch trong lúc trượt. Cung cấp năng lực điều chỉnh cơ động cực mạnh trong CQB.",
             "特殊效果": {
               "1": "Di chuyển 3 mét; lần di chuyển này miễn nhiễm đòn đánh cơ hội. Khi trượt xong, có thể bắn 1 lần vào kẻ địch đầu tiên ở hướng đối diện.",
@@ -205,11 +205,11 @@
               "9": "Nếu mục tiêu đang ở trạng thái [ngã xuống], sát thương cuối cùng của phát bắn này tăng 20%.",
               "10": "Nếu mục tiêu đang ở trạng thái [ngã xuống], sát thương cuối cùng của phát bắn này tăng 20%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Bắn khóa mục tiêu",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thông qua nhắm bắn liên tục, tung đòn chính xác vào một mục tiêu đã bị Dead Eye đánh dấu, nâng trạng thái của nó từ [đánh dấu] lên [khóa mục tiêu] nguy hiểm hơn.",
             "特殊效果": {
               "1": "Bắn chính xác một lần vào một kẻ địch mang [đánh dấu]. Sau khi trúng, trạng thái [đánh dấu] của mục tiêu nâng cấp thành [khóa mục tiêu]. [khóa mục tiêu]: phạm vi chí mạng của mọi đòn tấn công của bạn nhắm vào nó mở rộng (19-20).",
@@ -223,13 +223,13 @@
               "9": "Bắn chính xác một lần vào một kẻ địch mang [đánh dấu]. Sau khi trúng, trạng thái [đánh dấu] của mục tiêu nâng cấp thành [khóa mục tiêu]. [khóa mục tiêu]: phạm vi chí mạng của mọi đòn tấn công của bạn nhắm vào nó mở rộng (18-20), sát thương cuối cùng +35%.",
               "10": "Bắn chính xác một lần vào một kẻ địch mang [đánh dấu]. Sau khi trúng, trạng thái [đánh dấu] của mục tiêu nâng cấp thành [khóa mục tiêu]. [khóa mục tiêu]: mọi kiểm định tấn công của bạn nhắm vào nó đều có lợi thế, phạm vi chí mạng mở rộng (18-20), sát thương cuối cùng +40%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Kích nổ hỏa lực chéo",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dẫn dắt lưới hỏa lực của bạn, ép kẻ địch không còn đường trốn. Khi tấn công kẻ địch nằm trong phạm vi hỏa lực súng máy hạng nặng hoặc địa hình pháo cối, đòn đánh sẽ mang sức hủy diệt.",
             "特殊效果": {
               "1": "Trút một đợt hỏa lực vào toàn bộ kẻ địch trong [địa hình khó]. Mục tiêu trúng đòn cần thực hiện miễn trừ Sức mạnh; thất bại sẽ bị [trói buộc] 1 hiệp.",
@@ -240,11 +240,11 @@
               "6": "Nếu mục tiêu đồng thời chịu áp chế hỏa lực từ ụ súng máy hạng nặng, sát thương cuối cùng tăng 25%.",
               "7": "Nếu mục tiêu đồng thời chịu áp chế hỏa lực từ ụ súng máy hạng nặng, sát thương cuối cùng tăng 25%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Gọi: pháo kích cối cố định",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng tọa độ chiến thuật để gọi hỏa lực nặng cố định phía sau bắn pháo cối phủ đầu, tạo nên một vùng đất cháy khiến kẻ địch khó nhúc nhích.",
             "特殊效果": {
               "1": "Gọi pháo kích vào khu vực chỉ định, gây đòn đánh phạm vi lên kẻ địch trong khu vực và chuyển hóa khu vực đó thành [địa hình khó]; kẻ địch trong [địa hình khó] chịu bất lợi trong miễn trừ Thể chất.",
@@ -255,11 +255,11 @@
               "6": "Gọi pháo kích vào khu vực chỉ định, gây đòn đánh phạm vi lên kẻ địch trong khu vực và khiến sát thương cuối cùng +20%, chuyển hóa khu vực đó thành [địa hình khó]; kẻ địch trong [địa hình khó] chịu bất lợi trong miễn trừ Thể chất và kiểm định Nhanh nhẹn -1.",
               "7": "Gọi pháo kích vào khu vực chỉ định, gây đòn đánh phạm vi hủy diệt lên kẻ địch trong khu vực và khiến sát thương cuối cùng +25%, chuyển hóa khu vực đó thành [địa hình khó]; kẻ địch trong [địa hình khó] chịu bất lợi trong miễn trừ Thể chất, kiểm định Nhanh nhẹn -2, đồng thời tốc độ di chuyển trong khu vực bị ép giảm một nửa. Nếu mục tiêu trúng đòn đồng thời mang [đánh dấu], sát thương cuối cùng của lần pháo kích này đối với mục tiêu đó thêm +15%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Ẩn nấp chiến thuật",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tận dụng môi trường và chiến thuật tâm lý để tạm thời biến mất khỏi tầm nhìn của kẻ địch, tạo thời cơ hoàn hảo cho đòn chí mạng kế tiếp hoặc triển khai chiến thuật.",
             "特殊效果": {
               "1": "Sau khi chủ động kích hoạt, bạn đi vào trạng thái [ẩn thân] cho đến khi bạn phát động tấn công hoặc ép một sinh vật thực hiện kiểm định miễn trừ. Lần kiểm định tấn công đầu tiên khi bạn thoát khỏi [ẩn thân] có lợi thế.",
@@ -270,13 +270,13 @@
               "6": "Sau khi chủ động kích hoạt, bạn đi vào trạng thái [ẩn thân]. Khi ở trạng thái [ẩn thân], tốc độ di chuyển của bạn tăng 4.5 mét, đồng thời mọi kiểm định ẩn nấp đều có lợi thế. Lần kiểm định tấn công đầu tiên khi bạn thoát khỏi [ẩn thân] có lợi thế, đồng thời sát thương cuối cùng +35%.",
               "7": "Sau khi chủ động kích hoạt, bạn đi vào trạng thái [ẩn thân]. Khi ở trạng thái [ẩn thân], tốc độ di chuyển của bạn tăng 4.5 mét, đồng thời mọi kiểm định ẩn nấp đều có lợi thế. Lần tấn công đầu tiên khi bạn thoát khỏi [ẩn thân] chắc chắn chí mạng. Sau khi tấn công, bạn có thể dùng một hành động phản ứng để di chuyển tối đa nửa tốc độ mà không kích hoạt đòn đánh cơ hội."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Phát bắn kết liễu",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Một phát bắn bình tĩnh mà trí mạng, nhằm xóa sổ một mục tiêu then chốt khỏi chiến trường. Đặc biệt hiệu quả với kẻ địch bị thương hoặc trạng thái kém.",
             "特殊效果": {
               "1": "Phát động một đòn tấn công mạnh. Nếu sinh mệnh của mục tiêu thấp hơn 50%, kiểm định tấn công của đòn này có lợi thế.",
@@ -285,11 +285,11 @@
               "4": "Ngưỡng sinh mệnh tăng lên 60%.",
               "5": "Nếu đòn tấn công này khiến sinh mệnh mục tiêu giảm về 0, cho đến khi chiến đấu kết thúc, mọi kiểm định tấn công của bạn đều nhận +2 cộng thêm."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Giờ thanh toán",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Rút súng và thực hiện phát bắn hành quyết chuẩn xác như tử thần. Đây là kỹ thuật thu hoạch tối thượng của lính đánh thuê đặc nhiệm, có thể kích nổ toàn bộ nền tảng chiến thuật mà Dead Eye đã bày ra.",
             "特殊效果": {
               "1": "Bắn một phát chí mạng vào toàn bộ mục tiêu trong tầm mắt. Nếu mục tiêu mang trạng thái [đánh dấu] hoặc [khóa mục tiêu], tự động tiêu hao trạng thái đó và khi trúng sẽ thực hiện thêm 2 lần kiểm định sát thương.",
@@ -298,11 +298,11 @@
               "4": "Nếu mục tiêu ở trạng thái [ngã xuống] hoặc [trói buộc], kiểm định tấn công bằng súng nhắm vào mục tiêu đó nhận lợi thế cực cao, sát thương cuối cùng tăng 20%.",
               "5": "Nếu dùng kỹ năng này giết chết bất kỳ mục tiêu nào mang trạng thái [khóa mục tiêu], ý chí chiến thuật của bạn bùng lên mạnh mẽ; đòn tấn công kế tiếp của bạn tăng sát thương cuối cùng 50% và nhận lợi thế trong kiểm định tấn công."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Chiến thuật sói đơn độc",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Khi bị tách khỏi đồng đội và một mình sa vào trận địa địch, chuyên gia bị dồn vào đường cùng sẽ bộc phát sức chiến đấu mạnh nhất.",
             "特殊效果": {
               "1": "Chủ động kích hoạt, kéo dài 10 phút. Nếu trong vòng 6 mét quanh bạn không có đơn vị phe bạn, kiểm định tấn công của bạn nhận +1 cộng thêm.",
@@ -311,14 +311,14 @@
               "4": "Chủ động kích hoạt, kéo dài 10 phút. Nếu trong vòng 9 mét quanh bạn không có đơn vị phe bạn, kiểm định tấn công của bạn nhận +2 cộng thêm, sát thương cuối cùng tăng 15%, đồng thời việc di chuyển của bạn không kích hoạt đòn đánh cơ hội.",
               "5": "Chủ động kích hoạt, kéo dài 10 phút. Nếu trong vòng 9 mét quanh bạn không có đơn vị phe bạn, kiểm định tấn công của bạn nhận +2 cộng thêm, sát thương cuối cùng tăng 20%, việc di chuyển của bạn không kích hoạt đòn đánh cơ hội, đồng thời kiểm định miễn trừ Nhanh nhẹn của bạn có lợi thế."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Bậc thầy chiến thuật CQB",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Dung hợp toàn bộ kỹ xảo CQB của bạn, quét sạch mọi mối uy hiếp ở cự ly gần trong thời gian cực ngắn.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trong trận chiến này, khi bạn tấn công kẻ địch trong phạm vi 5 mét, sát thương cuối cùng +30%; [đánh dấu] do bạn áp lên không thể bị xóa bằng bất kỳ thủ đoạn nào; lần đầu dùng “Kỹ thuật hạ sát cự ly gần” hoặc “Trượt xoạc chiến thuật” đánh ngã kẻ địch, bạn lập tức nhận một cơ hội bắn vào mục tiêu đó không tiêu hao.",
@@ -330,8 +330,8 @@
         "觉醒二": [
           {
             "名称": "Bóng ma Norvinsk",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Gọi một trực thăng vũ trang yểm trợ hỏa lực tầm thấp, dùng pháo máy và rocket tấn công bão hòa một khu vực rộng trên mặt đất; bạn như bóng ma chiến trường, thu hoạch những kẻ sống sót.",
             "特殊效果": {
               "1": "Không"
@@ -341,8 +341,8 @@
         "觉醒三": [
           {
             "名称": "Chúa tể chiến trường",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Bạn hoàn toàn nắm giữ tiết tấu chiến trường, hóa thân thành người quyết định hướng đi của chiến tranh. Sự tồn tại của bạn tự thân đã là một loại áp chế vô hình.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trong trận chiến này, “Dead Eye” của bạn được cường hóa vĩnh viễn: có thể trực tiếp áp trạng thái [khóa mục tiêu] lên tối đa 3 mục tiêu; đòn tấn công tầm xa của bạn bỏ qua che chắn nửa thân và che chắn ba phần tư của kẻ địch; trong trận chiến này, khi sinh mệnh của bạn lần đầu giảm về 0, bạn không gục xuống mà sinh mệnh trở thành 1, đồng thời miễn nhiễm mọi sát thương cho đến hết lượt kế tiếp của bạn."
@@ -680,9 +680,9 @@
       "customTeammate": null,
       "selectedTraits": [
         "Trực giác chiến trường",
-        "Ra tay trước đoạt mạng",
-        "Khách đến từ dị giới",
-        "Thói mê sưu tầm",
+        "Tiên Thủ Tất Sát",
+        "Lữ Khách Dị Giới",
+        "Nghiện Sưu Tầm",
         "Ác mộng của cựu binh"
       ],
       "customTraits": [],

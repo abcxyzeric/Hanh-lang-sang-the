@@ -9,7 +9,7 @@
     "updatedAt": 1777383551495,
     "data": {
       "name": "Đạm Đài Mộng Oản",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 18,
       "race": "__custom__",
       "identity": "Kẻ thua vô danh",
@@ -42,7 +42,7 @@
         "地图层级": 0
       },
       "class": "Mộng Oản",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Mộng Oản",
       "customClassStyle": "",
       "customClassWeapon": "Dao ngắn, song đao, chưởng chỉ",
@@ -51,7 +51,7 @@
         "基础": [
           {
             "名称": "Ma Đao",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ma vì người mà sinh, người vì ma mà sinh. Người vì ma sinh, ma vì đao sinh. Khi cảm giác đã tới, có gọi cha cũng vô dụng. Dùng binh khí (cũng có thể thay bằng thủ đao) bổ thẳng từ trên xuống; đao khí khổng lồ xuyên suốt toàn trường phía trước, gây sát thương phạm vi cực lớn, một đao chém đôi. Khi sử dụng cần thực hiện kiểm định miễn trừ Ý chí (DC 15), thất bại thì rơi vào trạng thái 「nhập ma」; đầu mỗi vòng gieo lại kiểm định, tối đa kéo dài đến khi chiến đấu kết thúc.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Ma Cực Đồ Tình】 「nhập ma」: rơi vào điên cuồng, không thể tự chủ hành động, điên cuồng dùng Ma Đao tiến hành công kích liên tục không phân biệt (không phân địch ta, mỗi vòng 3 lần), giảm trúng đích do liên kích đảo thành cộng thêm và xúc xắc sát thương lấy giá trị tối đa. 【Ma Khí Tung Hoành】 ngưỡng bạo kích -5, sát thương bạo kích +40%. 【Ma Công Huyết Nhận】 nhận cộng thêm lực công kích cơ bản [20-giá trị xúc xắc gốc của kiểm định miễn trừ Ý chí]. 【Ma Đạp Thất Tinh】 bản thân AC+2.",
@@ -70,11 +70,11 @@
               "14": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Ma Cực Đồ Tình】 「nhập ma」: rơi vào điên cuồng, không thể tự chủ hành động, điên cuồng dùng Ma Đao tiến hành công kích liên tục không phân biệt (không phân địch ta, mỗi vòng 3 lần), giảm trúng đích do liên kích đảo thành cộng thêm và xúc xắc sát thương lấy giá trị tối đa. 【Ma Khí Tung Hoành】 ngưỡng bạo kích -10, sát thương bạo kích +170%. 【Ma Công Huyết Nhận】 nhận cộng thêm lực công kích cơ bản [33-giá trị xúc xắc gốc của kiểm định miễn trừ Ý chí]. 【Ma Đạp Thất Tinh】 bản thân AC+4.",
               "15": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Ma Cực Đồ Tình】 「nhập ma」: rơi vào điên cuồng, không thể tự chủ hành động, điên cuồng dùng Ma Đao tiến hành công kích liên tục không phân biệt (không phân địch ta, mỗi vòng 3 lần), giảm trúng đích do liên kích đảo thành cộng thêm và xúc xắc sát thương lấy giá trị tối đa. 【Ma Khí Tung Hoành】 ngưỡng bạo kích -10, sát thương bạo kích +180%. 【Ma Công Huyết Nhận】 nhận cộng thêm lực công kích cơ bản [34-giá trị xúc xắc gốc của kiểm định miễn trừ Ý chí]. 【Ma Đạp Thất Tinh】 bản thân AC+4."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Thanh Ảnh Động Huyền Chỉ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "“Thấu rõ huyền cơ, vạn pháp quy tông.” Chỉ kình này gồm cả biến hóa âm dương, cương nhu; vận kình trong một khe hở, lực phun nuốt như mũi kim, chuyên phá khí giáp kim thạch. Nơi chỉ phong hướng tới, không chỉ xuyên xương thấu tim, mà còn đi thẳng vào kinh mạch huyệt lạc, khiến khí cơ quanh thân địch ngưng trệ như sa vào bùn lầy. Gây sát thương chuẩn cho nhóm kẻ địch trong phạm vi hình quạt phía trước.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp nhân vật*35%]. 【Kim Thạch Tồi Băng】 Sau khi trúng, kiểm định công kích của mục tiêu -3, AC-5, kéo dài 1 vòng. 【Tam Tài Quy Nguyên】 Kiểm định công kích nhận cộng thêm bằng [tổng điều chỉnh Sức mạnh, Nhanh nhẹn, Cảm nhận], các đòn tấn công tiếp theo trong vòng này cũng nhận cộng thêm đó.",
@@ -93,11 +93,11 @@
               "14": "Nhận thêm hệ số kỹ năng [cấp nhân vật*35%]. 【Kim Thạch Tồi Băng】 Sau khi trúng, kiểm định công kích của mục tiêu -7, AC-9, kéo dài 3 vòng. 【Tam Tài Quy Nguyên】 Kiểm định công kích nhận cộng thêm bằng [tổng điều chỉnh Sức mạnh, Nhanh nhẹn, Cảm nhận], các đòn tấn công tiếp theo trong vòng này cũng nhận cộng thêm đó. 【Huyền Minh Đoạt Sinh】 Kèm thêm sát thương chuẩn bằng 9% giới hạn sinh mệnh tối đa của mục tiêu. 【Càn Khôn Nhất Khí】 Sát thương cuối cùng +99%, mục tiêu trúng đòn rơi vào 「dễ tổn thương」 với mọi loại sát thương trong 1 vòng.",
               "15": "Nhận thêm hệ số kỹ năng [cấp nhân vật*35%]. 【Kim Thạch Tồi Băng】 Sau khi trúng, kiểm định công kích của mục tiêu -7, AC-9, kéo dài 3 vòng. 【Tam Tài Quy Nguyên】 Kiểm định công kích nhận cộng thêm bằng [tổng điều chỉnh Sức mạnh, Nhanh nhẹn, Cảm nhận], các đòn tấn công tiếp theo trong vòng này cũng nhận cộng thêm đó. 【Huyền Minh Đoạt Sinh】 Kèm thêm sát thương chuẩn bằng 9% giới hạn sinh mệnh tối đa của mục tiêu. 【Càn Khôn Nhất Khí】 Sát thương cuối cùng +111%, mục tiêu trúng đòn rơi vào 「dễ tổn thương」 với mọi loại sát thương trong 1 vòng."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Vấn Tải · Vòng Tuế Hoa",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Trời đất có vẻ đẹp lớn mà không nói, bốn mùa có phép sáng mà không bàn. Lấy thân hỏi năm tháng, diễn lý bốn mùa xoay vần.” Sau khi chủ động mở, kích hoạt biến tạm thời 「Có Khởi Đầu Không Có Kết Thúc」 (điểm xúc xắc của mỗi kiểm định công kích lập tức phản hồi thành số tầng cộng dồn, kế thừa qua các vòng) và lập tức nhận [10+cấp nhân vật/2 (làm tròn xuống)] tầng, khiến công kích lớp sau mạnh hơn lớp trước. Mọi hiệu quả kéo dài đến khi trận chiến này kết thúc và bị gỡ khi chiến đấu kết thúc.",
             "特殊效果": {
               "1": "【Bốn mùa luân chuyển】 「Xuân sinh hạ trưởng」: khi vòng chiến đấu là số lẻ, nhận 15% giảm mọi sát thương; 「Thu thu đông tàng」: khi vòng chiến đấu là số chẵn, nhận 30% giảm mọi sát thương. 【Thiên thu vạn tải】 Mỗi khi bạn thực hiện [kiểm định công kích], lập tức cộng kết quả điểm xúc xắc của lần phán định đó (không bao gồm cộng thêm cố định) vào số tầng biến tạm thời 「Có Khởi Đầu Không Có Kết Thúc」. 【Tuế tích hoa quang】 Lực công kích cơ bản luôn nhận thêm cộng thêm bằng [số tầng 「Có Khởi Đầu Không Có Kết Thúc」*0.5].",
@@ -116,11 +116,11 @@
               "14": "【Bốn mùa luân chuyển】 「Xuân sinh hạ trưởng」: khi vòng chiến đấu là số lẻ, nhận 45% giảm mọi sát thương; 「Thu thu đông tàng」: khi vòng chiến đấu là số chẵn, nhận 90% giảm mọi sát thương. 【Thiên thu vạn tải】 Mỗi khi bạn thực hiện [kiểm định công kích], lập tức cộng kết quả điểm xúc xắc của lần phán định đó (không bao gồm cộng thêm cố định) vào số tầng biến tạm thời 「Có Khởi Đầu Không Có Kết Thúc」. 【Tuế tích hoa quang】 Lực công kích cơ bản luôn nhận thêm cộng thêm bằng [số tầng 「Có Khởi Đầu Không Có Kết Thúc」*0.5].",
               "15": "【Bốn mùa luân chuyển】 「Xuân sinh hạ trưởng」: khi vòng chiến đấu là số lẻ, nhận 50% giảm mọi sát thương; 「Thu thu đông tàng」: khi vòng chiến đấu là số chẵn, nhận 100% giảm mọi sát thương. 【Thiên thu vạn tải】 Mỗi khi bạn thực hiện [kiểm định công kích], lập tức cộng kết quả điểm xúc xắc của lần phán định đó (không bao gồm cộng thêm cố định) vào số tầng biến tạm thời 「Có Khởi Đầu Không Có Kết Thúc」. 【Tuế tích hoa quang】 Lực công kích cơ bản luôn nhận thêm cộng thêm bằng [số tầng 「Có Khởi Đầu Không Có Kết Thúc」*0.5]."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Vũ Khúc Từ Hồng Khấp Lộ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Điệu múa này tuyệt diễm mà trí mạng, bỏ công phạt phàm tục để đổi lấy một thoáng ngoái nhìn khuynh thành. Nhưng múa hết tất đau thương, như sương mai vỡ trong ánh bình minh. Gọi là: ngàn tơ trói bóng, một khúc tiêu hồn. Sau khi gây sát thương toàn trường, vào trạng thái 「múa」; chủ động tấn công sẽ ngắt 「múa」 (nếu không tuyên bố dùng kỹ năng khác để tấn công thì trạng thái vẫn duy trì). 「Múa」 tối đa kéo dài 3 vòng.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp nhân vật*35%]. 【Hoa rời cành】 Trong lúc 「múa」, bản thân AC+6. 【Lệ rơi lã chã】 Trong lúc 「múa」, toàn bộ mục tiêu phe địch trên sân chịu bất lợi ở mọi kiểm định. 【Ngàn ngàn nút thắt】 Trong lúc 「múa」, mục tiêu phe ta mỗi vòng có thể hành động 2 lần và nhận 100% cộng thêm sát thương cuối cùng; khi mục tiêu phe ta tấn công, kiểm định công kích của họ cũng cộng tầng 「Có Khởi Đầu Không Có Kết Thúc」 cho bản thân, đồng thời lập tức dùng kỹ năng này tiến hành công kích phối hợp. 【Khúc hết tan】 Khi trạng thái 「múa」 kết thúc, gây cho toàn bộ kẻ địch trên sân 【Sát thương chuẩn】 bằng [(giới hạn sinh mệnh tối đa của mục tiêu*15%)*(số vòng trạng thái 「múa」 đã duy trì*100%)].",
@@ -139,13 +139,13 @@
               "14": "Nhận thêm hệ số kỹ năng [cấp nhân vật*35%]. 【Hoa rời cành】 Trong lúc 「múa」, bản thân AC+10. 【Lệ rơi lã chã】 Trong lúc 「múa」, toàn bộ mục tiêu phe địch trên sân chịu bất lợi ở mọi kiểm định. 【Ngàn ngàn nút thắt】 Trong lúc 「múa」, mục tiêu phe ta mỗi vòng có thể hành động 2 lần và nhận 360% cộng thêm sát thương cuối cùng; khi mục tiêu phe ta tấn công, kiểm định công kích của họ cũng cộng tầng 「Có Khởi Đầu Không Có Kết Thúc」 cho bản thân, đồng thời lập tức dùng kỹ năng này tiến hành công kích phối hợp. 【Khúc hết tan】 Khi trạng thái 「múa」 kết thúc, gây cho toàn bộ kẻ địch trên sân 【Sát thương chuẩn】 bằng [(giới hạn sinh mệnh tối đa của mục tiêu*15%)*(số vòng trạng thái 「múa」 đã duy trì*100%)].",
               "15": "Nhận thêm hệ số kỹ năng [cấp nhân vật*35%]. 【Hoa rời cành】 Trong lúc 「múa」, bản thân AC+10. 【Lệ rơi lã chã】 Trong lúc 「múa」, toàn bộ mục tiêu phe địch trên sân chịu bất lợi ở mọi kiểm định. 【Ngàn ngàn nút thắt】 Trong lúc 「múa」, mục tiêu phe ta mỗi vòng có thể hành động 2 lần và nhận 380% cộng thêm sát thương cuối cùng; khi mục tiêu phe ta tấn công, kiểm định công kích của họ cũng cộng tầng 「Có Khởi Đầu Không Có Kết Thúc」 cho bản thân, đồng thời lập tức dùng kỹ năng này tiến hành công kích phối hợp. 【Khúc hết tan】 Khi trạng thái 「múa」 kết thúc, gây cho toàn bộ kẻ địch trên sân 【Sát thương chuẩn】 bằng [(giới hạn sinh mệnh tối đa của mục tiêu*15%)*(số vòng trạng thái 「múa」 đã duy trì*100%)]."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Điểm Lạc Hoa",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chỉ pháp nhẹ linh, như hoa rơi không vết. Chiêu này chú trọng nhận huyệt chuẩn xác: khi điểm đánh lên thân địch thì cắt mạch phong huyệt, khiến khí huyết ngưng trệ; khi điểm phẩy lên đồng minh thì khai thông kinh lạc, hoạt huyết hóa ứ. Y đạo và võ đạo cùng nguồn, đều nằm trong một ngón tay. Huyệt vị bao gồm nhưng không giới hạn ở huyệt tình dục, huyệt định thân, huyệt mềm tê, huyệt câm, huyệt cười, huyệt mê hồn, huyệt mất kiểm soát tiểu tiện, kéo dài 1 vòng.",
             "特殊效果": {
               "1": "·Mục tiêu là phe địch: hệ số kỹ năng [cấp nhân vật*25%+tổng điều chỉnh toàn thuộc tính*50%]. Sát thương chuẩn đơn thể; mục tiêu trúng đòn cần thực hiện kiểm định miễn trừ Thể chất (DC=giá trị thuộc tính Cảm nhận của bản thân), nếu không sẽ rơi vào trạng thái dị thường huyệt vị chỉ định. ·Mục tiêu là phe ta: xóa toàn bộ trạng thái bất thường, trị liệu 20% giới hạn sinh mệnh tối đa, nhận trạng thái hiệu quả huyệt vị chỉ định.",
@@ -164,11 +164,11 @@
               "14": "·Mục tiêu là phe địch: hệ số kỹ năng [cấp nhân vật*25%+tổng điều chỉnh toàn thuộc tính*50%]. Sát thương chuẩn đơn thể; mục tiêu trúng đòn cần thực hiện kiểm định miễn trừ Thể chất (DC=giá trị thuộc tính Cảm nhận của bản thân), nếu không sẽ rơi vào trạng thái dị thường huyệt vị chỉ định. ·Mục tiêu là phe ta: xóa toàn bộ trạng thái bất thường, trị liệu 20% giới hạn sinh mệnh tối đa, nhận trạng thái hiệu quả huyệt vị chỉ định. 【Xuyên Vân Lộng Ảnh】 Công kích chuyển thành AOE phạm vi hình quạt, kiểm định công kích tăng [điều chỉnh Nhanh nhẹn+điều chỉnh Cảm nhận]. 【Đình Vân Định Chân】 Lực công kích cơ bản tăng [tổng điểm mọi xúc xắc trong bể D4/2].",
               "15": "·Mục tiêu là phe địch: hệ số kỹ năng [cấp nhân vật*25%+tổng điều chỉnh toàn thuộc tính*50%]. Sát thương chuẩn đơn thể; mục tiêu trúng đòn cần thực hiện kiểm định miễn trừ Thể chất (DC=giá trị thuộc tính Cảm nhận của bản thân), nếu không sẽ rơi vào trạng thái dị thường huyệt vị chỉ định. ·Mục tiêu là phe ta: xóa toàn bộ trạng thái bất thường, trị liệu 20% giới hạn sinh mệnh tối đa, nhận trạng thái hiệu quả huyệt vị chỉ định. 【Xuyên Vân Lộng Ảnh】 Công kích chuyển thành AOE phạm vi hình quạt, kiểm định công kích tăng [điều chỉnh Nhanh nhẹn+điều chỉnh Cảm nhận]. 【Đình Vân Định Chân】 Lực công kích cơ bản tăng [tổng điểm mọi xúc xắc trong bể D4/2]."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Vô Tướng Kính Ánh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nín thở ngưng thần, thân tâm như gương. Khi thi triển, vừa có thể như lá úa rơi bụi, mài mòn giữa ánh và bóng mà không tự biết; cũng có thể mượn huyễn ý trong gương để lấy da mặt chúng sinh, thật giả khó phân. Khi luyện pháp này đến chỗ sâu, có thể thu liễm khí cơ và sát ý quanh thân, đi qua phố chợ ồn ào hoặc chiến trường sát phạt như bóng ma. Khi thần hồn kẻ địch rã rời, khó phân thật giả, thì bạo khởi làm khó, dùng thế chớp mắt tìm khe hở một kích, đoạn tuyệt sinh cơ.",
             "特殊效果": {
               "1": "Nhận trạng thái 【Vô tướng】: có thể tự do chọn 「ẩn thân」 (xóa thân hình, không thể bị chọn làm mục tiêu tấn công) hoặc 「dịch dung」 (có thể huyễn hóa mô phỏng bất kỳ người từng gặp, càng quen thuộc hiệu quả càng tốt), tối đa kéo dài 5 vòng. Khi ở trạng thái 「ẩn thân」, đòn tấn công tiếp theo chắc chắn kích hoạt 「sơ hở」: gây 300% sát thương bạo kích và giải trừ trạng thái.",
@@ -184,11 +184,11 @@
               "14": "Nhận trạng thái 【Vô tướng】: có thể tự do chọn 「ẩn thân」 (xóa thân hình, không thể bị chọn làm mục tiêu tấn công) hoặc 「dịch dung」 (có thể huyễn hóa mô phỏng bất kỳ người từng gặp, càng quen thuộc hiệu quả càng tốt), không giới hạn thời gian duy trì. Khi ở trạng thái 「ẩn thân」, đòn tấn công tiếp theo chắc chắn kích hoạt 「sơ hở」: gây 430% sát thương bạo kích và giải trừ trạng thái.",
               "15": "Nhận trạng thái 【Vô tướng】: có thể tự do chọn 「ẩn thân」 (xóa thân hình, không thể bị chọn làm mục tiêu tấn công) hoặc 「dịch dung」 (có thể huyễn hóa mô phỏng bất kỳ người từng gặp, càng quen thuộc hiệu quả càng tốt), không giới hạn thời gian duy trì. Khi ở trạng thái 「ẩn thân」, đòn tấn công tiếp theo chắc chắn kích hoạt 「sơ hở」: gây 440% sát thương bạo kích và giải trừ trạng thái."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Chấm Son Cắt Bóng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Một kiếm chiêu kỳ quỷ. Kiếm nhanh tụ lại, chấm thẳng mi tâm và yết hầu. Ban đầu ý cảnh tiêu điều như gió lạnh lướt lá, khiến người ta lơ là phòng bị; nhưng kiếm thế lưu chuyển không ngừng, sát niệm càng chồng càng dày. Đến khi bóng động như kéo cắt, sinh cơ bốn phía đều bị phong tuyệt, kẻ địch như rơi vào đầm sâu tĩnh mịch, chỉ còn một vệt máu mảnh. Gây sát thương vật lý phạm vi cho kẻ địch xung quanh.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Điểm Hàn Tinh】 Kiểm định công kích được thêm một xúc xắc D20. 【Băng Thấu Xương】 Kèm 【Sát thương chuẩn】 bằng [sát thương gây ra lần này*50%]. 【Điệp Ảnh Liên】 Kỹ năng này có thể dùng lặp lại trong cùng một vòng, đồng thời nhận cộng thêm sát thương cuối cùng bằng [số lần đã dùng kỹ năng này trong trận chiến hiện tại*50%].",
@@ -207,13 +207,13 @@
               "14": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Điểm Hàn Tinh】 Kiểm định công kích được thêm một xúc xắc D20. 【Băng Thấu Xương】 Kèm 【Sát thương chuẩn】 bằng [sát thương gây ra lần này*50%]. 【Điệp Ảnh Liên】 Kỹ năng này có thể dùng lặp lại trong cùng một vòng, đồng thời nhận cộng thêm sát thương cuối cùng bằng [số lần đã dùng kỹ năng này trong trận chiến hiện tại*50%]. 【Thân Như Tuyết】 Đòn tấn công kế tiếp nhận phải cưỡng chế đánh hụt. 【Phong Hầu Tận】 Nếu sinh mệnh hiện tại của mục tiêu trúng đòn thấp hơn 30% giới hạn sinh mệnh của mục tiêu, 「chém chết」 mục tiêu, sinh mệnh về 0.",
               "15": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Điểm Hàn Tinh】 Kiểm định công kích được thêm một xúc xắc D20. 【Băng Thấu Xương】 Kèm 【Sát thương chuẩn】 bằng [sát thương gây ra lần này*50%]. 【Điệp Ảnh Liên】 Kỹ năng này có thể dùng lặp lại trong cùng một vòng, đồng thời nhận cộng thêm sát thương cuối cùng bằng [số lần đã dùng kỹ năng này trong trận chiến hiện tại*50%]. 【Thân Như Tuyết】 Đòn tấn công kế tiếp nhận phải cưỡng chế đánh hụt. 【Phong Hầu Tận】 Nếu sinh mệnh hiện tại của mục tiêu trúng đòn thấp hơn 30% giới hạn sinh mệnh của mục tiêu, 「chém chết」 mục tiêu, sinh mệnh về 0."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Thiên Chương Chân Tiên Bất Diệt",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Hái khí cực hàn của trời đất nạp vào đan điền; khi công pháp lưu chuyển, hàn ý xuyên thấu ra ngoài cơ thể. Một khi thi triển, chân khí xung quanh ngưng kết, sương lạnh phủ đất, dùng kình chí âm để vây địch trong gang tấc.",
             "特殊效果": {
               "1": "[cấp nhân vật*50%+tổng điều chỉnh toàn thuộc tính*30%] hệ số kỹ năng; khi vận chuyển, gây sát thương thuộc tính băng cho toàn bộ kẻ địch, kiểm định công kích +1. 【Băng Phong Ngàn Dặm】 Thay đổi địa hình toàn trường đến khi chiến đấu kết thúc; trong thời gian duy trì, toàn bộ mục tiêu phe địch rơi vào 「dễ tổn thương」 với mọi loại sát thương, đồng thời trước mỗi lần tấn công phải thực hiện kiểm định miễn trừ Thể chất (DC=15+điều chỉnh Cảm nhận), thất bại thì rơi vào 「băng phong」, không thể thực hiện bất kỳ hành động nào, kéo dài 1 vòng.",
@@ -227,11 +227,11 @@
               "9": "[cấp nhân vật*50%+tổng điều chỉnh toàn thuộc tính*30%] hệ số kỹ năng; khi vận chuyển, gây sát thương thuộc tính băng cho toàn bộ kẻ địch, kiểm định công kích +9. 【Băng Phong Ngàn Dặm】 Thay đổi địa hình toàn trường đến khi chiến đấu kết thúc; trong thời gian duy trì, toàn bộ mục tiêu phe địch rơi vào 「dễ tổn thương」 với mọi loại sát thương, đồng thời trước mỗi lần tấn công phải thực hiện kiểm định miễn trừ Thể chất (DC=19+điều chỉnh Cảm nhận), thất bại thì rơi vào 「băng phong」, không thể thực hiện bất kỳ hành động nào, kéo dài 1 vòng.",
               "10": "[cấp nhân vật*50%+tổng điều chỉnh toàn thuộc tính*30%] hệ số kỹ năng; khi vận chuyển, gây sát thương thuộc tính băng cho toàn bộ kẻ địch, kiểm định công kích +10. 【Băng Phong Ngàn Dặm】 Thay đổi địa hình toàn trường đến khi chiến đấu kết thúc; trong thời gian duy trì, toàn bộ mục tiêu phe địch rơi vào 「dễ tổn thương」 với mọi loại sát thương, đồng thời trước mỗi lần tấn công phải thực hiện kiểm định miễn trừ Thể chất (DC=20+điều chỉnh Cảm nhận), thất bại thì rơi vào 「băng phong」, không thể thực hiện bất kỳ hành động nào, kéo dài 1 vòng."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Chân Giải Thiên Ma Vô Sinh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dẫn tâm hỏa hợp cùng dương viêm địa mạch, chân khí cuồng bạo khó thuần. Khi chưởng lực phun ra, lửa dữ đốt đồng, như lò luyện nóng rực, kình thấu ngũ tạng, thiêu tim nung xương.",
             "特殊效果": {
               "1": "[cấp nhân vật*50%+tổng điều chỉnh toàn thuộc tính*30%] hệ số kỹ năng; khi vận chuyển, gây sát thương thuộc tính hỏa cho toàn bộ kẻ địch, kiểm định công kích +1. 【Biển Lửa Vô Biên】 Kèm 【Sát thương chuẩn】 bằng [giới hạn sinh mệnh tối đa của mục tiêu*10%]; mỗi khi mục tiêu thực hiện động tác như di chuyển hoặc tấn công, cũng chịu sát thương này.",
@@ -245,11 +245,11 @@
               "9": "[cấp nhân vật*50%+tổng điều chỉnh toàn thuộc tính*30%] hệ số kỹ năng; khi vận chuyển, gây sát thương thuộc tính hỏa cho toàn bộ kẻ địch, kiểm định công kích +9. 【Biển Lửa Vô Biên】 Kèm 【Sát thương chuẩn】 bằng [giới hạn sinh mệnh tối đa của mục tiêu*10%]; mỗi khi mục tiêu thực hiện động tác như di chuyển hoặc tấn công, cũng chịu sát thương này.",
               "10": "[cấp nhân vật*50%+tổng điều chỉnh toàn thuộc tính*30%] hệ số kỹ năng; khi vận chuyển, gây sát thương thuộc tính hỏa cho toàn bộ kẻ địch, kiểm định công kích +10. 【Biển Lửa Vô Biên】 Kèm 【Sát thương chuẩn】 bằng [giới hạn sinh mệnh tối đa của mục tiêu*10%]; mỗi khi mục tiêu thực hiện động tác như di chuyển hoặc tấn công, cũng chịu sát thương này."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Kiếp Băng Hỏa",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Gây sát thương thuộc tính băng/hỏa cho toàn bộ kẻ địch. Âm dương giao nhau chấn động, khí cực hàn và cực nhiệt cùng quy về một lò. Nếu thế băng hỏa cùng tụ, sẽ như nóng lạnh nung nhau, chân khí dồi dào bộc phát, phá nát mọi trở ngại, không thể né tránh.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp nhân vật*50%+tổng điều chỉnh toàn thuộc tính*50%], kiểm định công kích +5. 【Băng Hỏa Tuyệt Diệt】 Nếu 【Băng Phong Ngàn Dặm】 và 【Biển Lửa Vô Biên】 cùng tồn tại trên chiến trường, kích nổ địa hình khiến lần sát thương này chắc chắn trúng, đồng thời nhận cộng thêm sát thương cuối cùng [cấp nhân vật*20%].",
@@ -263,13 +263,13 @@
               "9": "Nhận thêm hệ số kỹ năng [cấp nhân vật*50%+tổng điều chỉnh toàn thuộc tính*50%], kiểm định công kích +5. 【Băng Hỏa Tuyệt Diệt】 Nếu 【Băng Phong Ngàn Dặm】 và 【Biển Lửa Vô Biên】 cùng tồn tại trên chiến trường, kích nổ địa hình khiến lần sát thương này chắc chắn trúng, đồng thời nhận cộng thêm sát thương cuối cùng [cấp nhân vật*20%].",
               "10": "Nhận thêm hệ số kỹ năng [cấp nhân vật*50%+tổng điều chỉnh toàn thuộc tính*50%], kiểm định công kích +5. 【Băng Hỏa Tuyệt Diệt】 Nếu 【Băng Phong Ngàn Dặm】 và 【Biển Lửa Vô Biên】 cùng tồn tại trên chiến trường, kích nổ địa hình khiến lần sát thương này chắc chắn trúng, đồng thời nhận cộng thêm sát thương cuối cùng [cấp nhân vật*20%]."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Vạn Tượng Quy Tông",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cảnh giới cực hạn của kiếm đạo đã thoát khỏi chiếc lồng của sắt phàm. Khi thi triển, các khiếu huyệt quanh thân người dùng sáng lên như tinh tú, sinh cơ cuồn cuộn dẫn động khí càn khôn trong phạm vi trăm dặm. Lúc này gió trong là kiếm, mây trôi là kiếm, cỏ cây khô vinh cũng là kiếm. Vạn vật trong trời đất đều cảm ứng kiếm ý vô thượng ấy, hóa thành dòng kiếm mênh mông phá trời cuốn qua toàn trường bằng uy thế tự nhiên không thể trái nghịch.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Bỏ phàm nhập thánh】 Không dùng xúc xắc để thực hiện kiểm định công kích, không chịu ảnh hưởng từ giảm kiểm định công kích. 【Vạn Khí Tự Sinh】 Kết quả kiểm định công kích là [(AC bản thân+AC mục tiêu)/2+tổng điều chỉnh toàn thuộc tính], hồi phục 10% giới hạn sinh mệnh tối đa của bản thân. 【Mạch Lạc Thông U】 Lực công kích cơ bản tăng [(AC bản thân+AC mục tiêu)/2+tổng điều chỉnh toàn thuộc tính]. 【Cỏ cây đều thành binh】 Cưỡng chế gỡ vũ khí trong tay mọi đơn vị trên sân (bao gồm phe ta) và cảm triệu khí tự nhiên xung quanh hóa thành dòng kiếm. Mỗi lần tước một vũ khí hoặc dẫn động một luồng khí tự nhiên, lực công kích cơ bản +10 điểm (ít nhất 10 điểm); sau công kích, vũ khí phe ta được trả lại, vũ khí phe địch kết toán thành chiến lợi phẩm.",
@@ -280,11 +280,11 @@
               "6": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Bỏ phàm nhập thánh】 Không dùng xúc xắc để thực hiện kiểm định công kích, không chịu ảnh hưởng từ giảm kiểm định công kích. 【Vạn Khí Tự Sinh】 Kết quả kiểm định công kích là [(AC bản thân+AC mục tiêu)/2+tổng điều chỉnh toàn thuộc tính], hồi phục 10% giới hạn sinh mệnh tối đa của bản thân. 【Mạch Lạc Thông U】 Lực công kích cơ bản tăng [(AC bản thân+AC mục tiêu)/2+tổng điều chỉnh toàn thuộc tính]. 【Cỏ cây đều thành binh】 Cưỡng chế gỡ vũ khí trong tay mọi đơn vị trên sân (bao gồm phe ta) và cảm triệu khí tự nhiên xung quanh hóa thành dòng kiếm. Mỗi lần tước một vũ khí hoặc dẫn động một luồng khí tự nhiên, lực công kích cơ bản +10 điểm (ít nhất 10 điểm); sau công kích, vũ khí phe ta được trả lại, vũ khí phe địch kết toán thành chiến lợi phẩm. 【Vạn Hối Quy Nguyên】 Sát thương cuối cùng tăng [cấp nhân vật*5%], loại sát thương chuyển thành sát thương chuẩn. 【Tịch Diệt Phù Sinh】 Kèm sát thương chuẩn bằng [(giới hạn sinh mệnh tối đa của bản thân+giới hạn sinh mệnh tối đa của mục tiêu)*5%].",
               "7": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Bỏ phàm nhập thánh】 Không dùng xúc xắc để thực hiện kiểm định công kích, không chịu ảnh hưởng từ giảm kiểm định công kích. 【Vạn Khí Tự Sinh】 Kết quả kiểm định công kích là [(AC bản thân+AC mục tiêu)/2+tổng điều chỉnh toàn thuộc tính], hồi phục 10% giới hạn sinh mệnh tối đa của bản thân. 【Mạch Lạc Thông U】 Lực công kích cơ bản tăng [(AC bản thân+AC mục tiêu)/2+tổng điều chỉnh toàn thuộc tính]. 【Cỏ cây đều thành binh】 Cưỡng chế gỡ vũ khí trong tay mọi đơn vị trên sân (bao gồm phe ta) và cảm triệu khí tự nhiên xung quanh hóa thành dòng kiếm. Mỗi lần tước một vũ khí hoặc dẫn động một luồng khí tự nhiên, lực công kích cơ bản +10 điểm (ít nhất 10 điểm); sau công kích, vũ khí phe ta được trả lại, vũ khí phe địch kết toán thành chiến lợi phẩm. 【Vạn Hối Quy Nguyên】 Sát thương cuối cùng tăng [cấp nhân vật*5%], loại sát thương chuyển thành sát thương chuẩn. 【Tịch Diệt Phù Sinh】 Kèm sát thương chuẩn bằng [(giới hạn sinh mệnh tối đa của bản thân+giới hạn sinh mệnh tối đa của mục tiêu)*5%]."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Thuật Hợp Khí Quy Nhất",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Ôm nguyên giữ một, khí cơ sinh sôi không dứt. Vận công bằng pháp này có thể khiến các chiêu thức khác nhau nối đầu liền đuôi, kéo dài không ngừng; nếu lặp lại cùng một võ học thì như sóng sau đẩy sóng trước, ám kình chồng lên nhau, thế không thể cản.",
             "特殊效果": {
               "1": "【Đầu cuối nối nhau】 Khi vận chuyển, mỗi vòng nếu dùng kỹ năng khác nhau, sẽ kèm theo ngẫu nhiên một 【hiệu quả đặc biệt】 tăng sát thương của kỹ năng chủ động đã dùng trước đó (kỹ năng cùng tên không có hiệu lực). 【Ngàn tầng sóng chồng】 Khi vận chuyển, mỗi vòng liên tục dùng cùng một kỹ năng sẽ nhận thêm hệ số kỹ năng [( 100%+cấp nhân vật*20%)*số lần đã dùng kỹ năng cùng tên trong vòng này], không kế thừa qua vòng.",
@@ -295,11 +295,11 @@
               "6": "【Đầu cuối nối nhau】 Khi vận chuyển, mỗi vòng nếu dùng kỹ năng khác nhau, sẽ kèm theo ngẫu nhiên một 【hiệu quả đặc biệt】 tăng sát thương của kỹ năng chủ động đã dùng trước đó (kỹ năng cùng tên không có hiệu lực). 【Ngàn tầng sóng chồng】 Khi vận chuyển, mỗi vòng liên tục dùng cùng một kỹ năng sẽ nhận thêm hệ số kỹ năng [( 350%+cấp nhân vật*20%)*số lần đã dùng kỹ năng cùng tên trong vòng này], không kế thừa qua vòng.",
               "7": "【Đầu cuối nối nhau】 Khi vận chuyển, mỗi vòng nếu dùng kỹ năng khác nhau, sẽ kèm theo ngẫu nhiên một 【hiệu quả đặc biệt】 tăng sát thương của kỹ năng chủ động đã dùng trước đó (kỹ năng cùng tên không có hiệu lực). 【Ngàn tầng sóng chồng】 Khi vận chuyển, mỗi vòng liên tục dùng cùng một kỹ năng sẽ nhận thêm hệ số kỹ năng [( 400%+cấp nhân vật*20%)*số lần đã dùng kỹ năng cùng tên trong vòng này], không kế thừa qua vòng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Kiếm Ly Phùng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kiếm chiêu này đi giữa khe hở của tuyệt tình và thâm tình. Một kiếm vung ra, kiếm khí dọc ngang như dệt, khóa chết khí cơ càn khôn. Kiếm ý vừa có sự khốc liệt đóng băng vạn vật, vừa có chút ấm áp nhớ thương cõi bụi, khiến phe địch rơi vào ác mộng vô tận của thời không đình trệ. Gây sát thương vật lý phạm vi toàn trường.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Thái Thượng Vong Tình】 Triển khai kết giới kiếm khí. Đóng băng thời không, toàn bộ kẻ địch không thể thực hiện bất kỳ hành động nào trong các vòng lẻ; mọi sát thương của bản thân bỏ qua kháng tính và miễn dịch, kết giới kéo dài đến khi chiến đấu kết thúc.",
@@ -310,13 +310,13 @@
               "6": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Thái Thượng Vong Tình】 Triển khai kết giới kiếm khí. Đóng băng thời không, toàn bộ kẻ địch không thể thực hiện bất kỳ hành động nào trong các vòng lẻ; mọi sát thương của bản thân bỏ qua kháng tính và miễn dịch, kết giới kéo dài đến khi chiến đấu kết thúc. 【Hồng trần quyến luyến】 Kết quả gieo xúc xắc của kiểm định công kích cộng vào lực công kích cơ bản của kỹ năng này; mỗi 1 điểm thiện cảm của đồng đội cung cấp 1% cộng thêm sát thương cuối cùng. 【Lục Diệt】 Nhận lực công kích cơ bản bằng [tổng điều chỉnh toàn thuộc tính*2] và loại sát thương chuyển thành sát thương chuẩn.",
               "7": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Thái Thượng Vong Tình】 Triển khai kết giới kiếm khí. Đóng băng thời không, toàn bộ kẻ địch không thể thực hiện bất kỳ hành động nào trong các vòng lẻ; mọi sát thương của bản thân bỏ qua kháng tính và miễn dịch, kết giới kéo dài đến khi chiến đấu kết thúc. 【Hồng trần quyến luyến】 Kết quả gieo xúc xắc của kiểm định công kích cộng vào lực công kích cơ bản của kỹ năng này; mỗi 1 điểm thiện cảm của đồng đội cung cấp 1% cộng thêm sát thương cuối cùng. 【Lục Diệt】 Nhận lực công kích cơ bản bằng [tổng điều chỉnh toàn thuộc tính*2] và loại sát thương chuyển thành sát thương chuẩn."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Huyễn Mộng Vô Tướng Chưởng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Như mộng trôi, bóng như hư vô. Chưởng này trông như hờ hững, thực ra đã hòa ý cảnh huyễn mộng vào tự nhiên. Một chưởng đánh ra như nhìn hoa trong sương; khi địch vừa kịp nhận ra, chiêu đã tới, như bóng theo hình, không dấu vết để tìm.",
             "特殊效果": {
               "1": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Vô Trung Sinh Hữu】 Lực công kích cơ bản tăng [tổng điểm mọi xúc xắc trong bể D20/10]. 【Hữu Quy Về Vô】 Sau khi trúng, hệ số cấp độ trong tính toán sát thương của kẻ địch giảm xuống 0, kéo dài 1 vòng. 【Hữu Vô Tương Sinh】 Chắc chắn bạo kích. 【Khó Dễ Thành Nhau】 Nếu sinh mệnh mục tiêu cao hơn bản thân, sát thương cuối cùng tăng [(giới hạn sinh mệnh mục tiêu÷giới hạn sinh mệnh bản thân−1)×0.1%].",
@@ -325,32 +325,32 @@
               "4": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Vô Trung Sinh Hữu】 Lực công kích cơ bản tăng [tổng điểm mọi xúc xắc trong bể D20/7]. 【Hữu Quy Về Vô】 Sau khi trúng, hệ số cấp độ trong tính toán sát thương của kẻ địch giảm xuống 0, kéo dài 2 vòng. 【Hữu Vô Tương Sinh】 Chắc chắn bạo kích. 【Khó Dễ Thành Nhau】 Nếu sinh mệnh mục tiêu cao hơn bản thân, sát thương cuối cùng tăng [(giới hạn sinh mệnh mục tiêu÷giới hạn sinh mệnh bản thân−1)×0.4%].",
               "5": "Nhận thêm hệ số kỹ năng [cấp nhân vật*30%]. 【Vô Trung Sinh Hữu】 Lực công kích cơ bản tăng [tổng điểm mọi xúc xắc trong bể D20/6]. 【Hữu Quy Về Vô】 Sau khi trúng, hệ số cấp độ trong tính toán sát thương của kẻ địch giảm xuống 0, kéo dài 2 vòng. 【Hữu Vô Tương Sinh】 Chắc chắn bạo kích. 【Khó Dễ Thành Nhau】 Nếu sinh mệnh mục tiêu cao hơn bản thân, sát thương cuối cùng tăng [(giới hạn sinh mệnh mục tiêu÷giới hạn sinh mệnh bản thân−1)×0.5%]."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Tru Diệt · Ma Đao",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Bỏ thần vứt Phật, vạn kiếp không trở lại. Đây là cấm thủ hủy diệt của “Ma Đao” vượt lên trên cực hạn. Hoàn toàn từ bỏ việc áp chế tâm trí, chủ động vứt bỏ tia lý trí cuối cùng, để linh hồn chìm hẳn trong nghiệp hỏa sát đạo vô tận. Chiêu này vừa ra, có chết không sinh; kẻ cầm đao sẽ hóa thân thành Tu La giết chóc thuần túy nhất giữa trời đất, chém hết mọi sinh linh trước mắt mới chịu dừng.",
             "特殊效果": {
               "1": "【Ma cực đọa uyên】 Lập tức phóng thích 「Ma Đao」, đồng thời kiểm định miễn trừ Ý chí cưỡng chế xem như 0 (chắc chắn thất bại), nháy mắt rơi vào trạng thái 「nhập ma」 sâu nhất; đầu mỗi vòng không gieo lại kiểm định nữa, kéo dài đến khi chiến đấu kết thúc. 【Ma diễm ngập trời】 Giảm sát thương, kháng tính và miễn dịch của mục tiêu đều đảo ngược thành 「dễ tổn thương」 và 「dễ hư hại」. 【Ma thí hồn thần】 Ma Đao nhận cộng thêm lực công kích cơ bản bằng [sát thương cố định của mục tiêu*50%], đồng thời mỗi lần thi triển hồi phục 10% giới hạn sinh mệnh tối đa của bản thân."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Tùy Tưởng Lục Huyễn Diệt",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Kế thừa từ cấm điển ma môn 《Thái Thượng Huyễn Diệt Lục》, nhưng dưới diễn giải của Đạm Đài Mộng Oản, nó đi tới cảnh giới dị chất “vạn vật đều hư, vạn pháp đều được phép”. Quyển này không còn cố chấp với chiêu thức sát phạt, mà thông qua đảo ngược logic của “huyễn” và “diệt” để xem thế giới hiện thực như cát chảy trên đầu ngón tay. Khi vận chuyển, nhân quả sụp đổ, tạo hóa tái tổ hợp; người tu hành đi giữa khe hở của chân thật và hư tượng, giơ tay nhấc chân đã có thể khiến cương thường trời đất tan nát.",
             "特殊效果": {
               "1": "【Trời đất bất nhân】 Khi vận chuyển, pháp lý vạn vật đều bị cưỡng chế hiệu chỉnh: toàn bộ kháng tính, miễn dịch, tăng ích và bị động cơ chế của phe địch cưỡng chế mất hiệu lực. 【Trang Chu mộng bướm】 Khi vận chuyển, nhận lợi thế trong toàn bộ kiểm định thuộc tính. 【Sát-na phương hoa】 Hiệu quả liên tục: khi sinh mệnh giảm xuống 0 và rơi vào cảnh trí mạng, ý chí sẽ trốn vào ‘khe hở huyễn diệt’ mà không lập tức chết. Trong 3 vòng sau đó, sát thương nhận phải được số tầng 「Có Khởi Đầu Không Có Kết Thúc」 khấu trừ (lượng hao tổn bằng điểm xúc xắc gốc trong kiểm định công kích của phe địch). 「Mộng vỡ」: nếu số tầng về 0 thì hương tàn ngọc nát, mộng vỡ người chết; 「Mộng thành」: nếu đến vòng thứ 4 mà số tầng chưa hết, thì ‘huyễn diệt trọng sinh’, sinh mệnh hồi phục hoàn toàn."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Tùy Tưởng Lục Huyễn Diệt · Đại Diễn Mộng Hoa",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh một",
+            "类型": "特殊",
+            "阶位": "觉醒一",
             "描述": "Mộng một giấc, tỉnh cũng là kết. Chỗ sâu của quyển này nằm ở dùng huyễn nhập thật, dùng diệt thừa tiếp khởi đầu.",
             "特殊效果": {
               "1": "【Thấu Kiến Trần】 Lập tức nhận số tầng 「Có Khởi Đầu Không Có Kết Thúc」 bằng [cấp nhân vật*1]. 【Oản Duyên Kết】 Sau khi mở, kéo dài đến khi chiến đấu kết thúc: khi số tầng 「Có Khởi Đầu Không Có Kết Thúc」 ≥ [999 - (cấp nhân vật × 5.5)] thì đột phá gông xiềng! Bỏ qua HP còn lại và cơ chế nhiều giai đoạn của kẻ địch, phán định là 「thắng lợi tuyệt đối」 và trực tiếp vào giai đoạn kết toán. Khi kết toán trận chiến này, nhận thêm kinh nghiệm bằng [ngưỡng lên cấp - tổng kinh nghiệm hiện tại] (tức bảo đảm thăng thẳng một cấp), đồng thời nhận +50 hiệu chỉnh trong kiểm định rơi chiến lợi phẩm.",
@@ -360,8 +360,8 @@
           },
           {
             "名称": "Một Giấc Như Vậy",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Thân ở trong bão, tâm tại núi sâu. Gạt bỏ lục thức, vạn niệm đều không. Mặc sát cơ bên ngoài như thủy triều cũng hóa thành một điểm sinh cơ trong gỗ khô. Nghe sấm ở nơi không tiếng động; chờ giấc mộng nơi đây tỉnh lại, thì chính là một giấc như vậy, vật đổi sao dời.",
             "特殊效果": {
               "1": "【Vô ngã】 Không lập tức gây sát thương; tại vị trí hiện tại trên chiến trường, tiến vào minh tưởng đặc biệt, kéo dài 3 vòng. Trong thời gian đó, mọi sát thương nhận phải giảm xuống 0 và mọi kiểm định đều xem như tự nhiên đại thành công; điểm xúc xắc kiểm định công kích của kẻ địch sẽ tích lũy số tầng 「Có Khởi Đầu Không Có Kết Thúc」 cho bản thân. 【Mộng tỉnh】 Sau khi minh tưởng kết thúc, ở vòng thứ 4 gây cho toàn bộ kẻ địch trên sân 【Sát thương chuẩn】 bằng [hệ số kỹ năng+cấp nhân vật*50%+số tầng 「Có Khởi Đầu Không Có Kết Thúc」*300%+tổng điểm mọi xúc xắc trong bể D100*30%].",
@@ -371,8 +371,8 @@
           },
           {
             "名称": "Gieo Ma Kết Quả Bụi Tâm",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh một",
+            "类型": "特殊",
+            "阶位": "觉醒一",
             "描述": "Phàm phu sợ quả, chúng sinh sợ chính mình. Chiêu này vừa ra, vạn pháp đều không, chỉ còn một ánh sáng cô độc trên linh đài. Cưỡng ép dẫn địch vào mộng, bóc tách thần hồn của kẻ đó, trong biển tâm chiếu ra mọi điều ác cả đời và sự thiếu sót trong đạo của hắn. Trong huyễn cảnh không ai biết ấy, đối thủ sẽ đối mặt với kẻ địch đáng sợ nhất đời này: một bản thân không sơ hở, nhưng lại như đúng như sai. Đúng sai thành bại đều nằm trong khoảnh khắc tự xét và tự giết ấy.",
             "特殊效果": {
               "1": "【Vấn Tâm】 Cưỡng chế kéo một mục tiêu phe địch vào 「Tâm vực huyễn diệt」. Hiệu quả này có [ưu tiên tuyệt đối], bỏ qua mọi quy tắc, vị giai, kháng tính, miễn dịch, đặc tính hoặc cơ chế giữ mạng. Sau khi vào tâm vực, chiến trường tạm thời phong bế, bên ngoài không thể can thiệp. Mục tiêu sẽ tử đấu với ảnh chiếu của chính mình (tâm ma). Tâm ma kế thừa toàn bộ thuộc tính, kỹ năng, bị động, đặc tính và mọi thứ của mục tiêu, đồng thời nhận thêm cộng thêm lực công kích cơ bản của người thi thuật bằng [tổng điều chỉnh toàn thuộc tính*1]. 【Khô Vinh】 Sát thương hai bên gây ra trong tâm vực tăng 1000%. Cuộc giao phong thần hồn này là diễn toán của thiên đạo (do hệ thống tự động diễn toán); ngay cả người thi thuật cũng chỉ có thể đứng ngoài quan sát, không can thiệp được chút nào. 【Tàn Mộng】 Sống chết đều là kiếp. Nếu ‘tâm ma’ thắng, đạo tâm mục tiêu sụp đổ, thần hồn cùng diệt, trực tiếp vào kết toán tử vong; nếu ‘bản thể’ mục tiêu thấu phá sinh tử và thắng tử đấu, tâm vực tan vỡ, người thi thuật quay lại chiến trường tiếp quản sát cục. Tuy mục tiêu trở về hiện thế, thương tích đã chịu trong tâm vực vẫn như bóng theo hình (giữ nguyên và kế thừa lượng máu hiện tại sau khi tử đấu với tâm ma), đồng thời vì cưỡng phá huyễn cảnh khiến thần hồn trọng thương, rơi vào trạng thái 「mất hồn」 kéo dài 3 vòng (toàn bộ kiểm định thuộc tính cưỡng chế bất lợi, và không thể kích hoạt bất kỳ hiệu quả bị động nào).",

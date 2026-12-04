@@ -4,8 +4,8 @@
     "id": "30336fe3-d4b1-4e18-8cd5-c0cb3a2c5c8e",
     "type": "extension",
     "ownerId": "1397568338246373426",
-    "ownerName": "Haijiu「GlodRush」",
-    "author": "Haijiu「GlodRush」",
+    "ownerName": "灰鸠「GlodRush」",
+    "author": "灰鸠「GlodRush」",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1397568338246373426/93369d8dc535e0651a7e3dab1ef4e964.png?size=128",
     "name": "★★★ Sự Kiện Đặc Biệt - Goblin Kho Báu! ★★★",
     "title": "★★★ Sự Kiện Đặc Biệt - Goblin Kho Báu! ★★★",
@@ -38,12 +38,13 @@
     "worldbookPositionType": "after_character_definition",
     "worldbookDepth": 4,
     "worldbookOrder": 403,
-    "likes": 336,
+    "likes": 659,
     "liked": false,
     "contentText": "",
     "status": "published",
     "createdAt": "2026-03-18 19:02:04",
     "updatedAt": "2026-05-20 15:13:41",
-    "lastLikedAt": ""
+    "lastLikedAt": "2026-12-01 08:39:12",
+    "activityAt": "2026-12-01 08:39:12"
   }
 }

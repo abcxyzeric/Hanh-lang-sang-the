@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "958f5c65-f01d-4d6d-b6ac-820f8b7cb1eb",
+    "ownerId": "1097062405604917268",
+    "ownerName": "萌新OvO",
+    "author": "萌新OvO",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1097062405604917268/fdc990a19d546962493100650406746c.png?size=128",
+    "name": "Roland / Hắc Tịch",
+    "title": "Roland / Hắc Tịch",
+    "intro": "2026/8/1\n*\"Chuyện nào, ra chuyện nấy.\"*\nNhân vật Roland từ tựa game 《Library of Ruina》, tái hiện sâu sắc thiết lập nguyên tác. Bên dưới hơi nhiều lời, khuyên nên tự trải nghiệm.\n1. Cấp độ cảm xúc: Chia làm ba giai đoạn, gắn với ấn ký [Tịch Mặc], tích lũy theo số lần tấn công, ba tầng là một cấp. (Vốn định gắn với chỉ số CP, nhưng tên ngốc Hakimi không cho)\n2. Tái hiện cơ chế: Trong kỹ năng có thêm hai cơ chế [Tịch Mặc] và [Ánh Sáng], tiêu hao Ánh Sáng giúp tăng sát thương cho một số kỹ năng; [Tịch Mặc] là mình tự chế, gắn với hệ thống cảm xúc và chiêu cuối. Đúng vậy, chiêu cuối phải dùng chín lần kỹ năng mới mở khóa. Nhưng mình có lén mở một cửa sau, có một kỹ năng giúp mở khóa bằng một nút, cái này tự dùng nhé. Thứ duy nhất thấy có nguy cơ quá mạnh là cấp độ cảm xúc bậc hai có +1 hành động tấn công, nhưng điều kiện khá gắt, phải đánh quái sáu lần, giai đoạn đầu cơ bản không dùng tới nên mình quyết định giữ lại.\n3. Tái hiện thiết lập: Mở đầu tùy chỉnh có sẵn một kỹ năng tài nguyên là Trang Sách EGO và tài sản cố định Thư Viện Phế Tích. (Mang cả căn nhà xuyên sang dị giới luôn)\n4. Tái hiện kỹ năng: Toàn bộ kỹ năng đều làm theo trang sách Hắc Tịch và Roland hắc hóa, hơi thiên về cơ chế, một số kỹ năng có điều kiện mở khóa và cần tiêu hao ấn ký để tăng sát thương, cảm giác rất quen thuộc. (Mình đưa cả Angelica vào rồi)\n5. Hai đặc chất không ảnh hưởng nhiều đến chiến đấu, nhưng mình rất thích cái chất đó. Nếu muốn RP thì xóa đi cũng được.\n2026/8/2\n1. Thêm nhiều kênh thu nhận và tiêu hao [Ánh Sáng]\n2. Sửa tên và mô tả kỹ năng Thức tỉnh III\n3. Sửa lỗi mất Ánh Sáng lúc mở đầu, xóa một số từ khóa thừa trong kỹ năng.",
+    "coverUrl": "/api/presets/958f5c65-f01d-4d6d-b6ac-820f8b7cb1eb/cover",
+    "className": "Hắc Tịch",
+    "race": "Hắc Tịch",
+    "tags": [
+      "Cơ chế",
+      "Đồng nhân",
+      "Fan Project Moon",
+      "Triệu hồi"
+    ],
+    "likes": 13,
+    "liked": false,
+    "downloads": 126,
+    "status": "published",
+    "createdAt": "2026-07-31 21:33:24",
+    "updatedAt": "2026-08-01 18:44:39",
+    "lastLikedAt": "2026-12-01 03:42:41",
+    "lastDownloadedAt": "2026-12-01 20:25:36",
+    "activityAt": "2026-12-01 20:25:36",
+    "presetData": {
+      "name": "Roland",
+      "class": "Hắc Tịch",
+      "customClassName": "Hắc Tịch",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Hắc Tịch"
+      },
+      "customClassStyle": "Tham khảo nhân vật chính Roland trong 《Library of Ruina》, nhân vật có thể rút chín loại binh khí từ trong găng tay để chiến đấu: rìu / dao găm song lưỡi / búa chiến / trường thương / thái đao / súng lục / song kiếm / song đao / trọng chùy. Tương ứng lần lượt với chín trang sách chiến đấu của nhân vật trong game.\n\nHình thái người chơi thường (Fixer bậc 9)\n \nNhịp chiến đấu gọn gàng sắc bén, dựa vào việc luân phiên chuyển đổi chín loại binh khí hoàn toàn khác biệt để tác chiến, công thủ xa gần cân bằng; giỏi dùng đỡ gạt và chiêu thức duy trì để giữ vững chiến tuyến, công thủ toàn diện, nhịp điệu chuẩn mực và đầy áp lực.\nHình thái BOSS (Hắc Tịch)\n \nThoát khỏi hoàn toàn ràng buộc của bộ bài và chủng loại binh khí, tốc độ hành động tăng vọt, thế công không theo bất kỳ khuôn mẫu nào, dựa vào nhiễu loạn nhận thức để phá vỡ phán đoán của đối thủ; kích hoạt tăng ích đổi vũ khí nhanh hơn, liên tục chuyển đổi tần suất cao các loại binh khí dội đòn điên cuồng; khi hấp hối hoàn toàn bước vào trạng thái cuồng nộ, đòn đánh diện rộng chồng chất nhiều hiệu ứng bất lợi như chảy máu, tê liệt, dễ tổn thương; lối đánh sắc lẹm cuồng bạo, sát ý đẩy tối đa, không còn phòng thủ dè dặt mà nghiền nát đối thủ bằng sức áp chế tuyệt đối. Còn có cả đòn phối hợp cùng tàn ảnh Angelica.",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/958f5c65-f01d-4d6d-b6ac-820f8b7cb1eb/file"
+  }
+}

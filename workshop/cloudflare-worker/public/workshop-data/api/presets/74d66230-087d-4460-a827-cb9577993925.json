@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "74d66230-087d-4460-a827-cb9577993925",
+    "ownerId": "513533780057915414",
+    "ownerName": "magnuswooo",
+    "author": "magnuswooo",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/513533780057915414/50d4f6e6a4fd0cfd191d8d0024841b1c.png?size=128",
+    "name": "Siêu Năng Lực Giả (Học Sinh Cao Trung)",
+    "title": "Siêu Năng Lực Giả (Học Sinh Cao Trung)",
+    "intro": "[Tính giải trí cực cao + Độ tự do cực cao][Cây kỹ năng dạng khung + Tám loại thuộc tính + Siêu năng lực thức tỉnh ngẫu nhiên và có thể không ngừng tiến hóa]\n\n- Siêu năng lực bao gồm hệ điều khiển năng lượng, hệ biến đổi thân thể, hệ biến hóa tạo sinh và hệ triệu hồi; khi đạo lộ tiến giai đến tầng bậc nhất định sẽ nâng phẩm chất và tạo ra biến đổi về chất\n- Cây kỹ năng thiết kế theo dạng khung, tùy thuộc tính và siêu năng lực bạn chọn mà mang lại trải nghiệm chiến đấu khác nhau\n\n## Để đảm bảo preset mở màn thuận lợi, cấp độ ban đầu tuyệt đối không được thấp hơn cấp 10 ##\n## Khuyên bạn nên đọc đặc tính xuất thân trước khi bắt đầu chơi ##\n\n*Khuyên bạn ở lần nhập hội thoại đầu tiên hãy dùng câu trả lời sau để đảm bảo trải nghiệm mở màn ổn định nhất: 'Bạn chọn __. Theo lựa chọn của bạn, đạo lộ lập tức mở ra.'",
+    "coverUrl": "/api/presets/74d66230-087d-4460-a827-cb9577993925/cover",
+    "className": "Siêu Năng Lực Giả",
+    "race": "Học Sinh Cao Trung",
+    "tags": [
+      "Tính giải trí cao",
+      "Độ tự do cao",
+      "Chơi ý tưởng"
+    ],
+    "likes": 10,
+    "liked": false,
+    "downloads": 432,
+    "status": "published",
+    "createdAt": "2026-07-29 05:08:43",
+    "updatedAt": "2026-07-29 05:08:43",
+    "lastLikedAt": "2026-11-06 15:58:33",
+    "lastDownloadedAt": "2026-12-04 07:27:44",
+    "activityAt": "2026-12-04 07:27:44",
+    "presetData": {
+      "name": "",
+      "class": "Siêu Năng Lực Giả",
+      "customClassName": "Siêu Năng Lực Giả",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Học Sinh Cao Trung"
+      },
+      "customClassStyle": "",
+      "backstory": "",
+      "selectedCustomLevel": 10
+    },
+    "downloadUrl": "/api/presets/74d66230-087d-4460-a827-cb9577993925/file"
+  }
+}

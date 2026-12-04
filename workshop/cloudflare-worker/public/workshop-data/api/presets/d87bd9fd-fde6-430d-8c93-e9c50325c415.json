@@ -19,11 +19,11 @@
     ],
     "likes": 2,
     "liked": false,
-    "downloads": 23,
+    "downloads": 43,
     "status": "published",
     "createdAt": "2026-04-10 08:49:53",
-    "updatedAt": "2026-05-23 10:51:51",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-11 01:53:19",
+    "lastLikedAt": "2026-05-22 12:50:23",
     "presetData": {
       "name": "Fujikido Kenji",
       "class": "Ninja Slayer",
@@ -34,6 +34,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/d87bd9fd-fde6-430d-8c93-e9c50325c415/file"
+    "downloadUrl": "/api/presets/d87bd9fd-fde6-430d-8c93-e9c50325c415/file",
+    "lastDownloadedAt": "2026-11-26 12:17:34",
+    "activityAt": "2026-11-26 12:17:34"
   }
 }

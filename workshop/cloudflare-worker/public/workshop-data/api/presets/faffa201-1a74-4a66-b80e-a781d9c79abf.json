@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "faffa201-1a74-4a66-b80e-a781d9c79abf",
+    "ownerId": "1418061596760211548",
+    "ownerName": "one",
+    "author": "one",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1418061596760211548/60c29c9dc3301c86967bb523123c331e.png?size=128",
+    "name": "Naruto — Lục Đạo Pain",
+    "title": "Naruto — Lục Đạo Pain",
+    "intro": "Kami, nỗi đau của ta còn lớn hơn ngươi!\nTạm ổn rồi, tính năng ai đánh giá mới ra lợi hại thật, giúp mình tối ưu bao nhiêu thứ, cảm ơn nhiều lắm.\nCảm giác bây giờ cấu trúc cũng ổn áp rồi nhỉ, chẳng còn gì cần sửa nữa meo!",
+    "coverUrl": "/api/presets/faffa201-1a74-4a66-b80e-a781d9c79abf/cover",
+    "className": "Lục Đạo",
+    "race": "Tiên Nhân Chi Thể",
+    "tags": [
+      "Naruto",
+      "Đồng nhân",
+      "Pain",
+      "Rinnegan"
+    ],
+    "likes": 9,
+    "liked": false,
+    "downloads": 86,
+    "status": "published",
+    "createdAt": "2026-06-26 07:39:25",
+    "updatedAt": "2026-08-08 16:17:04",
+    "lastLikedAt": "2026-09-16 13:56:39",
+    "lastDownloadedAt": "2026-11-30 14:28:43",
+    "activityAt": "2026-11-30 14:28:43",
+    "presetData": {
+      "name": "Pain",
+      "class": "Lục Đạo",
+      "customClassName": "Lục Đạo",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Tiên Nhân Chi Thể"
+      },
+      "customClassStyle": "",
+      "backstory": "",
+      "selectedCustomLevel": 15
+    },
+    "downloadUrl": "/api/presets/faffa201-1a74-4a66-b80e-a781d9c79abf/file"
+  }
+}

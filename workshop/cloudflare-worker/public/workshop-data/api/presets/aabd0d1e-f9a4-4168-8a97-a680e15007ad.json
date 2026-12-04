@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "aabd0d1e-f9a4-4168-8a97-a680e15007ad",
+    "ownerId": "1468984335515517032",
+    "ownerName": "cl",
+    "author": "cl",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1468984335515517032/faccad0e130897d69e373cc7415c6edd.png?size=128",
+    "name": "Saiyan",
+    "title": "Saiyan",
+    "intro": "Chiến binh Saiyan trong Dragon Ball, có thiết lập nền tùy chỉnh, ai không thích có thể tự đổi.",
+    "coverUrl": "/api/presets/aabd0d1e-f9a4-4168-8a97-a680e15007ad/cover",
+    "className": "Chiến binh Saiyan",
+    "race": "Saiyan",
+    "tags": [
+      "Bộc phát",
+      "Duy trì",
+      "Biến thân",
+      "Nhiệt huyết"
+    ],
+    "likes": 3,
+    "liked": false,
+    "downloads": 47,
+    "status": "published",
+    "createdAt": "2026-07-14 21:25:20",
+    "updatedAt": "2026-07-14 21:25:20",
+    "lastLikedAt": "2026-10-25 03:22:43",
+    "lastDownloadedAt": "2026-11-18 04:57:00",
+    "activityAt": "2026-11-18 04:57:00",
+    "presetData": {
+      "name": "Saiyan",
+      "class": "Chiến binh Saiyan",
+      "customClassName": "Chiến binh Saiyan",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Saiyan"
+      },
+      "customClassStyle": "Chiến binh Saiyan thường dùng cơ thể để cận chiến tay đôi và dùng Khí để phóng đạn khí công tấn công tầm xa.",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/aabd0d1e-f9a4-4168-8a97-a680e15007ad/file"
+  }
+}

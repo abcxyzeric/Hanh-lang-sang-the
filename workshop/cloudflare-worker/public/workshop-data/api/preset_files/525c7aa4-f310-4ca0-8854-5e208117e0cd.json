@@ -9,7 +9,7 @@
     "updatedAt": 1774710950141,
     "data": {
       "name": "Yulishika",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo nổi trung tâm · hẻm sau thành bang Bạch Thạch",
       "class": "Chiến pháp sư Khái Niệm Trọng Lực",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Chiến pháp sư Khái Niệm Trọng Lực",
       "customClassStyle": "Hóa thân khái niệm trọng lực từ dị giới, sở hữu quyền khống chế tuyệt đối đối với trọng lực.\nCó hai kiểu chiến đấu: một là trực tiếp áp đặt lên mục tiêu như tạo trường trọng lực, hai là gia áp trọng lực lên chính bản thân để cận chiến.\nMa thương có thể đồng thời dùng như pháp trượng và vũ khí cận chiến.",
       "customClassWeapon": "Ma thương",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Triều trọng lực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "(Nhóm) Tạo một vùng trọng lực dị thường tại khu vực chỉ định; lực hút nặng nề sẽ cản trở hành động của mọi kẻ địch bên trong. Dùng để tạo môi trường thuận lợi cho kỹ năng phạm vi gây sát thương.",
             "特殊效果": {
               "1": "Chỉ định một điểm, tạo một khu vực [triều trọng lực] bán kính 3 ô, kéo dài 2 hiệp. Sinh vật đi vào hoặc bắt đầu lượt trong khu vực này sẽ bị giảm một nửa tốc độ di chuyển.",
@@ -55,11 +55,11 @@
               "14": "Phạm vi [triều trọng lực] mở rộng lên 4 ô, thời gian duy trì tăng lên 3 hiệp.",
               "15": "Kẻ địch trong khu vực [triều trọng lực] chịu bất lợi khi thực hiện miễn trừ Nhanh nhẹn."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Xung kích trọng lực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "(Đơn mục tiêu) Gắn trọng lực vào mũi thương để tung một đòn cận chiến nhanh mạnh. Sau khi trúng, lực đẩy cực lớn sẽ hất mục tiêu ra xa, tạo khoảng trống cho di chuyển hoặc liên kích về sau.",
             "特殊效果": {
               "1": "Thực hiện một đòn cận chiến. Sau khi trúng, mục tiêu bắt buộc thực hiện miễn trừ Sức mạnh; thất bại sẽ bị đẩy lùi 1 ô.",
@@ -78,11 +78,11 @@
               "14": "Mục tiêu thất bại miễn trừ Sức mạnh hiện bị đẩy lùi 2 ô.",
               "15": "Nếu mục tiêu bị đẩy lùi rồi va vào sinh vật khác hoặc chướng ngại vật, cả hai bên đều chịu thêm sát thương lực trường."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Cầu trọng lực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "(Đơn mục tiêu) Ngưng tụ một quả cầu trọng lực mật độ cao rồi bắn vào kẻ địch. Cầu trọng lực đang bay sẽ chịu ảnh hưởng từ các kỹ năng hấp lực khác, từ đó đổi quỹ đạo hoặc hiệu quả.",
             "特殊效果": {
               "1": "Thực hiện một đòn tấn công pháp thuật tầm xa, gây sát thương lực trường lên mục tiêu.",
@@ -101,22 +101,22 @@
               "14": "Nếu mục tiêu đang ở trong [triều trọng lực] hoặc [trường trọng lực], kiểm định tấn công lần này nhận lợi thế.",
               "15": "Cầu trọng lực hiện có thể bị trung tâm của [trường trọng lực] hút lệch. Nếu nó xuyên qua lực trường rồi đánh trúng mục tiêu, sát thương tăng 50%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Chuyển đổi khái niệm",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Một phần kỹ năng có hai hình thái và không cần trang bị vẫn phát động được. Bạn chuyển đổi cách ứng dụng trọng lực, lựa chọn giữa tư thế khống chế tầm xa và tư thế cận chiến cường hóa. Đây là cơ chế cốt lõi của Chiến pháp sư Khái Niệm Trọng Lực, không thể nâng cấp.",
             "特殊效果": {
               "1": "Kỹ năng cố hữu. Dùng một hành động phụ để chuyển đổi giữa hai tư thế sau: [thi pháp hấp lực]: DC miễn trừ pháp thuật của bạn +2, đồng thời phạm vi của mọi kỹ năng ảnh hưởng khu vực tăng 1 ô. [chiến đấu trọng áp]: đòn cận chiến của bạn gây thêm sát thương lực trường, thuộc tính Sức mạnh và Nhanh nhẹn tạm thời +2."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Trường trọng lực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "[Chỉ thi pháp hấp lực] (Nhóm) Là hình thái nâng cao của Triều trọng lực, tạo một lõi hấp lực mạnh hơn để kéo và suy yếu kẻ địch. Đây là nền tảng quan trọng cho các kỹ năng hệ hấp lực tiếp theo.",
             "特殊效果": {
               "1": "Chỉ định một điểm trong phạm vi 12 ô, tạo một [trường trọng lực] bán kính 4 ô, kéo dài 3 hiệp. Kẻ địch trong khu vực bị giảm một nửa tốc độ di chuyển. Khi tạo lực trường này, bạn có thể chọn kéo toàn bộ kẻ địch trong khu vực về phía trung tâm lực trường 1 ô.",
@@ -135,11 +135,11 @@
               "14": "Phạm vi [trường trọng lực] mở rộng lên 5 ô. Kẻ địch trong khu vực chịu bất lợi khi thực hiện miễn trừ Nhanh nhẹn.",
               "15": "Kẻ địch trong [trường trọng lực] chịu thêm 10% mọi sát thương nhận vào."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Hộ tráo hấp lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "[Hai hình thái] (Nhóm) Bạn có thể chọn tạo [hộ tráo thủ hộ] hấp thu sát thương, hoặc [hộ tráo lệch hướng] có xác suất làm chệch các đòn đánh tầm xa hay màn đạn thông thường.",
             "特殊效果": {
               "1": "Chỉ định tối đa 2 đồng minh trong phạm vi 3 ô quanh bạn (có thể bao gồm bản thân), kéo dài 4 hiệp. Khi thi pháp chọn một chế độ: [hộ tráo thủ hộ]: mục tiêu nhận sinh mệnh tạm thời bằng 5% sinh mệnh tối đa của bạn; [hộ tráo lệch hướng]: mục tiêu nhận 1 lần [lệch hướng], khi bị đòn tấn công tầm xa đánh trúng có thể tiêu hao 1 lần, có 30% xác suất khiến đòn đó vô hiệu.",
@@ -158,13 +158,13 @@
               "14": "Chỉ định tối đa 4 đồng minh trong phạm vi 3 ô quanh bạn (có thể bao gồm bản thân), kéo dài 6 hiệp. Khi thi pháp chọn một chế độ: [hộ tráo thủ hộ]: mục tiêu nhận sinh mệnh tạm thời bằng 20% sinh mệnh tối đa của bạn; [hộ tráo lệch hướng]: mục tiêu nhận 3 lần [lệch hướng], khi bị đòn tấn công tầm xa đánh trúng có thể tiêu hao 1 lần, có 50% xác suất khiến đòn đó vô hiệu.",
               "15": "Chỉ định tối đa 4 đồng minh trong phạm vi 3 ô quanh bạn (có thể bao gồm bản thân), kéo dài 6 hiệp. Khi thi pháp chọn một chế độ: [hộ tráo thủ hộ]: mục tiêu nhận sinh mệnh tạm thời bằng 20% sinh mệnh tối đa của bạn; [hộ tráo lệch hướng]: mục tiêu nhận 3 lần [lệch hướng], khi bị đòn tấn công tầm xa đánh trúng có thể tiêu hao 1 lần, có 50% xác suất khiến đòn đó vô hiệu."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Hiển hiện hư vô",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Giải phóng ngắn ngủi một phần bản chất khái niệm, hóa thân thành thể năng lượng trọng lực thuần túy và cường hóa mạnh năng lực bản thân.",
             "特殊效果": {
               "1": "Biến thân, kéo dài 3 hiệp. Trong thời gian đó bạn nhận năng lực bay, miễn nhiễm hiệu ứng đẩy / kéo / ngã xuống, đồng thời loại sát thương của mọi đòn tấn công chuyển thành sát thương lực trường. Sát thương cuối cùng tăng 10%.",
@@ -178,11 +178,11 @@
               "9": "Biến thân, kéo dài 5 hiệp. Trong thời gian đó bạn nhận năng lực bay, Sức mạnh, Nhanh nhẹn và Trí lực +2, tốc độ di chuyển tăng 1 ô, miễn nhiễm hiệu ứng đẩy / kéo / ngã xuống, đồng thời loại sát thương của mọi đòn tấn công chuyển thành sát thương lực trường. Sát thương cuối cùng tăng 28%.",
               "10": "Biến thân, kéo dài 6 hiệp. Trong thời gian đó bạn nhận năng lực bay, Sức mạnh, Nhanh nhẹn và Trí lực +2, tốc độ di chuyển tăng 2 ô, miễn nhiễm hiệu ứng đẩy / kéo / ngã xuống, đồng thời loại sát thương của mọi đòn tấn công chuyển thành sát thương lực trường. Sát thương cuối cùng tăng 30%. Trong thời gian biến thân, hai tư thế của “Chuyển đổi khái niệm” đồng thời có hiệu lực."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Thiên thạch kích",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "[Hai hình thái] (Nhóm) Triệu hồi mảnh thiên thể nặng nề đánh vào kẻ địch. Ở tư thế [thi pháp hấp lực], triệu hồi thiên thạch từ ngoài trời oanh kích khu vực xa; ở tư thế [chiến đấu trọng áp], bản thân hóa thành thiên thạch đập mạnh xuống đất, tạo xung kích quanh mình.",
             "特殊效果": {
               "1": "[thi pháp hấp lực]: Chỉ định một điểm trong phạm vi 12 ô, gây sát thương phạm vi lên kẻ địch trong bán kính 2 ô; chúng cần thực hiện miễn trừ Nhanh nhẹn, thành công thì sát thương giảm một nửa. [chiến đấu trọng áp]: Gây sát thương phạm vi lên kẻ địch trong bán kính 2 ô quanh bản thân; chúng cần thực hiện miễn trừ Sức mạnh, thất bại sẽ bị đánh ngã.",
@@ -196,11 +196,11 @@
               "9": "Đòn tấn công ở cả hai hình thái đều để lại địa hình đá vụn kéo dài 2 hiệp tại điểm va chạm, được xem là địa hình khó.",
               "10": "Bán kính tấn công của cả hai hình thái đều mở rộng lên 3 ô."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Bóng tối hằng cổ",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng một hành động phản ứng để vặn méo một vùng không gian nhỏ thành bóng tối tuyệt đối, nuốt chửng một đợt màn đạn hoặc pháp thuật đang lao tới. Không thể thi pháp liên tục.",
             "特殊效果": {
               "1": "Dùng bằng hành động phản ứng. Khi bạn bị một đòn tấn công tầm xa hoặc pháp thuật khóa làm mục tiêu, có thể khiến đòn tấn công hoặc pháp thuật đó vô hiệu.",
@@ -214,13 +214,13 @@
               "9": "Dùng bằng hành động phản ứng. Hiện bạn có thể triệt tiêu một pháp thuật phạm vi lấy vị trí của bạn làm một trong các tâm điểm (chỉ có hiệu lực với chính bạn). Sau khi triệt tiêu thành công, kiểm định tấn công kế tiếp của bạn nhận lợi thế, đồng thời sát thương cuối cùng lần kế tiếp tăng 20%.",
               "10": "Dùng bằng hành động phản ứng. Hiện bạn có thể triệt tiêu một pháp thuật phạm vi lấy vị trí của bạn làm một trong các tâm điểm (chỉ có hiệu lực với chính bạn). Sau khi triệt tiêu thành công, kiểm định tấn công kế tiếp của bạn nhận lợi thế, đồng thời sát thương cuối cùng lần kế tiếp tăng 30%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Ban phúc trọng lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Ban phúc lành vũ trụ lên bản thân hoặc đồng minh, nhận sức bảo hộ mạnh mẽ và năng lực hành động siêu phàm, mọi phán định đều được nâng cao.",
             "特殊效果": {
               "1": "Chỉ định một sinh vật trong phạm vi 3 ô, khiến mục tiêu nhận sinh mệnh tạm thời bằng 5% sinh mệnh tối đa của bản thân, tốc độ di chuyển tăng 1 ô, mọi kiểm định thuộc tính và kiểm định miễn trừ nhận +1 cộng thêm. Kéo dài 3 hiệp.",
@@ -231,11 +231,11 @@
               "6": "Chỉ định hai sinh vật trong phạm vi 3 ô, khiến mục tiêu nhận sinh mệnh tạm thời bằng 25% sinh mệnh tối đa của bản thân, tốc độ di chuyển tăng 3 ô, mọi kiểm định thuộc tính và kiểm định miễn trừ nhận +3 cộng thêm, đồng thời miễn nhiễm hiệu ứng cưỡng chế dịch chuyển và đánh ngã. Kéo dài 5 hiệp.",
               "7": "Chỉ định ba sinh vật trong phạm vi 3 ô, khiến mục tiêu nhận sinh mệnh tạm thời bằng 30% sinh mệnh tối đa của bản thân, tốc độ di chuyển tăng 4 ô, mọi kiểm định thuộc tính và kiểm định miễn trừ nhận +3 cộng thêm, đồng thời miễn nhiễm hiệu ứng cưỡng chế dịch chuyển và đánh ngã. Kéo dài 6 hiệp."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Dòng lũ vũ trụ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "[Hai hình thái] Điều khiển dòng năng lượng vũ trụ. Ở tư thế [thi pháp hấp lực], dẫn dòng lũ để liên tục hồi pháp lực; ở tư thế [chiến đấu trọng áp], hóa thân thành dòng lũ, lao nhanh bỏ qua địa hình và gây sát thương lên kẻ địch trên đường.",
             "特殊效果": {
               "1": "[hấp lực]: Có thể truyền tống đến vị trí chỉ định trong phạm vi 3 ô. [trọng áp]: Lao thẳng 6 ô theo hướng chỉ định, có thể xuyên qua kẻ địch và chướng ngại vật, gây sát thương cho mọi kẻ địch trên đường đi và áp [dễ tổn thương] (sát thương lần kế tiếp phải chịu tăng 50%).",
@@ -246,11 +246,11 @@
               "6": "[hấp lực]: Có thể truyền tống đến vị trí chỉ định trong phạm vi 6 ô, kiểm định tấn công kế tiếp của bạn nhận lợi thế. [trọng áp]: Khoảng cách lao tăng lên 10 ô, hiệu quả [dễ tổn thương] tăng lên 75%.",
               "7": "[hấp lực]: Có thể truyền tống đến vị trí chỉ định trong phạm vi 6 ô, kiểm định tấn công kế tiếp của bạn nhận lợi thế. [trọng áp]: Sau khi lao đi, bạn nhận thêm một hành động tấn công."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Sao vụn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "[Chỉ thi pháp hấp lực] (Đặc biệt) Nén vật chất thành thiên thạch trọng lực mật độ cao, nện xuống kẻ địch như mưa rào. Có thể tập trung tấn công một mục tiêu đơn lẻ, cũng có thể phân tán đánh nhiều mục tiêu. Khi kẻ địch bị khống chế, kỹ năng này phát huy hiệu quả lớn nhất.",
             "特殊效果": {
               "1": "Bắn ra 3 viên [sao vụn], mỗi viên có thể chỉ định một mục tiêu để thực hiện đòn tấn công tầm xa độc lập.",
@@ -261,13 +261,13 @@
               "6": "Số lượng bắn ra tăng lên 6 viên. Nếu cùng một mục tiêu bị 2 viên [sao vụn] trở lên đánh trúng, mục tiêu đó nhận [giảm tốc] 2 hiệp.",
               "7": "Có thể tự chọn số lượng bắn ra, số lượng do thời gian thi pháp quyết định; vượt quá 7 viên được xem như hai lần hành động, một hiệp tối đa dùng ba lần hành động để bắn 21 viên."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Thiên Để",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "[Chỉ chiến đấu trọng áp] Đẩy khái niệm trọng lực tới cực hạn, áp [khóa định thời không] lên một mục tiêu đơn lẻ, bẻ cong không gian để bảo đảm đòn đánh kế tiếp chắc chắn trúng, sau đó lao tới với tốc độ vượt lẽ thường và phóng thích một đòn hủy diệt đủ sức nghiền nát nhân quả. Đây là áo nghĩa tối thượng của tư thế [gia áp trọng lực] trong “Chuyển đổi khái niệm”.",
             "特殊效果": {
               "1": "Chọn một mục tiêu trong tầm nhìn và áp [khóa định thời không] lên mục tiêu đó. Bạn lập tức truyền tống đến bên cạnh mục tiêu và thực hiện một đòn cận chiến. Đòn này tự động trúng, chắc chắn chí mạng, đồng thời bỏ qua kháng sát thương của mục tiêu. Sát thương cuối cùng tăng 100%.",
@@ -276,11 +276,11 @@
               "4": "Chọn một mục tiêu trong tầm nhìn và áp [khóa định thời không] lên mục tiêu đó. Bạn lập tức truyền tống đến bên cạnh mục tiêu và thực hiện một đòn cận chiến. Đòn này tự động trúng, chắc chắn chí mạng, đồng thời bỏ qua kháng sát thương, miễn nhiễm sát thương và mọi hình thức giảm sát thương của mục tiêu. Sát thương cuối cùng tăng 250%.",
               "5": "Chọn một mục tiêu trong tầm nhìn và áp [khóa định thời không] lên mục tiêu đó. Bạn lập tức truyền tống đến bên cạnh mục tiêu và thực hiện một đòn cận chiến. Đòn này tự động trúng, chắc chắn chí mạng, đồng thời bỏ qua kháng sát thương, miễn nhiễm sát thương và mọi hình thức giảm sát thương của mục tiêu. Sát thương này không thể bị né tránh hoặc miễn trừ bằng bất kỳ cách nào. Sát thương cuối cùng tăng 300%. Mục tiêu không thể hồi sinh bằng cách thông thường."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Hiển hiện hư ảnh",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Triệu hồi một hư ảnh trọng lực từ hư không để hỗ trợ chiến đấu. Hư ảnh luôn giữ tư thế chiến đấu đối lập với bạn, tạo bổ trợ chiến thuật hoàn hảo. Khi bạn ở tư thế [thi pháp hấp lực], nó sẽ áp chế cận chiến; khi bạn chuyển sang tư thế [chiến đấu trọng áp], nó sẽ cung cấp hỏa lực tầm xa.",
             "召唤物名称": "Hư ảnh trọng lực",
             "特殊效果": {
@@ -290,11 +290,11 @@
               "4": "Sinh mệnh và thuộc tính của hư ảnh tăng lên 50%. Hư ảnh sẽ kế thừa, hiệu quả kỹ năng mà hư ảnh sử dụng tương đương 40% cấp kỹ năng của bạn.",
               "5": "Sinh mệnh và thuộc tính của hư ảnh tăng lên 50%. Hư ảnh hiện có hành động phụ độc lập và có thể tự điều chỉnh vị trí. Khi hư ảnh hiện diện trên sân, DC miễn trừ pháp thuật và kiểm định tấn công của bạn nhận +2 cộng thêm. Hiệu quả kỹ năng mà hư ảnh sử dụng tương đương cấp kỹ năng của bạn."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Điểm kỳ dị",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "[Chỉ thi pháp hấp lực] Khiến trọng lực trong một khu vực sụp đổ vô hạn, tạo ra một chân trời sự kiện thật sự: điểm kỳ dị. Đây là kỹ năng tối thượng của tư thế thi pháp hấp lực, có thể gây sát thương phạm vi cực lớn và khống chế không gì sánh được. Đây là áo nghĩa tối thượng của tư thế [thi pháp hấp lực] trong “Chuyển đổi khái niệm”.",
             "特殊效果": {
               "1": "Chỉ định một điểm; sau 1 hiệp trì hoãn, lấy điểm đó làm trung tâm tạo một [điểm kỳ dị] bán kính 7 ô. Toàn bộ kẻ địch trong khu vực chịu sát thương lực trường hủy diệt, đồng thời bắt buộc thực hiện một lần miễn trừ Sức mạnh cực khó. Thất bại sẽ bị [choáng] 2 hiệp; thành công cũng rơi vào [choáng] 1 hiệp.",
@@ -303,14 +303,14 @@
               "4": "Phạm vi [điểm kỳ dị] mở rộng lên 10 ô, đồng thời không còn trì hoãn khi phóng thích.",
               "5": "Sau khi [điểm kỳ dị] phát nổ, tại chỗ tạm thời để lại địa hình [không gian vỡ nát]; mọi sinh vật đi vào hoặc dừng lại trong đó đều liên tục chịu sát thương khi di chuyển."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Hiển hiện chân thực",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Giải trừ tư thái phàm nhân, hiển hiện bản chất chân thực của khái niệm trọng lực; sức mạnh khổng lồ bóp méo không gian xung quanh. Kế thừa và cực đại hóa toàn bộ hiệu quả của “Hiển hiện hư vô”.",
             "特殊效果": {
               "1": "Nhận lượng máu tạm thời gấp đôi, biến thân và kéo dài đến khi chiến đấu kết thúc. Nhận năng lực bay, miễn nhiễm mọi hiệu ứng cưỡng chế dịch chuyển và khống chế. Mọi đòn tấn công của bạn chuyển thành sát thương lực trường. Tự động hình thành một [trường trọng lực dị thường] bán kính 6 ô; kẻ địch đi vào hoặc bắt đầu lượt trong khu vực này bắt buộc thực hiện miễn trừ Sức mạnh, thất bại sẽ bị giảm một nửa tốc độ di chuyển và mọi kiểm định tấn công chịu bất lợi. Sát thương cuối cùng của bạn tăng 50%. Hai tư thế của “Chuyển đổi khái niệm” đồng thời có hiệu lực và hiệu quả tăng gấp đôi; mục tiêu bị giết không thể hồi sinh bằng thủ đoạn thông thường.",
@@ -322,8 +322,8 @@
         "觉醒二": [
           {
             "名称": "Hóa thân hư vô",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Trút bỏ lớp ngụy trang phàm nhân cuối cùng, hóa thân thành chính khái niệm trọng lực đang bước đi, giải phóng toàn bộ sức mạnh; không gian bị nén tới cực hạn phát ra tiếng rên rỉ quá tải, thậm chí nứt vỡ. Kế thừa toàn bộ hiệu quả của “Hiển hiện hư vô” và “Hóa thân chân thực”.",
             "特殊效果": {
               "1": "Hồi phục toàn bộ trạng thái và xóa mọi debuff, nhận lượng máu tạm thời gấp năm lần, biến thân và kéo dài đến khi chiến đấu kết thúc. Bạn nhận năng lực bay, mọi sát thương phải chịu giảm 80%, miễn nhiễm mọi hiệu ứng bất lợi, đồng thời mọi đòn tấn công của bạn chắc chắn trúng và gây chí mạng. Tự động hình thành [lĩnh vực tuyệt đối] bao phủ toàn bộ chiến trường; kẻ địch trong đó không thể dùng bất kỳ năng lực truyền tống hoặc dịch chuyển nào, mọi kiểm định miễn trừ đều chịu bất lợi, và khi bắt đầu mỗi hiệp sẽ chịu sát thương lực trường hủy diệt. Sự tồn tại của bạn tự thân đã là công kích.",
@@ -334,8 +334,8 @@
         "觉醒三": [
           {
             "名称": "Quy nhất",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Hợp nhất khái niệm bản thân với nền tảng hấp lực của vũ trụ, dẫn phát một lần sụp đổ và tái sinh ở tầng khái niệm. Đây là điểm tận cùng của trọng lực, cũng là điểm kỳ dị của vạn vật. Mọi tồn tại xung quanh sẽ bị phân giải và tái tụ ở cấp vật chất nền tảng.",
             "特殊效果": {
               "1": "Áp hiệu ứng [xóa bỏ nhân quả] lên toàn bộ kẻ địch trên chiến trường. Chúng bắt buộc thực hiện một lần miễn trừ Cảm nhận với DC cực cao. Kẻ thất bại sẽ bị xóa sổ hoàn toàn. Kẻ thành công cũng chịu sát thương chân thực bằng một nửa sinh mệnh tối đa của chúng. Kỹ năng này mỗi trận chiến chỉ có thể dùng một lần."

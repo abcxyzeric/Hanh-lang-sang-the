@@ -9,7 +9,7 @@
     "updatedAt": 1774845669074,
     "data": {
       "name": "Galahad",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới chợ vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Người chơi số một",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Người chơi số một",
       "customClassStyle": "Mọi thứ đều dựa vào lựa chọn của số mệnh. Kiếm súng biến hình sẽ ngẫu nhiên chuyển thành bốn dạng: pháo tích năng, súng máy, cưa máy và trảm đao. Pháo tích năng có tốc độ tấn công chậm nhưng sát thương cao; súng máy tấn công nhanh nhưng sát thương thấp; cưa máy có thể chồng dot và gây sát thương khổng lồ khi kết toán; trảm đao thông qua việc nhìn thấu đòn tấn công của địch để phản kích phòng thủ với uy lực lớn.",
       "customClassWeapon": "Kiếm súng biến hình",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Mở lựa chọn của số mệnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Thực hiện một lần phán định DC4 (tức tung 1d4). Dựa theo điểm số, kiếm súng biến hình sẽ chuyển sang hình thái tương ứng và nhận trạng thái kéo dài tới khi hành động của bản thân ở hiệp kế tiếp kết thúc. Toàn bộ kỹ năng đều liên kết với cơ chế này.",
             "特殊效果": {
               "1": "Tiến hành DC4 và nhận một trạng thái ngẫu nhiên kéo dài 1 hiệp: tung ra 1 nhận [Chế độ pháo tích năng], sát thương cuối cùng của đòn tấn công chủ động +50%; tung ra 2 nhận [Chế độ súng máy], sát thương giảm 50%, sau mỗi kỹ năng chủ động đánh thêm 1 đòn đánh thường; tung ra 3 nhận [Chế độ cưa máy], thời lượng trạng thái bất lợi bạn gây ra +1 hiệp; tung ra 4 nhận [Chế độ trảm đao], AC bản thân +1, khi đòn tấn công của địch không đánh trúng bạn, sát thương cuối cùng của đòn tấn công kế tiếp của bạn +30%.",
@@ -55,11 +55,11 @@
               "14": "Tiến hành DC4 và nhận một trạng thái ngẫu nhiên kéo dài 1 hiệp: tung ra 1 nhận [Chế độ pháo tích năng], sát thương cuối cùng của đòn tấn công chủ động +150%; tung ra 2 nhận [Chế độ súng máy], sát thương giảm 15%, sau mỗi kỹ năng chủ động đánh thêm 1 đòn đánh thường với hệ số sát thương 350%; tung ra 3 nhận [Chế độ cưa máy], thời lượng trạng thái bất lợi bạn gây ra +3 hiệp; tung ra 4 nhận [Chế độ trảm đao], AC bản thân +3, khi đòn tấn công của địch không đánh trúng bạn, sát thương cuối cùng của đòn tấn công kế tiếp của bạn +100%.",
               "15": "Tiến hành DC4 và nhận một trạng thái ngẫu nhiên kéo dài 1 hiệp: tung ra 1 nhận [Chế độ pháo tích năng], sát thương cuối cùng của đòn tấn công chủ động +180%; tung ra 2 nhận [Chế độ súng máy], sát thương giảm 15%, sau mỗi kỹ năng chủ động đánh thêm 1 đòn đánh thường với hệ số sát thương 400%; tung ra 3 nhận [Chế độ cưa máy], thời lượng trạng thái bất lợi bạn gây ra +4 hiệp; tung ra 4 nhận [Chế độ trảm đao], AC bản thân +4, khi đòn tấn công của địch không đánh trúng bạn, sát thương cuối cùng của đòn tấn công kế tiếp của bạn +120%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Lần này là gì đây?",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hả? Sao cậu lại nghĩ đây là kỹ năng cơ bản? Thật ra về sau chiêu này mới là thứ bá nhất đó!",
             "特殊效果": {
               "1": "[Pháo tích năng]: sát thương cuối cùng tăng (cấp người chơi x DC4)%, sau khi dùng cưỡng chế kết thúc hiệp. [Súng máy]: sát thương cuối cùng giảm 35%, gây [Dễ vỡ] 2 hiệp (sát thương phải chịu +15%). [Cưa máy]: gây 1 tầng [Chảy máu] kéo dài 2 hiệp (mỗi hiệp mất 2% sinh mệnh). [Trảm đao]: sau khi tấn công, tiến vào [Thu đao] 1 hiệp (AC+2, hiệp kế tiếp chắc chắn hành động cuối cùng).",
@@ -78,11 +78,11 @@
               "14": "[Pháo tích năng]: sát thương cuối cùng tăng (cấp người chơi x DC20)%, sau khi dùng cưỡng chế kết thúc hiệp. [Súng máy]: sát thương cuối cùng giảm 10%, trước tiên gây [Dễ vỡ] 2 hiệp (sát thương phải chịu +45%) rồi mới phán định sát thương. [Cưa máy]: gây 2 tầng [Chảy máu] kéo dài 3 hiệp (mỗi hiệp mất 8% sinh mệnh). [Trảm đao]: sau khi tấn công, tiến vào [Thu đao] 2 hiệp (AC+9, chắc chắn hành động cuối cùng trong hiệp).",
               "15": "[Pháo tích năng]: sát thương cuối cùng tăng (cấp người chơi x DC100)%, sau khi dùng cưỡng chế kết thúc hiệp. [Súng máy]: sát thương cuối cùng giảm 5%, trước tiên gây [Dễ vỡ] 2 hiệp (sát thương phải chịu +50%) rồi mới phán định sát thương. [Cưa máy]: gây 3 tầng [Chảy máu] kéo dài 3 hiệp (mỗi hiệp mất 8% sinh mệnh). [Trảm đao]: sau khi tấn công, tiến vào [Thu đao] 2 hiệp (AC+10, chắc chắn hành động cuối cùng trong hiệp)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Cuộc vui bắt đầu rồi!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ở mỗi trạng thái, hiệu quả kỹ năng sẽ khác nhau, hiểu chưa? Nào!",
             "特殊效果": {
               "1": "[Pháo tích năng]: mỗi trạng thái trên mục tiêu khiến sát thương cuối cùng của kỹ năng này tăng (cấp người chơi x DC6)%. [Súng máy]: sau khi phóng thích, đánh thêm 1 đòn đánh thường. [Cưa máy]: gây [Đau dữ dội] 1 hiệp (sát thương gây ra -15%). [Trảm đao]: gây [Mù mắt] 1 hiệp (trúng đòn -1).",
@@ -101,13 +101,13 @@
               "14": "[Pháo tích năng]: mỗi trạng thái trên mục tiêu khiến sát thương cuối cùng của kỹ năng này tăng (cấp người chơi x DC20)%, sau khi dùng cưỡng chế kết thúc hiệp. [Súng máy]: sau khi phóng thích, đánh thêm 4 đòn đánh thường. [Cưa máy]: gây [Đau dữ dội] 3 hiệp (sát thương gây ra -50%). [Trảm đao]: gây [Mù mắt] 3 hiệp (trúng đòn -5).",
               "15": "[Pháo tích năng]: mỗi trạng thái trên mục tiêu khiến sát thương cuối cùng của kỹ năng này tăng (cấp người chơi x DC100)%, sau khi dùng cưỡng chế kết thúc hiệp. [Súng máy]: sau khi phóng thích, đánh thêm 5 đòn đánh thường. [Cưa máy]: gây [Đau dữ dội] 3 hiệp (sát thương gây ra -50%). [Trảm đao]: gây [Mù mắt] 3 hiệp (trúng đòn -6 và không thể bạo kích)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Muốn nếm thử thứ này không?",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng pháo tích năng】Tiến hành pháo kích hủy diệt phạm vi lớn; sau khi dùng sẽ cưỡng chế kết thúc hiệp.",
             "特殊效果": {
               "1": "[Chế độ pháo tích năng] mới có thể dùng. Gây sát thương phạm vi lên tối đa 2 kẻ địch, sát thương cuối cùng tăng (cấp người chơi x DC4)%, sau khi dùng cưỡng chế kết thúc hiệp.",
@@ -126,11 +126,11 @@
               "14": "[Chế độ pháo tích năng] mới có thể dùng. Gây sát thương phạm vi lên tối đa 4 kẻ địch, sát thương cuối cùng tăng (cấp người chơi x DC12)%, sau khi dùng cưỡng chế kết thúc hiệp.",
               "15": "[Chế độ pháo tích năng] mới có thể dùng. Gây sát thương phạm vi lên tối đa 5 kẻ địch, bỏ qua 10% AC của chúng, sát thương cuối cùng tăng (cấp người chơi x DC20)%, sau khi dùng cưỡng chế kết thúc hiệp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Ratatatatata!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng súng máy】Quét bắn điên cuồng để áp chế hành động toàn trường.",
             "特殊效果": {
               "1": "[Chế độ súng máy] mới có thể dùng. Sát thương cuối cùng giảm 40%, sau khi tấn công xong, đánh thêm 1 đòn đánh thường vào tất cả kẻ địch trên sân; gây [Áp chế] 1 hiệp (số lần hành động mỗi hiệp -1).",
@@ -149,11 +149,11 @@
               "14": "[Chế độ súng máy] mới có thể dùng. Sát thương cuối cùng giảm 15%, sau khi tấn công xong, đánh thêm 1 đòn đánh thường với hệ số sát thương 300% vào tất cả kẻ địch trên sân; gây [Áp chế] 2 hiệp (số lần hành động mỗi hiệp -1).",
               "15": "[Chế độ súng máy] mới có thể dùng. Sát thương cuối cùng giảm 15%, sau khi tấn công xong, đánh thêm 1 đòn đánh thường với hệ số sát thương 400% vào tất cả kẻ địch trên sân, đòn đánh thêm lần này chắc chắn trúng; gây [Áp chế] 2 hiệp (số lần hành động mỗi hiệp -1) và khiến kiểm định Nhanh nhẹn của chúng -3."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Đây là cuộc thi cưa gỗ à?",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng cưa máy】Khiến máu mục tiêu tuôn như suối, đồng thời có thể kích nổ sát thương cao từ số hiệp chảy máu còn lại.",
             "特殊效果": {
               "1": "[Chế độ cưa máy] mới có thể dùng. Thêm 1 tầng [Máu chảy như suối] kéo dài 2 hiệp cho mục tiêu (khi hành động trừ 2% sinh mệnh). Nếu trên người địch có 3 tầng [Chảy máu] trở lên, kết toán 40% sát thương của số hiệp còn lại rồi xóa sạch.",
@@ -172,11 +172,11 @@
               "14": "[Chế độ cưa máy] mới có thể dùng. Thêm 2 tầng [Máu chảy như suối] kéo dài 3 hiệp cho mục tiêu (khi hành động trừ 7% sinh mệnh). Nếu trên người địch có 3 tầng [Chảy máu] trở lên, kết toán 100% sát thương của số hiệp còn lại rồi xóa sạch.",
               "15": "[Chế độ cưa máy] mới có thể dùng. Thêm 3 tầng [Máu chảy như suối] kéo dài 3 hiệp cho mục tiêu (khi hành động trừ 8% sinh mệnh). Nếu trên người địch có 3 tầng [Chảy máu] trở lên, kết toán 120% sát thương của số hiệp còn lại; sau khi kết toán không xóa sạch số tầng [Chảy máu] nữa mà giữ lại 1 tầng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Tôi thật sự hiểu rồi!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng trảm đao】Tiến vào trạng thái nhìn thấu, phản chế vô tình mọi đòn tấn công mà bạn né được.",
             "特殊效果": {
               "1": "[Chế độ trảm đao] mới có thể dùng. Sau khi tấn công, tiến vào [Nhìn thấu] 1 hiệp: khi đòn tấn công của địch không đánh trúng, lập tức phản kích kẻ tấn công một lần, sát thương cuối cùng của lần phản kích đó tăng (cấp người chơi x 6)%.",
@@ -195,13 +195,13 @@
               "14": "[Chế độ trảm đao] mới có thể dùng. Sau khi tấn công, tiến vào [Nhìn thấu] 3 hiệp: sát thương cuối cùng của phản kích tăng (cấp người chơi x 19)%.",
               "15": "[Chế độ trảm đao] mới có thể dùng. Sau khi tấn công, tiến vào [Nhìn thấu tuyệt đối] 4 hiệp: khi không trúng kích hoạt phản kích, không chỉ sát thương cuối cùng tăng (cấp người chơi x 25)%, mà còn cưỡng chế khiến kẻ tấn công [Choáng] 1 hiệp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Ăn một phát lớn của tôi!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng pháo tích năng】Trọng pháo nạp năng lượng, nghiền nát giáp của mục tiêu; sau khi dùng sẽ cưỡng chế kết thúc hiệp.",
             "特殊效果": {
               "1": "[Chế độ pháo tích năng] mới có thể dùng. Sau khi trúng đòn, gây 1 tầng trạng thái [Phá giáp] kéo dài 2 hiệp (sát thương phải chịu +20%, có thể chồng), sát thương cuối cùng tăng (cấp người chơi x DC6)%, sau khi dùng cưỡng chế kết thúc hiệp.",
@@ -215,11 +215,11 @@
               "9": "[Chế độ pháo tích năng] mới có thể dùng. Sau khi trúng đòn, gây 2 tầng trạng thái [Phá giáp] kéo dài 2 hiệp (sát thương phải chịu +25%, có thể chồng), sát thương cuối cùng tăng (cấp người chơi x DC12)%, sau khi dùng cưỡng chế kết thúc hiệp.",
               "10": "[Chế độ pháo tích năng] mới có thể dùng. Chắc chắn bạo kích. Sau khi trúng đòn, gây 3 tầng trạng thái [Phá giáp] kéo dài 2 hiệp (sát thương phải chịu +25%, có thể chồng), sát thương cuối cùng tăng (cấp người chơi x DC12)%, sau khi dùng cưỡng chế kết thúc hiệp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Cứ để đạn bay thêm một lát?",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng súng máy】Đánh dấu một mục tiêu ưu tiên; khi cả đội vây đánh, bạn cũng sẽ điên cuồng xả đạn bồi thêm.",
             "特殊效果": {
               "1": "[Chế độ súng máy] mới có thể dùng. Sát thương cuối cùng giảm 25%, tấn công đơn mục tiêu; trước đòn tấn công này, gây cho mục tiêu [Tập hỏa] 1 hiệp: trong thời gian đó, mỗi lần mục tiêu chịu sát thương, nó sẽ bị trừ thêm sát thương chân thực bằng cấp người chơi x 3.",
@@ -233,11 +233,11 @@
               "9": "[Chế độ súng máy] mới có thể dùng. Sát thương cuối cùng giảm 15%, tấn công đơn mục tiêu; trước đòn tấn công này, gây cho mục tiêu [Tập hỏa] 3 hiệp: trong thời gian đó, mỗi lần mục tiêu chịu sát thương, nó sẽ bị trừ thêm sát thương chân thực bằng cấp người chơi x 5.",
               "10": "[Chế độ súng máy] mới có thể dùng. Sát thương cuối cùng giảm 10%, tấn công đơn mục tiêu; trước đòn tấn công này, gây cho mục tiêu [Tập hỏa] 3 hiệp: trong thời gian đó, mỗi lần mục tiêu chịu sát thương, nó sẽ bị trừ thêm sát thương chân thực bằng cấp người chơi x 6."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Thế này mới gọi là máu chảy thành sông!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng cưa máy】Rè rè rè rè, lan truyền trạng thái chảy máu trên người mục tiêu như dịch bệnh.",
             "特殊效果": {
               "1": "[Chế độ cưa máy] mới có thể dùng. Tấn công đơn mục tiêu. Nếu mục tiêu có [Chảy máu], lây 50% số tầng của nó (làm tròn xuống) sang 1 kẻ địch xung quanh; khi lây lan, gây sát thương toàn phần tương đương kích nổ số tầng đó.",
@@ -251,11 +251,11 @@
               "9": "[Chế độ cưa máy] mới có thể dùng. Tấn công đơn mục tiêu. Nếu mục tiêu có [Chảy máu], sao chép 100% toàn bộ tầng [Chảy máu] trên người mục tiêu và lây sang 4 kẻ địch xung quanh; sát thương kích nổ do lây lan gây ra cuối cùng tăng 40%.",
               "10": "[Chế độ cưa máy] mới có thể dùng. Tấn công đơn mục tiêu. Nếu mục tiêu có [Chảy máu], lây 100% toàn bộ tầng [Chảy máu] trên người mục tiêu sang mọi kẻ địch xung quanh; sát thương nổ do lây lan gây ra cuối cùng tăng 50%, đồng thời hồi phục cho bản thân sinh mệnh bằng số tầng lây lan x 2%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Ngươi đang nhìn đi đâu vậy?",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng trảm đao】Một lời khiêu khích cực kỳ ngạo mạn, ép kẻ địch tấn công bạn để kích hoạt phản kích.",
             "特殊效果": {
               "1": "[Chế độ trảm đao] mới có thể dùng. Gây sát thương lên đơn mục tiêu và khiến mục tiêu nhận [Khiêu khích] 1 hiệp (chỉ có thể khóa bạn làm mục tiêu, kiểm định trúng đòn -1).",
@@ -269,13 +269,13 @@
               "9": "[Chế độ trảm đao] mới có thể dùng. Gây sát thương lên đơn mục tiêu và khiến mục tiêu nhận [Khiêu khích] 3 hiệp (chỉ có thể khóa bạn làm mục tiêu, kiểm định trúng đòn -3), bản thân nhận [Sáng tỏ] 2 hiệp (phản kích chắc chắn trúng và sát thương +35%).",
               "10": "[Chế độ trảm đao] mới có thể dùng. Gây sát thương lên tất cả kẻ địch trên sân và khiến mục tiêu nhận [Khiêu khích] 3 hiệp (chỉ có thể khóa bạn làm mục tiêu, kiểm định trúng đòn -3), bản thân nhận [Sáng tỏ] 2 hiệp (phản kích chắc chắn trúng, chắc chắn bạo kích và sát thương +35%)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Thứ này có thể bắn nát cả hành tinh!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng pháo tích năng】Chùm sáng đủ sức xuyên thủng cả hành tinh; kẻ địch ở ngưỡng máu nguy hiểm sẽ trực tiếp tan thành tro bụi. Cưỡng chế kết thúc hiệp.",
             "特殊效果": {
               "1": "[Chế độ pháo tích năng] mới có thể dùng. Tấn công phạm vi toàn trường, sát thương cuối cùng tăng (cấp người chơi x DC8)%. Đơn vị nhẹ có sinh mệnh thấp hơn 10% sẽ bị hành quyết trực tiếp; sau khi dùng cưỡng chế kết thúc hiệp.",
@@ -286,11 +286,11 @@
               "6": "[Chế độ pháo tích năng] mới có thể dùng. Tấn công phạm vi toàn trường, sát thương cuối cùng tăng (cấp người chơi x DC12)%. Đơn vị nhẹ hoặc trung bình nhẹ có sinh mệnh thấp hơn 22% sẽ bị hành quyết trực tiếp; sau khi dùng cưỡng chế kết thúc hiệp.",
               "7": "[Chế độ pháo tích năng] mới có thể dùng. Tấn công phạm vi toàn trường, sát thương cuối cùng tăng (cấp người chơi x DC20)%. Đơn vị nhẹ hoặc trung bình nhẹ có sinh mệnh thấp hơn 24% sẽ bị hành quyết trực tiếp; sau khi dùng cưỡng chế kết thúc hiệp."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Nghệ thuật vét sạch băng đạn!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng súng máy】Ép cạn mọi viên đạn trong một lần hành động, tạo màn đạn nghẹt thở và phá tan phòng ngự địch.",
             "特殊效果": {
               "1": "[Chế độ súng máy] mới có thể dùng. Tấn công đơn mục tiêu; sau khi trúng đòn, đánh thêm 1 đòn đánh thường với hệ số 300%, đồng thời gây 1 tầng [Phòng ngự sụp đổ] kéo dài 2 hiệp: AC-1, mỗi lần chịu tấn công sẽ tăng thêm một tầng [Phòng ngự sụp đổ].",
@@ -301,11 +301,11 @@
               "6": "[Chế độ súng máy] mới có thể dùng. Tấn công đơn mục tiêu; sau khi trúng đòn, đánh thêm 1 đòn đánh thường với hệ số 350%, đồng thời gây 1 tầng [Phòng ngự sụp đổ] kéo dài 2 hiệp: AC-2, mỗi lần chịu tấn công sẽ tăng thêm một tầng [Phòng ngự sụp đổ].",
               "7": "[Chế độ súng máy] mới có thể dùng. Tấn công đơn mục tiêu; sau khi trúng đòn, đánh thêm 1 đòn đánh thường với hệ số 400%, đồng thời gây 1 tầng [Phòng ngự sụp đổ] kéo dài 2 hiệp: AC-3, mỗi lần chịu tấn công sẽ tăng thêm một tầng [Phòng ngự sụp đổ]."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Nghe tiếng động cơ mê người này đi!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng cưa máy】Khởi động chế độ quá tải cưa xích; một nhát chém sẽ đẩy chảy máu tới cực hạn và kích hoạt vụ nổ hành quyết.",
             "特殊效果": {
               "1": "[Chế độ cưa máy] mới có thể dùng. Tấn công đơn mục tiêu; khi trúng đòn trực tiếp chồng 4 tầng [Chảy máu], đồng thời lập tức kích hoạt 60% sát thương kết toán của toàn bộ tầng chảy máu mà không xóa số tầng.",
@@ -316,11 +316,11 @@
               "6": "[Chế độ cưa máy] mới có thể dùng. Tấn công đơn mục tiêu; khi trúng đòn trực tiếp chồng đầy tầng (5 tầng) [Chảy máu], tỷ lệ kết toán tăng tới 110% mà không xóa số tầng.",
               "7": "[Chế độ cưa máy] mới có thể dùng. Tấn công đơn mục tiêu; khi trúng đòn trực tiếp chồng đầy tầng (5 tầng) [Chảy máu], tỷ lệ kết toán tăng tới 120% mà không xóa số tầng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Sơ hở của ngươi rõ quá rồi!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng trảm đao】Nhìn thấu khoảng hở trong động tác của kẻ địch, biến sai lầm của chúng thành một đòn chí mạng.",
             "特殊效果": {
               "1": "[Chế độ trảm đao] mới có thể dùng. Rút đao chém đơn mục tiêu, sát thương cuối cùng tăng (số lần né tránh trong trận này x 10)%, đồng thời khiến mục tiêu [Choáng] 1 hiệp.",
@@ -331,13 +331,13 @@
               "6": "[Chế độ trảm đao] mới có thể dùng. Rút đao chém đơn mục tiêu, sau khi trúng đòn chắc chắn bạo kích, sát thương cuối cùng tăng (số lần né tránh trong trận này x 30)%, đồng thời khiến mục tiêu [Choáng] 1 hiệp.",
               "7": "[Chế độ trảm đao] mới có thể dùng. Rút đao chém đơn mục tiêu, sau khi trúng đòn chắc chắn bạo kích, sát thương cuối cùng tăng (số lần né tránh trong trận này x 40)%, đồng thời khiến mục tiêu [Choáng] 1 hiệp."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Tạm biệt nhé, thế giới này!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng pháo tích năng】Khẩu pháo nén tối hậu đến chính người dùng cũng thấy sợ, dùng việc hạ sát mục tiêu để dẫn phát vụ nổ dây chuyền dữ dội. Cưỡng chế kết thúc hiệp.",
             "特殊效果": {
               "1": "[Chế độ pháo tích năng] mới có thể dùng. Đại chiêu tối hậu đơn mục tiêu, sát thương cuối cùng tăng (1/2 cấp người chơi + DC10)%. Nếu hạ sát mục tiêu, 50% sát thương tràn sẽ gây sát thương nổ lên toàn bộ kẻ địch; sau khi dùng cưỡng chế kết thúc hiệp.",
@@ -346,11 +346,11 @@
               "4": "[Chế độ pháo tích năng] mới có thể dùng. Đại chiêu tối hậu đơn mục tiêu, sát thương cuối cùng tăng (1/2 cấp người chơi + DC20)%. Nếu hạ sát mục tiêu, 70% sát thương tràn sẽ gây sát thương nổ lên toàn bộ kẻ địch; sau khi dùng cưỡng chế kết thúc hiệp.",
               "5": "[Chế độ pháo tích năng] mới có thể dùng. Đại chiêu tối hậu đơn mục tiêu, sát thương cuối cùng tăng (1/2 cấp người chơi + DC100)%. Nếu hạ sát mục tiêu, 100% lượng sát thương tràn sẽ gây sát thương nổ lên toàn bộ kẻ địch; sau khi dùng cưỡng chế kết thúc hiệp."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Không ai có thể đứng mà rời đi!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng súng máy】Hóa thân thành pháo đài cố định và trải ra tử địa màn đạn; bất kỳ kẻ địch nào dám hành động trong đó đều sẽ bị bắn không thương tiếc.",
             "特殊效果": {
               "1": "[Chế độ súng máy] mới có thể dùng. Gây một đòn tấn công lên toàn bộ kẻ địch, đồng thời gây cho chúng [Đánh dấu] kéo dài 2 hiệp: trước mỗi lần chúng tiến hành bất kỳ phán định hành động nào, bạn có 20% xác suất tự động đánh thêm 1 đòn đánh thường vào chúng.",
@@ -359,11 +359,11 @@
               "4": "[Chế độ súng máy] mới có thể dùng. Gây một đòn tấn công lên toàn bộ kẻ địch, đồng thời gây cho chúng [Đánh dấu] kéo dài 2 hiệp: trước mỗi lần chúng tiến hành bất kỳ phán định hành động nào, bạn có 50% xác suất tự động đánh thêm 1 đòn đánh thường vào chúng.",
               "5": "[Chế độ súng máy] mới có thể dùng. Bắn phá mạnh toàn trường, đồng thời gây cho chúng [Đánh dấu tối hậu] kéo dài 2 hiệp: trước mỗi lần chúng tiến hành bất kỳ phán định hành động nào, bạn đánh thêm 1 đòn đánh thường vào chúng; nếu đòn đánh thường đó trúng, trực tiếp cắt ngang mọi động tác của chúng."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Đau khổ là gia vị ngon nhất!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng cưa máy】Bữa tiệc cuồng hoan khát máu đến cực hạn, thanh toán một lần toàn bộ tội và phạt trên người kẻ địch (trạng thái bất lợi).",
             "特殊效果": {
               "1": "[Chế độ cưa máy] mới có thể dùng. Tấn công đơn mục tiêu. Mỗi trạng thái bất lợi trên người mục tiêu khiến sát thương cuối cùng của đòn tấn công này +30%, sau khi kết toán sẽ xóa sạch các trạng thái đó.",
@@ -372,11 +372,11 @@
               "4": "[Chế độ cưa máy] mới có thể dùng. Tấn công đơn mục tiêu. Mỗi trạng thái bất lợi trên người mục tiêu khiến sát thương cuối cùng của đòn tấn công này +45%, sau khi kết toán sẽ xóa sạch các trạng thái đó.",
               "5": "[Chế độ cưa máy] mới có thể dùng. Tấn công đơn mục tiêu. Mỗi trạng thái bất lợi trên người mục tiêu khiến sát thương cuối cùng của đòn tấn công này +50%, sau khi kết toán ra sát thương khổng lồ sẽ đặt lại thời lượng của các trạng thái đó về giá trị tối đa thay vì xóa sạch."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Ta đã nhìn thấu nhân quả!",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "【Chuyên dụng trảm đao】Nhát chém vượt qua không gian và lẽ thường; chỉ cần kẻ địch không đánh trúng, luật nhân quả sẽ trực tiếp chém nát chúng.",
             "特殊效果": {
               "1": "[Chế độ trảm đao] mới có thể dùng. Sau khi phát động, tiến vào [Nhân quả] 1 hiệp: mọi kiểm định tấn công nhắm vào bạn đều bị cưỡng chế bất lợi. Mỗi lần phán định thất bại, bạn gây cho kẻ đó một nhát chém không xét khoảng cách; nhát chém này có sát thương cuối cùng +60%.",
@@ -385,14 +385,14 @@
               "4": "[Chế độ trảm đao] mới có thể dùng. Sau khi phát động, tiến vào [Nhân quả] 1 hiệp: mọi kiểm định tấn công nhắm vào bạn đều bị cưỡng chế bất lợi. Mỗi lần phán định thất bại, bạn gây cho kẻ đó một nhát chém không xét khoảng cách; nhát chém này có sát thương cuối cùng +90%.",
               "5": "[Chế độ trảm đao] mới có thể dùng. Sau khi phát động, tiến vào [Nhân quả] 1 hiệp: đòn tấn công nhắm vào bạn chắc chắn thất bại (né tránh bảo hiểm). Mỗi lần phán định thất bại, bạn gây cho kẻ đó một nhát chém không xét khoảng cách; nhát chém này có sát thương cuối cùng +100% và gây [Câm lặng] 1 hiệp (không thể dùng kỹ năng không phải đánh thường)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Mã gian lận: lên lên xuống xuống trái phải trái phải BA!",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Phá vỡ logic tầng đáy của trò chơi; bạn nhận đặc quyền lựa chọn số mệnh và khiến mã lệnh phục vụ mình.",
             "特殊效果": {
               "1": "Gây một đòn định dạng cưỡng chế phong cách pixel lên toàn trường. Sau khi thức tỉnh, trong trận chiến này, mỗi lần dùng [Mở lựa chọn của số mệnh], bạn không còn tung D4 nữa mà được tự do chọn hình thái vũ khí muốn chuyển sang. Đồng thời, hiệu quả tăng ích cơ bản Tier1 của mọi hình thái được nhân đôi, và việc đổi vũ khí không còn tiêu hao hành động trong hiệp.",
@@ -404,8 +404,8 @@
         "觉醒二": [
           {
             "名称": "Xu tiếp mạng: INSERT COIN",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Trong thế giới ảo, chỉ cần còn xu, bạn sẽ vĩnh viễn không gặp GAME OVER.",
             "特殊效果": {
               "1": "Ném xu vào hư không để phát động đòn nổ tiền vàng toàn trường. Trong trận chiến này, nếu bạn chịu sát thương đủ gây chết, sinh mệnh sẽ bị khóa ở 1 và nhận [Vô địch] 1 hiệp. Khi hồi sinh được kích hoạt, toàn bộ bốn hình thái vũ khí sẽ lập tức đồng thời kích hoạt trạng thái buff [Mở lựa chọn của số mệnh] cấp tối đa, kéo dài tới hết phần còn lại của trận chiến, đồng thời hủy bỏ mọi ràng buộc bất lợi đi kèm từng hình thái như “giảm sát thương”, “cưỡng chế kết thúc hiệp”.",
@@ -416,8 +416,8 @@
         "觉醒三": [
           {
             "名称": "Cơn cuồng phá đảo: trận chiến BOSS cuối!",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Tuyệt kỹ tối hậu dung hợp bốn hình thái vũ khí, lao tới vinh quang phá đảo cuối cùng! (Sau khi dùng chắc chắn sẽ hét câu thoại “Bạn đã từng thấy Gatling phun lửa xanh chưa!!”)",
             "特殊效果": {
               "1": "Phán quyết tối hậu đơn mục tiêu, không xét pháp tắc! Sau khi khóa mục tiêu, tiến hành DC4 và ngẫu nhiên chọn 1 hiệu ứng để phát động: ① Cưa máy xé nát: gây 5 tầng [Chảy máu] và lập tức kết toán sát thương chân thực toàn phần của 1 hiệp; ② Súng máy quét bắn: kẻ địch nhận trạng thái [Áp chế tối hậu] 3 hiệp (không thể dùng kỹ năng, đồng thời sát thương -99%); ③ Trảm đao phá bình minh: nhận trạng thái [Tôi cũng thích, cả mọi người nữa] 3 hiệp (né tránh mọi đòn tấn công, mỗi lần né tránh tiến hành một nhát phản kích với hệ số sát thương bằng cấp người chơi x 10 + 500); ④ Pháo tích năng nổ sao: kích nổ hạt nhân trong cơ thể mục tiêu, kèm sát thương bộc phát (10 + cấp người chơi x DC100)%, sau khi trúng đòn lập tức kết thúc hiệp. Sau khi dùng xong, bạn nhận hào quang [Người phá đảo]; trong trận chiến này, toàn bộ phe mình có lợi thế miễn trừ và xúc xắc sát thương khóa ở giá trị lớn nhất."
@@ -431,9 +431,9 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Nghiện cược",
+        "Nghiện Cờ Bạc",
         "Nói nhiều",
-        "Mềm lòng"
+        "Mềm Lòng"
       ],
       "customTraits": [
         {

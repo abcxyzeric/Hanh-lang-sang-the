@@ -16,13 +16,13 @@
       "Bộc phát",
       "Đơn mục tiêu"
     ],
-    "likes": 7,
+    "likes": 8,
     "liked": false,
-    "downloads": 56,
+    "downloads": 161,
     "status": "published",
     "createdAt": "2026-04-14 05:57:01",
-    "updatedAt": "2026-05-25 11:46:46",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 14:02:08",
+    "lastLikedAt": "2026-11-17 09:41:03",
     "presetData": {
       "name": "",
       "class": "Kỵ Sĩ Lang Thang",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/f83a07aa-aa0d-4985-8058-3f45c39d784f/file"
+    "downloadUrl": "/api/presets/f83a07aa-aa0d-4985-8058-3f45c39d784f/file",
+    "lastDownloadedAt": "2026-11-23 18:46:46",
+    "activityAt": "2026-11-23 18:46:46"
   }
 }

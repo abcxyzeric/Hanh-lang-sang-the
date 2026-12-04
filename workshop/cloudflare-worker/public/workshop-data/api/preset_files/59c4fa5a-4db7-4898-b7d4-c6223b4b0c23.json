@@ -9,7 +9,7 @@
     "updatedAt": 1773900454783,
     "data": {
       "name": "Firefly",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Hạ tầng chợ vách Cảng Hoàn Uyên · Bờ biển ngoại vi",
       "class": "Kỵ Binh Tinh Hỏa",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Kỵ Binh Tinh Hỏa",
       "customClassStyle": "Sau khi biến thân, giai đoạn một của SAM là bộc phát sức mạnh, giai đoạn hai là hủy thương cơ động cao.",
       "customClassWeapon": "Cơ giáp SAM · Đại kiếm liệt diễm",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "SAM · Khởi động",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Triệu hồi và nạp cơ giáp SAM, chuyển từ hình thái người sang hình thái cơ giáp liệt diễm, thay đổi toàn diện thuộc tính chiến đấu và bộ kỹ năng.",
             "特殊效果": {
               "1": "Tiêu hao 1 hiệp để nạp cơ giáp SAM, tiến vào hình thái cơ giáp liệt diễm: kiểm định Sức mạnh +2, kiểm định Thể chất +2, AC+3, HP tối đa +20%, sát thương vật lý cuối cùng tăng 30%, nhưng kiểm định Nhanh nhẹn -2. Duy trì tới khi chủ động giải trừ hoặc HP về 0.",
@@ -55,11 +55,11 @@
               "14": "Nạp không còn tiêu hao hiệp (động tác bổ sung), tiến vào hình thái cơ giáp liệt diễm: kiểm định Sức mạnh +6, kiểm định Thể chất +5, AC+10, HP tối đa +60%, sát thương vật lý cuối cùng tăng 80%, sát thương lửa kèm theo +40%, giảm sát thương vật lý và lửa +30%. Duy trì tới khi chủ động giải trừ hoặc HP về 0.",
               "15": "Nạp không còn tiêu hao hiệp (động tác bổ sung), tiến vào hình thái cơ giáp liệt diễm: kiểm định Sức mạnh +8, kiểm định Thể chất +6, AC+12, HP tối đa +80%, sát thương vật lý cuối cùng tăng 100%, sát thương lửa kèm theo +50%, giảm sát thương vật lý và lửa +40%, mọi đòn tấn công kèm hiệu ứng phá vỡ (bỏ qua 10% giáp của mục tiêu). Duy trì tới khi chủ động giải trừ hoặc HP về 0."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Xung phong liệt diễm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Bộ đẩy cơ giáp xuất lực tối đa, hóa thành một ngôi sao băng lửa lao vào mục tiêu, gây sát thương hỗn hợp vật lý và lửa. Chỉ dùng được trong hình thái cơ giáp.",
             "特殊效果": {
               "1": "Kỹ năng này giảm ngưỡng bạo kích 3, phát động cú xung phong va chạm vào một mục tiêu trong 40 mét, hệ số kỹ năng +4 lần, gây 150% sát thương hỗn hợp vật lý và lửa, sau khi trúng khiến AC mục tiêu -1 kéo dài 2 hiệp.",
@@ -78,11 +78,11 @@
               "14": "Kỹ năng này giảm ngưỡng bạo kích 8, phát động cú xung phong va chạm vào một mục tiêu trong 140 mét, hệ số kỹ năng +13 lần, gây 660% sát thương hỗn hợp vật lý và lửa, sau khi trúng khiến AC mục tiêu -7 kéo dài 3 hiệp, những kẻ địch khác trên đường xung phong chịu 85% sát thương lan, sau khi trúng mục tiêu chính thì kèm 3 hiệp bỏng cháy (mỗi hiệp gây sát thương lửa duy trì bằng 2% HP của chính mục tiêu).",
               "15": "Kỹ năng này giảm ngưỡng bạo kích 10, phát động cú xung phong va chạm vào một mục tiêu trong 200 mét, hệ số kỹ năng +16 lần, gây 900% sát thương hỗn hợp vật lý và lửa, sau khi trúng khiến AC mục tiêu -10 kéo dài 3 hiệp, sau khi dùng nhận 1 giây bá thể; những kẻ địch khác trên đường xung phong chịu 100% sát thương lan, sau khi trúng mục tiêu chính thì kèm 3 hiệp bỏng cháy (mỗi hiệp gây sát thương lửa duy trì bằng 3% HP của chính mục tiêu), nếu mục tiêu đang ở trạng thái bỏng cháy thì sát thương lần này tăng thêm 200%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Khiên tro tàn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Hệ thống phòng ngự của cơ giáp SAM được kích hoạt, dùng năng lượng tro tàn đang cháy tạo thành trường lực bảo vệ trên bề mặt cơ thể, hấp thu sát thương và phản kích khi vỡ.",
             "特殊效果": {
               "1": "Sau khi kích hoạt, nhận một khiên lửa tương đương 10% HP tối đa của bản thân; khi khiên tồn tại, giảm sát thương vật lý +15%, giảm sát thương lửa +15%, kéo dài 3 hiệp. Khi khiên bị phá vỡ, gây sát thương lửa bằng 50% tổng lượng khiên lên kẻ địch trong phạm vi 10 mét.",
@@ -101,22 +101,22 @@
               "14": "Sau khi kích hoạt, nhận một khiên lửa tương đương 30% HP tối đa của bản thân; khi khiên tồn tại, giảm sát thương vật lý +50%, giảm sát thương lửa +50%, AC+7, kéo dài 6 hiệp. Khi khiên bị phá vỡ, gây sát thương lửa bằng 120% tổng lượng khiên lên kẻ địch trong phạm vi 30 mét và kèm 3 hiệp bỏng cháy, đồng thời bản thân hồi 10% HP tối đa.",
               "15": "Sau khi kích hoạt, nhận một khiên lửa tương đương 40% HP tối đa của bản thân; khi khiên tồn tại, giảm sát thương vật lý +60%, giảm sát thương lửa +60%, AC+10, giảm sát thương ma pháp +30%, kéo dài vĩnh viễn (không tự nhiên biến mất, chỉ biến mất sau khi bị phá vỡ) hiệp. Khi khiên bị phá vỡ, gây sát thương lửa bằng 150% tổng lượng khiên lên kẻ địch trong phạm vi 40 mét và kèm 3 hiệp bỏng cháy, đồng thời bản thân hồi 15% HP tối đa; sau khi khiên vỡ, 5 hiệp sau tự động tái tạo."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Cường hóa phá vỡ",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Lý niệm chiến thuật cốt lõi của cơ giáp SAM là phá vỡ hệ thống phòng ngự của kẻ địch. Mỗi lần tấn công đều làm tan rã giáp và kháng tính của mục tiêu, mở đường cho đòn đánh tiếp theo.",
             "特殊效果": {
               "1": "Bắt buộc thêm vào thanh buff, dùng lặp lại không có hiệu lực. Trong hình thái cơ giáp, mọi đòn tấn công đều kèm hiệu ứng phá vỡ: mỗi lần trúng đích khiến giảm sát thương vật lý của mục tiêu -3%, kháng lửa -3%, có thể cộng dồn, một mục tiêu tối đa 5 tầng, thời gian duy trì buff là vĩnh viễn."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Chém lửa rực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giơ cao đại kiếm liệt diễm của cơ giáp SAM, tụ toàn bộ nhiệt năng lò tâm rồi bổ xuống một đòn hủy diệt, để lại vùng đất cháy âm ỉ tại vết chém.",
             "特殊效果": {
               "1": "Kỹ năng này giảm ngưỡng bạo kích 4, toàn lực bổ xuống một mục tiêu, hệ số kỹ năng +5 lần, gây 200% sát thương hỗn hợp vật lý và lửa; điểm rơi của nhát chém tạo vùng đất cháy 10 mét, kéo dài 2 hiệp. Kẻ địch bước vào vùng đất cháy mỗi hiệp chịu sát thương lửa bằng 1% HP của chính nó.",
@@ -135,22 +135,22 @@
               "14": "Kỹ năng này giảm ngưỡng bạo kích 9, toàn lực bổ xuống một mục tiêu, hệ số kỹ năng +14 lần, gây 830% sát thương hỗn hợp vật lý và lửa; điểm rơi của nhát chém tạo vùng đất cháy 30 mét, kéo dài 3 hiệp. Kẻ địch bước vào vùng đất cháy mỗi hiệp chịu sát thương lửa bằng 3% HP của chính nó và bị giảm tốc 45%; nếu mục tiêu đã có tầng phá vỡ, sát thương lần này tăng thêm (số tầng phá vỡ ×70%).",
               "15": "Kỹ năng này giảm ngưỡng bạo kích 12, toàn lực bổ xuống một mục tiêu, hệ số kỹ năng +18 lần, gây 1200% sát thương hỗn hợp vật lý và lửa; điểm rơi của nhát chém tạo vùng đất cháy 40 mét, kéo dài 5 hiệp. Kẻ địch bước vào vùng đất cháy mỗi hiệp chịu sát thương lửa bằng 5% HP của chính nó và bị giảm tốc 50%; nếu mục tiêu đã có tầng phá vỡ, sát thương lần này tăng thêm (số tầng phá vỡ ×100%); mục tiêu đủ tầng phá vỡ khi chịu sát thương từ kỹ năng này sẽ bị bỏ qua toàn bộ giảm sát thương và kháng tính."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Quá tải lò tâm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cưỡng ép nâng công suất lò tâm của cơ giáp SAM tới ngưỡng nguy hiểm, dùng hao tổn thân máy để đổi lấy sức chiến đấu cực hạn trong thời gian ngắn.",
             "特殊效果": {
               "1": "Bắt buộc thêm vào thanh buff, dùng lặp lại không có hiệu lực. Trong hình thái cơ giáp có thể kích hoạt: toàn bộ sát thương lửa +30%, kiểm định tấn công +2, nhưng mỗi hiệp mất 2% HP tối đa của bản thân. Thời gian duy trì buff là vĩnh viễn (tới khi giải trừ hình thái cơ giáp hoặc chủ động tắt)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Màn đạn thiêu cạn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cơ giáp SAM mở toàn bộ điểm treo hỏa lực, trút màn đạn nóng rực dày đặc vào khu vực hình quạt phía trước, biến mọi thứ thành tro.",
             "特殊效果": {
               "1": "Kỹ năng này giảm ngưỡng bạo kích 5, bắn liên tục 6 lần vào mọi kẻ địch trong khu vực hình quạt 30 mét phía trước; mỗi phát bắn có hệ số kỹ năng +3 lần, mỗi phát gây 80% sát thương hỗn hợp vật lý và lửa, kiểm định tấn công có lợi thế, sau khi trúng, mỗi phát cộng dồn 1 tầng bỏng cháy (mỗi hiệp mục tiêu chịu sát thương lửa duy trì bằng 0.5% HP của chính nó, có thể cộng dồn), kéo dài 2 hiệp.",
@@ -164,20 +164,20 @@
               "9": "Kỹ năng này giảm ngưỡng bạo kích 8, bắn liên tục 8 lần vào mọi kẻ địch trong khu vực hình quạt 50 mét phía trước; mỗi phát bắn có hệ số kỹ năng +7 lần, mỗi phát gây 180% sát thương hỗn hợp vật lý và lửa, kiểm định tấn công có lợi thế, xúc xắc sát thương lấy giá trị tối đa, sau khi trúng, mỗi phát cộng dồn 1 tầng bỏng cháy (mỗi hiệp mục tiêu chịu sát thương lửa duy trì bằng 1.5% HP của chính nó, có thể cộng dồn), kéo dài 3 hiệp.",
               "10": "Kỹ năng này giảm ngưỡng bạo kích 10, bắn liên tục 10 lần vào mọi kẻ địch trong khu vực hình quạt 60 mét phía trước; mỗi phát bắn có hệ số kỹ năng +8 lần, mỗi phát gây 220% sát thương hỗn hợp vật lý và lửa, kiểm định tấn công có lợi thế, xúc xắc sát thương lấy giá trị tối đa, bỏ qua giảm sát thương và kháng tính của mục tiêu, sau khi trúng, mỗi phát cộng dồn 1 tầng bỏng cháy (mỗi hiệp mục tiêu chịu sát thương lửa duy trì bằng 2% HP của chính nó, có thể cộng dồn), kéo dài 3 hiệp; khi số tầng bỏng cháy đạt 5 sẽ gây bạo cháy, gây sát thương lửa bằng 10% HP đã mất của mục tiêu lên mục tiêu và kẻ địch quanh 15 mét."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Thân thể Thiết Huỳnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Mối liên kết sâu giữa Firefly và SAM: khi ý chí sinh tồn của người lái đủ mãnh liệt, cơ giáp sẽ đáp lại tiếng gọi của cô theo cách vượt quá giới hạn thiết kế, bộc phát bản năng phòng ngự cuối cùng khi cận kề cái chết.",
             "特殊效果": {
               "1": "Bắt buộc thêm vào thanh buff, dùng lặp lại không có hiệu lực. Trong hình thái cơ giáp, khi HP giảm xuống dưới 20% sẽ tự động kích hoạt: miễn nhiễm sát thương chí tử lần này, HP khóa ở 1, nhận 3 giây vô địch; trong thời gian này sát thương cuối cùng vật lý và lửa tăng 50%. Mỗi trận chiến chỉ kích hoạt một lần. Thời gian duy trì buff là vĩnh viễn."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Chém đẩy tiến",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lợi dụng bộc phát tức thời từ bộ đẩy sau lưng cơ giáp, hoàn thành nhiều đoạn dịch chuyển chém tốc độ cao trong thời gian cực ngắn; mỗi nhát đao đều kéo theo vệt lửa từ bộ đẩy.",
             "特殊效果": {
               "1": "Kỹ năng này giảm ngưỡng bạo kích 4, thực hiện 3 lần chém dịch chuyển tốc độ cao vào mục tiêu trong 30 mét; mỗi nhát chém có hệ số kỹ năng +4 lần, mỗi nhát gây 120% sát thương vật lý. Sau mỗi nhát chém, lập tức dịch chuyển tới một hướng khác quanh mục tiêu, khiến mục tiêu không thể khóa định bản thân; trong thời gian chém nhận lợi thế né tránh.",
@@ -191,13 +191,13 @@
               "9": "Kỹ năng này giảm ngưỡng bạo kích 7, thực hiện 4 lần chém dịch chuyển tốc độ cao vào mục tiêu trong 60 mét; mỗi nhát chém có hệ số kỹ năng +8 lần, mỗi nhát gây 280% sát thương hỗn hợp vật lý và lửa. Sau mỗi nhát chém, lập tức dịch chuyển tới một hướng khác quanh mục tiêu, khiến mục tiêu không thể khóa định bản thân; trong thời gian chém nhận lợi thế né tránh, nhát cuối kèm 2 hiệp choáng.",
               "10": "Kỹ năng này giảm ngưỡng bạo kích 10, thực hiện 6 lần chém dịch chuyển tốc độ cao vào mục tiêu trong 80 mét; mỗi nhát chém có hệ số kỹ năng +10 lần, mỗi nhát gây 350% sát thương hỗn hợp vật lý và lửa. Sau mỗi nhát chém, lập tức dịch chuyển tới một hướng khác quanh mục tiêu, khiến mục tiêu không thể khóa định bản thân; trong thời gian chém nhận lợi thế né tránh và miễn nhiễm mọi hiệu ứng khống chế, nhát cuối kèm 2 hiệp choáng; nếu mục tiêu đang bị bỏng cháy, mỗi tầng bỏng cháy khiến mỗi nhát chém tăng thêm 30% sát thương."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Thiêu đốt sinh mệnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thân thể Firefly vốn là vật chứa không hoàn chỉnh sau cải tạo, tuổi thọ còn lại như ngọn nến trước gió. Khi cô chủ động đốt lên ngọn lửa sinh mệnh của mình, ánh nến yếu ớt ấy trong khoảnh khắc hóa thành liệt diễm nuốt chửng mọi thứ - lấy mạng sống làm củi, đổi lấy sức mạnh vượt giới hạn.",
             "特殊效果": {
               "1": "Tiêu hao 15% HP hiện tại của bản thân, nhận trạng thái thiêu đốt trong 3 hiệp: toàn bộ sát thương cuối cùng tăng 80%, ngưỡng bạo kích giảm 5, kiểm định tấn công +3, mọi hệ số kỹ năng ×1.3. Sau khi trạng thái thiêu đốt kết thúc rơi vào 1 hiệp suy yếu (mọi kiểm định -2).",
@@ -208,11 +208,11 @@
               "6": "Tiêu hao 15% HP hiện tại của bản thân, nhận trạng thái thiêu đốt trong 4 hiệp: toàn bộ sát thương cuối cùng tăng 150%, ngưỡng bạo kích giảm 7, kiểm định tấn công +5, mọi hệ số kỹ năng ×1.4, tấn công trúng hồi 1% HP tối đa của bản thân. Sau khi trạng thái thiêu đốt kết thúc rơi vào 1 hiệp suy yếu (mọi kiểm định -1).",
               "7": "Tiêu hao 12% HP hiện tại của bản thân, nhận trạng thái thiêu đốt trong 4 hiệp: toàn bộ sát thương cuối cùng tăng 180%, ngưỡng bạo kích giảm 8, kiểm định tấn công +5, mọi hệ số kỹ năng ×1.5, tấn công trúng hồi 2% HP tối đa của bản thân. Sau khi trạng thái thiêu đốt kết thúc không còn rơi vào suy yếu."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Giấc mơ của đom đóm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cộng hưởng sâu nhất giữa Firefly và SAM: trên chiến trường, cô thoáng nhớ lại những giấc mơ dịu dàng về bầu trời sao và đom đóm. Ký ức dịu dàng ấy ngược lại trở thành sức chữa lành mạnh nhất, tu sửa mọi thương tích của cơ giáp và người lái.",
             "特殊效果": {
               "1": "Lập tức hồi 20% HP tối đa của bản thân, xóa mọi trạng thái xấu của bản thân (trúng độc, bỏng cháy, chảy máu, suy yếu, sợ hãi, v.v.), đồng thời nhận hiệu quả tái sinh trong 2 hiệp (mỗi hiệp hồi 5% HP tối đa).",
@@ -223,11 +223,11 @@
               "6": "Lập tức hồi 35% HP tối đa của bản thân, xóa mọi trạng thái xấu của bản thân, đồng thời nhận hiệu quả tái sinh trong 3 hiệp (mỗi hiệp hồi 8% HP tối đa), đồng thời nhận 2 hiệp miễn khống chế, Khiên tro tàn lập tức tái tạo.",
               "7": "Lập tức hồi 40% HP tối đa của bản thân, xóa mọi trạng thái xấu của bản thân, đồng thời nhận hiệu quả tái sinh trong 3 hiệp (mỗi hiệp hồi 10% HP tối đa), đồng thời nhận 2 hiệp miễn khống chế, Khiên tro tàn lập tức tái tạo; trong thời gian tái sinh, sát thương phải chịu giảm 30%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Cộng hưởng tinh hạch",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Mảnh Stellaron còn sót trong cơ thể Firefly cộng hưởng với lò tâm của SAM, giải phóng xung năng lượng vượt ngoài quy luật vật lý thông thường, bóp méo hằng số vật lý của không gian xung quanh trong thời gian ngắn, khiến mọi phòng ngự trở nên vô nghĩa.",
             "特殊效果": {
               "1": "Giải phóng xung tinh hạch, khiến giảm sát thương vật lý, giảm sát thương ma pháp và kháng lửa của mọi kẻ địch trong phạm vi 50 mét đều giảm 30%, AC-3, kéo dài 2 hiệp. Kẻ địch bị xung đánh trúng nhận [dấu cộng hưởng]; khi kẻ địch bị đánh dấu chịu sát thương lửa, phải chịu thêm 30% sát thương.",
@@ -238,13 +238,13 @@
               "6": "Giải phóng xung tinh hạch, khiến giảm sát thương vật lý, giảm sát thương ma pháp và kháng lửa của mọi kẻ địch trong phạm vi 90 mét đều giảm 45%, AC-6, kéo dài 3 hiệp. Kẻ địch bị xung đánh trúng nhận [dấu cộng hưởng]; khi kẻ địch bị đánh dấu chịu sát thương lửa, phải chịu thêm 55% sát thương, đồng thời không thể nhận bất kỳ buff tăng ích nào.",
               "7": "Giải phóng xung tinh hạch, khiến giảm sát thương vật lý, giảm sát thương ma pháp và kháng lửa của mọi kẻ địch trong phạm vi 120 mét đều giảm 50%, AC-8, kéo dài 4 hiệp. Kẻ địch bị xung đánh trúng nhận [dấu cộng hưởng]; khi kẻ địch bị đánh dấu chịu sát thương lửa, phải chịu thêm 60% sát thương, đồng thời không thể nhận bất kỳ buff tăng ích nào; trong thời gian bị đánh dấu, hiệu quả trị liệu phải chịu giảm 50%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Thiêu đốt hoàn toàn · Bướm hoàng tuyền",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cơ giáp SAM tiến vào trạng thái quá tải cuối cùng, sau lưng mở ra đôi cánh huỳnh quang kết tụ từ năng lượng lửa thuần túy. Đây không phải cấu tạo cơ giới, mà là ánh sáng Firefly nở rộ khi thiêu đốt sinh mệnh của mình - như đom đóm phóng ra ánh sáng chói lọi nhất ở khoảnh khắc cuối đời. Trong hình thái này, mọi bộ giới hạn của cơ giáp bị giải trừ, mỗi lần tấn công đều đi kèm sự hao mòn sinh mệnh.",
             "特殊效果": {
               "1": "Tiêu hao 20% HP tối đa của bản thân, SAM tiến vào hình thái giai đoạn hai [cánh huỳnh quang], kéo dài 3 hiệp: toàn bộ sát thương cuối cùng tăng 200%, ngưỡng bạo kích giảm 8, kiểm định tấn công +5, AC+8, tốc độ di chuyển tăng gấp đôi, mọi đòn tấn công kèm sát thương chuẩn chiếm 20% tổng sát thương (bỏ qua mọi giảm sát thương và kháng tính), mỗi hiệp mất 5% HP tối đa của bản thân. Sau khi hình thái kết thúc, cưỡng chế rời khỏi cơ giáp, rơi vào 2 hiệp suy yếu.",
@@ -253,11 +253,11 @@
               "4": "Tiêu hao 15% HP tối đa của bản thân, SAM tiến vào hình thái giai đoạn hai [cánh huỳnh quang], kéo dài 4 hiệp: toàn bộ sát thương cuối cùng tăng 300%, ngưỡng bạo kích giảm 10, kiểm định tấn công +6, AC+12, tốc độ di chuyển tăng gấp đôi, mọi đòn tấn công kèm sát thương chuẩn chiếm 28% tổng sát thương, mỗi hiệp mất 3% HP tối đa của bản thân. Sau khi hình thái kết thúc, cưỡng chế rời khỏi cơ giáp, rơi vào 1 hiệp suy yếu.",
               "5": "Tiêu hao 10% HP tối đa của bản thân, SAM tiến vào hình thái giai đoạn hai [cánh huỳnh quang], kéo dài 5 hiệp: toàn bộ sát thương cuối cùng tăng 400%, ngưỡng bạo kích giảm 12, kiểm định tấn công +8, AC+15, tốc độ di chuyển tăng gấp ba, mọi đòn tấn công kèm sát thương chuẩn chiếm 35% tổng sát thương, mỗi hiệp mất 2% HP tối đa của bản thân, tấn công trúng hồi 3% HP tối đa của bản thân. Sau khi hình thái kết thúc, cưỡng chế rời khỏi cơ giáp, nhưng không còn rơi vào suy yếu."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Lửa cuối · Sao băng rơi",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đòn tấn công tối thượng trong hình thái cánh huỳnh quang. Firefly lái SAM xông lên không trung, tụ toàn bộ năng lượng còn lại lên đại kiếm liệt diễm, hóa thành một ngôi sao băng cháy rực rơi xuống, dùng sức mạnh như thiên thạch va chạm để oanh kích mặt đất. Sau đòn này, ánh sáng của đom đóm sẽ tạm thời tắt. Chỉ dùng được trong hình thái cánh huỳnh quang.",
             "特殊效果": {
               "1": "Sau khi xông lên độ cao 200 mét, lao bổ xuống, gây 1800% sát thương hỗn hợp vật lý và lửa lên mọi kẻ địch trong phạm vi 50 mét tại điểm rơi; hệ số kỹ năng +15 lần. Đòn này chắc chắn bạo kích, bỏ qua toàn bộ giảm sát thương và kháng tính của mục tiêu; sau khi trúng, khiến mọi kẻ địch trong phạm vi choáng 2 hiệp. Điểm rơi tạo hố thiên thạch liệt diễm kéo dài 3 hiệp (mỗi hiệp gây sát thương lửa bằng 3% HP của chính kẻ địch trong phạm vi). Sau khi dùng, lập tức kết thúc hình thái cánh huỳnh quang.",
@@ -266,11 +266,11 @@
               "4": "Sau khi xông lên độ cao 500 mét, lao bổ xuống, gây 3500% sát thương hỗn hợp vật lý và lửa lên mọi kẻ địch trong phạm vi 80 mét tại điểm rơi; hệ số kỹ năng +25 lần. Đòn này chắc chắn bạo kích, bỏ qua toàn bộ giảm sát thương và kháng tính của mục tiêu; sau khi trúng, khiến mọi kẻ địch trong phạm vi choáng 3 hiệp và kèm 5 tầng bỏng cháy. Điểm rơi tạo hố thiên thạch liệt diễm kéo dài 5 hiệp (mỗi hiệp gây sát thương lửa bằng 5% HP của chính kẻ địch trong phạm vi). Sau khi dùng, lập tức kết thúc hình thái cánh huỳnh quang.",
               "5": "Sau khi xông lên độ cao 800 mét, lao bổ xuống, gây 5000% sát thương hỗn hợp vật lý và lửa lên mọi kẻ địch trong phạm vi 100 mét tại điểm rơi; hệ số kỹ năng +30 lần. Đòn này chắc chắn bạo kích, bỏ qua toàn bộ giảm sát thương và kháng tính của mục tiêu; sau khi trúng, khiến mọi kẻ địch trong phạm vi choáng 3 hiệp và kèm 10 tầng bỏng cháy. Điểm rơi tạo hố thiên thạch liệt diễm kéo dài 5 hiệp (mỗi hiệp gây sát thương lửa bằng 8% HP của chính kẻ địch trong phạm vi), nếu HP mục tiêu thấp hơn 15% thì trực tiếp chém chết. Sau khi dùng, lập tức kết thúc hình thái cánh huỳnh quang."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Bước nhảy liên sao",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chức năng du hành liên sao của cơ giáp SAM, dùng năng lực vặn xoắn không gian của mảnh Stellaron để truyền tống tầm xa.",
             "特殊效果": {
               "1": "Kỹ năng này không có hồi chiêu; kích hoạt động cơ bước nhảy không gian của SAM, truyền tống tới bất kỳ nơi nào trong phạm vi 5000 mét, bỏ qua địa hình khó, sau khi truyền tống nhận 1 hiệp ẩn nấp (kẻ địch không thể chủ động phát hiện).",
@@ -279,14 +279,14 @@
               "4": "Kỹ năng này không có hồi chiêu; kích hoạt động cơ bước nhảy không gian của SAM, truyền tống tới bất kỳ nơi nào trong phạm vi 20000 mét, bỏ qua địa hình khó, sau khi truyền tống nhận 1 hiệp ẩn nấp, có thể mang theo 3 đơn vị đồng minh cùng truyền tống.",
               "5": "Kỹ năng này không có hồi chiêu; kích hoạt động cơ bước nhảy không gian của SAM, truyền tống tới bất kỳ nơi nào trong phạm vi 50000 mét, bỏ qua địa hình khó, sau khi truyền tống nhận 2 hiệp ẩn nấp, có thể mang theo 5 đơn vị đồng minh cùng truyền tống; điểm rơi truyền tống tạo chấn động không gian, gây choáng 1 hiệp lên kẻ địch quanh 20 mét."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Ánh đom đóm không tắt",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Dù tuổi thọ gần cạn, dù thân thể đã đầy thương tích, Firefly vẫn chọn đứng dậy. Đây không phải kỹ năng, mà là hiện thân của chính ý chí. Khi ngọn lửa sinh mệnh sắp tắt, mảnh Stellaron trong cơ thể cô cảm ứng được ý chí bất khuất ấy, dung hợp hoàn toàn linh hồn cô với SAM - giữa người và cơ giáp không còn ranh giới, Firefly chính là SAM, SAM chính là Firefly. Trong trạng thái này, cô không còn cần nạp hay chuyển hình thái; sức mạnh của ba hình thái cùng tồn tại trong một thân thể. Sự linh hoạt của hình thái người, hỏa lực nặng của cơ giáp liệt diễm, giới hạn vượt trội của cánh huỳnh quang - tất cả chồng lên nhau, tất cả cùng tồn tại.",
             "特殊效果": {
               "1": "Điều kiện kích hoạt: có thể chủ động kích hoạt khi HP giảm xuống dưới 5% (mỗi trận chiến chỉ một lần). Sau khi kích hoạt, tiến vào trạng thái [ánh đom đóm không tắt], kéo dài 5 hiệp: HP lập tức hồi tới 30%, năng lực ba hình thái đồng thời có hiệu lực (cộng thêm Nhanh nhẹn của hình thái người + cộng thêm Sức mạnh và phòng ngự của hình thái cơ giáp + sát thương chuẩn kèm theo của cánh huỳnh quang), toàn bộ sát thương cuối cùng tăng 300%, toàn bộ giảm sát thương +50%, AC+15, kiểm định tấn công +8, ngưỡng bạo kích giảm 12, miễn nhiễm mọi hiệu ứng khống chế, mỗi hiệp hồi 5% HP tối đa. Sau khi trạng thái kết thúc, HP khóa ở 1, rơi vào trạng thái [cháy cạn] hoàn toàn không thể hành động trong 3 hiệp; trong thời gian này AC-10, toàn bộ sát thương nhận vào tăng 100%."
@@ -296,8 +296,8 @@
         "觉醒二": [
           {
             "名称": "Sao rơi · Phán quyết chung cuộc",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Đây là đòn mạnh nhất Firefly có thể phóng thích, cũng là lời cáo biệt cuối cùng của cô với thế giới này. Khi Firefly trong trạng thái ánh đom đóm không tắt quyết ý dốc hết mọi thứ, mảnh Stellaron trong cơ thể cô hoàn toàn thức tỉnh và cộng hưởng tối hậu với lò tâm của SAM. Trong khoảnh khắc ấy, chính sự tồn tại của cô hóa thành một hằng tinh cỡ nhỏ - nhiệt độ, ánh sáng, lực hấp dẫn, mọi quy tắc vật lý đều sụp đổ quanh cô. Cô hóa mình thành sao băng, không, thành một vì sao rơi, phát động cú xung phong cuối cùng về phía kẻ địch. Bản chất của đòn này không phải tấn công vật lý hay tấn công ma pháp, mà là ánh sáng thuần túy nhất nở rộ khi một sinh mệnh cháy cạn. Nó không thể bị ngăn cản, không thể bị né tránh, không thể bị phủ định - bởi đây là sự phản kháng với vận mệnh mà một thiếu nữ đổi bằng toàn bộ sinh mệnh. Chỉ dùng được trong trạng thái [ánh đom đóm không tắt].",
             "特殊效果": {
               "1": "Tiêu hao toàn bộ thời gian còn lại của trạng thái [ánh đom đóm không tắt], chuyển số hiệp còn lại thành hệ số sát thương (mỗi 1 hiệp còn lại +2000% sát thương cuối cùng). Firefly hóa thành vì sao đang cháy lao vào mục tiêu, gây sát thương hỗn hợp vật lý, lửa và chuẩn cơ sở 10000% lên toàn bộ kẻ địch trong phạm vi 200 mét (ba loại sát thương mỗi loại chiếm một phần ba). Đòn này bỏ qua tất cả: AC, giảm sát thương, kháng tính, né tránh, vô địch, miễn dịch, miễn trừ đều vô hiệu. Sau khi trúng, mục tiêu nhận [dấu ấn sao rơi]: trong 3 hiệp, mọi sát thương phải chịu tăng 100%, không thể được chữa trị, không thể hồi sinh. Sau khi phóng thích, HP của Firefly về 0 và rơi vào trạng thái [giả chết] (5 hiệp sau hồi sinh với 1 HP, khi hồi sinh xóa mọi trạng thái xấu). Nếu kỹ năng này giết chết mục tiêu, thời gian giả chết rút ngắn còn 2 hiệp, đồng thời khi hồi sinh HP bằng 30% HP tối đa."
@@ -307,8 +307,8 @@
         "觉醒三": [
           {
             "名称": "Ánh đom đóm không tắt - \"Ý nghĩa của việc gặp được bạn\"",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Đây không phải một kỹ năng chiến đấu. Đây là chứng minh cho sự tồn tại của Firefly, là kỳ tích kết tinh từ ràng buộc giữa cô với thế giới này và những người cô trân quý. Khi Firefly tỉnh lại từ [giả chết], cuối cùng cô hiểu ra: thiêu đốt sinh mệnh không có nghĩa là đi tới kết thúc, mà là để soi sáng con đường phía trước. Mảnh Stellaron trong cơ thể cô hoàn thành lột xác cuối cùng, không còn là ký sinh và tiêu hao, mà là cộng sinh và tân sinh. Từ nay về sau, sinh mệnh Firefly không còn kỳ hạn. Lời nguyền tuổi thọ còn lại của cô được giải trừ hoàn toàn, SAM cũng có được trái tim vĩnh hằng có thể tự sửa chữa. Cô vẫn là thiếu nữ thích đom đóm ấy, chỉ là giờ đây, chính cô là con đom đóm vĩnh viễn không bao giờ tắt.",
             "特殊效果": {
               "1": "Hiệu quả bị động vĩnh viễn (tự động có hiệu lực sau khi thức tỉnh): lời nguyền tuổi thọ còn lại được giải trừ, mọi kỹ năng tiêu hao HP không còn gây hao tổn sinh mệnh thật (chuyển thành tiêu hao tầng HP tạm thời, tự động hồi phục sau chiến đấu). Số lần kích hoạt [thân thể Thiết Huỳnh] đổi thành 3 lần mỗi trận chiến. [Ánh đom đóm không tắt] không còn giới hạn điều kiện HP khi kích hoạt, có thể chủ động kích hoạt, đồng thời trạng thái [cháy cạn] sau khi kết thúc rút ngắn còn 1 hiệp. Cơ giáp SAM nhận [trái tim vĩnh hằng]: mỗi hiệp tự động hồi 3% HP tối đa, trong hình thái cơ giáp, thời gian hồi chiêu của toàn bộ kỹ năng giảm 1 hiệp. Khi Firefly ở trạng thái ngoài chiến đấu, đơn vị đồng minh trong phạm vi 30 mét quanh cô hồi 1% HP tối đa mỗi giờ (ánh sáng dịu dàng của đom đóm)."
@@ -450,7 +450,7 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Tất sát tiên thủ",
+        "Tiên Thủ Tất Sát",
         "Cuồng đồ huyết chiến"
       ],
       "customTraits": [

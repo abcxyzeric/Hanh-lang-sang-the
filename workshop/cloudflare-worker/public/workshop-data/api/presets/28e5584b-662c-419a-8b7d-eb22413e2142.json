@@ -18,13 +18,13 @@
       "Đơn mục tiêu",
       "Tấu hài"
     ],
-    "likes": 36,
+    "likes": 87,
     "liked": false,
-    "downloads": 735,
+    "downloads": 1796,
     "status": "published",
     "createdAt": "2026-03-23 12:53:57",
-    "updatedAt": "2026-05-25 10:57:27",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 07:05:37",
+    "lastLikedAt": "2026-11-23 19:20:09",
     "presetData": {
       "name": "",
       "class": "Dũng giả",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/28e5584b-662c-419a-8b7d-eb22413e2142/file"
+    "downloadUrl": "/api/presets/28e5584b-662c-419a-8b7d-eb22413e2142/file",
+    "lastDownloadedAt": "2026-11-26 18:41:00",
+    "activityAt": "2026-11-26 18:41:00"
   }
 }

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "6256e268-63b6-4a6b-b61b-79ae7c88989b",
+    "ownerId": "1358534152365932604",
+    "ownerName": "阿吧a吧",
+    "author": "阿吧a吧",
+    "authorAvatar": "",
+    "name": "Ninja (ff14)",
+    "title": "Ninja (ff14)",
+    "intro": "Preset cây kỹ năng của Ninja trong ff14, đã lược bớt một số nhẫn thuật và bỏ Phong Triền nhưng cố gắng tái hiện sát nhất có thể; có một vài chỉnh sửa nhỏ nhưng hệ thống kết ấn hoàn toàn khớp chuẩn, thông qua tổ hợp sắp xếp ba ấn Thiên - Địa - Nhân để thi triển đủ loại nhẫn thuật",
+    "coverUrl": "/api/presets/6256e268-63b6-4a6b-b61b-79ae7c88989b/cover",
+    "className": "Ninja",
+    "race": "Nhân loại",
+    "tags": [
+      "Bộc phát",
+      "Đơn mục tiêu"
+    ],
+    "likes": 0,
+    "liked": false,
+    "downloads": 12,
+    "status": "published",
+    "createdAt": "2026-09-01 18:12:20",
+    "updatedAt": "2026-09-01 18:12:20",
+    "lastLikedAt": "",
+    "lastDownloadedAt": "2026-10-17 15:19:52",
+    "activityAt": "2026-10-17 15:19:52",
+    "presetData": {
+      "name": "",
+      "class": "Ninja",
+      "customClassName": "Ninja",
+      "race": "Nhân loại",
+      "customRace": null,
+      "customClassStyle": "",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/6256e268-63b6-4a6b-b61b-79ae7c88989b/file"
+  }
+}

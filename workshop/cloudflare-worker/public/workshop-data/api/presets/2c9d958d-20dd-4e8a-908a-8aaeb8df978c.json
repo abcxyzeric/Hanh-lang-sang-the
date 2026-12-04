@@ -3,8 +3,8 @@
   "preset": {
     "id": "2c9d958d-20dd-4e8a-908a-8aaeb8df978c",
     "ownerId": "1429093155424309248",
-    "ownerName": "Cảnh",
-    "author": "Cảnh",
+    "ownerName": "景",
+    "author": "景",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1429093155424309248/c2ee46fc25af9df7c158c318e0cded34.png?size=128",
     "name": "Kamen Rider Kuuga",
     "title": "Kamen Rider Kuuga",
@@ -17,13 +17,13 @@
       "Chế vui",
       "Chỉ số"
     ],
-    "likes": 5,
+    "likes": 18,
     "liked": false,
-    "downloads": 103,
+    "downloads": 216,
     "status": "published",
     "createdAt": "2026-03-17 14:46:27",
-    "updatedAt": "2026-05-19 00:39:42",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-12 12:43:33",
+    "lastLikedAt": "2026-11-22 15:16:07",
     "presetData": {
       "name": "",
       "class": "Kamen Rider Kuuga",
@@ -34,6 +34,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/2c9d958d-20dd-4e8a-908a-8aaeb8df978c/file"
+    "downloadUrl": "/api/presets/2c9d958d-20dd-4e8a-908a-8aaeb8df978c/file",
+    "lastDownloadedAt": "2026-11-26 11:29:52",
+    "activityAt": "2026-11-26 11:29:52"
   }
 }

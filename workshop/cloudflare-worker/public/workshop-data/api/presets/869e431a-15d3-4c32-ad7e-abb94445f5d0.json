@@ -3,8 +3,8 @@
   "preset": {
     "id": "869e431a-15d3-4c32-ad7e-abb94445f5d0",
     "ownerId": "1485647689151414377",
-    "ownerName": "Tôi Không Muốn Đi Làm",
-    "author": "Tôi Không Muốn Đi Làm",
+    "ownerName": "我卜想上班",
+    "author": "我卜想上班",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1485647689151414377/3a1e2ad03822b82463aaeeb6d91cd5fe.png?size=128",
     "name": "Drakania",
     "title": "Drakania",
@@ -19,13 +19,13 @@
       "Đơn mục tiêu",
       "Drakania"
     ],
-    "likes": 1,
+    "likes": 9,
     "liked": false,
-    "downloads": 23,
+    "downloads": 181,
     "status": "published",
     "createdAt": "2026-05-14 02:30:55",
-    "updatedAt": "2026-05-23 14:10:43",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 14:31:15",
+    "lastLikedAt": "2026-10-12 16:53:50",
     "presetData": {
       "name": "Mộc Hâm",
       "class": "Phá Quang",
@@ -36,6 +36,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/869e431a-15d3-4c32-ad7e-abb94445f5d0/file"
+    "downloadUrl": "/api/presets/869e431a-15d3-4c32-ad7e-abb94445f5d0/file",
+    "lastDownloadedAt": "2026-11-27 16:23:05",
+    "activityAt": "2026-11-27 16:23:05"
   }
 }

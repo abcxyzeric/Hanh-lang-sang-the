@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "1fa6c25e-55dd-43bc-aa58-782b9ced7d51",
+    "ownerId": "1449485216128438290",
+    "ownerName": "0F",
+    "author": "0F",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1449485216128438290/04b5ee89afaebd6a923734738fd680d7.png?size=128",
+    "name": "Reiko",
+    "title": "Reiko",
+    "intro": "Nhân vật đến từ mugen, bộ kỹ năng là tổng hợp đủ món các BOSS của NESTS, cần hiệu năng có hiệu năng cần thiết kế có hiệu năng, có nhiều loại kỹ năng phản đòn phòng thủ, tích Khí tiêu Khí và thử nghiệm Tử Tinh đều quyết toán bình thường; nếu tính toán bị rối thì thêm ngoặc bảo Hakimi thêm Thanh Khí và Thanh Tử Tinh vào thanh trạng thái sẽ cải thiện hơn",
+    "coverUrl": "/api/presets/1fa6c25e-55dd-43bc-aa58-782b9ced7d51/cover",
+    "className": "Quyền Đối Lưu NESTS",
+    "race": "Kẻ Siêu Việt",
+    "tags": [],
+    "likes": 1,
+    "liked": false,
+    "downloads": 12,
+    "status": "published",
+    "createdAt": "2026-07-12 10:39:49",
+    "updatedAt": "2026-07-12 10:39:49",
+    "lastLikedAt": "2026-07-12 17:41:23",
+    "lastDownloadedAt": "2026-11-26 12:35:18",
+    "activityAt": "2026-11-26 12:35:18",
+    "presetData": {
+      "name": "Reiko",
+      "class": "Quyền Đối Lưu NESTS",
+      "customClassName": "Quyền Đối Lưu NESTS",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Kẻ Siêu Việt"
+      },
+      "customClassStyle": "Tham khảo Igniz và Original Zero trong The King of Fighters",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/1fa6c25e-55dd-43bc-aa58-782b9ced7d51/file"
+  }
+}

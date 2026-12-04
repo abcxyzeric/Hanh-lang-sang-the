@@ -3,8 +3,8 @@
   "preset": {
     "id": "b42fd87d-36a4-4714-a904-f85c29c429e7",
     "ownerId": "1466729476250665177",
-    "ownerName": "Watani Taki",
-    "author": "Watani Taki",
+    "ownerName": "和谷泷",
+    "author": "和谷泷",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1466729476250665177/1628fc11e7961d85181295493426b775.png?size=128",
     "name": "Uchiha Madara (không phải Lục Đạo)",
     "title": "Uchiha Madara (không phải Lục Đạo)",
@@ -19,13 +19,13 @@
       "Con trai hay cười mới khỏe mạnh",
       "Chàng trai ánh dương"
     ],
-    "likes": 4,
+    "likes": 10,
     "liked": false,
-    "downloads": 82,
+    "downloads": 202,
     "status": "published",
     "createdAt": "2026-03-22 12:20:26",
-    "updatedAt": "2026-05-23 19:59:37",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 08:10:14",
+    "lastLikedAt": "2026-08-16 08:45:07",
     "presetData": {
       "name": "Uchiha Madara",
       "class": "Ninja",
@@ -38,6 +38,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/b42fd87d-36a4-4714-a904-f85c29c429e7/file"
+    "downloadUrl": "/api/presets/b42fd87d-36a4-4714-a904-f85c29c429e7/file",
+    "lastDownloadedAt": "2026-12-01 14:37:21",
+    "activityAt": "2026-12-01 14:37:21"
   }
 }

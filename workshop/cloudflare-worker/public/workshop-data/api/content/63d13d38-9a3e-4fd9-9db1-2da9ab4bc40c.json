@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "item": {
+    "id": "63d13d38-9a3e-4fd9-9db1-2da9ab4bc40c",
+    "type": "extension",
+    "ownerId": "1433677272367366166",
+    "ownerName": "Sachiraito",
+    "author": "Sachiraito",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1433677272367366166/e919177e5f90fff212e6c06a1136b8be.png?size=128",
+    "name": "Mở Rộng Thế Giới Quan Cổ Chân Nhân",
+    "title": "Mở Rộng Thế Giới Quan Cổ Chân Nhân",
+    "intro": "Tải về: https://discord.com/channels/1134557553011998840/1475468066640105514/1516301615987032264\nCú đạp cuối cùng của trang GG😭, vốn định test thêm chút nữa nhưng cli sắp sập rồi nên đăng luôn, ai hứng thú có thể thử chơi xem. Chắc văn phong cũng không giống mà cốt truyện cũng chẳng giống đâu, trông cậy hết vào kho kiến thức của Gemini gánh thôi\nCách sử dụng:\n1. Tải hai file về\n2. Gắn phần mở rộng thế giới quan làm worldbook bổ sung\n3. Nhập file nghề nghiệp rồi mở thẻ (thiên phú do chủng tộc và đặc chất cho có cùng hiệu quả, chọn 1 trong 2, khuyến nghị sửa chủng tộc giữ nguyên đặc chất tích cực; đặc chất tích cực mình có viết một cái trừ 30sp nhưng cảm giác để trong đặc chất tích cực kích hoạt sẽ ổn hơn chút)\n4. Mở thẻ: đoạn mở đầu mình viết bừa vài dòng thôi, bạn tự viết cũng được chẳng sao, nhớ đổi tên nhé, không dùng nghề nghiệp mình cho cũng không sao, có thể chụp màn hình 4 kỹ năng mình viết lại, mấy kỹ năng đó chỉ để kích hoạt lúc luyện cổ thôi\n5. Ngắt output để ai dừng suy nghĩ, mở worldbook Hành Lang Sáng Thế 4.0, tìm mục Đại Minh Chí Dị, tắt toàn bộ đèn xanh dương của Đại Minh Chí Dị (mục bái sư học nghệ có thể giữ lại)\n6. Tắt mục <Độ thuần thục> và <Đạo lộ> của Hành Lang Sáng Thế 4.0, khi không chơi worldbook này nhớ bật lại hoặc bấm chiếc điện thoại nhỏ để điện thoại tự động kiểm tra\n7. Quay lại xem output bạn vừa ngắt lúc nãy: 1. Xóa đoạn code liên quan đến vị trí Đại Minh vốn có trong input, xóa đoạn đưa User đến Gia Dụ Quan\nChắc thế là ổn rồi đấy\n\nĐặc sắc và lưu ý:\nĐặc sắc:\n1. Tổng hợp số chuyển và mô tả của toàn bộ Phàm Cổ | Tiên Cổ trong cốt truyện Cổ Chân Nhân, dùng đèn xanh của Độ thuần thục để kích hoạt chọn lọc\n2. Chỉnh sửa hệ thống Độ thuần thục, dung hợp với cảnh giới lưu phái trong Cổ Chân Nhân: Tông Sư - Đại Tông Sư - Chuẩn Vô Thượng Đại Tông Sư - Đạo Chủ\n3. Viết một hệ thống thăng chuyển Cổ Sư, điều kiện đã ghi sẵn trong Cây kỹ năng, không dùng Cây kỹ năng này cũng được vì phán định cụ thể đã ghi trong worldbook\n4. Dung hợp các cơ chế của Hành Lang Sáng Thế, gắn kết cổ trùng với tài sản và kinh doanh\n5. Thiết kế một cơ chế diễn hóa cổ phương mà mình thấy khá thú vị, cụ thể là kiểu dung hợp đồng đội quỷ (Demon Fusion) trong Shin Megami Tensei\n6. Thử gắn kết việc đột phá giai đoạn sau với Đạo lộ\n7. Làm một chút làm đẹp hiển thị khi luyện chế xong cổ phương và cổ trùng\n8. Hệ thống nuôi dưỡng cổ trùng gắn với tu vi, cần cho cổ trùng ăn mỗi ngày, về sau thành Cổ Tiên còn có Động Thiên Phúc Địa, nhiệm vụ nguy cơ biến thành Địa Tai Thiên Kiếp, vượt qua một lần Thiên Kiếp cộng 1 điểm Yếu tố, 3 điểm Yếu tố hợp thành Kỳ tích để thăng Thất Chuyển.........\n\nLưu ý: (Lưu ý là mình chỉ viết Cổ Trùng | Cổ Ốc | Cảnh Giới | cùng các loại hệ thống | Thế giới quan, mình không viết chi tiết nhân vật và không viết chi tiết địa điểm)\n1. Chưa test nhiều lắm, chắc cứ bịa thêm lời dẫn xem có giải quyết được vấn đề không, đêm cuối 618 rồi\n2. Chắc cũng không bám sát Cổ Chân Nhân lắm đâu, mình chỉ giữ lại thế giới quan của thế giới Cổ Chân Nhân thôi, nhân vật hoàn toàn không viết, trông chờ kho kiến thức của Gemini gánh\n3. Bối cảnh sân khấu có thể thử qua, mình còn viết thêm một bản bối cảnh sân khấu tà ác đang tắt sẵn trong worldbook, bạn có thể bật thử, nhưng mình chơi thử một lúc thấy biến thái quá, đến cả nhiệm vụ treo thưởng cũng là treo thưởng lừa đảo\n4. Chắc sẽ còn nhiều bug lắm, bản thân mình cũng chưa test kỹ, khá nhiều nội dung mình chuyển sang đèn xanh để tiết kiệm token, có kích hoạt được hay không còn phải xem thêm\n5. Tóm lại cứ vừa chơi vừa sửa vậy, chắc còn nhiều lỗi lắm, ôi dào mình đúng là gà mờ mà",
+    "overviewText": "1",
+    "coverUrl": "/api/content/63d13d38-9a3e-4fd9-9db1-2da9ab4bc40c/cover",
+    "tags": [
+      "Quy tắc",
+      "Mod",
+      "Thế giới quan"
+    ],
+    "triggerWords": [
+      "1"
+    ],
+    "contentSections": [
+      {
+        "id": "cw-section-1781532856259-5",
+        "kind": "overview",
+        "content": "1",
+        "triggerWords": []
+      },
+      {
+        "id": "cw-section-1781532856259-4",
+        "kind": "content",
+        "content": "1",
+        "triggerWords": [
+          "1"
+        ]
+      }
+    ],
+    "worldbookPositionType": "after_character_definition",
+    "worldbookDepth": 0,
+    "worldbookOrder": 401,
+    "likes": 4,
+    "liked": false,
+    "contentText": "1",
+    "status": "published",
+    "createdAt": "2026-06-15 14:16:53",
+    "updatedAt": "2026-06-16 04:42:01",
+    "lastLikedAt": "2026-07-21 03:32:59",
+    "activityAt": "2026-07-21 03:32:59"
+  }
+}

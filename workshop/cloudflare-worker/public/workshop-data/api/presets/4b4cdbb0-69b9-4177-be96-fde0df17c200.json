@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "4b4cdbb0-69b9-4177-be96-fde0df17c200",
+    "ownerId": "1008342771775569931",
+    "ownerName": "arknights",
+    "author": "arknights",
+    "authorAvatar": "",
+    "name": "Ma Nữ Dâm Loạn Isabella",
+    "title": "Ma Nữ Dâm Loạn Isabella",
+    "intro": "Chiến đấu càng đánh càng mạnh, đời thường thích chuyện sắc dục",
+    "coverUrl": "/api/presets/4b4cdbb0-69b9-4177-be96-fde0df17c200/cover",
+    "className": "Ma Nữ Dâm Đãng",
+    "race": "Dâm Ma Chủng",
+    "tags": [
+      "Dâm Ma",
+      "18+"
+    ],
+    "likes": 0,
+    "liked": false,
+    "downloads": 30,
+    "status": "published",
+    "createdAt": "2026-11-18 11:25:28",
+    "updatedAt": "2026-11-18 11:25:28",
+    "lastLikedAt": "",
+    "lastDownloadedAt": "2026-11-30 14:00:46",
+    "activityAt": "2026-11-30 14:00:46",
+    "presetData": {
+      "name": "Isabella",
+      "class": "Ma Nữ Dâm Đãng",
+      "customClassName": "Ma Nữ Dâm Đãng",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Dâm Ma Chủng"
+      },
+      "customClassStyle": "Gây sát thương ma diễm bằng cách tiêu hao đồng thời máu và ma pháp, có thể liên kết giác quan với kẻ địch, mỗi đòn tấn công đều sinh ra khoái cảm",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/4b4cdbb0-69b9-4177-be96-fde0df17c200/file"
+  }
+}

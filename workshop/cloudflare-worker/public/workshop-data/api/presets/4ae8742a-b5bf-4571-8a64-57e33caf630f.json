@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "4ae8742a-b5bf-4571-8a64-57e33caf630f",
+    "ownerId": "1519226070430384214",
+    "ownerName": "核熵",
+    "author": "核熵",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1519226070430384214/c6cad759483fa1881f5742705c4e5e52.png?size=128",
+    "name": "Diệt Pháp Chi Ảnh · Tô Hiểu",
+    "title": "Diệt Pháp Chi Ảnh · Tô Hiểu",
+    "intro": "Diệt Pháp Chi Ảnh · Tô Hiểu trong \"Luân Hồi Nhạc Viên\", có mang theo Bố Bố Đặc Ni, cố gắng bám sát nguyên tác (deep seek làm chủ lực)",
+    "coverUrl": "/api/presets/4ae8742a-b5bf-4571-8a64-57e33caf630f/cover",
+    "className": "Diệt Pháp Chi Ảnh",
+    "race": "Chúng Sinh Phàm Trần",
+    "tags": [
+      "Diệt Pháp",
+      "Đơn mục tiêu",
+      "Triệu hồi"
+    ],
+    "likes": 9,
+    "liked": false,
+    "downloads": 205,
+    "status": "published",
+    "createdAt": "2026-07-12 07:42:39",
+    "updatedAt": "2026-07-12 07:42:39",
+    "lastLikedAt": "2026-09-24 08:43:52",
+    "lastDownloadedAt": "2026-11-29 21:16:55",
+    "activityAt": "2026-11-29 21:16:55",
+    "presetData": {
+      "name": "Tô Hiểu",
+      "class": "Diệt Pháp Chi Ảnh",
+      "customClassName": "Diệt Pháp Chi Ảnh",
+      "race": "Chúng Sinh Phàm Trần",
+      "customRace": null,
+      "customClassStyle": "Giỏi dùng áp chế cận chiến và thiêu đốt năng lượng, lấy việc đốt cháy pháp lực của kẻ địch làm thủ đoạn cốt lõi, khắc chế chí mạng các pháp sư. Phong cách chiến đấu hung hãn quyết liệt, quen gồng mình chịu sát thương phép để cưỡng ép lao vào, thông qua đòn cận chiến tần suất cao để đồng thời bào mòn pháp lực và sinh lực của địch. Hệ thống kỹ năng xoay quanh một thanh vũ khí chuyên biệt (Diệt Pháp Chi Nhận), dồn toàn bộ tài nguyên trưởng thành lên lưỡi đao, theo đuổi thứ bạo lực thuần túy một đao phá pháp. Khí chất nghề nghiệp cố chấp lạnh lùng, là kẻ phá pháp và người bảo vệ cân bằng bước đi bên rìa Hư Không",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/4ae8742a-b5bf-4571-8a64-57e33caf630f/file"
+  }
+}

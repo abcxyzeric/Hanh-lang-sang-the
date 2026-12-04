@@ -9,7 +9,7 @@
     "updatedAt": 1774978505048,
     "data": {
       "name": "Galahad Morris",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới chợ vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Người Chơi Số Một",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Người Chơi Số Một",
       "customClassStyle": "Chiến đấu bằng cách dùng Vòng Tay Ark triệu hồi vũ khí từ dị thứ nguyên!",
       "customClassWeapon": "Vòng Tay Ark (có thể huyễn hóa thành bất kỳ vũ khí nào)",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Không lẽ có người chưa xem?",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vòng Tay Ark khẽ phát sáng, ngẫu nhiên triệu hồi một thanh kiếm truyền thuyết từ thế giới nhiệt huyết thiếu niên. Tấn công đơn mục tiêu; 1d4 quyết định hình thái vũ khí lần này, lần lượt là Kiếm Kusanagi từ Naruto, Zangetsu từ Bleach, Ten Commandments từ Fairy Tail và Shigure Kintoki của Yamamoto Takeshi từ Katekyo Hitman Reborn. Mỗi nhát chém đều mang ý chí của một thế giới khác.",
             "特殊效果": {
               "1": "[Kiếm Kusanagi]: Đòn tấn công này kèm thuộc tính sét, gây 1 hiệp [tê liệt] (kiểm định trúng đòn -2); [Zangetsu]: sát thương cuối cùng của đòn tấn công này +15%; [Ten Commandments]: sau đòn tấn công này, gây 1 hiệp [trường trọng lực] (AC-1); [Shigure Kintoki]: sau đòn tấn công này nhận 1 hiệp [hơi thở của mưa] (AC bản thân +2).",
@@ -55,11 +55,11 @@
               "14": "[Kiếm Kusanagi]: Đòn tấn công này kèm thuộc tính sét, gây 4 hiệp [tê liệt] (kiểm định trúng đòn -5); [Zangetsu]: sát thương cuối cùng của đòn tấn công này +55%; [Ten Commandments]: sau đòn tấn công này, gây 4 hiệp [trường trọng lực] (AC-5); [Shigure Kintoki]: sau đòn tấn công này nhận 4 hiệp [hơi thở của mưa] (AC bản thân +5).",
               "15": "[Kiếm Kusanagi]: Đòn tấn công này kèm thuộc tính sét, gây 5 hiệp [tê liệt] (kiểm định trúng đòn -5); [Zangetsu]: sát thương cuối cùng của đòn tấn công này +60%, nếu sinh mệnh hiện tại của mục tiêu thấp hơn 50% thì đổi thành +80%; [Ten Commandments]: sau đòn tấn công này, gây 5 hiệp [trường trọng lực] (AC-5); [Shigure Kintoki]: sau đòn tấn công này nhận 5 hiệp [hơi thở của mưa] (AC bản thân +6)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Nghĩ thôi đã thấy đau gan",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vòng Tay Ark vỡ ra bốn luồng sáng dị giới, ngẫu nhiên hiện thực hóa một món vũ khí từ thế giới RPG kinh điển rồi nện xuống chiến trường. Tấn công AOE toàn trường; 1d4 quyết định hình thái vũ khí lần này, lần lượt là Buster Sword từ Final Fantasy 7, Master Sword từ The Legend of Zelda, đại kiếm Iron Gospel từ Monster Hunter và Eternal Sword từ Tales Series.",
             "特殊效果": {
               "1": "[Buster Sword]: tấn công AOE toàn trường, mọi mục tiêu trúng đòn chịu 1 hiệp [nhiễm độc Mako] (hiệu quả trị liệu nhận được giảm 50%); [Master Sword]: tấn công AOE toàn trường, sát thương cuối cùng lên mục tiêu đang mang bất kỳ trạng thái bất lợi nào +10%; [Iron Gospel]: tấn công AOE toàn trường, gây 1 hiệp [phá giáp] (AC mục tiêu -1); [Eternal Sword]: tấn công AOE toàn trường, sau khi tấn công bản thân nhận 1 hiệp [thời gian che chở] (mọi miễn trừ của bản thân +1).",
@@ -78,11 +78,11 @@
               "14": "[Buster Sword]: tấn công AOE toàn trường, mọi mục tiêu trúng đòn chịu 5 hiệp [nhiễm độc Mako] (hiệu quả trị liệu nhận được giảm 50%); [Master Sword]: tấn công AOE toàn trường, sát thương cuối cùng lên mục tiêu đang mang bất kỳ trạng thái bất lợi nào +46%; [Iron Gospel]: tấn công AOE toàn trường, gây 5 hiệp [phá giáp] (AC mục tiêu -5); [Eternal Sword]: tấn công AOE toàn trường, sau khi tấn công bản thân nhận 5 hiệp [thời gian che chở] (mọi miễn trừ của bản thân +4).",
               "15": "[Buster Sword]: tấn công AOE toàn trường, mọi mục tiêu trúng đòn chịu 5 hiệp [nhiễm độc Mako] (hiệu quả trị liệu nhận được giảm 50%, đồng thời mỗi đầu hiệp chịu sát thương độc bằng 5% sinh mệnh tối đa); [Master Sword]: tấn công AOE toàn trường, sát thương cuối cùng lên mục tiêu đang mang bất kỳ trạng thái bất lợi nào +50%, và mỗi trạng thái bất lợi cộng thêm +5%; [Iron Gospel]: tấn công AOE toàn trường, gây 5 hiệp [phá giáp] (AC mục tiêu -6, đồng thời khi bị bạo kích sẽ chịu thêm 20% sát thương cuối cùng); [Eternal Sword]: tấn công AOE toàn trường, sau khi tấn công bản thân nhận 5 hiệp [thời gian che chở] (mọi miễn trừ của bản thân +5, đồng thời mỗi đầu hiệp hồi 5% sinh mệnh tối đa)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Hô hô hô, cái này cũng có ma pháp thiếu nữ đấy",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Vòng Tay Ark hóa thành một máy rút thẻ định mệnh, ngẫu nhiên rút một thánh vật từ thế giới ma pháp thiếu nữ kinh điển để ban buff cho bản thân. 1d4 quyết định hình thái lần này, lần lượt đến từ Gậy Phong Ấn của Cardcaptor Sakura, Soul Gem của Puella Magi Madoka Magica, Silver Crystal của Sailor Moon và vòng tay biến thân của Pretty Cure.",
             "特殊效果": {
               "1": "[Gậy Phong Ấn]: nhận 2 hiệp [bảo hộ tinh tú] (AC bản thân +1, mọi miễn trừ +1); [Soul Gem]: nhận 2 hiệp [ma lực quá tải] (mọi sát thương bản thân gây ra có sát thương cuối cùng +10%, nhưng sát thương phải chịu cũng tăng 10%); [Silver Crystal]: hồi 10% sinh mệnh tối đa của bản thân; [Vòng tay biến thân]: nhận 2 hiệp [giáp ánh sáng] (bản thân nhận sinh mệnh tạm thời bằng 10% sinh mệnh tối đa).",
@@ -101,22 +101,22 @@
               "14": "[Gậy Phong Ấn]: nhận 6 hiệp [bảo hộ tinh tú] (AC bản thân +4, mọi miễn trừ +4); [Soul Gem]: nhận 6 hiệp [ma lực quá tải] (mọi sát thương bản thân gây ra có sát thương cuối cùng +38%, nhưng sát thương phải chịu cũng tăng 10%); [Silver Crystal]: hồi 18% sinh mệnh tối đa của bản thân; [Vòng tay biến thân]: nhận 6 hiệp [giáp ánh sáng] (bản thân nhận sinh mệnh tạm thời bằng 18% sinh mệnh tối đa).",
               "15": "[Gậy Phong Ấn]: nhận 7 hiệp [bảo hộ tinh tú] (AC bản thân +5, mọi miễn trừ +5, khi bị bạo kích sẽ tự động triệt tiêu một lần rồi xóa trạng thái này); [Soul Gem]: nhận 7 hiệp [ma lực quá tải] (mọi sát thương bản thân gây ra có sát thương cuối cùng +40%, nhưng sát thương phải chịu cũng tăng 10%, khi đánh bại kẻ địch hồi 15% sinh mệnh tối đa); [Silver Crystal]: hồi 20% sinh mệnh tối đa của bản thân, đồng thời xóa mọi trạng thái bất lợi trên bản thân; [Vòng tay biến thân]: nhận 7 hiệp [giáp ánh sáng] (bản thân nhận sinh mệnh tạm thời bằng 20% sinh mệnh tối đa, khi đang có sinh mệnh tạm thời thì giảm miễn sát thương của bản thân +15%)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Trôi dạt tuyến thế giới",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Năng lực bị động của Vòng Tay Ark. Mỗi khi Người Chơi Số Một phóng bất kỳ kỹ năng nào và hoàn tất phán định 1d4, vòng tay sẽ tự động ghi lại hình thái vũ khí lần này. Nếu lần phóng kỹ năng kế tiếp có kết quả 1d4 trùng với lần trước, sẽ kích hoạt [hội tụ tuyến thế giới]; đây là cách Vòng Tay Ark đánh cờ với định mệnh, những trùng hợp ngẫu nhiên và liên tiếp đôi khi sẽ xé rách tấm màn xác suất.",
             "特殊效果": {
               "1": "Khi chiến đấu bắt đầu, dùng động tác phụ để mở, nhận trạng thái [tuyến thế giới · X], X là giá trị sau mỗi lần phóng kỹ năng và hoàn tất phán định 1d4. Nếu kết quả 1d4 của kỹ năng kế tiếp trùng với X, xóa [tuyến thế giới · X] và kích hoạt [hội tụ tuyến thế giới]: mọi trị số phần trăm trong mô tả của kỹ năng lần đó tăng 25%, thời lượng mọi trạng thái +1 hiệp, đồng thời nhận trạng thái [hội tụ tuyến thế giới · Y] kéo dài tới hết chiến đấu, Y là số lần kích hoạt. Mỗi trận chiến tối đa kích hoạt [hội tụ tuyến thế giới] 3 lần; sau lần phóng kỹ năng 1d4 kế tiếp, nếu Y < 3, nhận lại trạng thái [tuyến thế giới · X]."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Cậu vẫn còn yêu đứa Máu Bùn đó, đúng không?",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vòng Tay Ark xoay chuyển với tốc độ cao, ngẫu nhiên triệu hồi một thần binh truyền thế từ thế giới văn học kỳ ảo phương Tây để phát động nhát chém. Tấn công đơn mục tiêu; 1d4 quyết định hình thái vũ khí lần này, lần lượt là Thánh Kiếm Narsil từ The Lord of the Rings, Dawn từ A Song of Ice and Fire, Kiếm Gryffindor từ Harry Potter và Rhindon từ The Chronicles of Narnia.",
             "特殊效果": {
               "1": "[Narsil]: tấn công đơn mục tiêu, nếu mục tiêu là loại undead hoặc ác ma thì sát thương cuối cùng +20%, nếu không thì gây 1 hiệp [uy áp vương giả] (kiểm định trúng đòn -1); [Dawn]: tấn công đơn mục tiêu, gây 1 hiệp [bỏng rạng đông] (mỗi đầu hiệp chịu sát thương thiêu đốt bằng 10% sinh mệnh hiện tại); [Kiếm Gryffindor]: tấn công đơn mục tiêu, đòn này hấp thụ 1 trạng thái tăng ích trên mục tiêu và chuyển hóa cho bản thân, trạng thái kéo dài 1 hiệp; [Rhindon]: tấn công đơn mục tiêu, sau khi tấn công nhận 1 hiệp [khiên tín ngưỡng] (bản thân miễn dịch hiệu ứng sợ hãi và mê hoặc).",
@@ -135,11 +135,11 @@
               "14": "[Narsil]: tấn công đơn mục tiêu, nếu mục tiêu là loại undead hoặc ác ma thì sát thương cuối cùng +58%, nếu không thì gây 5 hiệp [uy áp vương giả] (kiểm định trúng đòn -5); [Dawn]: tấn công đơn mục tiêu, gây 5 hiệp [bỏng rạng đông] (mỗi đầu hiệp chịu sát thương thiêu đốt bằng 10% sinh mệnh hiện tại); [Kiếm Gryffindor]: tấn công đơn mục tiêu, đòn này hấp thụ 2 trạng thái tăng ích trên mục tiêu và chuyển hóa cho bản thân, trạng thái kéo dài 4 hiệp; [Rhindon]: tấn công đơn mục tiêu, sau khi tấn công nhận 5 hiệp [khiên tín ngưỡng] (bản thân miễn dịch hiệu ứng sợ hãi và mê hoặc, khi nhắm vào kẻ địch là nguồn gây sợ hãi/mê hoặc thì kiểm định trúng đòn +3).",
               "15": "[Narsil]: tấn công đơn mục tiêu, nếu mục tiêu là loại undead hoặc ác ma thì sát thương cuối cùng +65% và bỏ qua 50% giảm miễn sát thương của mục tiêu, nếu không thì gây 5 hiệp [uy áp vương giả] (kiểm định trúng đòn -5, đồng thời không thể nhận trạng thái tăng ích mới); [Dawn]: tấn công đơn mục tiêu, gây 6 hiệp [bỏng rạng đông] (mỗi đầu hiệp chịu sát thương thiêu đốt bằng 10% sinh mệnh hiện tại), nếu mục tiêu đã có từ 3 tầng [bỏng rạng đông] trở lên, sát thương cuối cùng của đòn này +30%; [Kiếm Gryffindor]: tấn công đơn mục tiêu, đòn này hấp thụ toàn bộ trạng thái tăng ích trên mục tiêu và chuyển hóa cho bản thân, trạng thái kéo dài 5 hiệp, đồng thời trừ thêm HP bằng 10% sinh mệnh hiện tại của mục tiêu để hồi cho bản thân; [Rhindon]: tấn công đơn mục tiêu, sau khi tấn công nhận 6 hiệp [khiên tín ngưỡng] (bản thân miễn dịch hiệu ứng sợ hãi và mê hoặc, khi nhắm vào kẻ địch là nguồn gây sợ hãi/mê hoặc thì kiểm định trúng đòn +3, khi chịu sát thương thuộc tính bóng tối thì tự động phản xạ 30% cho kẻ tấn công)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Đây là ước mơ của nhân loại",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Vòng Tay Ark rung động với tần số cao, rút dữ liệu giáp từ thế giới anime mecha kinh điển rồi phủ lên toàn thân. 1d4 quyết định hình thái giáp lần này, lần lượt là giáp Phase Shift của Freedom Gundam từ Gundam SEED, Vùng Tuyệt Đối Phòng Hộ của Lancelot từ Code Geass, trường xoắn ốc từ Tengen Toppa Gurren Lagann và khiên sóng của Nirvash từ Eureka Seven.",
             "特殊效果": {
               "1": "[Giáp Phase Shift]: nhận 2 hiệp [phase shift] (giảm miễn sát thương của bản thân 10%, miễn dịch trạng thái bất lợi loại vật lý); [Vùng Tuyệt Đối Phòng Hộ]: nhận 2 hiệp [tuyệt đối phòng hộ] (AC bản thân +3, nhưng trong trạng thái này không thể tự ban trạng thái tăng ích cho bản thân); [Trường xoắn ốc]: nhận 2 hiệp [sức xoắn ốc] (sát thương cuối cùng của bản thân +8%, sau mỗi lần gây sát thương cộng thêm này tăng tiếp +2%, giới hạn +20%); [Khiên sóng]: nhận 2 hiệp [cộng hưởng sóng] (giảm miễn sát thương của bản thân và đồng minh liền kề 5%).",
@@ -158,13 +158,13 @@
               "14": "[Giáp Phase Shift]: nhận 6 hiệp [phase shift] (giảm miễn sát thương của bản thân 25%, miễn dịch trạng thái bất lợi loại vật lý); [Vùng Tuyệt Đối Phòng Hộ]: nhận 6 hiệp [tuyệt đối phòng hộ] (AC bản thân +7, nhưng trong trạng thái này không thể tự ban trạng thái tăng ích cho bản thân); [Trường xoắn ốc]: nhận 6 hiệp [sức xoắn ốc] (sát thương cuối cùng của bản thân +23%, sau mỗi lần gây sát thương cộng thêm này tăng tiếp +4%, giới hạn +48%); [Khiên sóng]: nhận 6 hiệp [cộng hưởng sóng] (giảm miễn sát thương của bản thân và đồng minh liền kề 17%).",
               "15": "[Giáp Phase Shift]: nhận 7 hiệp [phase shift] (giảm miễn sát thương của bản thân 28%, miễn dịch trạng thái bất lợi loại vật lý, khi đòn tấn công vật lý trúng bạn, kẻ tấn công chịu sát thương phản xạ bằng 10% sát thương); [Vùng Tuyệt Đối Phòng Hộ]: nhận 7 hiệp [tuyệt đối phòng hộ] (AC bản thân +8, khi trạng thái kết thúc lập tức nhận 1 hiệp [tuyệt đối phản kích], trong thời gian [tuyệt đối phản kích] mọi đòn tấn công của bản thân có kiểm định trúng đòn +3); [Trường xoắn ốc]: nhận 7 hiệp [sức xoắn ốc] (sát thương cuối cùng của bản thân +25%, sau mỗi lần gây sát thương cộng thêm này tăng tiếp +5%, giới hạn +55%, khi đạt giới hạn, đòn tấn công lần này tự động bạo kích); [Khiên sóng]: nhận 7 hiệp [cộng hưởng sóng] (giảm miễn sát thương của bản thân và đồng minh liền kề 20%, đồng thời khi đồng minh chịu sát thương chí tử sẽ tự động chuyển 50% sát thương sang bản thân)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Sức mạnh của Anh Linh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vòng Tay Ark chấn vỡ vách ngăn không gian, rút lấy sức mạnh của một đòn từ chiến trường của các Anh Linh truyền kỳ. Tấn công đơn mục tiêu; 1d4 quyết định hình thái vũ khí lần này, lần lượt là Excalibur, Thanh Kiếm Hứa Hẹn Chiến Thắng, từ Fate Series; Gungnir, Thương Vĩnh Hằng, từ thần thoại Bắc Âu; Hrunting từ Beowulf; và Balmung từ Nibelungenlied.",
             "特殊效果": {
               "1": "[Excalibur]: tấn công đơn mục tiêu, đòn này là thuộc tính ánh sáng, gây 2 hiệp [vết cháy thánh quang] (mọi sát thương mục tiêu phải chịu có sát thương cuối cùng +8%); [Gungnir]: tấn công đơn mục tiêu, đòn này chắc chắn trúng; [Hrunting]: tấn công đơn mục tiêu, đòn này bỏ qua 10% giảm miễn sát thương của mục tiêu; [Balmung]: tấn công đơn mục tiêu, ngưỡng bạo kích của đòn này -2.",
@@ -178,11 +178,11 @@
               "9": "[Excalibur]: tấn công đơn mục tiêu, đòn này là thuộc tính ánh sáng, gây 4 hiệp [vết cháy thánh quang] (mọi sát thương mục tiêu phải chịu có sát thương cuối cùng +24%); [Gungnir]: tấn công đơn mục tiêu, đòn này chắc chắn trúng, đồng thời sát thương cuối cùng +23%; [Hrunting]: tấn công đơn mục tiêu, đòn này bỏ qua 30% giảm miễn sát thương của mục tiêu; [Balmung]: tấn công đơn mục tiêu, ngưỡng bạo kích của đòn này -3, khi bạo kích sát thương cuối cùng +25%.",
               "10": "[Excalibur]: tấn công đơn mục tiêu, đòn này là thuộc tính ánh sáng, gây 5 hiệp [vết cháy thánh quang] (mọi sát thương mục tiêu phải chịu có sát thương cuối cùng +30%, đồng thời sát thương thuộc tính ánh sáng cộng thêm +10%); [Gungnir]: tấn công đơn mục tiêu, đòn này chắc chắn trúng, đồng thời sát thương cuối cùng +28%, nếu sinh mệnh mục tiêu cao hơn 80% thì cộng thêm +15%; [Hrunting]: tấn công đơn mục tiêu, đòn này bỏ qua 35% giảm miễn sát thương của mục tiêu, đồng thời gây 2 hiệp [nứt giáp] (AC mục tiêu -3); [Balmung]: tấn công đơn mục tiêu, ngưỡng bạo kích của đòn này -4, khi bạo kích sát thương cuối cùng +30% và gây 2 hiệp [nguyền rủa long huyết] (giảm miễn sát thương của mục tiêu giảm 15%)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Phong cách pixel, cậu từng chơi chưa?",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vòng Tay Ark phân tích mã pixel của game cổ, dốc sức hủy diệt của game retro xuống toàn trường. Tấn công AOE toàn trường; 1d4 quyết định hình thái vũ khí lần này, lần lượt là Rock Buster từ Mega Man, roi Vampire Killer từ Castlevania, súng S Shotgun từ Contra và đạn lửa F từ Metal Slug.",
             "特殊效果": {
               "1": "[Rock Buster]: tấn công AOE toàn trường, trong các mục tiêu trúng đòn, 1 mục tiêu có sinh mệnh thấp nhất chịu thêm sát thương cuối cùng +10%; [Vampire Killer]: tấn công AOE toàn trường, gây 1 hiệp [dấu ấn roi thánh] lên mọi mục tiêu trúng đòn (mục tiêu không thể thực hiện động tác phản ứng); [S Shotgun]: tấn công AOE toàn trường, cứ mỗi khi số mục tiêu trúng đòn tăng thêm 1, sát thương cuối cùng mỗi mục tiêu phải chịu +3%; [Đạn lửa F]: tấn công AOE toàn trường, gây [thiêu đốt] kéo dài 2 hiệp lên mọi mục tiêu trúng đòn (mỗi đầu hiệp chịu sát thương lửa bằng 9% sinh mệnh tối đa).",
@@ -196,11 +196,11 @@
               "9": "[Rock Buster]: tấn công AOE toàn trường, trong các mục tiêu trúng đòn, 1 mục tiêu có sinh mệnh thấp nhất chịu thêm sát thương cuối cùng +30%, nếu sinh mệnh mục tiêu đó thấp hơn 30% thì chắc chắn bạo kích; [Vampire Killer]: tấn công AOE toàn trường, gây 3 hiệp [dấu ấn roi thánh] lên mọi mục tiêu trúng đòn (mục tiêu không thể thực hiện động tác phản ứng); [S Shotgun]: tấn công AOE toàn trường, cứ mỗi khi số mục tiêu trúng đòn tăng thêm 1, sát thương cuối cùng mỗi mục tiêu phải chịu +7%; [Đạn lửa F]: tấn công AOE toàn trường, gây [thiêu đốt] kéo dài 4 hiệp lên mọi mục tiêu trúng đòn (mỗi đầu hiệp chịu sát thương lửa bằng 9% sinh mệnh tối đa).",
               "10": "[Rock Buster]: tấn công AOE toàn trường, trong các mục tiêu trúng đòn, 2 mục tiêu có sinh mệnh thấp nhất chịu thêm sát thương cuối cùng +35%, nếu sinh mệnh mục tiêu thấp hơn 30% thì chắc chắn bạo kích; [Vampire Killer]: tấn công AOE toàn trường, gây 4 hiệp [dấu ấn roi thánh] lên mọi mục tiêu trúng đòn (mục tiêu không thể thực hiện động tác phản ứng, đồng thời khi chịu sát thương bạo kích sẽ chịu thêm +10% sát thương cuối cùng); [S Shotgun]: tấn công AOE toàn trường, cứ mỗi khi số mục tiêu trúng đòn tăng thêm 1, sát thương cuối cùng mỗi mục tiêu phải chịu +8%, đồng thời khi trúng từ 3 mục tiêu trở lên, bản thân nhận 1 hiệp [chuẩn xác] (kiểm định trúng đòn +2); [Đạn lửa F]: tấn công AOE toàn trường, gây [thiêu đốt] kéo dài 5 hiệp lên mọi mục tiêu trúng đòn (mỗi đầu hiệp chịu sát thương lửa bằng 10% sinh mệnh tối đa), mục tiêu đã có [thiêu đốt] thì sát thương cuối cùng của đòn này +15%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Yui ngố là tuyệt nhất",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Vòng Tay Ark cộng hưởng với linh hồn người sở hữu, rút sức mạnh giai điệu từ thế giới âm nhạc / idol kinh điển để ban buff cho bản thân. 1d4 quyết định hình thái giai điệu lần này, lần lượt là bản sonata Gitah trong K-On!, Seikan Hikou của Sheryl Nome từ MACROSS F, độc tấu guitar của Iwasawa từ Angel Beats! và giai điệu nhịp tim của Poppin'Party từ BanG Dream!",
             "特殊效果": {
               "1": "[Gitah sonata]: nhận 2 hiệp [nhịp điệu thư thái] (nhận sinh mệnh tạm thời bằng cấp người chơi x 1d6); [Seikan Hikou]: nhận 2 hiệp [ca cơ ngân hà] (mọi đòn tấn công của bản thân kèm thuộc tính sóng âm, bỏ qua 10% giảm miễn sát thương của mục tiêu); [Độc tấu của Iwasawa]: nhận 2 hiệp [giai điệu bất hủ] (mỗi đầu hiệp bản thân hồi 3% sinh mệnh tối đa); [Giai điệu nhịp tim]: nhận 2 hiệp [tim đập nhanh] (ngưỡng bạo kích của bản thân -1).",
@@ -214,13 +214,13 @@
               "9": "[Gitah sonata]: nhận 4 hiệp [nhịp điệu thư thái] (nhận sinh mệnh tạm thời bằng cấp người chơi x 1d20); [Seikan Hikou]: nhận 4 hiệp [ca cơ ngân hà] (mọi đòn tấn công của bản thân kèm thuộc tính sóng âm, bỏ qua 20% giảm miễn sát thương của mục tiêu); [Độc tấu của Iwasawa]: nhận 5 hiệp [giai điệu bất hủ] (mỗi đầu hiệp bản thân hồi 7% sinh mệnh tối đa); [Giai điệu nhịp tim]: nhận 4 hiệp [tim đập nhanh] (ngưỡng bạo kích của bản thân -2, sát thương bạo kích +0.5).",
               "10": "[Gitah sonata]: nhận 5 hiệp [nhịp điệu thư thái] (nhận sinh mệnh tạm thời bằng cấp người chơi x 2 x 1d20, khi đang có sinh mệnh tạm thời thì miễn dịch trạng thái bất lợi); [Seikan Hikou]: nhận 5 hiệp [ca cơ ngân hà] (mọi đòn tấn công của bản thân kèm thuộc tính sóng âm, bỏ qua 23% giảm miễn sát thương của mục tiêu, với mục tiêu đang mang [dấu ấn roi thánh] hoặc [tê liệt], sát thương cuối cùng cộng thêm +10%); [Độc tấu của Iwasawa]: nhận 5 hiệp [giai điệu bất hủ] (mỗi đầu hiệp bản thân hồi 8% sinh mệnh tối đa, nếu sinh mệnh thấp hơn 30% thì lượng hồi phục tăng gấp đôi); [Giai điệu nhịp tim]: nhận 5 hiệp [tim đập nhanh] (ngưỡng bạo kích của bản thân -3, sát thương bạo kích +0.7, mọi miễn trừ +2)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Dark Souls dựa vào đâu mà được tính là game hành động chứ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vòng Tay Ark phá vỡ giao thức an toàn, rút sức mạnh cấm kỵ từ các thế giới ACGN hắc ám để phát động một đòn hủy diệt. Tấn công đơn mục tiêu; 1d4 quyết định hình thái vũ khí lần này, lần lượt là Claw of The Devourer từ Tales of Berseria, Black Knight Greatsword từ Dark Souls, yêu đao Shuraba · Tsuki Hana từ Bayonetta và Rebellion từ Devil May Cry.",
             "特殊效果": {
               "1": "[Claw of The Devourer]: tấn công đơn mục tiêu, đòn này hút máu 30%; gây 2 hiệp [nghiệp hỏa nuốt chửng] (mọi miễn trừ của mục tiêu -1); [Black Knight Greatsword]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +20%; gây 2 hiệp [hắc ám ăn mòn] (giảm miễn sát thương giảm 8%); [Shuraba · Tsuki Hana]: tấn công đơn mục tiêu, ngưỡng bạo kích của đòn này -4, sát thương bạo kích +0.25; [Rebellion]: tấn công đơn mục tiêu, sau đòn này nhận 2 hiệp [hóa quỷ] (mọi đòn tấn công của bản thân có sát thương cuối cùng +15%, mọi miễn trừ +1).",
@@ -231,11 +231,11 @@
               "6": "[Claw of The Devourer]: tấn công đơn mục tiêu, đòn này hút máu 42%; gây 3 hiệp [nghiệp hỏa nuốt chửng] (mọi miễn trừ của mục tiêu -2); [Black Knight Greatsword]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +33%; gây 3 hiệp [hắc ám ăn mòn] (giảm miễn sát thương giảm 14%); [Shuraba · Tsuki Hana]: tấn công đơn mục tiêu, ngưỡng bạo kích của đòn này -4, sát thương bạo kích +0.6; [Rebellion]: tấn công đơn mục tiêu, sau đòn này nhận 3 hiệp [hóa quỷ] (mọi đòn tấn công của bản thân có sát thương cuối cùng +22%, mọi miễn trừ +2).",
               "7": "[Claw of The Devourer]: tấn công đơn mục tiêu, đòn này hút máu 50%; gây 4 hiệp [nghiệp hỏa nuốt chửng] (mọi miễn trừ của mục tiêu -3, đồng thời không thể được trị liệu); [Black Knight Greatsword]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +40%; gây 4 hiệp [hắc ám ăn mòn] (giảm miễn sát thương giảm 18%, không thể nhận khiên và bị cấm trị liệu); [Shuraba · Tsuki Hana]: tấn công đơn mục tiêu, ngưỡng bạo kích của đòn này -4, sát thương bạo kích +0.7, sau khi bạo kích bản thân nhận 1 hiệp [Witch Time] (đòn tấn công kế tiếp của bản thân chắc chắn bạo kích); [Rebellion]: tấn công đơn mục tiêu, sau đòn này nhận 4 hiệp [hóa quỷ] (mọi đòn tấn công của bản thân có sát thương cuối cùng +28%, mọi miễn trừ +2, khi chịu sát thương chí tử thì tiêu hao trạng thái này để giữ lại 1 điểm sinh mệnh)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Tôi chưa xem EVA",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vòng Tay Ark xé rách vách ngăn chiều không gian, triệu hồi vũ khí hủy diệt từ thế giới khoa học viễn tưởng hậu tận thế để oanh kích toàn trường. Tấn công AOE toàn trường; 1d4 quyết định hình thái vũ khí lần này, lần lượt là Spear of Longinus từ Neon Genesis Evangelion, đạn truy nhiệt ngụy trang quang học từ Ghost in the Shell, Dominator · Lethal Eliminator từ PSYCHO-PASS và loạt bắn tuyệt kỹ của Spike từ Cowboy Bebop.",
             "特殊效果": {
               "1": "[Spear of Longinus]: tấn công AOE toàn trường, đòn này bỏ qua mọi khiên và trực tiếp gây sát thương lên sinh mệnh, đồng thời sát thương cuối cùng +15%; [Đạn truy nhiệt ngụy trang quang học]: tấn công AOE toàn trường, gây 2 hiệp [đánh dấu] (AC-2, trước hành động kế tiếp người chơi thêm một đòn đánh thường, nếu trúng thì ngắt hành động đó); [Dominator]: tấn công AOE toàn trường, sát thương cuối cùng lên mục tiêu có sinh mệnh cao hơn 70% +20%, gây 2 hiệp [hệ số tội phạm vượt ngưỡng] lên mục tiêu có sinh mệnh thấp hơn 30% (kiểm định trúng đòn của mục tiêu -2, AC-2); [Loạt bắn tuyệt kỹ]: tấn công AOE toàn trường, kiểm định trúng đòn của đòn này +2.",
@@ -246,11 +246,11 @@
               "6": "[Spear of Longinus]: tấn công AOE toàn trường, đòn này bỏ qua mọi khiên và trực tiếp gây sát thương lên sinh mệnh, đồng thời sát thương cuối cùng +28%; [Đạn truy nhiệt ngụy trang quang học]: tấn công AOE toàn trường, gây 4 hiệp [đánh dấu] (AC-3, trước hành động kế tiếp người chơi thêm một đòn đánh thường, nếu trúng thì ngắt hành động đó); [Dominator]: tấn công AOE toàn trường, sát thương cuối cùng lên mục tiêu có sinh mệnh cao hơn 70% +33%, gây 4 hiệp [hệ số tội phạm vượt ngưỡng] lên mục tiêu có sinh mệnh thấp hơn 30% (kiểm định trúng đòn của mục tiêu -3, AC-3); [Loạt bắn tuyệt kỹ]: tấn công AOE toàn trường, kiểm định trúng đòn của đòn này +3, đồng thời sát thương cuối cùng +13%.",
               "7": "[Spear of Longinus]: tấn công AOE toàn trường, đòn này bỏ qua mọi khiên và trực tiếp gây sát thương lên sinh mệnh, đồng thời sát thương cuối cùng +35%, bỏ qua mọi khiên và giảm miễn sát thương để trực tiếp gây sát thương lên sinh mệnh, với mục tiêu kích thước lớn trở lên cộng thêm +20%; [Đạn truy nhiệt ngụy trang quang học]: tấn công AOE toàn trường, đòn này bỏ qua mọi cộng thêm AC của mục tiêu, gây 4 hiệp [đánh dấu] (AC-3, trước hành động kế tiếp người chơi thêm một đòn đánh thường, nếu trúng thì ngắt hành động đó); [Dominator]: tấn công AOE toàn trường, sát thương cuối cùng lên mục tiêu có sinh mệnh cao hơn 70% +40%, gây 5 hiệp [hệ số tội phạm vượt ngưỡng] lên mục tiêu có sinh mệnh thấp hơn 30% (kiểm định trúng đòn của mục tiêu -4, AC-4, không thể thực hiện động tác phản ứng); [Loạt bắn tuyệt kỹ]: tấn công AOE toàn trường, kiểm định trúng đòn của đòn này +4, đồng thời sát thương cuối cùng +20%, sau khi trúng nhận 2 hiệp [thợ săn tiền thưởng] (đòn tấn công kế tiếp của bản thân có kiểm định trúng đòn +2, khi đánh bại kẻ địch hồi 10% sinh mệnh tối đa)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Cậu không ngăn được tôi bốc phét",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Vòng Tay Ark tiến vào trạng thái ép xung, rút sức mạnh thao túng định mệnh từ thế giới cờ bạc / Yu-Gi-Oh! kinh điển. 1d4 quyết định hình thái lần này, lần lượt là sức mạnh Millennium Puzzle từ Yu-Gi-Oh!, trực giác ác ma từ Kaiji, may mắn cấp siêu trung học từ Danganronpa và Blank never loses từ No Game No Life.",
             "特殊效果": {
               "1": "[Sức mạnh Millennium Puzzle]: nhận 2 hiệp [rút định mệnh] (mỗi hiệp chỉ định 1 lần trị số xúc xắc); [Trực giác ác ma]: nhận 2 hiệp [trực giác lợi hại] (trước khi chịu tấn công, bản thân và phe địch lần lượt tung 1d4, nếu xúc xắc tự nhiên của bản thân lớn hơn phe địch thì miễn dịch sát thương); [May mắn cấp siêu trung học]: nhận 2 hiệp [may mắn] (khi bản thân chịu tấn công, có 40% xác suất chuyển nó thành sượt qua); [Blank never loses]: nhận 2 hiệp [Blank] (kiểm định trúng đòn của bản thân +2, mọi miễn trừ +2).",
@@ -261,13 +261,13 @@
               "6": "[Sức mạnh Millennium Puzzle]: nhận 4 hiệp [rút định mệnh] (mỗi hiệp chỉ định 1 lần trị số xúc xắc); [Trực giác ác ma]: nhận 4 hiệp [trực giác lợi hại] (trước khi chịu tấn công, bản thân và phe địch lần lượt tung 1d4, nếu xúc xắc tự nhiên của bản thân lớn hơn phe địch thì miễn dịch sát thương); [May mắn cấp siêu trung học]: nhận 4 hiệp [may mắn] (khi bản thân chịu tấn công, có 60% xác suất chuyển nó thành trượt hẳn); [Blank never loses]: nhận 4 hiệp [Blank] (kiểm định trúng đòn của bản thân +3, mọi miễn trừ +3).",
               "7": "[Sức mạnh Millennium Puzzle]: nhận 5 hiệp [rút định mệnh] (mỗi hiệp chỉ định 1 lần trị số xúc xắc); [Trực giác ác ma]: nhận 5 hiệp [trực giác lợi hại] (trước khi chịu tấn công, bản thân và phe địch lần lượt tung 1d4, nếu xúc xắc tự nhiên của bản thân lớn hơn phe địch thì miễn dịch sát thương, mỗi lần miễn dịch thành công hồi 3% sinh mệnh tối đa); [May mắn cấp siêu trung học]: nhận 5 hiệp [may mắn] (khi bản thân chịu tấn công, có 70% xác suất chuyển nó thành trượt hẳn, đồng thời sau mỗi lần chuyển hóa thành công, đòn tấn công kế tiếp của bản thân có sát thương cuối cùng +15%); [Blank never loses]: nhận 5 hiệp [Blank] (kiểm định trúng đòn của bản thân +4, mọi miễn trừ +3, trong thời gian này, lần đầu chịu sát thương chí tử sẽ giữ lại 1 điểm sinh mệnh và nhận sinh mệnh tạm thời bằng 50% sinh mệnh tối đa)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Đây mới là nam chính sảng văn thật sự",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vòng Tay Ark đạt trạng thái xuất lực cực hạn, triệu hồi thần khí tối cao từ thế giới ACGN cấp thần thoại để phát động đòn tối hậu đơn mục tiêu. Tấn công đơn mục tiêu; 1d4 quyết định hình thái vũ khí lần này, lần lượt là Genki Dama từ Dragon Ball, Serious Series: Serious Punch từ One Punch Man, Star Platinum từ JoJo's Bizarre Adventure và Hyakushiki Kannon: Zero Hand của hội trưởng Netero từ Hunter x Hunter.",
             "特殊效果": {
               "1": "[Genki Dama]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +(cấp người chơi x số đồng minh còn sống trên sân x 15%)%; [Serious Punch]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +cấp người chơi x 2 x 1d20%, nhưng sau khi tấn công bản thân nhận 2 hiệp [mệt mỏi] (mọi sát thương bản thân gây ra có sát thương cuối cùng -20%); [Star Platinum]: tấn công đơn mục tiêu, đòn này chắc chắn trúng và sát thương cuối cùng +30%, gây 2 hiệp [dư âm dừng thời gian] (không thể hành động); [Zero Hand]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +25%, bỏ qua mọi giảm miễn sát thương và khiên của mục tiêu.",
@@ -276,11 +276,11 @@
               "4": "[Genki Dama]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +(cấp người chơi x số đồng minh còn sống trên sân x 22%)%; [Serious Punch]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +cấp người chơi x 4 x 1d20%, nhưng sau khi tấn công bản thân nhận 1 hiệp [mệt mỏi] (mọi sát thương bản thân gây ra có sát thương cuối cùng -15%); [Star Platinum]: tấn công đơn mục tiêu, đòn này chắc chắn trúng và sát thương cuối cùng +40%, gây 3 hiệp [dư âm dừng thời gian] (không thể hành động); [Zero Hand]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +35%, bỏ qua mọi giảm miễn sát thương và khiên của mục tiêu, gây 2 hiệp [phong tỏa niệm lực] (mục tiêu không thể dùng kỹ năng chủ động dạng tăng ích).",
               "5": "[Genki Dama]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +(cấp người chơi x số đồng minh còn sống trên sân x 25%)%, nếu sinh mệnh bản thân thấp hơn 30% thì cộng thêm +50%; [Serious Punch]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +cấp người chơi x 1d100%, chắc chắn bạo kích, nhưng sau khi tấn công bản thân nhận 1 hiệp [mệt mỏi] (mọi sát thương bản thân gây ra có sát thương cuối cùng -10%); [Star Platinum]: tấn công đơn mục tiêu, đòn này chắc chắn trúng và sát thương cuối cùng +50%, gây 3 hiệp [dư âm dừng thời gian] (không thể hành động, chịu mọi sát thương +15%); [Zero Hand]: tấn công đơn mục tiêu, sát thương cuối cùng của đòn này +45%, bỏ qua mọi giảm miễn sát thương và khiên của mục tiêu và hiệu ứng miễn dịch của mục tiêu, gây 3 hiệp [phong tỏa niệm lực] (mục tiêu không thể dùng kỹ năng chủ động và mọi miễn trừ -3)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Mấy người này đều rất thích làm màu",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vòng Tay Ark vận hành quá tải, đồng thời kéo hỏa lực cấp mưa đạn từ nhiều thế giới để dội xuống toàn trường. Tấn công AOE toàn trường; 1d4 quyết định hình thái vũ khí lần này, lần lượt là thao túng vector · bão phản xạ của Accelerator từ A Certain Magical Index, Gate of Babylon của Gilgamesh từ Fate/Zero, Starburst Stream từ Sword Art Online và tia chung cuộc của The Disaster Armor từ Accel World.",
             "特殊效果": {
               "1": "[Bão phản xạ]: tấn công AOE toàn trường, sát thương cuối cùng của đòn này +15%; gây 2 hiệp [rối loạn vector] (mục tiêu không thể chọn người chơi làm mục tiêu); [Gate of Babylon]: tấn công AOE toàn trường, càng trúng nhiều mục tiêu sát thương càng cao, sát thương cuối cùng của mỗi mục tiêu +(tổng số mục tiêu trúng x 50%)%; [Starburst Stream]: tấn công AOE toàn trường, sát thương cuối cùng của đòn này +20%; sau khi tấn công bản thân nhận 1 hiệp [song kiếm] (sau mỗi lần tấn công kết thúc, thêm một đòn tấn công có cùng hệ số sát thương); [Tia chung cuộc]: tấn công AOE toàn trường, đòn này gây 2 hiệp [tai họa ăn mòn] lên mọi mục tiêu (mỗi cuối hiệp mục tiêu chịu sát thương thuộc tính bóng tối bằng 23% sinh mệnh tối đa).",
@@ -289,11 +289,11 @@
               "4": "[Bão phản xạ]: tấn công AOE toàn trường, sát thương cuối cùng của đòn này +23%; gây 3 hiệp [rối loạn vector] (mục tiêu không thể chọn người chơi làm mục tiêu); [Gate of Babylon]: tấn công AOE toàn trường, càng trúng nhiều mục tiêu sát thương càng cao, sát thương cuối cùng của mỗi mục tiêu +(tổng số mục tiêu trúng x 80%)%; [Starburst Stream]: tấn công AOE toàn trường, sát thương cuối cùng của đòn này +28%; sau khi tấn công bản thân nhận 2 hiệp [song kiếm] (sau mỗi lần tấn công kết thúc, thêm một đòn tấn công có cùng hệ số sát thương); [Tia chung cuộc]: tấn công AOE toàn trường, đòn này gây 3 hiệp [tai họa ăn mòn] lên mọi mục tiêu (mỗi cuối hiệp mục tiêu chịu sát thương thuộc tính bóng tối bằng 24% sinh mệnh tối đa).",
               "5": "[Bão phản xạ]: tấn công AOE toàn trường, sát thương cuối cùng của đòn này +30%; gây 4 hiệp [rối loạn vector] (mục tiêu chỉ có thể tự hại bản thân, gây sát thương đánh thường); [Gate of Babylon]: tấn công AOE toàn trường, càng trúng nhiều mục tiêu sát thương càng cao, sát thương cuối cùng của mỗi mục tiêu +(tổng số mục tiêu trúng x 10%)%, nếu trúng từ 4 mục tiêu trở lên thì đòn này tự động bạo kích; [Starburst Stream]: tấn công AOE toàn trường, sát thương cuối cùng của đòn này +35%; sau khi tấn công bản thân nhận 3 hiệp [song kiếm] (sau mỗi lần tấn công kết thúc, thêm một đòn tấn công có cùng hệ số sát thương, sát thương bạo kích +0.5); [Tia chung cuộc]: tấn công AOE toàn trường, đòn này gây 4 hiệp [tai họa ăn mòn] lên mọi mục tiêu (mỗi cuối hiệp mục tiêu chịu sát thương thuộc tính bóng tối bằng 25% sinh mệnh tối đa)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Lần này là mấy bộ đau lòng... thua cuộc cũng tính",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Vòng Tay Ark tiến vào chế độ rút thẻ tối hậu, rút sức mạnh định mệnh vượt lẽ thường từ các tác phẩm cấp truyền thuyết về vận may / chúc phúc. 1d4 quyết định hình thái lần này, lần lượt là Return by Death (mảnh ký ức) từ Re:Zero, Reading Steiner từ Steins;Gate, khế ước Sổ Bạn Bè từ Natsume's Book of Friends và siêu điện từ trường của Misaka Mikoto từ A Certain Scientific Railgun.",
             "特殊效果": {
               "1": "[Return by Death]: nhận trạng thái [điểm lưu · X] kéo dài 2 hiệp (X là HP hiện tại, khi chịu sát thương chí tử thì HP giữ lại 1, sau đó hồi X-1 HP), nếu đã có trạng thái này thì hồi 15% sinh mệnh đã mất rồi cập nhật X; [Reading Steiner]: nhận 2 hiệp [quan sát tuyến thế giới] (mỗi đầu hiệp tuyên bố chọn chẵn hoặc lẻ, sau đó tung 1d4, nếu đoán đúng thì hiệp này né mọi đòn tấn công); [Khế ước Sổ Bạn Bè]: nhận 2 hiệp [sức mạnh của tên gọi] (sau mọi đòn tấn công của bản thân, thêm một lần sát thương thuộc tính linh lực 100%, sát thương cuối cùng lên mục tiêu đang mang bất kỳ trạng thái bất lợi nào +10%, mỗi trạng thái bất lợi khác nhau cộng thêm +5%); [Siêu điện từ trường]: nhận 2 hiệp [bình chướng điện từ] (bản thân miễn dịch mọi đòn tấn công tầm xa, kẻ tấn công cận chiến trúng bản thân sẽ chịu phản thương sét bằng 10% sát thương).",
@@ -302,14 +302,14 @@
               "4": "[Return by Death]: nhận trạng thái [điểm lưu · X] kéo dài 4 hiệp (X là HP hiện tại, khi chịu sát thương chí tử thì HP giữ lại 1, sau đó hồi X-1 HP), nếu đã có trạng thái này thì hồi 25% sinh mệnh đã mất rồi cập nhật X; [Reading Steiner]: nhận 3 hiệp [quan sát tuyến thế giới] (mỗi đầu hiệp tuyên bố chọn chẵn hoặc lẻ, sau đó tung 1d4, nếu đoán đúng thì hiệp này né mọi đòn tấn công); [Khế ước Sổ Bạn Bè]: nhận 3 hiệp [sức mạnh của tên gọi] (sau mọi đòn tấn công của bản thân, thêm một lần sát thương thuộc tính linh lực 400%, sát thương cuối cùng lên mục tiêu đang mang bất kỳ trạng thái bất lợi nào +18%, mỗi trạng thái bất lợi khác nhau cộng thêm +8%); [Siêu điện từ trường]: nhận 3 hiệp [bình chướng điện từ] (miễn dịch mọi đòn tấn công tầm xa, sau khi chịu tấn công cận chiến sẽ phản lại sát thương sét bằng 180% sát thương đó).",
               "5": "[Return by Death]: nhận trạng thái [điểm lưu · X] kéo dài suốt cả trận chiến (X là HP hiện tại, khi chịu sát thương chí tử thì HP giữ lại 1, sau đó hồi X-1 HP), nếu đã có trạng thái này thì hồi 25% sinh mệnh tối đa rồi cập nhật X, sau khi hồi sinh nhận 2 hiệp [dư hương của phù thủy] (mọi đòn tấn công có sát thương cuối cùng +25% và miễn dịch mọi hiệu ứng khống chế); [Reading Steiner]: nhận 4 hiệp [quan sát tuyến thế giới] (mỗi đầu hiệp tuyên bố chọn chẵn hoặc lẻ, sau đó tung 1d4, nếu đoán đúng thì hiệp này né mọi đòn tấn công và đòn tấn công chắc chắn trúng); [Khế ước Sổ Bạn Bè]: nhận 4 hiệp [sức mạnh của tên gọi] (sau mọi đòn tấn công của bản thân, thêm một lần sát thương thuộc tính linh lực 100%, sát thương cuối cùng lên mục tiêu đang mang bất kỳ trạng thái bất lợi nào +25%, mỗi trạng thái bất lợi khác nhau cộng thêm +10%); [Siêu điện từ trường]: nhận 4 hiệp [bình chướng điện từ] (miễn dịch mọi đòn tấn công tầm xa, sau khi chịu tấn công cận chiến sẽ phản lại sát thương sét bằng 250% sát thương đó, đồng thời gây 1 hiệp [tê liệt] (kiểm định trúng đòn -5) cho kẻ tấn công)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Đây là lượt của tôi",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Một phần phong ấn của Vòng Tay Ark được giải trừ, đồng thời kết nối với kho dữ liệu vũ khí của hàng chục thế giới. Trên bề mặt vòng tay hiện lên những quang văn dày đặc, trong không khí vang vọng tiếng cộng hưởng của vô số thế giới giao nhau. Kể từ khoảnh khắc này, xúc xắc của định mệnh sẽ càng ưu ái chủ nhân của nó hơn.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, nhận trạng thái [đây là lượt của tôi] kéo dài suốt cả trận: trước mỗi đầu hiệp, có thể tuyên bố 1 số X thành 1 số Y khác; trong hiệp này, khi xúc xắc tự nhiên ra X, mặc định sẽ đổi thành Y. Mọi kỹ năng có sát thương cuối cùng +15%, thời lượng trạng thái gây ra +1 hiệp.",
@@ -321,8 +321,8 @@
         "觉醒二": [
           {
             "名称": "Tôi sắp búng tay đây",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Vòng Tay Ark hoàn toàn thức tỉnh, hóa thành chiếc găng ánh sáng bao phủ cả cánh tay. Sáu viên đá lõi đến từ các thế giới ACGN khác nhau được khảm lên đó, lần lượt là sức mạnh (Dragon Ball), không gian (Doraemon), thời gian (Steins;Gate), hiện thực (Sword Art Online), linh hồn (Bleach) và tâm linh (EVA). Tuyến thế giới giao nhau ngay khoảnh khắc này, sức mạnh của muôn vàn câu chuyện hội tụ trong một đòn.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, nhận trạng thái [Găng Tay Vô Cực] kéo dài suốt cả trận: mỗi đầu hiệp, chỉ định kết quả của 1 lần tung xúc xắc tiếp theo trong hiệp này; mọi kỹ năng gây sát thương cuối cùng +30%; sau mỗi lần phóng kỹ năng, nếu đòn này trúng, bản thân hồi 5% sinh mệnh tối đa; hiệu quả tăng trị số của [hội tụ tuyến thế giới] tăng từ 25% lên 40%.",
@@ -333,8 +333,8 @@
         "觉醒三": [
           {
             "名称": "Đây là đa vũ trụ",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Vòng Tay Ark đạt tới hình thái cuối cùng. Nó không còn là một thiết bị triệu hồi vũ khí nữa, mà đã trở thành cây cầu nối liền mọi câu chuyện. Phía sau người sở hữu hiện ra vô số bóng người bán trong suốt: tử thần đại diện vung Zangetsu, dũng giả nắm Master Sword, người kế thừa tinh thần hoàng kim điều khiển Stand, và còn nhiều anh hùng hơn nữa đến từ vô số thế giới. Trong khoảnh khắc này, sức mạnh của mọi thế giới cùng lúc đáp lời, dốc toàn bộ vào trận chiến cuối cùng.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, lập tức tiến hành một lần phán định 4d4 đặc biệt (bốn viên xúc xắc lần lượt đại diện cho bốn ô trạng thái, mỗi viên quyết định hiệu quả kỹ năng của ô tương ứng), sau đó lấy bốn kỹ năng đầu trong ô kỹ năng để phán định và ghi lại các ô trạng thái [A · 1], [B · 2], [C · 3], [D · 4] kéo dài suốt cả trận; ABCD là tên hình thái vũ khí nhận được. Trong phần còn lại của trận chiến này: sau mỗi hành động của người chơi, tung 1d4, Vòng Tay Ark sẽ phóng thêm một trong các kỹ năng ABCD; mọi kỹ năng gây sát thương cuối cùng +50%; mỗi lần kích hoạt [hội tụ tuyến thế giới], nhận thêm một cơ hội phóng kỹ năng với hình thái tự chọn (không tiêu hao hành động)."
@@ -348,9 +348,9 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Mê đỏ đen",
+        "Nghiện Cờ Bạc",
         "Nói nhiều",
-        "Mềm lòng"
+        "Mềm Lòng"
       ],
       "customTraits": [
         {

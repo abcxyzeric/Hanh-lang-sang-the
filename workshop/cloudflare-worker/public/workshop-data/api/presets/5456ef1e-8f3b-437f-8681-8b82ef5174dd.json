@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "5456ef1e-8f3b-437f-8681-8b82ef5174dd",
+    "ownerId": "1546558759612973069",
+    "ownerName": "HUA",
+    "author": "HUA",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1546558759612973069/e810eb09ac72c435b505248ffdc92380.png?size=128",
+    "name": "Tự tạo build Chú Kiếm Sĩ dành riêng cho thế giới quan Địa Hải",
+    "title": "Tự tạo build Chú Kiếm Sĩ dành riêng cho thế giới quan Địa Hải",
+    "intro": "Thấy Địa Hải ra mắt nên tự tay dựng luôn một build đây nhé, coc chơi vui ghê. Cần tự tạo mục worldbook đèn xanh, đặt trước định nghĩa nhân vật với thứ tự 90, nội dung cứ sao chép thẳng đoạn bên dưới:\n<Liên quan đến Chú Kiếm Sĩ>\nẤn Ký Ám Thực: Khi kỹ năng của Chú Kiếm Sĩ đánh trúng sẽ căn cứ theo hiệu ứng kỹ năng để gắn số tầng [Nguyền Rủa Ám Thực] tương ứng lên mục tiêu, tối đa 5 tầng trên cùng một mục tiêu, không thể giải trừ; mỗi tầng ấn ký có hiệu ứng đặc biệt độc lập và cộng dồn hiệu lực theo từng tầng:  \n  - Tầng 1 [Trì Trệ]: Giới hạn di chuyển của mục tiêu -40%\n  - Tầng 2 [Gỉ Sét]: AC của mục tiêu -1\n  - Tầng 3 [Huyễn Vọng]: Đầu mỗi lượt, mục tiêu phải thực hiện kiểm định miễn trừ Cảm nhận với DC = 10+⌊Cấp độ người chơi/10⌋, thất bại thì các đòn tấn công trong lượt này chịu bất lợi\n  - Tầng 4 [Hủ Bại]: Sát thương cuối cùng từ đòn đánh thường và kỹ năng đánh trúng trực tiếp lên mục tiêu +20%, đồng thời kiểm định Thể chất chịu bất lợi\n  - Tầng 5 [Thâm Uyên]: Mục tiêu bị Thâm Uyên đánh dấu, không thể nhận bất kỳ hiệu ứng trị liệu hay khiên chắn nào, đồng thời sát thương chân thực phải chịu khi Kích Nổ Ám Thực được nhân đôi (nếu mục tiêu là cấp Lãnh chúa hoặc Huyền thoại, đổi thành sát thương +50%)\n \nKích Nổ Ám Thực: Chú Kiếm Sĩ có thể tiêu hao Hành động phụ và trả cái giá SAN để cưỡng chế nhìn thẳng vào Thâm Uyên, chủ động kích nổ toàn bộ [Nguyền Rủa Ám Thực] trên tất cả mục tiêu; mỗi mục tiêu được quyết toán riêng lẻ, gây [1d4 × Số tầng kích nổ × Cấp độ người chơi] điểm sát thương chân thực; sau khi kích nổ, số tầng về 0 và Chú Kiếm Sĩ nhận tăng ích; nếu đồng thời kích nổ nhiều mục tiêu, lấy số tầng kích nổ cao nhất trong số đó làm mốc quyết định bậc tăng ích: \n  - Tiêu hao 1~2 tầng: Nhận [Ám Thực Phụ Nhận] (sát thương vật lý gây ra tăng [10+⌊Cấp độ người chơi/10⌋]%, duy trì 2 lượt)\n  - Tiêu hao 3~4 tầng: Nhận [Ám Thực Hồi Dũng] (sát thương vật lý gây ra tăng [10+⌊Cấp độ người chơi/5⌋]%, toàn bộ sát thương phải chịu giảm [10+⌊Cấp độ người chơi/10⌋]%, duy trì 2 lượt)\n  - Tiêu hao 5 tầng: Nhận [Thâm Uyên Giải Phóng] (sát thương vật lý gây ra tăng [20+⌊Cấp độ người chơi/3⌋]%, toàn bộ sát thương phải chịu giảm [20+⌊Cấp độ người chơi/3⌋]%, miễn dịch mọi hiệu ứng khống chế, duy trì 1 lượt)\n \nCái giá SAN: Mỗi lần kích nổ bắt buộc phải tiến hành kiểm định miễn trừ Lý trí, DC = 10 + Số tầng kích nổ cao nhất:\n  - Đại thành công (20 tự nhiên): Miễn trừ tiêu hao SAN lần này, đồng thời sát thương chân thực của lần kích nổ này nhân đôi (nếu mục tiêu là Lãnh chúa hoặc Huyền thoại, đổi thành sát thương +50%), cộng dồn với hiệu ứng 5 tầng [Nguyền Rủa Ám Thực]\n  - Thành công: Trừ 1 điểm SAN hiện tại.\n  - Thất bại: Trừ 1d3 SAN hiện tại, đồng thời sát thương chân thực lần kích nổ này -50%.\n  - Đại thất bại (1 tự nhiên): Trừ 6 điểm SAN hiện tại, lập tức kích hoạt điên loạn tạm thời, lần kích nổ này thất bại, xóa toàn bộ [Nguyền Rủa Ám Thực] trên sân và không gây bất kỳ sát thương nào\n</Liên quan đến Chú Kiếm Sĩ>",
+    "coverUrl": "/api/presets/5456ef1e-8f3b-437f-8681-8b82ef5174dd/cover",
+    "className": "Chú Kiếm Sĩ",
+    "race": "Nhân Loại Chủng",
+    "tags": [
+      "Bộc phát",
+      "Duy trì",
+      "Dọn quái",
+      "Khống chế"
+    ],
+    "likes": 0,
+    "liked": false,
+    "downloads": 7,
+    "status": "published",
+    "createdAt": "2026-10-22 05:40:26",
+    "updatedAt": "2026-10-22 05:42:37",
+    "lastLikedAt": "",
+    "lastDownloadedAt": "2026-11-30 04:43:46",
+    "activityAt": "2026-11-30 04:43:46",
+    "presetData": {
+      "name": "Kokuto Aoko",
+      "class": "Chú Kiếm Sĩ",
+      "customClassName": "Chú Kiếm Sĩ",
+      "race": "Nhân Loại Chủng",
+      "customClassStyle": "",
+      "backstory": "Bạn mở mắt trong cơn lắc lư, khoang mũi tràn ngập mùi hôi thối của rỉ sắt, tảo mốc và phân thải. Dưới vách khoang sắt tán đinh rỉ nước, ánh đèn dầu cá voi lọt qua song sắt nắp hầm, hắt lên mặt bạn những vệt bóng như song sắt ngục tù.\nBạn không nhớ mình là ai. Đầu óc như vừa bị que sắt nung đỏ khuấy nát, quá khứ hóa thành tro tàn; cố gắng hồi tưởng chỉ đổi lại cơn đau nhói hai bên thái dương cùng tiếng thì thầm trầm đục phi nhân vang bên tai. Mảnh vỡ duy nhất bạn có thể níu giữ là một cái tên — Kokuto Aoko.\nBàn tay phải bị cấn đến đau buốt. Bạn cúi đầu, thấy mình đang nắm chặt một thanh chú kiếm dài ba thước. Vỏ kiếm làm từ thứ chất liệu tối màu chưa từng thấy, bề mặt chảy trôi những vệt đốm tối như dầu, giữa chuôi chắn khảm một viên ám tinh sâu thẳm. Khoảnh khắc chạm mắt với nó, bạn như đang nhìn chằm chằm vào vực sâu không đáy — hàng ngàn vạn khuôn mặt vặn vẹo đang gào thét không thành tiếng. Bạn giật mình ngoảnh mặt đi, nhưng lại không thể buông tay; năm ngón tay như đã bị hàn chết vào chuôi kiếm.\n\"Dậy hết cho ông! Cập cảng rồi!\"\nTrong tiếng roi da quất vào song sắt, bạn mới nhận ra đôi cùm sắt nặng trịch nơi cổ chân. Xung quanh la liệt những kẻ bị xiềng giống bạn, ánh mắt trống rỗng, có người trên da đã mọc ra những mảng đốm xám trắng. Nô lệ. Bạn cũng là nô lệ.\nCửa khoang sắt bị kéo mở, ánh đèn khí than tràn vào mang theo mùi khói than và cá mặn. Tiếng sóng biển, tiếng gầm của cần cẩu hơi nước, tiếng rao của đám tiểu thương đồng loạt ùa tới. Cảng Đảo San Hô đã đến.\nBạn bị roi da xua bước lên cầu ván; trước mắt là vịnh cảng hình vòng cung chìm trong đêm vĩnh hằng. Đèn dầu cá voi xếp thành hàng dài dọc bến tàu, trong bóng tối của những nhà kho gạch đỏ là đám thương nhân đang săm soi hàng hóa, còn chợ nô lệ cuối bến đã bật sáng biển hiệu.\nĐây chính là số phận của bạn sao? Bị đóng dấu nung, bán cho chủ mỏ, vắt kiệt hơi thở cuối cùng trong hầm mỏ không thấy ánh mặt trời, rồi bị ném xuống Hắc Hải cho cá ăn?\nBạn vô thức siết chặt chú kiếm. Ám tinh khẽ lóe u quang, tiếng thì thầm bên tai rõ ràng hơn trong khoảnh khắc — nó đang hứa hẹn điều gì đó. Sức mạnh. Tự do. Hoặc một thứ còn đáng sợ hơn cả cái chết.\nBạn biết chỉ cần mình muốn, ngay lúc này có thể rút kiếm. Một khi rút kiếm, bạn sẽ không còn là tên nô lệ chờ bị đem bán nữa, mà là kẻ giao dịch với Thâm Uyên.\nChấp nhận số phận, hay rút kiếm?\n\nVũ khí ban đầu:\nTên: Thâm Uyên\nPhẩm chất: Sử thi\nCộng thuộc tính: Sức mạnh 2, Cảm nhận 1, Toàn kỹ năng 2\nHiệu quả: [Sắc Bén Thâm Uyên] Kiểm định tấn công +2; [Phong Ấn Thâm Uyên] Ám tinh ở trung tâm chuôi chắn có thể hấp thụ một pháp thuật rồi phong ấn lưu trữ bên trong; cùng một lúc ám tinh chỉ có thể lưu trữ 1 pháp thuật; mỗi ngày 1 lần, người cầm kiếm có thể thi triển pháp thuật lưu trong ám tinh mà không tiêu hao; muốn thay thế pháp thuật đang lưu trữ cần qua 7 ngày hồi chiêu, trong thời gian hồi chiêu không thể phong ấn pháp thuật mới; [Khế Ước Thâm Uyên] Khi thanh kiếm này rời tay, có thể tiêu hao Hành động phụ để triệu hồi nó trở về tay. Người không phải chủ sở hữu không thể cầm nắm thanh kiếm này, chạm vào sẽ chịu 3d8 sát thương chân thực và trừ 1d6 SAN hiện tại"
+    },
+    "downloadUrl": "/api/presets/5456ef1e-8f3b-437f-8681-8b82ef5174dd/file"
+  }
+}

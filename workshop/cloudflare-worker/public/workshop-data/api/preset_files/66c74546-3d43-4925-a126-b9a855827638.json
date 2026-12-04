@@ -9,7 +9,7 @@
     "updatedAt": 1780570210181,
     "data": {
       "name": "Không tên",
-      "gender": "Không tên",
+      "gender": "无",
       "age": 17,
       "race": "__custom__",
       "identity": "__custom__",
@@ -28,7 +28,7 @@
       "selectedSpawnPoint": "Đảo nổi trung ương · hẻm sau thành bang Bạch Thạch",
       "selectedAmberSpawn": null,
       "class": "Vua Hư Không (Crown of Void)",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Vua Hư Không (Crown of Void)",
       "customClassStyle": "【Đặc sắc nghề nghiệp】: hiện thực hóa vũ trang duy tâm\n'Vua Hư Không' là một nghề cực kỳ vô lý và hoàn toàn ràng buộc với lý luận duy tâm duy thức. Nghề này triệt để vứt bỏ kiểu thợ rèn chế tạo và trang bị rơi thông thường; năng lực cốt lõi là dùng 'tay phải của vua' thọc vào lồng ngực người khác, cưỡng ép rút 'tâm linh, ký ức và lý niệm' của đối phương ra, rồi hiện thực hóa thành một món vũ trang hoặc đạo cụ có hình thái vật lý, tức 'Void'. Hình thái, phẩm chất và chỉ số của món vũ trang này hoàn toàn do tính cách và tư chất của người bị rút quyết định. Nó có thể là đại kiếm chém đứt hàng rào năng lượng, có thể là khiên vạn hoa tạo phòng ngự tuyệt đối, có thể là giày phản trọng lực, thậm chí có thể là kéo dùng để cắt đường khái niệm. Cấp bậc của Void vượt cực nhanh qua giới hạn vũ khí thông thường, vừa gặp lần đầu đã có thể bộc lộ sức phá hoại cấp thần thoại.\n\n【Cách chiến đấu】: tước đoạt, thống ngự và bản giao hưởng kho vũ khí\nĐây là một bộ phương thức chiến đấu lõi xoay quanh 'đồng đội/tù binh'. Vì 'Void' của mỗi người là duy nhất, phong cách chiến đấu của Vua Hư Không phải luôn thay đổi theo Void đang nắm giữ: rút ra kiếm thì hóa thành cuồng chiến sĩ, rút ra súng thì hóa thành xạ thủ hủy diệt.\nỞ giai đoạn đầu, bạn cần thông qua giao nhau ánh mắt và tiếp xúc để đơn thể rút Void của đồng bạn rồi sát cánh chiến đấu; tới trung hậu kỳ, phương thức chiến đấu sẽ biến chất: bạn không còn cần rút đơn thể, mà thông qua 'King's Mark' đồng thời rút Void của nhiều mục tiêu, tay trái cầm khiên, tay phải vung kiếm, lưng mang cánh bay, thậm chí cưỡng ép 'lắp ghép hợp thành' nhiều Void vốn không liên quan, sáng tạo cụm vũ trang cấp tai họa đủ để quét sạch cả chiến trường. Đội ngũ của bạn càng đông, kho vũ khí của bạn càng sâu không lường được.",
       "customClassWeapon": "Void, tay phải của vua",
@@ -37,7 +37,7 @@
         "基础": [
           {
             "名称": "Đồng bộ thị giới",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Thông qua ánh nhìn hai mắt để bắt lấy lỗ hổng nội tâm của kẻ địch, neo tọa độ tinh thần của hắn và gắn dấu sơ hở.",
             "特殊效果": {
               "1": "khóa địnhtrong 10 yardđơn lẻkẻ địchgắn[Đồng điệu]dấu, kéo dài 1 hiệp.lênnóphát độngtấn côngkhikiểm định trúng +1, sát thương cuối +1%.",
@@ -56,11 +56,11 @@
               "14": "khóa địnhtrong 25 yardđơn lẻkẻ địchgắn[Đồng điệu]dấu, kéo dài 6 hiệp.lênnóphát độngtấn côngkhikiểm định trúng +5, sát thương cuối +14%.",
               "15": "khóa địnhtrong 30 yardđơn lẻkẻ địchgắn[Đồng điệu]dấu, kéo dài 6 hiệp.lênnóphát độngtấn côngkhikiểm định trúng +5, ngưỡng bạo kíchthêmgiảm 1, sát thương cuối +15%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Rút tâm tượng: vũ trang sơ cấp",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Từ ý niệm tầng nông trong tầm mắt, hiện thực hóa một món binh khí mơ hồ, thay đổi tư thái chiến đấu của bản thân và nhận phòng tuyến tạm thời.",
             "特殊效果": {
               "1": "tiến vào[Vũ trang sơ cấp]trạng thái, kéo dài 2 hiệp.nhận 5 điểm sinh mệnh tạm thời, ởđótrạng tháikế tiếp bất kỳtrực tiếptấn côngkhiếnnósát thương cuối +1%.",
@@ -79,11 +79,11 @@
               "14": "tiến vào[Vũ trang sơ cấp]trạng thái, kéo dài 6 hiệp.nhận 70 điểm sinh mệnh tạm thời, ởđótrạng tháikế tiếp bất kỳtrực tiếptấn côngkhiếnnósát thương cuối +14%.",
               "15": "tiến vào[Vũ trang sơ cấp]trạng thái, kéo dài 6 hiệp.nhận 75 điểm sinh mệnh tạm thời, ởđótrạng tháikế tiếp bất kỳtrực tiếptấn côngbỏ quamục tiêu 1 điểm AC, sát thương cuối +15%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Lĩnh vực chấn nhiếp tâm linh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng uy áp sâu trong linh hồn ném trọng áp vào không gian vật lý, hình thành lĩnh vực trì hoãn làm suy yếu cảm nhận.",
             "特殊效果": {
               "1": "triển khailấy bản thân làm tâmbán kính 5 yard [Lĩnh vực chấn nhiếp], kéo dài 1 hiệp.ở trạng tháinógiữa đơn vị địchtốc độ di chuyểngiảm xuống tới 90%, miễn trừ Cảm nhậnkiểm địnhchịu -1 giảm trị.",
@@ -102,22 +102,22 @@
               "14": "triển khailấy bản thân làm tâmbán kính 20 yard [Lĩnh vực chấn nhiếp], kéo dài 5 hiệp.ở trạng tháinógiữa đơn vị địchtốc độ di chuyểngiảm xuống tới 55%, miễn trừ Cảm nhậnkiểm địnhchịu -7 giảm trị.",
               "15": "triển khailấy bản thân làm tâmbán kính 25 yard [Lĩnh vực chấn nhiếp], kéo dài 6 hiệp.ở trạng tháinógiữa đơn vị địchtốc độ di chuyểngiảm xuống tới 50%, miễn trừ Cảm nhậnkiểm địnhchịu -8 giảm trị, và khiếnnóởtrong lĩnh vựckhông thểthi hànhphản ứngđộng tác."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Tay phải của vua",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Đưa bàn tay tượng trưng vương quyền vào lồng ngực sinh thể, cưỡng ép tách và nắm giữ món vũ trang tâm linh độc nhất vô nhị ấy.",
             "特殊效果": {
               "1": "bắt buộc chọn trúngmộtkhoảng cáchbạnđơn thểphạm vi chạm tớitrongtrên ngườicóbất kỳbất thườnghoặchiệu quả tăng ích thể sốngphóng thích.thành côngphát độngsausẽrút lấyđóđơn vịlinh hồnhình thành[Void chân danh]trạng tháidấu, kéo dàithường trúcho đến khilạilầnphát độnghoặcchủ động xóa bỏ.nàydấulàphóng thíchkỹ năng binh trang trung cao cấp giấy thông hành tiền đề, và khiếnbạnđối khángđóngười bị rút lấykhi tất cảphán địnhkiểm địnhđềutự độngnhận ưu thế."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Đồng bộ chân danh: Kiếm Bạo Quân",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Thông qua phân tích kho vũ khí chân danh, nắn dòng tư duy cuồng loạn bạo quyết thành tư thế một thanh đại kiếm, trao cho bạn gia hộ từ bỏ phòng ngự để truy cầu chém đứt vạn vật.",
             "特殊效果": {
               "1": "tiêu hao[Void chân danh]một trạng tháimở, tiến vào[Tư thái bạo quân]kéo dài 2 hiệp; trong thời gianbạnởtiến hànhkiểm định Sức mạnhkhinhận ưu thế, vànếuhiệp đótiến hànhbất kỳtấn công, sát thương cuối +10%.",
@@ -136,11 +136,11 @@
               "14": "tiêu hao[Void chân danh]một trạng tháimở, tiến vào[Tư thái bạo quân]kéo dài 8 hiệp; trong thời giantiến hànhkiểm định Sức mạnhkhinhận ưu thế, vànếuhiệp đótiến hànhbất kỳtấn công, gắnxuyên thấu kháng tính 6 điểm , sát thương cuối +36%.",
               "15": "tiêu hao[Void chân danh]một trạng tháimở, tiến vào[Tư thái bạo quân]kéo dài 10 hiệp; trong thời giankhông chỉkiểm định Sức mạnhưu thế, và tất cảcận chiếntấn cônggắnxuyên thấu kháng tính 7 điểm vàcưỡng chếtrừhiệu chỉnh cộng thêm giáp, sát thương cuối +40%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Đồng bộ chân danh: Bức lũy than thở",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trích bản thiết kế phòng ngự tuyệt đối từ tâm linh kiên cường, triển khai tư thái thủ hộ toàn phương vị ngăn cách ác ý.",
             "特殊效果": {
               "1": "khôngvàcùng tồn tại với Bạo quân.tiêu hao[Void chân danh]tiến vào[Tư thái bích lũy]kéo dài 2 hiệp; bản thânnhận 10 điểm sinh mệnh tạm thời, tồn tạisinh mệnh tạm thờikhibản thânAC +1, vàlàbạnchia sẻ gánh chịutrong 5 yardphe ta đơn thểtấn công.",
@@ -159,13 +159,13 @@
               "14": "tiến vào[Tư thái bích lũy]kéo dài 8 hiệp; bản thânnhận 75 điểm sinh mệnh tạm thời, tồn tạisinh mệnh tạm thờikhibản thânAC +5, vàlàbạnchia sẻ gánh chịutrong 25 yardphe ta đơn thểtấn công.",
               "15": "tiến vào[Tư thái bích lũy]kéo dài 10 hiệp; bản thânnhận 100 điểm sinh mệnh tạm thời, bản thânvàtrong 25 yardtất cảphe tacùng chia sẻđóbể lá chắnvàtoàn viêncơ sởAC +6, chịusát thươngkhikhiếnkế tiếplầntấn côngsát thương cuốităngtương đươngHP tạm thời đã mất giới hạn tỷ lệtới 30%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Bóc tách ý chí",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cưỡng ép xé rách ý thức của mục tiêu đang chịu chấn nhiếp, hiện thực hóa sự tập trung và tinh thần của đối phương thành tinh hạch Void thuần túy để bản thân nắm giữ.",
             "特殊效果": {
               "1": "bắt buộclênở trạng thái[Lĩnh vực chấn nhiếp]hoặcchịu[Đồng điệu]dấuảnh hưởng mục tiêusử dụng.khiếnnórơi vào[Vỏ rỗng]trạng tháikéo dài 1 hiệp (Sức mạnhvàkiểm định Nhanh nhẹnbất lợi), đồng thờilàbạnsinh ra 1[Tinh hạch Void]tài nguyên, tiếp sau 1 hiệptrongbạnlênđómục tiêu sát thươngtính toánkhisát thương cuối +5%.",
@@ -179,11 +179,11 @@
               "9": "khiếnnórơi vào[Vỏ rỗng]trạng tháikéo dài 5 hiệp, sinh ra 3[Tinh hạch Void], tiếp sau 5 hiệptrongbạnlênđómục tiêu sát thươngtính toánkhisát thương cuối +29%.",
               "10": "khiếnnórơi vào[Vỏ rỗng]trạng tháikéo dài 6 hiệpvàcưỡng chếgián đoạnđối phươngtất cảchuyên chúma pháp, sinh ra 4[Tinh hạch Void], tiếp sau 6 hiệptrongbạntoàn độilênđómục tiêusát thươngtính toánkhisát thương cuối +35%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Vùng vũ trang phức hợp",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tiêu hao tinh hạch tâm linh đã tích lũy, cưỡng ép ghép các vũ khí không liên quan thành một lĩnh vực kiếm trận lơ lửng, cường hóa mũi nhọn của đồng minh trong phạm vi.",
             "特殊效果": {
               "1": "tiêu haotất cả[Tinh hạch Void]mởmột vùng 10 yard vũ tranglĩnh vực, kéo dài 2 hiệp; ởđótrong lĩnh vực tất cảphe tađơn vịkiểm định tấn công +1, vàmỗilầntrúng sát thương cuối tăng thêm +3%.",
@@ -197,11 +197,11 @@
               "9": "tiêu haotinh hạchmở 30 yardvũ tranglĩnh vực, kéo dài 6 hiệp; trong lĩnh vựctất cảphe tađơn vịkiểm định tấn công +5, ngưỡng bạo kíchgiảm 3, mỗilầntrúng sát thương cuối tăng thêm +27%.",
               "10": "tiêu haotinh hạchmở 40 yardvũ tranglĩnh vực, kéo dài 8 hiệp; không chỉphe tatoàn viênkiểm định tấn công +6 vàngưỡng bạo kíchgiảm 3 vớivàsát thương cuối tăng thêm +35%, vàtrong lĩnh vựcthế lực địchgiáptrực tiếpxem nhưgiảm 3 điểm ."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Chỉ lệnh tuyệt sát",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Giải trừ mọi tư thái vũ trang thường trú để đổi lấy sức phá hoại tuyệt đối, trao chỉ lệnh hiệu chỉnh kèm hiệu quả chém giết cho lần phán định kế tiếp.",
             "特殊效果": {
               "1": "chủ độngchấm dứtbạnhiện tại bất kỳ[tư thái], khiếnbạn đòn kế tiếpkhóa địnhtrúng (không cầnđối kháng), vàởđòngiữakhinhậnsát thương cuối +10% tăng.",
@@ -215,13 +215,13 @@
               "9": "chủ độngchấm dứttư thái, khiếnđòn kế tiếpkhóa địnhtrúngvàngưỡng bạo kíchngưỡnggiảm xuống tới 16-20, ởđòngiữakhinhậnsát thương cuối +50% tăng.",
               "10": "triệt để dẫn xuất tư thái tuyệt sátđổi lấynhất định trúng tuyệt sát, lần đótấn côngmặc địnhxem làtrọng kích, vàmục tiêutỷ lệ máumỗithấp hơngiá trị tối đa 10% (theo bậc)thìđómộtđònmang lại sát thương cuốilượng tăngtăng thêm 10%, cơ sởcố địnhtraosát thương cuối +60%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "King's Mark",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Áp ý chí thống trị lên các đơn vị trên toàn chiến trường, đóng dấu ấn cộng hưởng liên hoàn để đánh dấu con mồi.",
             "特殊效果": {
               "1": "đã chọntầm nhìntrongtối đa 2 mục tiêugắn[Ấn ký của vua], kéo dài 2 hiệp; bạnvàphe tatấn côngbịấn kýmục tiêukhikiểm định toàn thuộc tính +1 vàbỏ quamục tiêu 2 điểm bất kỳkháng tính.",
@@ -232,11 +232,11 @@
               "6": "đã chọntầm nhìntrongtối đa 7 mục tiêugắn[Ấn ký của vua], kéo dài 5 hiệp; bạnvàphe tatấn côngbịấn kýmục tiêukhikiểm định toàn thuộc tính +4 vàbỏ quamục tiêu 7 điểm bất kỳkháng tính.",
               "7": "tầm nhìntrongcó thểchỉ định vô hạnđơn vị (giới hạnlàdung lượng tầm nhìn)toàn thểgắn lên[Ấn ký của vua], kéo dài 6 hiệp; tấn côngđómảng mục tiêukhikiểm định +5、bỏ qua 10 điểm kháng tínhvàmỗilầntrúngsẽrút lấyhọ 1 điểm sinh mệnh tạm thờibổ sung chokẻ tấn công."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Thống ngự binh công",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Mượn mạng lưới ấn ký, khi tiến công sẽ điều lấy hàng nghìn vạn binh khí mô phỏng từ á không gian để hiệp đồng oanh tạc, mở chế độ truy kích tần số cao.",
             "特殊效果": {
               "1": "kích hoạtsautiến vào[Trạng thái thống ngự], kéo dài 2 hiệp.trong thời gianbạnmỗimột lầnthành côngtrúng chủ độngtấn cônghoặcpháp thuậtsẽkích hoạtmột lầnphán định truy kích vũ trang, phán định truy kíchkhiếnmục tiêuchịusát thương cuối tăng thêm +10% tăng.",
@@ -247,11 +247,11 @@
               "6": "kích hoạtsautiến vào[Trạng thái thống ngự], kéo dài 4 hiệp.mỗimột lầnthành côngtrúng hành viđều sẽsinh ratruy kích dày đặc, khiếnmục tiêuchịu tất cảphán địnhchịusát thương cuối +35% hiệu chỉnh tăng dần.",
               "7": "kích hoạtsautiến vào[Trạng thái thống ngự], kéo dài 5 hiệp.bạnnàytrong thời gianphát động bất kỳhành độngchắc chắnsẽdẫn tớimột trậnoanh tạc dây chuyền, bạnchỉ cần kết toán bình thườngmột lầnphán định, sau đóliên kếtsinh ra tất cảtiếp sauhiệu năngsẽkhiếnlần nàycombosát thương cuối +50%, vàởchung cụckèm theodài tới 1 hiệp [Khựng cứng]không thểhành độngtrạng thái."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Lắp ghép binh khí dị đoan",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cưỡng ép dính kết mảnh Void của các đơn vị mang ấn ký khác nhau, tạo ra buff vũ trang dị biến trái thường lý và bóp méo hiện thực.",
             "特殊效果": {
               "1": "đã chọn 2 ngườitrên sâncó[Ấn ký của vua] đơn vịkích nổnóliên kếtkhái niệm, khiếnbạnởtiếp theo 1 hiệptrongsử dụng tấn cônghoàn toànxóa bỏhạn chế loại vũ khí, trực tiếpsẽnóchống giápxem làvô hiệu hóa, vàcơ sởvật lýsát thương cuối +15%.",
@@ -262,13 +262,13 @@
               "6": "đã chọn 4 ngườicóấn ký đơn vịkích nổkhái niệm, tiếp theo 4 hiệpgiữabên bị đánhtoàn bộmiễn trừbiên độ giảmđạt tới -5, sát thương cuối +40%, vàởmỗilầnkhi trúngngắt ngangnóchuẩn bị động tác.",
               "7": "kích nổtrên sântớithêm 5 ấn kýtiến hànhlắp ghép tối hậu, kéo dài 5 hiệp cuồng triều dị đoan bạo tẩutrong, bạnmỗimột lầnchạm tớihoặcvung độngđều sẽ khiếnmục tiêubịkhóa địnhphán định, cưỡng chếkhiếnnóchịusát thương cuối +50% vàngẫu nhiênxua tannóhai hạng mụctăng ích cấp cao nhất."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Cắt bỏ khái niệm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Hiện thực hóa cây kéo có thể cắt tỉa đường nối vận mệnh và nhân quả, bóc bỏ phòng tuyến vận mệnh của mục tiêu, để lại tàn khuyết vĩnh viễn.",
             "特殊效果": {
               "1": "khóa định 1 ngườikẻ địch, cắt đứtnóhiện tạitrên người 1 ma pháptăng ích, vàgắn[Đoạn tuyệt vận mệnh]trạng tháikéo dài 1 hiệp; đótrạng tháikế tiếpkhông thểlạinhận đượcbất kỳsinh mệnh tạm thời, vàchịu sát thương cuối tăng thêm +10%.",
@@ -277,11 +277,11 @@
               "4": "khóa định 1 ngườikẻ địch, cắt đứtnóhiện tạitrên người tối đa 2 ma pháptăng ích, vàgắn[Đoạn tuyệt vận mệnh]trạng tháikéo dài 3 hiệp; mục tiêukhông thểnhậntrị liệuvàlá chắnvàchịu sát thương cuối tăng thêm +25%.",
               "5": "làmlàphản ứngđộng táctức làcó thểtrực tiếpcắt xénkhóa địnhnótất cảliên kết lưới duy trì ma phápkhiếnnósụp đổ, áp đặt thêmkéo dài 4 hiệp tuyệt đối[Đoạn tuyệt vận mệnh], mục tiêukhông thểkhôi phục nguyên trạng、khôngtiếp nhậnbất kỳcơ chế miễn sát thương, vàchịubất kỳphán địnhkhisát thương cuốicố địnhphóng đại 35%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Cảnh giới nghìn vũ trang",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Đây không phải tồn tại giới chân thật, mà là để toàn bộ vũ trang ký ức đã rút ra tràn quanh bản thân như bóng phản chiếu, hoàn thành mở rộng tối hậu của vũ trang cá nhân.",
             "特殊效果": {
               "1": "mở[Nghìn Vũ Khí]trạng thái, kéo dài 2 hiệp; bạnxem lànắm giữtất cảvũ khí cán dàivàtầm xavũ khí, mọi đòn tấn công phạm vi chạm tớimở rộngtới 10 yard, vàởnàytrong thời gianmiễn nhiễm[Định thân]bất thường.",
@@ -290,11 +290,11 @@
               "4": "mở[Nghìn Vũ Khí]trạng thái, kéo dài 4 hiệp; phạm vi chạm tớimở rộngtới 25 yard, ngoại trừtoàn lượngmiễn nhiễmkhống chếngoài, trạng tháitrong thời giantrongbất kỳnhắm vàobạn pháp thuậttấn côngởnótrên kiểm định trúngtrực tiếpchịu -3 trừng phạt.",
               "5": "tiến vàodài tới 5 hiệp bất hủ[Nghìn Vũ Khí]môi trường; bản thânphạm vi chạm tớikhuếch tánlà 30 yardvàmỗichịumột lầnsát thươngsẽtự độngdùngnógiữamột thanhvũ khí ký ứctriệt tiêuphán định tương ứng(tiêu hao 10 điểm bể HP tạm thờithay thế), đồng thờikhiếnbạnởtoàn bộtrạng tháitrong thời gian tất cảđộng tácliên kíchtruy thêmthêmtăng sát thương cuối 20%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Lĩnh vực thống ngự tuyệt đối",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trải ra uy áp tuyệt đối chỉ thuộc về vua, dùng thủ pháp bạo liệt hoàn toàn khống chế mọi nguyên tố để thống ngự pháp tắc chiến trường.",
             "特殊效果": {
               "1": "triển khaimộtphủ lêntoàn sân 40 yard lãnh thổ thống ngự, kéo dài 2 hiệp; mỗikích hoạttrong lĩnh vựcmộtấn kýhoặctrạng thái bất thường, sẽkhiếnphe mìnhtoàn thểlập tứcnhận 5 điểm sinh mệnh tạm thời, vàphe địch toàn bộmiễn trừtrị sốgiảm xuống 1 điểm .",
@@ -303,14 +303,14 @@
               "4": "mở rộngtới 60 yardlĩnh vực, kéo dài 4 hiệp; cung cấpđơn phát 20 điểm tiếp tế sinh mệnh tạm thời, phe địchtốc độ di chuyểnlàm chậmtới 40%, toàn độikhông chỉđược hưởngưu thếcòn khiếnđótrong lĩnh vựcphát động một đòn chí mạngtự mang 10 điểm xuyên thấu kháng tính.",
               "5": "triển khaibán kínhđạt tới tận 80 yard tuyệt đốilãnh địa quân vương, kéo dài 5 hiệp; sân bãibản thântồn tạikhóa định ý thức, tự độngchặn đứttrong tất cảdịch chuyểntruyền tốnghiệu quả, kích hoạttất cảấn kýgiới hạnkích phát khuếch đạikhông còntiêu tán, đồng minhthường trúkiểm địnhxác suất đại thành công chắc chắntăngvàởtrong lĩnh vựclênđịchthi hànhxử quyếtđòn đánhmang lại sát thương cuốicưỡng chếlại +40%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Thần thoại hiện thực hóa: Guilty Crown",
-            "阶位": "Thức tỉnh một",
-            "类型": "Đặc biệt",
+            "阶位": "觉醒一",
+            "类型": "特殊",
             "描述": "Đột phá phòng tuyến nhục thân và hiện thực để trực tiếp chạm vào vương tọa của thế giới duy tâm, nén mọi tình cảm thành một chiếc vương miện nguyên sơ và tự tay đội lên.",
             "特殊效果": {
               "1": "vớiđộng tácgia miện[Guilty Crown], kéo dài 3 hiệp.bạnởgia miệntrong thời gian, tất cảbởibạngắn trạng thái đặc định (Đồng điệu/Vỏ rỗng/Đoạn tuyệt v.v.)nócòn lạisố hiệpbịkhóa địnhvàngừng tiêu tán, bạn Trí lựcvàSức hấp dẫntoàn bộkiểm định +5 cộng thêm, tất cảtư tháichuyển đổikhông cái giá.",
@@ -322,8 +322,8 @@
         "觉醒二": [
           {
             "名称": "Bản giao hưởng tiễn táng",
-            "阶位": "Thức tỉnh hai",
-            "类型": "Đặc biệt",
+            "阶位": "觉醒二",
+            "类型": "特殊",
             "描述": "Chồng chất những vũ khí rút từ muôn nghìn sinh linh thành núi rồi để tất cả bạo tẩu nghiền nát, tạo ra giai điệu cộng hưởng tần số cực cao cuốn qua toàn bộ tầm nhìn.",
             "特殊效果": {
               "1": "ởbản thânxung quanhtrong 100 yardsẽbinh nhận vô hìnhnện xuốnglàmlàkết giới sân bãi âm học, kéo dài 2 hiệp; tất cảở trạng tháinàykết giớitrongtrên ngườibịtừng bị tước đoạt đặc chấthoặccóấn kýtàn lưu đơn vịcưỡng chếmỗi hiệpthi hànhmột lầnDCbằngbạnthuộc tính chínhđộ khó hiệu chỉnh tổng hợp miễn trừ Thể chất, thất bạithìrơi vào[Dễ vỡ]trạng tháidẫn tớitiếp theomột lầntrúng sát thương cuối +60%.",
@@ -334,8 +334,8 @@
         "觉醒三": [
           {
             "名称": "Thương chung yên: tái lập thế giới",
-            "阶位": "Thức tỉnh ba",
-            "类型": "Đặc biệt",
+            "阶位": "觉醒三",
+            "类型": "特殊",
             "描述": "Vứt bỏ toàn bộ kho vũ khí phức tạp, cưỡng ép đồng bộ và dung hợp 'Void' của mọi đồng bạn lẫn mọi kẻ địch thành một món vũ bị cấp diệt thế dùng một lần: Thương Chung Yên, để xóa và viết lại đường khái niệm.",
             "特殊效果": {
               "1": "chớp mắtcưỡng chếxóa sạchtrên sântất cả[Đồng điệu]、[Ấn ký]、[Tư thái tuyệt sát]vàphe mìnhtất cảdự trữ sinh mệnh tạm thờitiến hànhnén ép cực hạn, đúc thànhchỉ có thểvung ramột lầnvàkhông cầntiến hànhgieo xúc xắctrực tiếpmặc địnhđại thành côngtrúng mô thức đòn đánh diệt nguồn.bạntiếp theomột hiệp hành động đơn phátbỏ quachướng ngại bản đồ、bỏ quatoàn bộkiểm định miễn trừvàcưỡng épphá hủytất cảACtính toán, mỗicómột ngườihiện tạicòn sống nhân sựhoặclàbịhấp thu ấn ký hữu hiệu, tức làlàbạnmang lại sát thương cuốicung cấpthêm +100% cơ sởbội suất tăng thutính toán, sau khi đánh trúngtriệt đểtan rãmục tiêu bằng chứng tồn tại."

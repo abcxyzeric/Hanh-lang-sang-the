@@ -9,7 +9,7 @@
     "updatedAt": 1774569650360,
     "data": {
       "name": "Mặc Mặc",
-      "gender": "Không",
+      "gender": "无",
       "age": 1,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới thành phố vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Slime",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Slime",
       "customClassStyle": "Thể sống tối cực không phải một \"nghề nghiệp\" theo nghĩa thông thường, mà là một dạng sống vượt khỏi giới hạn carbon. Sự tồn tại của bạn vừa là điểm cuối vừa là điểm khởi đầu của tiến hóa; mỗi trận chiến đều là một lần bản đồ gien tự cải biến. Bạn lấy nuốt chửng và thích nghi làm bản năng, biến sát thương, năng lượng, thậm chí cả pháp tắc từ bên ngoài thành dưỡng chất cho tiến hóa của chính mình. Trong chiến đấu, bạn không có hình thái cố định: cơ thể có thể hóa lỏng trôi chảy, phình lớn thành vật thể khổng lồ như núi, hoặc tách ra phân thân ý thức độc lập. Bạn vừa là người chữa lành dịu dàng, vừa là kẻ săn mồi lạnh lùng; lang thang giữa ranh giới sống chết, biến mỗi lần cận tử thành một lần niết bàn mạnh hơn. Phong cách chiến đấu của bạn không bị khuôn mẫu ràng buộc, hoàn toàn do bản năng tiến hóa dẫn dắt: áp sát thì dùng xúc tu và chi thể biến dạng để áp chế, đánh xa thì dùng tế bào tồn dư để ăn mòn, khi tuyệt cảnh thì bóp méo quy tắc để đảo ngược nhân quả.",
       "customClassWeapon": "Sự kết hợp giữa cơ thể bạn và kim loại hoạt tính chính là vũ khí kiêm môi giới duy nhất.",
@@ -36,16 +36,16 @@
         "基础": [
           {
             "名称": "Thân Thể Vô Định Hình",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cơ thể bạn có thể hóa lỏng bất cứ lúc nào. Khi bị tấn công, bạn tự động nhận trạng thái [Bất Định]; mỗi tầng cung cấp giảm sát thương, và khi đạt số tầng nhất định sẽ kích hoạt biến đổi hình thái.",
             "特殊效果": {
               "1": "Khi bạn chịu công kích, tự động nhận 1 tầng trạng thái [Bất Định]. Mỗi tầng [Bất Định] cung cấp giảm sát thương vật lý bằng (giá trị Thể chất của bạn ÷ 2) điểm, tối đa cộng dồn 6 tầng. Trạng thái [Bất Định] kéo dài trong suốt trận chiến; trong thời gian đó bạn miễn dịch các trạng thái [Đứt chi], [Chảy máu], [Gãy xương], [Ôm giữ], [Trói buộc], [Ngã xuống], v.v. Khi số tầng [Bất Định] đạt 3, bạn nhận trạng thái [Tự Tại]: lợi thế tự thích ứng thể tích, có thể tự động điều chỉnh vóc dáng để thích nghi môi trường, nhận hiệu quả nửa vật che chắn và có thể tự do di chuyển trong địa hình chật hẹp, kéo dài suốt trận chiến. Khi số tầng [Bất Định] đạt 6, bạn nhận trạng thái [Hóa Lỏng]: phương thức di chuyển chuyển thành \"trôi chảy\", tốc độ di chuyển +5 ô, có thể xuyên qua mọi khe hở và miễn dịch công kích vật lý, kéo dài suốt trận chiến."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Ăn Mòn Tế Bào",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Mỗi lần tấn công đều xé rách và nuốt chửng tế bào mục tiêu, hồi phục sinh lực của bản thân, đồng thời để lại tế bào tồn dư tiếp tục ăn mòn trong cơ thể mục tiêu.",
             "特殊效果": {
               "1": "Sau mỗi lần công kích trúng đích, hồi phục sinh mệnh bằng (sát thương ÷ 10, làm tròn xuống), đồng thời thêm 1 tầng [Tế Bào Tồn Dư] cho mục tiêu. Mỗi tầng tồn dư gây (giá trị Thể chất) điểm sát thương chuẩn mỗi hiệp và khiến mục tiêu AC-1, kéo dài 3 hiệp. Mỗi khi thêm tồn dư mới, thời lượng của toàn bộ tồn dư được đặt lại thành 3 hiệp.",
@@ -59,11 +59,11 @@
               "9": "Sau mỗi lần công kích trúng đích, hồi phục sinh mệnh bằng (sát thương ÷ 2 + giá trị Sức mạnh + giá trị Nhanh nhẹn + giá trị Thể chất + giá trị Cảm nhận + giá trị Trí lực + giá trị Sức hấp dẫn + số tầng [Tế Bào Tồn Dư] hiện tại của mục tiêu, phép chia làm tròn xuống), đồng thời thêm 1 tầng [Tế Bào Tồn Dư] cho mục tiêu. Mỗi tầng tồn dư gây (giá trị Thể chất + 8) điểm sát thương chuẩn mỗi hiệp và khiến mục tiêu AC-3, kéo dài 3 hiệp. Khi số tầng tồn dư đạt 5, mục tiêu nhận [Giảm tốc]; đạt 8 tầng thì mục tiêu nhận [Suy yếu]. Mỗi khi thêm tồn dư mới, thời lượng của toàn bộ tồn dư được đặt lại thành 3 hiệp. Hạ sát kẻ địch cùng điều kiện sẽ tăng giới hạn sinh mệnh tối đa thêm (giá trị Thể chất).",
               "10": "Sau mỗi lần công kích trúng đích, hồi phục sinh mệnh bằng (sát thương ÷ 2 + giá trị Sức mạnh + giá trị Nhanh nhẹn + giá trị Thể chất + giá trị Cảm nhận + giá trị Trí lực + giá trị Sức hấp dẫn + số tầng [Tế Bào Tồn Dư] hiện tại của mục tiêu + giới hạn sinh mệnh tối đa ÷ 10, phép chia làm tròn xuống), đồng thời thêm 2 tầng [Tế Bào Tồn Dư] cho mục tiêu. Mỗi tầng tồn dư gây (giá trị Thể chất + 9) điểm sát thương chuẩn mỗi hiệp và khiến mục tiêu AC-4, kéo dài 5 hiệp. Khi số tầng tồn dư đạt 5, mục tiêu nhận [Giảm tốc]; đạt 8 tầng thì mục tiêu nhận [Suy yếu]; đạt 10 tầng thì mục tiêu nhận [Dễ tổn thương] (mọi sát thương phải chịu tăng 20%). Mỗi khi thêm tồn dư mới, thời lượng của toàn bộ tồn dư được đặt lại thành 5 hiệp. Khi bạn hạ sát một kẻ địch có cấp không thấp hơn 85% cấp của bản thân, giới hạn sinh mệnh tối đa vĩnh viễn tăng (giá trị Thể chất + giá trị Nhanh nhẹn) điểm. Hiệu quả này chỉ có hiệu lực một lần với mỗi loại sinh vật. Khi bạn hạ sát một kẻ địch cấp thủ lĩnh, giới hạn sinh mệnh tối đa vĩnh viễn tăng (giới hạn sinh mệnh tối đa ÷ 10, làm tròn xuống) điểm; hiệu quả này không chiếm giới hạn số lần nói trên."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Biến Hình",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cơ thể biến dạng trong chớp mắt, tiến vào tư thái tấn công cực hạn và nhận nhiều loại tăng ích chiến đấu.",
             "特殊效果": {
               "1": "Chủ động. Cơ thể biến dạng trong chớp mắt, tiến vào trạng thái [Biến Hình], kéo dài 3 hiệp. Trong trạng thái này: tầm công kích +2 ô, kiểm định tấn công nhận cộng thêm (giá trị Nhanh nhẹn ÷ 2, làm tròn xuống), sát thương công kích tăng (giá trị Sức mạnh ÷ 2 + giá trị Trí lực ÷ 2, làm tròn xuống) điểm. Sau khi trúng đòn, tiến hành phán định kéo: đối kháng Sức mạnh. Nếu đối kháng thành công, gây (giá trị Sức mạnh) điểm sát thương chuẩn lên mục tiêu; nếu đối kháng thất bại, kéo mục tiêu lại trong phạm vi 1 ô quanh bản thân và gắn trạng thái ngã xuống.",
@@ -72,22 +72,22 @@
               "4": "Chủ động. Cơ thể biến dạng trong chớp mắt, tiến vào trạng thái [Biến Hình], kéo dài 6 hiệp. Trong trạng thái này: tầm công kích +4 ô, công kích chuyển thành công kích phạm vi (toàn bộ kẻ địch trong 2 ô), kiểm định tấn công nhận cộng thêm (giá trị Nhanh nhẹn ÷ 2, làm tròn xuống), sát thương công kích tăng (giá trị Sức mạnh ÷ 2 + giá trị Trí lực ÷ 2, làm tròn xuống) điểm. Sau khi trúng đòn, tiến hành phán định kéo: đối kháng Sức mạnh. Nếu đối kháng thành công, gây (giá trị Sức mạnh × 1.5, làm tròn xuống) điểm sát thương chuẩn lên mục tiêu chính; nếu đối kháng thất bại, kéo mục tiêu chính lại trong phạm vi 1 ô quanh bản thân và gắn trạng thái ngã xuống.",
               "5": "Chủ động. Cơ thể biến dạng trong chớp mắt, tiến vào trạng thái [Biến Hình], kéo dài 8 hiệp. Trong trạng thái này: tầm công kích +5 ô, công kích chuyển thành công kích phạm vi (toàn bộ kẻ địch trong 3 ô), kiểm định tấn công nhận cộng thêm (giá trị Nhanh nhẹn ÷ 2, làm tròn xuống), sát thương công kích tăng (giá trị Sức mạnh ÷ 2 + giá trị Trí lực ÷ 2, làm tròn xuống) điểm. Sau khi trúng đòn, tiến hành phán định kéo: đối kháng Sức mạnh. Nếu đối kháng thành công, gây (giá trị Sức mạnh × 2, làm tròn xuống) điểm sát thương chuẩn lên mục tiêu chính; nếu đối kháng thất bại, kéo mục tiêu chính lại trong phạm vi 1 ô quanh bản thân và gắn trạng thái cầm cố."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Diễn Hóa Sinh Mệnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trong kho gien lưu giữ trí tuệ của vô số sinh vật; sau mỗi trận chiến, DM sẽ căn cứ biểu hiện để quyết định hướng tiến hóa.",
             "特殊效果": {
               "1": "Sau khi chiến đấu kết thúc, DM căn cứ biểu hiện của nhân vật trong trận này (bao gồm sát thương đã gây ra, sát thương đã chịu, loại và cường độ kẻ địch đã hạ sát, chiến thuật và tư thái tiến hóa thể hiện trong trận, v.v.) để phán định một hiệu quả tiến hóa vĩnh viễn yếu nhẹ liên quan tới bản thân. Tiến hóa có thể là tích cực hoặc tiêu cực. Hiệu quả này tối đa kích hoạt một lần mỗi trận chiến, chi tiết do DM căn cứ tình tiết và biểu hiện để phán định hợp lý."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Hiệp Đồng Sức Mạnh - Nhanh Nhẹn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Sức mạnh và Nhanh nhẹn hiệp đồng sâu; kiểm định Sức mạnh nhận cộng thêm từ Nhanh nhẹn, kiểm định Nhanh nhẹn nhận cộng thêm từ Sức mạnh.",
             "特殊效果": {
               "1": "Bị động. Kiểm định Sức mạnh nhận cộng thêm bằng (giá trị Nhanh nhẹn ÷ 2, làm tròn xuống), kiểm định Nhanh nhẹn nhận cộng thêm bằng (giá trị Sức mạnh ÷ 2, làm tròn xuống).",
@@ -96,29 +96,29 @@
               "4": "Bị động. Kiểm định Sức mạnh nhận cộng thêm bằng (giá trị Nhanh nhẹn × 2), kiểm định Nhanh nhẹn nhận cộng thêm bằng (giá trị Sức mạnh × 2). Mỗi tầng Tích Lực gây thêm (giá trị Sức mạnh × 2 + giá trị Nhanh nhẹn × 2) điểm sát thương. Đánh mượn cơ hội gây thêm (giá trị Nhanh nhẹn × 2 + giá trị Sức mạnh × 2) điểm sát thương.",
               "5": "Bị động. Kiểm định Sức mạnh nhận cộng thêm bằng (giá trị Nhanh nhẹn × 3), kiểm định Nhanh nhẹn nhận cộng thêm bằng (giá trị Sức mạnh × 3). Khi Tích Lực đạt 10 tầng, tự động kích hoạt \"Giải phóng Sức mạnh\", tiêu hao toàn bộ Tích Lực; mỗi tầng cung cấp +5% sát thương bạo kích (tối đa +50%). Đánh mượn cơ hội chuyển hóa thành \"Đả kích điểm yếu\", bỏ qua 100% giáp và kháng tính."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Bảo Toàn Động Năng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Mỗi động tác không phải công kích đều tích lũy sức mạnh; khi đạt giới hạn sẽ tự động cường hóa lần công kích kế tiếp. Khi liên tục đánh trúng kẻ địch, bạn tích lũy động lượng; mỗi tầng động lượng có thể triệt tiêu giảm trị liên kích, còn đánh hụt thì xóa sạch.",
             "特殊效果": {
               "1": "Bị động. Mỗi lần né tránh, đỡ, chạy hoặc nhảy, nhận 1 tầng [Tích Lực], kéo dài 5 hiệp, tối đa cộng dồn (giá trị Sức mạnh) tầng. Khi Tích Lực đạt giới hạn, tự động tiêu hao toàn bộ Tích Lực, khiến lần công kích kế tiếp chắc chắn bạo kích, chắc chắn trúng đích, đồng thời kèm (số tầng Tích Lực đã tiêu hao × giá trị Sức mạnh) điểm sát thương chuẩn. Khi liên tục đánh trúng cùng một mục tiêu, mỗi lần trúng nhận 3 tầng [Động Lượng], kéo dài 3 hiệp. Mỗi tầng Động Lượng có thể triệt tiêu 1 điểm giảm trị liên kích (nếu có). Nếu công kích không trúng mục tiêu, toàn bộ Động Lượng biến mất."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Phân Liệt Tối Cực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tiêu hao 30% sinh mệnh hiện tại để triệu hồi phân thân hỗ trợ chiến đấu.",
             "特殊效果": {
               "1": "Chủ động. Tiêu hao 30% sinh mệnh hiện tại để triệu hồi một [Phân Thân Slime]. Phân thân tồn tại vĩnh viễn, không giới hạn khoảng cách với bản thể, kế thừa hoàn toàn mọi thuộc tính, trang bị và kỹ năng bị động của bản thể. Phân thân có thể dùng xúc tu huyễn hóa bằng tay không để tấn công, lực công kích bằng một nửa bản thể. Mỗi hiệp hệ thống sẽ bật cửa sổ văn bản mô tả tiến độ hành động của phân thân. Phân thân có thể thực hiện mọi nhiệm vụ có thể mô tả (như độc lập chiến đấu, tương tác với NPC, hành động xuyên bản đồ). Giữa các phân thân, và giữa phân thân với bản thể, có thể chia sẻ thị giác và cảm nhận tức thời. Ngoài ra, bạn có thể dung hợp hấp thu phân thân bất cứ lúc nào, hồi phục 50% sinh mệnh còn lại của phân thân và nhận toàn bộ tăng ích tạm thời mà phân thân tích lũy trong trận này."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Giao Dung Thể Chất - Cảm Nhận",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Thể chất và Cảm nhận giao dung sâu; kiểm định Thể chất nhận cộng thêm từ Cảm nhận, kiểm định Cảm nhận nhận cộng thêm từ Thể chất.",
             "特殊效果": {
               "1": "Bị động. Kiểm định Thể chất nhận cộng thêm bằng (giá trị Cảm nhận ÷ 2, làm tròn xuống), kiểm định Cảm nhận nhận cộng thêm bằng (giá trị Thể chất ÷ 2, làm tròn xuống). Giới hạn sinh mệnh tối đa tăng (giá trị Thể chất + giá trị Cảm nhận) điểm.",
@@ -127,11 +127,11 @@
               "4": "Bị động. Kiểm định Thể chất nhận cộng thêm bằng (giá trị Cảm nhận × 2), kiểm định Cảm nhận nhận cộng thêm bằng (giá trị Thể chất × 2). Giới hạn sinh mệnh tối đa tăng (giá trị Thể chất + giá trị Cảm nhận) × 3 điểm. Khi số tầng [Bất Diệt] đạt 5, tự động tiêu hao toàn bộ tầng [Bất Diệt] để nhận \"Hộ Thể Bất Diệt\": miễn dịch mọi sát thương và hiệu ứng bất lợi, kéo dài 1 hiệp. Khi dấu [Thấu Suốt] đạt 3, tự động tiêu hao toàn bộ dấu [Thấu Suốt], khiến lần công kích kế tiếp tự động bạo kích (nếu lần công kích này không trúng thì hiệu quả được giữ lại).",
               "5": "Bị động. Kiểm định Thể chất nhận cộng thêm bằng (giá trị Cảm nhận × 3), kiểm định Cảm nhận nhận cộng thêm bằng (giá trị Thể chất × 3). Giới hạn sinh mệnh tối đa tăng (giá trị Thể chất + giá trị Cảm nhận) × 4 điểm. Mỗi tầng [Bất Diệt] cung cấp thêm 5% giảm sát thương ma pháp; khi đạt 5 tầng, tự động tiêu hao để nhận \"Hộ Thể Bất Diệt\" (hiệu quả giống cấp 4). Mỗi hiệp nhận 2 dấu [Thấu Suốt]; khi đạt 3 dấu, tự động tiêu hao để khiến lần công kích kế tiếp tự động bạo kích (nếu không trúng thì giữ lại). Nhận \"Giác Quan Thứ Sáu\": nhận cảnh báo mơ hồ 1 hiệp trước khi nguy hiểm xảy ra."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Chuyển Hóa Sinh Mệnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Sinh lực tràn ra tự động đông kết thành khiên kết tinh; khi khiên vỡ sẽ giải phóng sóng năng lượng.",
             "特殊效果": {
               "1": "Bị động. Khi chiến đấu bắt đầu, nhận trạng thái [Chuyển Hóa Sinh Mệnh], kéo dài suốt trận chiến: mỗi hiệp hồi 5% giới hạn sinh mệnh tối đa; mỗi lần hồi sinh mệnh, phần tràn ra chuyển hóa 100% thành sinh mệnh tạm thời (khiên), giới hạn khiên bằng 30% giới hạn sinh mệnh tối đa.",
@@ -140,31 +140,31 @@
               "4": "Bị động. Khi chiến đấu bắt đầu, nhận trạng thái [Chuyển Hóa Sinh Mệnh], kéo dài suốt trận chiến: mỗi hiệp hồi 8% giới hạn sinh mệnh tối đa; mỗi lần hồi sinh mệnh, phần tràn ra chuyển hóa 100% thành sinh mệnh tạm thời (khiên), giới hạn khiên bằng 50% giới hạn sinh mệnh tối đa. Khi có khiên, nhận (giá trị Thể chất) điểm giảm mọi sát thương.",
               "5": "Bị động. Khi chiến đấu bắt đầu, nhận trạng thái [Chuyển Hóa Sinh Mệnh], kéo dài suốt trận chiến: mỗi hiệp hồi 10% giới hạn sinh mệnh tối đa; mỗi lần hồi sinh mệnh, phần tràn ra chuyển hóa 100% thành sinh mệnh tạm thời (khiên), giới hạn khiên bằng 50% giới hạn sinh mệnh tối đa. Khi có khiên, nhận (giá trị Thể chất) điểm giảm mọi sát thương. Khi khiên bị phá vỡ, gây sát thương lực trường bằng một nửa lượng khiên đã hấp thu lên toàn bộ kẻ địch trong 5 ô xung quanh (sát thương chuẩn)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Nuốt Chửng Sinh Mệnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động nuốt chửng bản chất sinh mệnh của mục tiêu, gây hiệu quả chém giết với mục tiêu suy yếu, đồng thời có thể nuốt chửng vật chất phi sinh vật để nhận tăng ích vĩnh viễn.",
             "特殊效果": {
               "1": "Chủ động. Chọn một mục tiêu bất kỳ và tiến hành một lần phán định nuốt chửng: mục tiêu thực hiện miễn trừ Thể chất, DC=8 + giá trị Thể chất của bạn + cấp của bạn + cộng thêm liên quan khác (như kỹ năng, trang bị, trạng thái, v.v.). Nếu sinh mệnh hiện tại của mục tiêu thấp hơn 5% giới hạn sinh mệnh tối đa hoặc mục tiêu không thể chống cự, miễn trừ chắc chắn thất bại. Nếu miễn trừ thất bại, mục tiêu lập tức chết, bạn nhận 100% kinh nghiệm của kẻ địch đó và vĩnh viễn tăng 1 điểm thuộc tính ngẫu nhiên (ngẫu nhiên trong Sức mạnh, Nhanh nhẹn, Thể chất, Trí lực, Cảm nhận, Sức hấp dẫn). Nếu miễn trừ thành công, mục tiêu chịu (giá trị Thể chất của bạn × 5) điểm sát thương chuẩn. Ngoài ra, bạn có thể phát động nuốt chửng với mục tiêu phi sinh vật (như vật phẩm ma pháp, vật liệu đặc biệt, mảnh di tích, lõi năng lượng, v.v.); DM căn cứ đặc tính mục tiêu để phán định một tăng ích tích cực vĩnh viễn (như nhận một loại tri thức, nhận kỹ năng sản xuất tài nguyên, nhận công thức, đặc tính, tăng một loại kháng tính, hấp thu một loại năng lượng, v.v.), mỗi trận chiến giới hạn một lần."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Lĩnh Vực Sinh Mệnh Tối Cực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động phóng thích uy áp của thể sống tối cực, bóp méo hiện thực xung quanh để tạo hào quang kéo dài suốt trận chiến, vừa cường hóa phe mình vừa áp chế phe địch.",
             "特殊效果": {
               "1": "Chủ động. Phóng thích Lĩnh Vực Sinh Mệnh Tối Cực, kéo dài suốt trận chiến. Trong bán kính 8 ô lấy bạn làm trung tâm, toàn bộ đồng minh (bao gồm phân thân) nhận trạng thái [Lĩnh Vực Sinh Mệnh]: nhận cộng thêm kiểm định tấn công bằng (giá trị Sức hấp dẫn), cộng thêm kiểm định miễn trừ bằng (giá trị Sức hấp dẫn), cùng 5% giảm mọi sát thương, tốc độ di chuyển tăng 2 ô, mỗi hiệp hồi 2% giới hạn sinh mệnh tối đa. Toàn bộ mục tiêu địch nhận trạng thái [Uy Áp Sinh Mệnh]: nhận giảm trị kiểm định tấn công bằng (giá trị Sức hấp dẫn), giảm trị kiểm định miễn trừ bằng (giá trị Sức hấp dẫn), cùng 5% dễ tổn thương trước mọi sát thương, tốc độ di chuyển giảm 2 ô, mỗi hiệp chịu (giá trị Sức hấp dẫn) điểm sát thương tinh thần (sát thương chuẩn). Sau khi rời phạm vi, trạng thái [Lĩnh Vực Sinh Mệnh] và [Uy Áp Sinh Mệnh] tự động mất hiệu lực."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Chuyển Hóa Đau Đớn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Biến đau khổ thành bản năng chiến đấu; sinh mệnh càng nguy hiểm, phản kích càng chí mạng.",
             "特殊效果": {
               "1": "Bị động. Mỗi khi sinh mệnh mất 10%, sát thương cuối cùng +3%, tỷ lệ bạo kích +1%. Khi chịu sát thương, nhận 1 tầng trạng thái [Đau Đớn]; mỗi tầng khiến kiểm định tấn công +1, tối đa cộng dồn 3 tầng, kéo dài đến hết trận chiến.",
@@ -173,29 +173,29 @@
               "4": "Bị động. Mỗi khi sinh mệnh mất 10%, sát thương cuối cùng +5%, tỷ lệ bạo kích +3%. Khi chịu sát thương, nhận 1 tầng trạng thái [Đau Đớn]; mỗi tầng khiến kiểm định tấn công +2, tối đa cộng dồn 5 tầng, kéo dài đến hết trận chiến. Khi sinh mệnh thấp hơn 50% và đang có [Đau Đớn], tiêu hao toàn bộ [Đau Đớn] để tự động tiến vào trạng thái [Thức Tỉnh Bản Năng], kéo dài 5 hiệp: nhận cộng thêm AC bằng (giá trị Cảm nhận), mọi kiểm định miễn trừ nhận lợi thế, đầu mỗi hiệp hồi 5% giới hạn sinh mệnh tối đa.",
               "5": "Bị động. Mỗi khi sinh mệnh mất 10%, sát thương cuối cùng +5%, tỷ lệ bạo kích +3%. Khi chịu sát thương, nhận 1 tầng trạng thái [Đau Đớn]; mỗi tầng khiến kiểm định tấn công +2, tối đa cộng dồn 10 tầng, kéo dài đến hết trận chiến. Khi sinh mệnh thấp hơn 30% và đang có [Đau Đớn], tiêu hao toàn bộ [Đau Đớn] để tự động tiến vào trạng thái [Thức Tỉnh Bản Năng], kéo dài 5 hiệp: nhận cộng thêm AC bằng (giá trị Cảm nhận × 2), mọi kiểm định miễn trừ nhận lợi thế, mọi kiểm định tấn công nhận lợi thế, đầu mỗi hiệp hồi 10% giới hạn sinh mệnh tối đa, đồng thời miễn dịch hiệu ứng khống chế."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Cộng Hưởng Linh Hồn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trí lực và Sức hấp dẫn giao dung sâu; trí tuệ nâng cao học tập và nhận thức, sức hấp dẫn thăng hoa xã giao và ý chí.",
             "特殊效果": {
               "1": "Chủ động. Bạn có thể mở trong sinh hoạt thường ngày để nhận buff [Cộng Hưởng Linh Hồn], kéo dài liên tục và có thể chủ động tắt: giá trị Trí lực của bạn chuyển hóa 100% thành cộng thêm cho kiểm định Sức hấp dẫn (như xã giao, thuyết phục, uy hiếp, v.v.); giá trị Sức hấp dẫn của bạn chuyển hóa 100% thành cộng thêm cho kiểm định Trí lực (như tri thức, phá giải, phân biệt pháp thuật, nắm giữ ngôn ngữ). Bạn nắm giữ thêm ba ngôn ngữ (do DM quyết định). Bạn nhận (giá trị Trí lực của bạn × 2) điểm cộng thêm miễn trừ Trí lực. Kinh nghiệm nhận được tăng 100%, điểm kỹ năng nhận được tăng 100%. Miễn trừ Sức hấp dẫn của bạn nhận cộng thêm bằng (giá trị Sức hấp dẫn của bạn × 2). Khi tương tác với sinh vật, có thể tiến hành một lần đối kháng Sức hấp dẫn và nhận lợi thế; nếu thắng, thái độ của đối phương với bạn tăng một cấp. Khi chiến đấu bắt đầu, bạn có thể chủ động mở để nhận buff [Vọng Âm Tri Thức], ngẫu nhiên nhận một loại phụ ma nguyên tố (lửa, băng, sét, độc, tinh thần); mọi công kích của bạn kèm (giá trị Trí lực của bạn + giá trị Sức hấp dẫn của bạn) điểm sát thương nguyên tố đó, kéo dài suốt trận chiến."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Cảm Nhận Siêu Chiều",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động mở Cảm Nhận Siêu Chiều để nhận trạng thái thấu suốt, kéo dài suốt trận chiến, nhìn thấu mọi ngụy trang và quỹ tích tương lai.",
             "特殊效果": {
               "1": "Chủ động. Phóng thích Cảm Nhận Siêu Chiều, bản thân nhận trạng thái [Thấu Suốt]. Trong trạng thái này: nhận tầm nhìn chân thực (có thể nhìn xuyên tàng hình, ảo ảnh, biến hình trong 30 ô và trực tiếp thấy hình thái thật của mục tiêu); tiên công nhận cộng thêm bằng (giá trị Cảm nhận + giá trị Trí lực); miễn trừ Cảm nhận và miễn trừ Trí lực nhận cộng thêm bằng (giá trị Cảm nhận + giá trị Trí lực); có thể cảm nhận toàn bộ sinh vật trong 30 ô xung quanh và biết thông tin cụ thể. (Thông tin cụ thể nhận được do DM quyết định.)"
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Điều Khiển Hóa Lỏng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng năng lực hóa lỏng vào công kích, khống chế và di chuyển, hình thành áp chế cấp tế bào kéo dài.",
             "特殊效果": {
               "1": "Chủ động. Dùng một động tác hóa lỏng cơ thể vươn tới mục tiêu (khoảng cách = tầm công kích xúc tu dị hóa), tiến hành đối kháng ôm giữ. Bạn dùng (giá trị Sức mạnh + giá trị Nhanh nhẹn) để kiểm định đối kháng; mục tiêu dùng Sức mạnh hoặc Nhanh nhẹn, lấy giá trị cao hơn. Nếu đối kháng thành công, mục tiêu rơi vào trạng thái [Trói buộc]; nếu đối kháng thất bại, xem như một lần công kích cận chiến, gây (giá trị Sức mạnh + giá trị Nhanh nhẹn) điểm sát thương cùn và có thể kích hoạt bị động công kích. Trong thời gian ôm giữ, bạn không thể di chuyển.",
@@ -203,22 +203,22 @@
               "3": "Chủ động. Dùng một động tác hóa lỏng cơ thể vươn tới mục tiêu, tiến hành đối kháng ôm giữ. Bạn dùng (giá trị Sức mạnh + giá trị Nhanh nhẹn) để kiểm định đối kháng; mục tiêu dùng Sức mạnh hoặc Nhanh nhẹn, lấy giá trị cao hơn. Nếu đối kháng thành công, mục tiêu rơi vào trạng thái [Trói buộc]; nếu đối kháng thất bại, xem như một lần công kích cận chiến, gây (giá trị Sức mạnh + giá trị Nhanh nhẹn) điểm sát thương cùn. Trong thời gian ôm giữ, bạn không thể di chuyển. Phán định thể tích: nếu thể tích của bạn ≥ mục tiêu ×2, đối kháng nhận lợi thế; nếu ≥ mục tiêu ×5, mục tiêu nhận thêm [Áp chế]. Bị động: khi ở hình thái lỏng và bị công kích, kẻ tấn công phải thực hiện một lần miễn trừ Nhanh nhẹn (DC=8+giá trị Nhanh nhẹn của bạn+ cấp của bạn). Nếu miễn trừ thất bại, công kích lần này chỉ gây 50% sát thương; nếu miễn trừ thành công, bạn chịu 100% sát thương. Khi bạn ôm giữ mục tiêu thành công, bạn nhận trạng thái [Kéo Dài Hóa Lỏng], kéo dài 3 hiệp. Trong trạng thái này, tầm ôm giữ của bạn tăng 5 ô, và mỗi hiệp bạn có thể tiến hành thêm một lần ôm giữ (không tiêu hao động tác).",
               "4": "Chủ động. Dùng một động tác hóa lỏng cơ thể vươn tới mục tiêu, tiến hành đối kháng ôm giữ. Bạn dùng (giá trị Sức mạnh + giá trị Nhanh nhẹn) để kiểm định đối kháng; mục tiêu dùng Sức mạnh hoặc Nhanh nhẹn, lấy giá trị cao hơn. Nếu đối kháng thành công, mục tiêu rơi vào trạng thái [Trói buộc]; nếu đối kháng thất bại, xem như một lần công kích cận chiến, gây (giá trị Sức mạnh + giá trị Nhanh nhẹn) điểm sát thương cùn. Trong thời gian ôm giữ, bạn không thể di chuyển. Phán định thể tích: nếu thể tích của bạn ≥ mục tiêu ×2, đối kháng nhận lợi thế; nếu ≥ mục tiêu ×5, mục tiêu nhận thêm [Áp chế]. Bị động: khi ở hình thái lỏng và bị công kích, kẻ tấn công phải thực hiện một lần miễn trừ Nhanh nhẹn (DC=8+giá trị Nhanh nhẹn của bạn+ cấp của bạn). Nếu miễn trừ thất bại, công kích chỉ gây 50% sát thương; nếu thành công thì chịu 100% sát thương. Khi bạn ôm giữ mục tiêu thành công, bạn nhận trạng thái [Kéo Dài Hóa Lỏng], kéo dài 5 hiệp, tầm ôm giữ tăng 5 ô, mỗi hiệp có thể ôm giữ thêm một lần. Khi bạn ôm giữ mục tiêu thành công, gắn cho mục tiêu trạng thái [Xiềng Xích Tế Bào], kéo dài 3 hiệp. Mục tiêu bị xiềng bám vào, đầu mỗi hiệp phải tiến hành một lần đối kháng Sức mạnh (đối kháng với giá trị Sức mạnh + Nhanh nhẹn của bạn); nếu thất bại, ngẫu nhiên nhận một trong các trạng thái [Giảm tốc], [Suy yếu], [Ngạt thở], [Mù], [Mất năng lực], kéo dài 1 hiệp. Số lượng xiềng bạn có thể duy trì đồng thời bằng (giá trị Thể chất của bạn ÷ 2). Ngoài ra, [Xiềng Xích Tế Bào] sẽ gắn debuff [Kết Dính Tế Bào] cho mục tiêu: mục tiêu mang debuff này khiến toàn bộ kẻ địch khác trong 2 ô quanh nó, đầu mỗi hiệp chịu (giá trị Thể chất của bạn) điểm sát thương chuẩn và tốc độ di chuyển giảm 2 ô, kéo dài 3 hiệp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Sinh Mệnh Tối Cực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Khi chiến đấu bắt đầu, bản chất sinh mệnh tối cực của bạn tự động phóng thích, hình thành áp chế với mọi thể sống không phải tối cực, đồng thời cường hóa bản thân.",
             "特殊效果": {
               "1": "Bị động. Khi chiến đấu bắt đầu, bạn tự động nhận trạng thái [Sinh Mệnh Tối Cực], kéo dài suốt trận chiến: mọi kiểm định của bạn nhận cộng thêm bằng (giá trị Sức hấp dẫn của bạn ÷ 2), sát thương gây ra tăng 10%, đồng thời miễn dịch sợ hãi, mê hoặc, khống chế tâm linh, biến hình và hiệu ứng tức tử. Đồng thời, toàn bộ kẻ địch, bao gồm cả kẻ địch mới xuất hiện trong trận này, tự động nhận trạng thái [Bị Áp Chế], kéo dài suốt trận chiến: mọi kiểm định của chúng nhận giảm trị bằng (giá trị Sức hấp dẫn của bạn ÷ 2), sát thương gây ra giảm 10%, năng lực tái sinh và hồi sinh bị áp chế, triệu hồi vật gây sát thương lên bạn giảm 50%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Ấn Ký Linh Hồn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Công kích để lại dấu ấn không thể xóa nhòa trên linh hồn kẻ địch, liên tục làm suy yếu ý chí và sinh lực của chúng; khi cộng dồn đầy sẽ kích hoạt sụp đổ linh hồn.",
             "特殊效果": {
               "1": "Bị động. Mỗi lần cận chiến trúng đích, thêm 1 tầng [Ấn Ký Linh Hồn] cho mục tiêu. Mỗi tầng ấn ký khiến kiểm định tấn công của mục tiêu -1, sát thương gây ra -5%, tối đa cộng dồn 3 tầng, kéo dài 3 hiệp. Trong thời gian ấn ký tồn tại, mục tiêu không thể hồi phục sinh mệnh dưới bất kỳ hình thức nào.",
@@ -227,11 +227,11 @@
               "4": "Bị động. Mỗi lần cận chiến trúng đích, thêm 1 tầng [Ấn Ký Linh Hồn] cho mục tiêu. Mỗi tầng ấn ký khiến kiểm định tấn công của mục tiêu -1, sát thương gây ra -5%, tối đa cộng dồn 7 tầng, kéo dài 5 hiệp. Trong thời gian ấn ký tồn tại, mục tiêu không thể hồi phục sinh mệnh dưới bất kỳ hình thức nào. Khi số tầng ấn ký đạt 3, mục tiêu nhận [Giảm tốc]; đạt 5 tầng thì nhận [Suy yếu]; đạt 7 tầng thì nhận thêm trạng thái [Sợ hãi] (mọi kiểm định chịu bất lợi, không thể chủ động áp sát bạn).",
               "5": "Bị động. Mỗi lần cận chiến trúng đích, thêm 1 tầng [Ấn Ký Linh Hồn] cho mục tiêu. Mỗi tầng ấn ký khiến kiểm định tấn công của mục tiêu -1, sát thương gây ra -5%, tối đa cộng dồn 10 tầng, kéo dài suốt trận chiến. Trong thời gian ấn ký tồn tại, mục tiêu không thể hồi phục sinh mệnh dưới bất kỳ hình thức nào; mọi hiệu quả tàng hình, né tránh, khiên trên người mục tiêu hoàn toàn mất hiệu lực sau khi bị công kích trúng, và không thể nhận lại. Khi số tầng ấn ký đạt 3, mục tiêu nhận [Giảm tốc]; đạt 5 tầng thì nhận [Suy yếu]; đạt 7 tầng thì nhận [Sợ hãi]; đạt 10 tầng thì ấn ký kích hoạt \"Sụp Đổ Linh Hồn\", lập tức gây (giá trị Sức hấp dẫn của bạn × 15) điểm sát thương tinh thần (sát thương chuẩn) lên mục tiêu, rồi xóa toàn bộ ấn ký."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Tước Bóc Hình Thái",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cưỡng ép bóc tách hình thái vật lý của kẻ địch, khiến chúng tạm thời mất đặc trưng hình thể và liên tục bị tước các trạng thái tích cực.",
             "特殊效果": {
               "1": "Chủ động. Phát động lên một mục tiêu đơn lẻ; mục tiêu thực hiện miễn trừ Thể chất (DC=8+giá trị Thể chất của bạn+ cấp của bạn). Thất bại thì mục tiêu biến thành một khối nguyên sinh chất không thể hành động, kéo dài cho tới khi bạn chủ động giải trừ hoặc mục tiêu mỗi hiệp đối kháng Sức mạnh (DC=8+giá trị Thể chất của bạn+ cấp của bạn) thành công để thoát ra. Trong trạng thái nguyên sinh chất, mục tiêu không thể tấn công, thi pháp, di chuyển và mọi sát thương phải chịu tăng 50%. Thành công thì mục tiêu chịu (giá trị Sức mạnh của bạn × 5) điểm sát thương chuẩn và rơi vào trạng thái [Kiệt sức] 2 hiệp.",
@@ -240,114 +240,114 @@
               "4": "Chủ động. Phát động lên một mục tiêu đơn lẻ; mục tiêu thực hiện miễn trừ Thể chất (DC=8+giá trị Thể chất của bạn+ cấp của bạn). Thất bại thì mục tiêu biến thành nguyên sinh chất cho tới khi bạn chủ động giải trừ hoặc mỗi hiệp đối kháng Sức mạnh (DC=8+giá trị Thể chất của bạn+ cấp của bạn) thành công để thoát ra; trong trạng thái nguyên sinh chất, sát thương phải chịu +50%. Thành công thì mục tiêu chịu (giá trị Sức mạnh của bạn × 8) điểm sát thương chuẩn và [Kiệt sức] 2 hiệp. Trong trạng thái nguyên sinh chất, mục tiêu mỗi hiệp mất ba trạng thái tích cực, mỗi hiệp chịu (giá trị Thể chất của bạn) điểm sát thương chuẩn, và toàn bộ triệu hồi vật bị xua tan.",
               "5": "Chủ động. Phát động lên một mục tiêu đơn lẻ; mục tiêu thực hiện miễn trừ Thể chất (DC=8+giá trị Thể chất của bạn+ cấp của bạn). Thất bại thì mục tiêu biến thành nguyên sinh chất cho tới khi bạn chủ động giải trừ hoặc mỗi hiệp đối kháng Sức mạnh (DC=8+giá trị Thể chất của bạn+ cấp của bạn) thành công để thoát ra; trong trạng thái nguyên sinh chất, sát thương phải chịu +50%. Thành công thì mục tiêu chịu (giá trị Sức mạnh của bạn × 10) điểm sát thương chuẩn và [Kiệt sức] 2 hiệp. Trong trạng thái nguyên sinh chất, mục tiêu mỗi hiệp mất toàn bộ trạng thái tích cực, mỗi hiệp chịu (giá trị Thể chất của bạn × 2) điểm sát thương chuẩn, toàn bộ triệu hồi vật bị xua tan, năng lực hồi sinh bị áp chế vĩnh viễn (kéo dài đến hết trận chiến)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Tiến Hóa Toàn Năng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động phóng thích sức mạnh tiến hóa toàn năng, căn cứ sáu thuộc tính của bản thân để nhận cường hóa toàn diện.",
             "特殊效果": {
               "1": "Chủ động. Phóng thích Tiến Hóa Toàn Năng, bản thân nhận trạng thái [Tiến Hóa Toàn Năng], kéo dài liên tục và có thể chủ động tắt. Trong trạng thái này, nhận các tăng ích sau theo giá trị thuộc tính của bạn (có thể cộng dồn): Sức mạnh ≥ 20: sát thương cận chiến +5, kiểm định liên quan Sức mạnh +2; Nhanh nhẹn ≥ 20: AC+3, miễn trừ phản xạ +2, tiên công +2; Thể chất ≥ 20: giới hạn sinh mệnh +30, miễn trừ kiên cường +2; Trí lực ≥ 20: điểm kỹ năng nhận được +15%, miễn trừ Trí lực +2; Cảm nhận ≥ 20: miễn trừ ý chí +2, kiểm định thấu hiểu +2; Sức hấp dẫn ≥ 20: mọi miễn trừ +2, kiểm định xã giao +2. Mỗi thêm +5 điểm, các tăng ích nói trên nhân đôi (giới hạn mỗi thuộc tính 30)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Cấm Tuyệt Sinh Mệnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động phóng thích sức mạnh cấm tuyệt sinh mệnh, áp đặt áp chế lên kẻ địch trong phạm vi.",
             "特殊效果": {
               "1": "Chủ động. Phóng thích Cấm Tuyệt Sinh Mệnh; toàn bộ kẻ địch trong bán kính 20 ô lấy bạn làm trung tâm nhận trạng thái [Cấm Tuyệt Sinh Mệnh], kéo dài suốt trận chiến: năng lực tái sinh và hồi sinh của chúng bị áp chế vĩnh viễn (kéo dài đến hết trận chiến), tốc độ thi pháp giảm một nửa (thời gian cần thiết nhân đôi), mọi hiệu quả tàng hình, né tránh, khiên mất hiệu lực, và toàn bộ tăng ích đã có đều biến mất. Mọi triệu hồi vật nhận [Cấm Tuyệt Sinh Mệnh] gây sát thương lên bạn giảm 100%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Tước Đoạt Khái Niệm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động phóng thích sức mạnh tước đoạt khái niệm; bản thân nhận trạng thái [Tước Đoạt Khái Niệm], kéo dài suốt trận chiến. Công kích có thể tước đoạt quy tắc của mục tiêu, còn khi chịu đòn có thể bóc tách khái niệm sát thương.",
             "特殊效果": {
               "1": "Chủ động. Phóng thích Tước Đoạt Khái Niệm, bản thân nhận trạng thái [Tước Đoạt Khái Niệm], kéo dài suốt trận chiến. Trong trạng thái này: mỗi khi bạn chịu công kích, có xác suất bằng (giá trị Cảm nhận của bạn ÷ 2) để \"bóc tách\" khái niệm sát thương của công kích đó, khiến nó hoàn toàn vô hiệu và chuyển hóa thành lượng sinh mệnh tạm thời tương đương. Khi cận chiến bạo kích, mục tiêu bắt buộc thực hiện một lần miễn trừ Ý chí (DC=8+giá trị Trí lực của bạn+ cấp của bạn). Nếu thất bại, mục tiêu nhận [Phong Ấn]: bị phong ấn ngẫu nhiên một kỹ năng chủ động (kéo dài 5 hiệp), đồng thời một thuộc tính ngẫu nhiên -1 (có thể cộng dồn, giới hạn trên một mục tiêu là -10)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Thăng Hoa Thân Thể",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động phóng thích sức mạnh thăng hoa thân thể; bản thân nhận trạng thái [Thăng Hoa Thân Thể], đột phá giới hạn carbon và trở thành tồn tại vượt chiều.",
             "特殊效果": {
               "1": "Chủ động. Phóng thích Thăng Hoa Thân Thể, bản thân nhận trạng thái [Thăng Hoa Thân Thể], kéo dài liên tục. Trong trạng thái này: giới hạn thuộc tính Sức mạnh, Thể chất và Nhanh nhẹn của bạn đều tăng 10 điểm. Giới hạn sinh mệnh của bạn tăng (giá trị Thể chất của bạn × 10). Bạn miễn dịch [Tàn khuyết chi thể], [Tức tử], [Hóa đá]. Cơ thể bạn có thể biến hình tùy ý, thích nghi với mọi môi trường cực đoan (như sinh tồn trong chân không, biển sâu, dung nham), đồng thời nhận toàn bộ năng lực thích ứng môi trường."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Tước Đoạt Thần Tính",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động phóng thích sức mạnh tước đoạt thần tính; bản thân nhận trạng thái [Tước Đoạt Thần Tính], kéo dài suốt trận chiến, hình thành áp chế tuyệt đối với mục tiêu sở hữu thần tính hoặc thuộc tính cao chiều.",
             "特殊效果": {
               "1": "Chủ động. Phóng thích Tước Đoạt Thần Tính, bản thân nhận trạng thái [Tước Đoạt Thần Tính], kéo dài suốt trận chiến. Trong trạng thái này: kiểm định trúng đòn của bạn với mục tiêu có khuôn thần tính, kẻ địch cấp truyền kỳ hoặc lãnh chúa +5, sát thương cuối cùng +25%, và công kích của bạn được xem là công kích cấp quy tắc, có thể xuyên thấu mọi phòng ngự. Bạn miễn dịch uy áp, sợ hãi và khống chế tâm linh của loại kẻ địch này. Bạn có thể nhìn thấu một điểm yếu của mục tiêu, và khi công kích tự động gây (giá trị Trí lực của bạn) điểm sát thương chuẩn."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Đồng Tần Năng Lượng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động phóng thích sức mạnh đồng tần năng lượng; bản thân nhận trạng thái [Đồng Tần Năng Lượng], kéo dài suốt trận chiến. Tế bào cộng hưởng với mọi năng lượng và chuyển hóa thành sát thương chuẩn thuần túy.",
             "特殊效果": {
               "1": "Chủ động. Phóng thích Đồng Tần Năng Lượng, bản thân nhận trạng thái [Đồng Tần Năng Lượng], mỗi hiệp tự động làm mới 5 tầng, kéo dài suốt trận chiến. Trong trạng thái này: một lần công kích tiêu hao một tầng; trong sát thương do mọi công kích của bạn gây ra, có (cấp của bạn) được chuyển hóa thành sát thương chuẩn (bỏ qua mọi kháng tính, miễn dịch, giáp), sát thương cuối cùng khi kết toán ×2. Mỗi khi bạn chịu bất kỳ hình thức sát thương nào, tiêu hao hai tầng để chuyển hóa 100% sát thương lần này thành sát thương chuẩn và phản lại nguồn sát thương (nếu trong phạm vi khoảng cách). Bạn nhận (giá trị Thể chất của bạn) điểm giảm sát thương với mọi sát thương năng lượng."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Tiến Hóa Vô Hạn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Không ngừng tích lũy năng lượng tiến hóa trong chiến đấu; khi năng lượng tràn đầy, có thể xin DM một tăng ích tích cực vĩnh viễn.",
             "特殊效果": {
               "1": "Bị động. Mỗi khi bạn gây sát thương hoặc chịu sát thương, nhận [Năng Lượng Tiến Hóa] bằng (sát thương ÷ 10) điểm (mỗi hiệp tối đa nhận 100 điểm, giới hạn 500 điểm). Khi Năng Lượng Tiến Hóa đạt giới hạn, bạn có thể xin DM một lần \"phán định tiến hóa\". DM căn cứ tình tiết hiện tại, cường độ chiến đấu, biểu hiện nhân vật và các yếu tố khác để ngẫu nhiên trao cho bạn một tăng ích tích cực vĩnh viễn (bao gồm nhưng không giới hạn: thuộc tính +1, nhận một đặc tính mới, mở khóa một chuyên trường, tăng vĩnh viễn một kháng tính nào đó, nâng cấp một kỹ năng bị động, nhận một kỹ năng tạm thời, v.v.). Sau phán định tiến hóa, Năng Lượng Tiến Hóa về 0 và bắt đầu tích lũy lại. Quá trình này có thể lặp lại, không giới hạn số lần."
             },
-            "阶位": "Thức tỉnh một"
+            "阶位": "觉醒一"
           },
           {
             "名称": "Hoạt Hóa Gien",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động kích hoạt trạng thái hoạt hóa gien để nhận cường hóa toàn diện; sau nghỉ dài có thể chọn tiêu hao trạng thái để đổi lấy tăng thuộc tính vĩnh viễn.",
             "特殊效果": {
               "1": "Chủ động. Nhận một tầng trạng thái [Hoạt Hóa Gien], kéo dài đến lần nghỉ dài kế tiếp. Trong trạng thái này: tốc độ hồi phục sinh mệnh nhân với số tầng [Hoạt Hóa Gien] (bao gồm hồi phục tự nhiên, trị liệu, v.v.), mọi kháng tính nhân với số tầng [Hoạt Hóa Gien], AC nhân với số tầng [Hoạt Hóa Gien]. Mỗi khi bạn tiến hành nghỉ dài, bạn có thể chọn tiêu hao một tầng [Hoạt Hóa Gien], khiến một thuộc tính ngẫu nhiên (Sức mạnh, Nhanh nhẹn, Thể chất, Trí lực, Cảm nhận, Sức hấp dẫn) vĩnh viễn +1 (giới hạn không quá 30). Nếu khi nghỉ dài bạn không tiêu hao trạng thái này, trạng thái kéo dài tới lần nghỉ dài tiếp theo; hiệu quả có thể cộng dồn (kháng tính, AC, tốc độ hồi phục có thể cộng dồn nhiều lần, mỗi lần nhân đôi)."
             },
-            "阶位": "Thức tỉnh một"
+            "阶位": "觉醒一"
           }
         ],
         "觉醒二": [
           {
             "名称": "Bóp Méo Quy Tắc",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động bóp méo quy tắc hiện thực; bản thân nhận trạng thái [Bóp Méo Quy Tắc], kéo dài suốt trận chiến. Mọi năng lực cấp pháp tắc nhắm vào bạn đều mất hiệu lực và phản phệ.",
             "特殊效果": {
               "1": "Chủ động. Phóng thích sức mạnh Bóp Méo Quy Tắc, bản thân nhận trạng thái [Bóp Méo Quy Tắc], kéo dài suốt trận chiến. Trong trạng thái này: bạn miễn dịch mọi hiệu quả dạng \"chắc chắn trúng\", \"tất sát\", \"tức tử\", \"khóa nhân quả\", \"can thiệp định mệnh\". Mọi mục tiêu thử áp đặt hiệu quả loại này lên bạn đều phải thông qua miễn trừ Ý chí (DC=10+cấp của bạn+tổng trị điều chỉnh của mọi thuộc tính của bạn ÷ 2, làm tròn xuống), nếu không thì năng lực đó vô hiệu với bạn, và người thi thuật chịu (cấp của bạn × 10) điểm sát thương chuẩn rồi rơi vào [Choáng] 1 hiệp. Ngoài ra, bạn miễn dịch mọi hiệu quả \"dịch chuyển cưỡng chế\", \"trục xuất\", \"giam cầm dị không gian\"."
             },
-            "阶位": "Thức tỉnh hai"
+            "阶位": "觉醒二"
           },
           {
             "名称": "Thuần Nhất",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động phóng thích bản chất sinh mệnh thuần túy; bản thân nhận trạng thái [Thuần Nhất], kéo dài suốt trận chiến, không bị phân liệt hay sao chép ảnh hưởng và có thể hấp thu triệu hồi vật.",
             "特殊效果": {
               "1": "Chủ động. Phóng thích sức mạnh Thuần Nhất, bản thân nhận trạng thái [Thuần Nhất], kéo dài suốt trận chiến. Trong trạng thái này: bạn miễn dịch mọi hình thức phân liệt cưỡng chế (như bị phân cắt, sao chép, nhân bản, kính tượng), mọi hành vi thử sao chép năng lực, hình thái, thân phận của bạn đều thất bại. Khi có kẻ địch thử mô phỏng kỹ năng hoặc hình thái của bạn, kẻ mô phỏng chịu (cấp của bạn × 10) điểm sát thương chuẩn rồi rơi vào [Choáng] 1 hiệp. Bạn miễn dịch mọi hiệu quả \"thay thế\", \"trục xuất\", \"trục xuất dị không gian\". Ngoài ra, khi có kẻ địch thử dùng triệu hồi vật, phân thân, kính tượng và các phương thức tương tự để chiến đấu với bạn, toàn bộ đơn vị loại này lập tức bị cưỡng chế \"quy nhất\" sau khi vào cùng một không gian với bạn: toàn bộ triệu hồi vật, phân thân, kính tượng bị hấp thu vĩnh viễn vào cơ thể bạn; mỗi khi hấp thu một đơn vị, bạn hồi 10% giới hạn sinh mệnh tối đa và nhận một tầng dấu \"Thuần Nhất\" (mỗi tầng cung cấp 5% giảm mọi sát thương, tối đa 5 tầng, kéo dài suốt trận chiến)."
             },
-            "阶位": "Thức tỉnh hai"
+            "阶位": "觉醒二"
           }
         ],
         "觉醒三": [
           {
             "名称": "Điểm Cuối Vũ Trụ",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chủ động phóng thích sức mạnh Điểm Cuối Vũ Trụ; bản thân nhận trạng thái [Điểm Cuối Vũ Trụ], kéo dài suốt trận chiến và trở thành điểm cuối của pháp tắc.",
             "特殊效果": {
               "1": "Chủ động. Phóng thích sức mạnh Điểm Cuối Vũ Trụ, bản thân nhận trạng thái [Điểm Cuối Vũ Trụ], kéo dài suốt trận chiến. Trong trạng thái này: bạn miễn dịch mọi đòn đánh cao chiều như tức tử, trục xuất, xóa bỏ khái niệm, khống chế tâm trí. Mỗi lần bạn tiến hành một sự kiện có xác suất (bao gồm kiểm định tấn công, kiểm định miễn trừ, xác suất kích hoạt kỹ năng, thậm chí kiểm định then chốt của kẻ địch), có 30% xác suất tự động tung lại một lần (lấy kết quả tốt nhất). Mọi hành vi thăm dò thử đọc thuộc tính, tâm linh hoặc định mệnh của bạn đều sẽ khiến người thi thuật chịu (giá trị Cảm nhận của bạn × 10) điểm sát thương tinh thần (sát thương chuẩn) và rơi vào [Choáng] 1 hiệp. Khu vực nơi bạn đứng (bán kính 10 ô) tự động được xem là sân nhà tuyệt đối của bạn; trong lĩnh vực đó, kỹ năng bị động và đặc chất của mọi kẻ địch mất hiệu lực một nửa (do DM phán định), đồng thời sát thương cuối cùng của bạn khi kết toán ×2, sát thương biến thành sát thương chuẩn (bỏ qua mọi phòng ngự)."
             },
-            "阶位": "Thức tỉnh ba"
+            "阶位": "觉醒三"
           }
         ]
       },
@@ -1000,7 +1000,7 @@
       "customTeammate": {
         "enabled": true,
         "name": "Linh",
-        "gender": "Nữ",
+        "gender": "女",
         "race": "Chủng tinh linh",
         "affinity": 50,
         "oath": false,
@@ -1018,9 +1018,9 @@
         "equipment": [
           {
             "name": "",
-            "type": "Vũ khí",
-            "slot": "Tay chính",
-            "quality": "Thường",
+            "type": "武器",
+            "slot": "主手",
+            "quality": "普通",
             "effect": "",
             "desc": "",
             "bonuses": {
@@ -1041,20 +1041,20 @@
         "skills": [
           {
             "name": "Tinh Hỏa Của Tinh Linh",
-            "type": "Đặc biệt",
+            "type": "特殊",
             "effect": "Cấp 1: tầm bắn 30 ft, gây (trị điều chỉnh Trí lực + 1d6) điểm sát thương áo thuật lên một mục tiêu đơn lẻ; sau khi trúng đòn, miễn trừ Nhanh nhẹn hiệp kế tiếp của mục tiêu -1. Mỗi lần lên 1 cấp: sát thương tăng 1d6, hiệu quả bất lợi mỗi 3 cấp +1. Cấp 5: sau khi trúng đòn, thêm một tầng \"Dấu Tinh Hỏa\"; dấu kéo dài 3 hiệp, mỗi tầng khiến lần sát thương Tinh Hỏa kế tiếp mục tiêu phải chịu +1d6, tối đa cộng dồn 3 tầng. Cấp 10: Tinh Hỏa có thể đồng thời tấn công hai mục tiêu (sát thương không đổi), hoặc tập trung vào một điểm để gây gấp đôi sát thương. Cấp 15: Tinh Hỏa sẽ chiếu sáng mục tiêu trong chớp mắt, khiến mục tiêu không thể tàng hình/ẩn nấp trong 1 hiệp; khi dấu cộng dồn đầy, tự động phát nổ, gây thêm 3d6 sát thương phạm vi.",
             "desc": "Linh giơ pháp trượng quá đầu, tinh thạch nơi đầu trượng sáng lên một điểm ánh mờ như đom đóm, như ngôi sao đầu tiên cô từng thấy bên cửa sổ của mẹ nuôi lúc nhỏ. Ánh sáng ấy bay ra, không nhanh không chậm, nhưng thế nào cũng không tránh được."
           },
           {
             "name": "Đậu Nhỏ, lớn lên!",
-            "type": "Sát thương",
+            "type": "伤害",
             "effect": "Cấp 1: triệu hồi Đậu Nhỏ (tiểu tinh linh nguyên tố cỡ siêu nhỏ), kế thừa 20% sinh mệnh của Linh, có thể thực hiện công kích cơ bản (sát thương = trị điều chỉnh Trí lực), mỗi trận chiến có thể triệu hồi 1 lần. Mỗi lần lên 1 cấp: tỷ lệ kế thừa sinh mệnh của Đậu Nhỏ +5%, sát thương công kích +2, thời lượng +1 hiệp. Cấp 5: thể hình Đậu Nhỏ biến thành cỡ nhỏ, nhận năng lực khiêu khích (cưỡng chế một kẻ địch tấn công mình trong 1 hiệp), đồng thời số lần triệu hồi +1. Cấp 10: thể hình Đậu Nhỏ biến thành cỡ trung, nhận năng lực \"Bảo hộ\" (có thể đỡ một lần sát thương chí mạng cho Linh hoặc một đồng đội, mỗi trận 1 lần). Cấp 15: thể hình Đậu Nhỏ biến thành cỡ lớn, nhận \"Cộng Hưởng Nguyên Tố\" - mỗi hiệp hồi cho Linh (trị điều chỉnh Trí lực) điểm sinh mệnh, đồng thời thời gian triệu hồi kéo dài vĩnh viễn tới khi bị đánh bại.",
             "desc": "Cô chống mạnh pháp trượng xuống đất, ngồi xổm xuống và nghiêm túc nói với sinh vật nhỏ trên vai: \"Đậu Nhỏ, nhờ cậu đó.\" Tiểu tinh linh nguyên tố nhảy xuống, lăn hai vòng trên mặt đất, rồi thật sự lớn lên."
           }
         ],
         "combo": {
           "name": "",
-          "type": "Sát thương",
+          "type": "伤害",
           "effect": "",
           "desc": ""
         }

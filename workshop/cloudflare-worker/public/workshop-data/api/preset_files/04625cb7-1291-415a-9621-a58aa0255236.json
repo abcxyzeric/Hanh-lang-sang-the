@@ -9,7 +9,7 @@
     "updatedAt": 1776597261569,
     "data": {
       "name": "Kujo Yukari",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 17,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": 1,
       "selectedSpawnPoint": "Tầng dưới Chợ Vách Cảng Hoàn Uyên · Bờ biển ngoài",
       "class": "Vọng Chấp",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Vọng Chấp",
       "customClassStyle": "",
       "customClassWeapon": "Thái đao",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "《Dưới trăng đỏ thẫm, cuồng hoa tuyệt diệt》",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "\"Trong mắt tôi chỉ chứa được một màu sắc nhất định. Dù là lời thề kề vai, hay gai nhọn chắn đường, tôi đều sẽ khắc xuống một dấu ấn không thể xóa.\" -- Dùng sự tập trung cực độ để khóa mục tiêu, biến tình cảm thuần túy thành quy luật can thiệp hiện thực.",
             "特殊效果": {
               "1": "Mỗi trận chiến chỉ dùng được một lần; bạn có thể chỉ định một đồng minh hoặc kẻ địch trên sân làm 【đối tượng yêu đương/chấp niệm】. Khi mục tiêu là đồng minh (cùng sống cùng chết): bạn và đồng minh đó thiết lập 【liên khóa hiệp đồng】. Mỗi hiệp một lần, khi bạn tấn công kẻ địch, đồng minh đó có thể lập tức đánh hiệp đồng thêm một lần vào cùng mục tiêu; chiều ngược lại cũng vậy. Trong trạng thái này, mọi tăng ích (Buff), bao gồm cả đặc chất, mà bạn tự đặt lên bản thân đều tự động chia sẻ cho đồng đội đó. Khi mục tiêu là kẻ địch (khóa chết bằng sợ hãi): kẻ địch bắt buộc thực hiện một kiểm định miễn trừ ý chí (DC = 10 + giá trị điều chỉnh thuộc tính cao nhất của bạn + cấp bản thân/10). Nếu miễn trừ thất bại, mục tiêu rơi vào trạng thái 【sợ hãi】 (tốc độ di chuyển về 0 và không thể tấn công bạn); hiệu quả này bỏ qua đặc tính miễn nhiễm thông thường của mục tiêu. Cuối mỗi lượt, mục tiêu có thể tung lại miễn trừ. Ngoài ra, chỉ cần mục tiêu còn đang bị đánh dấu, mọi đòn tấn công của bạn lên mục tiêu đó khi trúng đều 【chắc chắn bạo kích】."
@@ -44,7 +44,7 @@
           },
           {
             "名称": "Bóng đuổi · Không rời",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "\"Một khi đã bị đôi mắt này bắt được, đừng mơ có thể toàn thân rút lui.\" -- Cú lướt đâm với tốc độ như bóng quỷ, ánh đao mang sắc đỏ sẫm bất tường, không đánh gục mục tiêu đến cùng thì tuyệt không dừng lại.",
             "特殊效果": {
               "1": "Gây [hệ số kỹ năng + cấp bản thân*50%] sát thương vật lý đơn mục tiêu; kỹ năng này có thể dùng lặp lại trong cùng một lượt. Khi giết mục tiêu, bạn trong trạng thái si cuồng sẽ tự động nhảy tới mục tiêu kế tiếp và phóng thích thêm; có thể kích hoạt lặp lại, được xem là 【cùng một hành động】, 【không chịu ảnh hưởng giảm trừ trúng đòn】.",
@@ -71,7 +71,7 @@
           },
           {
             "名称": "Tâm này · Duy nhất",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "\"Tạp âm nhiều quá. Hãy gạt bỏ mọi suy nghĩ dư thừa, chỉ tập trung vào chuyện quan trọng nhất là đủ.\" -- Vứt bỏ toàn bộ chiêu thức rườm rà và động tác thừa, nén trọn ý chí vào một đòn này, phớt lờ vạn vật và chạm thẳng bản chất.",
             "特殊效果": {
               "1": "Tiêu hao toàn bộ [hành động] còn lại của bạn trong lượt này, hợp nhất chúng thành 1 【hành động duy nhất】. Sát thương do đòn tấn công dùng 【hành động duy nhất】 gây ra chuyển thành 【sát thương chuẩn】. Mỗi khi tiêu hao một [hành động] (mỗi lượt có 3 hành động nếu không có biến động tăng ích), kết toán lực tấn công cơ bản của đòn này tăng [20+cấp bản thân%] (tính cộng dồn).",
@@ -98,7 +98,7 @@
           },
           {
             "名称": "Sắc yêu · Máu nở",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "\"Màu đỏ tươi bung nở, đôi khi cũng khiến người ta thấy yên tâm một cách khó hiểu nhỉ.\" -- Biểu hiện cực hạn của bạt đao thuật, biến sát ý thuần túy và chấp niệm thành áp lực thực chất, nhuộm cả không khí chiến trường bằng sắc đỏ thẫm rực mắt.",
             "特殊效果": {
               "1": "Hệ số tấn công thường tăng [100%+cấp bản thân*40%], kéo dài tới khi chiến đấu kết thúc. Nếu đòn tấn công đầu tiên mỗi lượt chiến đấu là tấn công thường, nó chuyển thành tấn công thường đặc biệt 【bạt đao】: gây sát thương tấn công thường với 【xúc xắc sát thương bắt buộc lấy giá trị tối đa】 lên mục tiêu đơn thể; các kẻ địch khác trong toàn sân chịu 50% sát thương lan.",
@@ -127,7 +127,7 @@
         "转职": [
           {
             "名称": "Lồng giam · Loạn vũ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "\"Đừng động lung tung, ngoan ngoãn ở trong tầm mắt của tôi.\" -- Một cú hất chém chuẩn xác và sắc bén, cưỡng ép phá vỡ trọng tâm mục tiêu, hất mục tiêu lên không trung và tàn nhẫn tước đoạt quyền phản kháng.",
             "特殊效果": {
               "1": "Gây [hệ số kỹ năng + cấp bản thân*20%] sát thương đơn mục tiêu; kỹ năng này có thể dùng lặp lại trong cùng một lượt. Sau khi trúng, cưỡng ép mục tiêu thực hiện một lần kiểm định miễn trừ Nhanh nhẹn (DC = 8 + giá trị điều chỉnh Sức mạnh của bạn + giá trị điều chỉnh Nhanh nhẹn). Nếu mục tiêu thất bại, mục tiêu bị cưỡng ép 【hất tung】, đồng thời phóng thích thêm một lần kỹ năng không thức tỉnh có hệ số cao nhất khác, được xem là 【cùng một hành động】, 【không chịu ảnh hưởng giảm trừ trúng đòn】. Trong thời gian 【hất tung】, mọi kiểm định tấn công cận chiến lên mục tiêu đó đều nhận 【lợi thế】 (tung hai viên D20 và lấy giá trị cao hơn để kết toán trúng đòn).",
@@ -157,7 +157,7 @@
           {
             "名称": "Bóng đỏ · Vùng cấm",
             "描述": "\"Đây là lãnh vực tuyệt đối của tôi; bất kỳ hành động nào định vượt qua ranh giới... đều sẽ bị chém đứt.\" -- Thái đao vung với tốc độ cao, để lại tàn ảnh đỏ thẫm ngưng tụ trong không khí, đan thành một tấm lưới cảnh giới đầy dòng điện tê liệt.",
-            "类型": "Chủ động",
+            "类型": "主动",
             "特殊效果": {
               "1": "Gây [hệ số kỹ năng + cấp bản thân*20%] sát thương vật lý phạm vi hình quạt và áp đặt 【tê liệt】; kỹ năng này có thể dùng lặp lại trong cùng một lượt, đến cuối lượt mới đi vào hồi chiêu. Sau khi phóng thích, bản thân nhận 30% giảm sát thương; trước khi chiến đấu kết thúc, tấn công thường của bạn có thể bỏ qua hồi chiêu để truy kích phóng thích kỹ năng này, được xem là 【cùng một hành động】, 【không chịu ảnh hưởng giảm trừ trúng đòn】.",
               "2": "Gây [hệ số kỹ năng + cấp bản thân*20%] sát thương vật lý phạm vi hình quạt và áp đặt 【tê liệt】; kỹ năng này có thể dùng lặp lại trong cùng một lượt, đến cuối lượt mới đi vào hồi chiêu. Sau khi phóng thích, bản thân nhận 35% giảm sát thương; trước khi chiến đấu kết thúc, tấn công thường của bạn có thể bỏ qua hồi chiêu để truy kích phóng thích kỹ năng này, được xem là 【cùng một hành động】, 【không chịu ảnh hưởng giảm trừ trúng đòn】.",
@@ -180,7 +180,7 @@
         "必杀": [
           {
             "名称": "Tuyệt cảnh · Tan rã",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "\"Suỵt -- yên lặng. Ngoài người đó ra, mọi âm thanh khác đều không cần tồn tại.\" -- Cắm mạnh thái đao xuống đất, chấp niệm bị nén tới cực hạn lập tức hóa thành linh áp khủng bố bùng nổ, cưỡng ép tước đoạt giác quan và năng lực hành động của mọi kẻ địch xung quanh.",
             "特殊效果": {
               "1": "Gây sát thương vật lý diện rộng lấy bản thân làm trung tâm, trị số [hệ số kỹ năng + cấp bản thân*40%]. Mục tiêu trúng đòn bị cưỡng ép rơi vào 【chấn nhiếp】, không thể thực hiện bất kỳ hành động nào, kéo dài 1 lượt; đồng thời trước khi chiến đấu kết thúc, mục tiêu rơi vào 【cấm ma】 (không thể dùng bất kỳ ma pháp nào).",
@@ -199,7 +199,7 @@
         "奥义": [
           {
             "名称": "《Huyết giới thấm màu, ngục trăng cuồng》",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "\"Dù là thần linh, chỉ cần chắn đường, tôi cũng sẽ không chút do dự kéo họ vào vực sâu.\" -- Giải phóng sự điên cuồng sâu nhất trong trạng thái cực kỳ bình tĩnh, chém ra ranh giới màu máu chia cắt chiến trường, để lại dấu ấn hủy diệt vĩnh viễn không mài mòn.",
             "特殊效果": {
               "1": "Gây sát thương [hệ số tấn công thường*5 + cấp bản thân*50%] lên toàn bộ kẻ địch trên sân, đồng thời bỏ qua miễn nhiễm để cưỡng ép trao trạng thái 【hủy diệt】, không thể xua tan. Kẻ địch đang trong trạng thái 【hủy diệt】 chịu sát thương kết toán tăng 60%.",
@@ -213,8 +213,8 @@
         "觉醒一": [
           {
             "名称": "Chung yên · Ôm lấy",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "\"Tất cả nên kết thúc rồi. Để bảo vệ cuộc sống thường nhật ấy, dù phải vượt qua nhân quả tôi cũng không tiếc.\" -- Trong khoảnh khắc cực hạn khi thể lực và hành động đều cạn, dùng chấp niệm tuyệt đối xé rách không gian, chém ra tuyệt sát bỏ qua định luật vật lý.",
             "特殊效果": {
               "1": "Có thể phóng thích khi toàn bộ 【hành động】 hoặc 【hành động duy nhất】 trong lượt này đã tiêu hao hết. Gây sát thương [hệ số kỹ năng + cấp bản thân*30% + tổng sát thương cộng dồn trong lượt này*0.01%]. Đòn tấn công này bỏ qua kiểm định trúng đòn, chắc chắn trúng và không tính vào giảm trừ liên kích. Khi kết toán, cần ưu tiên phán định sinh mệnh hiện tại của mục tiêu. Nếu HP hiện tại của mục tiêu < 20% giới hạn HP, bỏ qua công thức sát thương và cưỡng ép đưa sinh mệnh của mục tiêu về 0 bằng hạ sát theo cốt truyện.",
@@ -228,8 +228,8 @@
         "觉醒二": [
           {
             "名称": "Vô cấu · Si cuồng",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "\"Đau đớn cỡ này chẳng là gì cả; so với nỗi sợ mất đi, nó thật sự không đáng nhắc tới.\" -- Chuyển hóa chấp niệm thành chức năng vượt khỏi giới hạn của sinh vật gốc carbon, trong thời gian ngắn vứt bỏ mọi bản năng phòng vệ để đổi lấy tốc độ phản ứng và sức phá hoại như quỷ thần.",
             "特殊效果": {
               "1": "Nhận 1 lượt 【vô địch】, mỗi lượt nhận thêm 1 hành động. Trong trạng thái này, xúc xắc sát thương +1, sát thương bạo kích tăng 50%.",
@@ -243,8 +243,8 @@
         "觉醒三": [
           {
             "名称": "Đến chết không đổi",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "\"Tâm ý này tuyệt đối không đổi. Anh là của em... đời đời kiếp kiếp, vĩnh viễn không chia lìa.\" ---- Dung luyện toàn bộ chấp niệm, kỹ xảo và tình cảm tích lũy qua tháng năm dài vào nhát đao cuối cùng này mà không giữ lại gì; uy lực của nó đủ để chém đứt hành lang của thế giới.",
             "特殊效果": {
               "1": "Kỹ năng này bắt buộc phải phối hợp với động tác 【hành động duy nhất】 để phóng thích. Khi phát động, cưỡng ép cộng dồn hệ số của toàn bộ kỹ năng hiện đang mang trong ô kỹ năng của bạn vào một đòn này. Gây sát thương [hệ số kỹ năng + cấp bản thân*30% + hệ số tấn công thường + hệ số cộng dồn của các kỹ năng đang giữ*0.1]. Sau khi phóng thích, rơi vào 【kiệt lực】, không thể thực hiện bất kỳ hành động nào, kéo dài một hiệp.",

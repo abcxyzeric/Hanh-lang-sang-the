@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "22d505a5-a23c-4203-9e4a-543c8946fcab",
+    "ownerId": "513533780057915414",
+    "ownerName": "magnuswooo",
+    "author": "magnuswooo",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/513533780057915414/50d4f6e6a4fd0cfd191d8d0024841b1c.png?size=128",
+    "name": "Ma Pháp Thiếu Nữ / Ma Nữ (1.01)",
+    "title": "Ma Pháp Thiếu Nữ / Ma Nữ (1.01)",
+    "intro": "Tham khảo hệ thống của \"Ma Pháp Thiếu Nữ Madoka\", cây kỹ năng hai chế độ (Ma Pháp Thiếu Nữ / Ma Nữ), mỗi kỹ năng đều có hai chế độ (Ma Pháp Thiếu Nữ / Ma Nữ), kích hoạt kỹ năng của chế độ tương ứng dựa theo trạng thái của nhân vật (Ma Pháp Thiếu Nữ / Ma Nữ).\n\n- Trong lối build này, vị trí của Đạo lộ tương đương với điều ước của Ma Pháp Thiếu Nữ; nếu muốn tăng cảm giác nhập vai có thể chú ý khi chọn Đạo lộ.\n- Khuyến nghị giai đoạn giữa lấy kỹ năng chuyển đổi hình thái thông qua Đạo lộ.\n- Khi mở màn có thể để hệ thống thêm trạng thái bổ sung hiển thị trạng thái [Ma Pháp Thiếu Nữ] hiện tại để kích hoạt đặc tính ổn định.",
+    "coverUrl": "/api/presets/22d505a5-a23c-4203-9e4a-543c8946fcab/cover",
+    "className": "Ma Pháp Thiếu Nữ",
+    "race": "Nữ sinh trung học cơ sở (Ma Pháp Thiếu Nữ)",
+    "tags": [
+      "Bộc phát",
+      "Hỗ trợ",
+      "Hai chế độ"
+    ],
+    "likes": 6,
+    "liked": false,
+    "downloads": 112,
+    "status": "published",
+    "createdAt": "2026-07-25 15:19:24",
+    "updatedAt": "2026-07-26 07:37:43",
+    "lastLikedAt": "2026-11-22 15:21:10",
+    "lastDownloadedAt": "2026-11-24 17:13:24",
+    "activityAt": "2026-11-24 17:13:24",
+    "presetData": {
+      "name": "Tennoji Roi",
+      "class": "Ma Pháp Thiếu Nữ",
+      "customClassName": "Ma Pháp Thiếu Nữ",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Nữ sinh trung học cơ sở (Ma Pháp Thiếu Nữ)"
+      },
+      "customClassStyle": "Hệ thống lấy chủ đề Ma Pháp Thiếu Nữ. Kỹ năng tham khảo hệ thống ma pháp gắn kết điều ước với ma pháp của \"Ma Pháp Thiếu Nữ Madoka\", cây kỹ năng hai chế độ (Ma Pháp Thiếu Nữ / Ma Nữ), mỗi kỹ năng đều có hai chế độ (Ma Pháp Thiếu Nữ / Ma Nữ), kích hoạt kỹ năng của chế độ tương ứng dựa theo trạng thái của nhân vật (Ma Pháp Thiếu Nữ / Ma Nữ).",
+      "backstory": "",
+      "selectedCustomLevel": 5
+    },
+    "downloadUrl": "/api/presets/22d505a5-a23c-4203-9e4a-543c8946fcab/file"
+  }
+}

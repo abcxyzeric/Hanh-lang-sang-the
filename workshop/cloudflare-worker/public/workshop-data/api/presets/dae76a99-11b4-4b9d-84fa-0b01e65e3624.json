@@ -3,8 +3,8 @@
   "preset": {
     "id": "dae76a99-11b4-4b9d-84fa-0b01e65e3624",
     "ownerId": "1455523845720248465",
-    "ownerName": "Thiên Tiếu",
-    "author": "Thiên Tiếu",
+    "ownerName": "千咲",
+    "author": "千咲",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1455523845720248465/0632c17b4e95992eabeab7b96644952e.png?size=128",
     "name": "Chiến Song Pamysh Lucia - Thâm Hồng Tù Ảnh",
     "title": "Chiến Song Pamysh Lucia - Thâm Hồng Tù Ảnh",
@@ -16,13 +16,13 @@
       "Chơi vui",
       "Bộc phát"
     ],
-    "likes": 2,
+    "likes": 4,
     "liked": false,
-    "downloads": 12,
+    "downloads": 23,
     "status": "published",
     "createdAt": "2026-04-29 08:11:44",
-    "updatedAt": "2026-05-19 09:38:14",
-    "lastLikedAt": "",
+    "updatedAt": "2026-05-26 18:07:05",
+    "lastLikedAt": "2026-12-04 03:16:28",
     "presetData": {
       "name": "Lucia",
       "class": "Cấu thể",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/dae76a99-11b4-4b9d-84fa-0b01e65e3624/file"
+    "downloadUrl": "/api/presets/dae76a99-11b4-4b9d-84fa-0b01e65e3624/file",
+    "lastDownloadedAt": "2026-12-04 03:15:59",
+    "activityAt": "2026-12-04 03:16:28"
   }
 }

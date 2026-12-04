@@ -3,8 +3,8 @@
   "preset": {
     "id": "494166e9-f5bc-4010-b5df-835aad9a5164",
     "ownerId": "1092094498256998453",
-    "ownerName": "Tiểu Mị",
-    "author": "Tiểu Mị",
+    "ownerName": "小咩",
+    "author": "小咩",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1092094498256998453/d3d6e25bf0851ff1afc3dff7810b1756.png?size=128",
     "name": "Samurai (ff14)",
     "title": "Samurai (ff14)",
@@ -18,13 +18,13 @@
       "Đồng nhân",
       "Chuỗi nhiệm vụ cày vũ khí Samurai"
     ],
-    "likes": 11,
+    "likes": 14,
     "liked": false,
-    "downloads": 96,
+    "downloads": 182,
     "status": "published",
     "createdAt": "2026-03-22 07:07:56",
-    "updatedAt": "2026-05-23 18:21:45",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-11 00:48:08",
+    "lastLikedAt": "2026-11-22 10:45:13",
     "presetData": {
       "name": "Samurai",
       "class": "Samurai",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/494166e9-f5bc-4010-b5df-835aad9a5164/file"
+    "downloadUrl": "/api/presets/494166e9-f5bc-4010-b5df-835aad9a5164/file",
+    "lastDownloadedAt": "2026-11-28 13:57:20",
+    "activityAt": "2026-11-28 13:57:20"
   }
 }

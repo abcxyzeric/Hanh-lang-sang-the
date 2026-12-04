@@ -1,0 +1,487 @@
+{
+  "exportedAt": "2026-07-13T14:35:59.943Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1783946198770",
+    "name": "Thần Tượng Sân Khấu",
+    "timestamp": 1783946198770,
+    "createdAt": 1783946198770,
+    "updatedAt": 1783953295113,
+    "data": {
+      "name": "",
+      "gender": "女性",
+      "age": 17,
+      "race": "__custom__",
+      "identity": "__custom__",
+      "avatar": "",
+      "attributes": {
+        "strength": 10,
+        "dexterity": 14,
+        "constitution": 10,
+        "intelligence": 14,
+        "wisdom": 12,
+        "charisma": 14
+      },
+      "backstory": "",
+      "selectedLevelMode": "custom",
+      "selectedCustomLevel": 1,
+      "selectedSpawnPoint": "Nam Kinh",
+      "selectedAmberSpawn": null,
+      "selectedJiuzhouSpawn": null,
+      "selectedDragonSpawn": {
+        "名称": "Nam Kinh",
+        "大陆": "Thế giới Long Tộc",
+        "区域": "Nam Kinh",
+        "场所": "Nam Kinh",
+        "层级": "Đô thị thường nhật / Nơi mọi thứ bắt đầu",
+        "地区等级": "★☆☆☆☆",
+        "危险等级": "★☆☆☆☆",
+        "地貌特征": "Đô thị hiện đại được tạo nên từ hàng ngô đồng phố cổ, sắc đêm sông Tần Hoài và cầu Trường Giang, là điểm giao thoa khởi đầu giữa đời sống thường nhật và thế giới Long Huyết.",
+        "聚落描述": "Một thành phố bình thường ở hạ lưu sông Trường Giang. Trước khi giấy báo trúng tuyển được gửi tới, Nam Kinh chính là cả thế giới, đồng thời cũng là điểm khởi đầu thích hợp nhất để bước từ đời thường vào thế giới Long Tộc.",
+        "周边威胁": "Rủi ro tổng thể khá thấp; những dị thường thực sự thường chỉ lặng lẽ xuất hiện xoay quanh một Hỗn Huyết Chủng cụ thể nào đó.",
+        "地点类型": "Thành phố lớn",
+        "节点ID": "city_hometown",
+        "地图层级": 0
+      },
+      "selectedJiuzhouSect": "",
+      "class": "Thần Tượng",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Thần Tượng",
+      "customClassStyle": "",
+      "customClassWeapon": "Micro",
+      "customClassCombatStyle": "Triệu hồi/Hỗ trợ",
+      "skillTree": {
+        "基础": [
+          {
+            "名称": "Nụ Hôn Gió Sóng Âm",
+            "类型": "主动",
+            "描述": "Thần tượng gửi một nụ hôn gió tràn đầy sức hút về phía trước, hóa thành sóng âm hữu hình gây nhiễu kẻ địch; ngoài việc tạo sơ hở còn giúp bản thân dựng nên tâm điểm sân khấu.",
+            "特殊效果": {
+              "1": "Sau khi đánh trúng mục tiêu, lần kiểm định tấn công đầu tiên nhắm vào mục tiêu đó trong lượt sau nhận Lợi thế.",
+              "2": "Sau khi đánh trúng mục tiêu, lần kiểm định tấn công đầu tiên nhắm vào mục tiêu đó trong lượt sau nhận Lợi thế, sát thương cuối cùng gây lên mục tiêu đó +5%.",
+              "3": "Khi đánh trúng và mục tiêu thất bại cứu thua Cảm nhận, mọi kiểm định tấn công nhắm vào mục tiêu đó trong lượt sau đều nhận Lợi thế, sát thương cuối cùng +5%.",
+              "4": "Khi đánh trúng và thất bại cứu thua Cảm nhận, mọi kiểm định tấn công nhắm vào mục tiêu đó trong lượt sau đều có Lợi thế, sát thương cuối cùng +7%.",
+              "5": "Khi đánh trúng và thất bại cứu thua Cảm nhận, mọi đòn tấn công trong lượt sau có Lợi thế và sát thương cuối cùng +7%; sau khi thi triển, lần tiếp theo bản thân bị tấn công sẽ cưỡng ép kiểm định của mục tiêu chịu hiệu chỉnh -2.",
+              "6": "Khi đánh trúng và thất bại cứu thua Cảm nhận, mọi đòn tấn công trong 2 lượt có Lợi thế và sát thương cuối cùng +7%; lần tiếp theo bản thân bị tấn công sẽ cưỡng ép kiểm định của mục tiêu chịu hiệu chỉnh -2.",
+              "7": "Khi đánh trúng và thất bại cứu thua Cảm nhận, mọi đòn tấn công trong 2 lượt có Lợi thế và sát thương cuối cùng +9%; lần tiếp theo bản thân bị tấn công khiến kiểm định của mục tiêu chịu hiệu chỉnh -2.",
+              "8": "Khi đánh trúng và thất bại cứu thua Cảm nhận, mọi đòn tấn công trong 2 lượt có Lợi thế và sát thương cuối cùng +9%; 2 lần tiếp theo bản thân bị tấn công khiến kiểm định của mục tiêu đều chịu hiệu chỉnh -2.",
+              "9": "Khi đánh trúng và thất bại cứu thua Cảm nhận, mọi đòn tấn công trong 2 lượt có Lợi thế và sát thương cuối cùng +10%; lần tiếp theo mục tiêu chịu cứu thua liên quan đến Mị lực bắt buộc ở trạng thái Bất lợi.",
+              "10": "Khi đánh trúng và thất bại cứu thua Cảm nhận, trong 2 lượt kiểm định tấn công thêm hiệu chỉnh +1 và sát thương cuối cùng +10%; 2 lần cứu thua Mị lực tiếp theo của mục tiêu bắt buộc Bất lợi.",
+              "11": "Khi đánh trúng và thất bại cứu thua Cảm nhận, trong 2 lượt kiểm định tấn công thêm hiệu chỉnh +1 và sát thương cuối cùng +12%; 2 lần cứu thua Mị lực tiếp theo của mục tiêu chịu Bất lợi.",
+              "12": "Khi đánh trúng và thất bại cứu thua Cảm nhận, trong 2 lượt kiểm định tấn công thêm hiệu chỉnh +2 và sát thương cuối cùng +12%; ép mọi cứu thua Mị lực của mục tiêu trong 2 lượt đều chịu Bất lợi.",
+              "13": "Khi đánh trúng và thất bại cứu thua Cảm nhận, trong 2 lượt kiểm định tấn công thêm hiệu chỉnh +2 và sát thương cuối cùng +14%; ép mọi cứu thua Mị lực của mục tiêu trong 2 lượt đều chịu Bất lợi.",
+              "14": "Khi đánh trúng và thất bại cứu thua Cảm nhận, trong 2 lượt kiểm định tấn công thêm hiệu chỉnh +2 và sát thương cuối cùng +15%; ép mọi cứu thua Mị lực của mục tiêu trong 2 lượt đều chịu Bất lợi.",
+              "15": "Khi đánh trúng và thất bại cứu thua Cảm nhận, trong 2 lượt kiểm định tấn công thêm hiệu chỉnh +3 và sát thương cuối cùng +15%; kèm thêm một lần cứu thua chấn động tinh thần, thất bại sẽ trực tiếp tước đoạt Hành động phụ hoặc quyền phản kích ở 1 lượt tiếp theo."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Bảng Đèn Cổ Vũ",
+            "类型": "召唤",
+            "描述": "Phóng chiếu một bảng đèn cổ vũ tỏa ánh sáng chói lọi tại vị trí chỉ định, gây nhiễu sự chú ý của kẻ địch và chiếu sáng cho đồng minh.",
+            "召唤物名称": "Bảng Đèn Toàn Ảnh",
+            "特殊效果": {
+              "1": "Bảng đèn tồn tại trong 2 lượt, khiến kẻ địch trong phạm vi 15 thước xung quanh chịu Bất lợi trong lần kiểm định Cảm nhận tiếp theo.",
+              "2": "Bảng đèn tồn tại trong 2 lượt, khiến kẻ địch trong phạm vi 15 thước xung quanh chịu Bất lợi trong mọi kiểm định Cảm nhận ở lượt sau.",
+              "3": "Bảng đèn tồn tại trong 3 lượt, khiến kẻ địch trong phạm vi 15 thước xung quanh chịu Bất lợi trong mọi kiểm định Cảm nhận ở lượt sau.",
+              "4": "Bảng đèn tồn tại trong 3 lượt, khiến kẻ địch trong phạm vi 15 thước xung quanh chịu Bất lợi kiểm định Cảm nhận và hiệu chỉnh -1 cho cứu thua liên quan đến Cảm nhận.",
+              "5": "Bảng đèn tồn tại trong 3 lượt, kẻ địch trong phạm vi 15 thước chịu Bất lợi kiểm định Cảm nhận và cứu thua hiệu chỉnh -1; đồng minh tiến vào gần bảng đèn nhận 2 điểm Giới hạn sinh lực tạm thời.",
+              "6": "Bảng đèn tồn tại trong 3 lượt, kẻ địch trong phạm vi 15 thước chịu Bất lợi kiểm định Cảm nhận và cứu thua hiệu chỉnh -2; đồng minh tiến vào gần bảng đèn nhận 3 điểm Giới hạn sinh lực tạm thời.",
+              "7": "Bảng đèn tồn tại trong 4 lượt, kẻ địch trong phạm vi 15 thước chịu Bất lợi kiểm định Cảm nhận và cứu thua hiệu chỉnh -2; đồng minh ở gần bảng đèn nhận 3 điểm Sinh lực tạm thời.",
+              "8": "Bảng đèn tồn tại trong 4 lượt, kẻ địch trong phạm vi 20 thước chịu Bất lợi Cảm nhận và cứu thua hiệu chỉnh -2; đồng minh ở gần nhận 4 điểm Sinh lực tạm thời.",
+              "9": "Bảng đèn tồn tại trong 4 lượt, kẻ địch trong phạm vi 20 thước chịu Bất lợi Cảm nhận và cứu thua hiệu chỉnh -2; đồng minh nhận 4 điểm Sinh lực tạm thời, rời khỏi phạm vi sẽ hết hiệu lực vào cuối lượt sau.",
+              "10": "Bảng đèn tồn tại trong 5 lượt, kẻ địch trong phạm vi 20 thước chịu hiệu chỉnh -3 cứu thua liên quan đến Cảm nhận; đồng minh nhận 5 điểm Sinh lực tạm thời; ép kẻ địch lần đầu bước vào phạm vi phải vượt qua cứu thua Thể chất, nếu không sẽ bị [Mù lòa] 1 lượt.",
+              "11": "Bảng đèn tồn tại trong 5 lượt, kẻ địch trong phạm vi 20 thước chịu hiệu chỉnh -3 cứu thua Cảm nhận; đồng minh nhận 6 điểm Sinh lực tạm thời; cứu thua Thể chất đi kèm thất bại sẽ bị [Mù lòa] duy trì 1 lượt.",
+              "12": "Bảng đèn tồn tại trong 5 lượt, kẻ địch trong phạm vi 25 thước chịu hiệu chỉnh -3 cứu thua Cảm nhận; đồng minh nhận 6 điểm Sinh lực tạm thời; cứu thua Thể chất thất bại bị [Mù lòa] duy trì 1 lượt.",
+              "13": "Bảng đèn tồn tại trong 6 lượt, kẻ địch trong phạm vi 25 thước chịu hiệu chỉnh -3 cứu thua Cảm nhận; đồng minh nhận 8 điểm Sinh lực tạm thời; cứu thua Thể chất thất bại bị [Mù lòa] duy trì 1 lượt.",
+              "14": "Bảng đèn tồn tại trong 6 lượt, kẻ địch trong phạm vi 25 thước chịu hiệu chỉnh -3 cứu thua liên quan đến Cảm nhận và chịu Bất lợi khi kiểm định tấn công bảng đèn; đồng minh nhận 8 điểm Sinh lực tạm thời; thất bại bị [Mù lòa] 1 lượt.",
+              "15": "Bảng đèn tồn tại trong 7 lượt, kẻ địch trong phạm vi 30 thước chịu hiệu chỉnh -3 cứu thua liên quan đến Cảm nhận và chịu Bất lợi khi tấn công bảng đèn; đồng minh nhận 10 điểm Sinh lực tạm thời; cưỡng ép kẻ địch bước vào vượt qua cứu thua Thể chất độ khó cao, thất bại bị [Mù lòa] 2 lượt."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Ngâm Nga Vui Tươi",
+            "类型": "特殊",
+            "描述": "Dùng một khúc ngân nga êm tai để chuyên tâm khích lệ phòng tuyến, mang lại không gian di chuyển linh hoạt và lá chắn sinh lực cho đồng minh dưới trướng.",
+            "特殊效果": {
+              "1": "Giúp đồng minh trong phạm vi 20 thước xung quanh nhận tốc độ di chuyển +5 thước, duy trì 2 lượt.",
+              "2": "Giúp đồng minh trong phạm vi 20 thước xung quanh nhận tốc độ di chuyển +10 thước, duy trì 2 lượt.",
+              "3": "Giúp đồng minh trong phạm vi 25 thước xung quanh nhận tốc độ di chuyển +10 thước, duy trì 2 lượt; khi thi triển cung cấp cho đồng minh lượng Sinh lực tạm thời bằng 2% Giới hạn sinh lực của họ.",
+              "4": "Giúp đồng minh trong phạm vi 25 thước xung quanh nhận tốc độ di chuyển +15 thước, duy trì 2 lượt; cung cấp cho đồng minh lượng Sinh lực tạm thời bằng 2% Giới hạn sinh lực.",
+              "5": "Giúp đồng minh trong phạm vi 25 thước nhận tốc độ di chuyển +15 thước, cung cấp 3% Giới hạn sinh lực làm Sinh lực tạm thời; thời lượng hiệu ứng tốc độ di chuyển kéo dài thành 3 lượt.",
+              "6": "Giúp đồng minh trong phạm vi 30 thước nhận tốc độ di chuyển +15 thước, cung cấp 3% Giới hạn sinh lực làm Sinh lực tạm thời; hiệu ứng tốc độ di chuyển duy trì 3 lượt.",
+              "7": "Giúp đồng minh trong phạm vi 30 thước nhận tốc độ di chuyển +20 thước, cung cấp 4% Giới hạn sinh lực làm Sinh lực tạm thời; hiệu ứng tốc độ di chuyển duy trì 3 lượt.",
+              "8": "Giúp đồng minh trong phạm vi 35 thước nhận tốc độ di chuyển +20 thước, cung cấp 4% Giới hạn sinh lực làm Sinh lực tạm thời; hiệu ứng tốc độ di chuyển duy trì 3 lượt và miễn nhiễm làm chậm trong thời gian hiệu lực.",
+              "9": "Giúp đồng minh trong phạm vi 35 thước nhận tốc độ di chuyển +20 thước, cung cấp 5% Giới hạn sinh lực làm Sinh lực tạm thời; miễn nhiễm làm chậm trong thời gian hiệu lực.",
+              "10": "Giúp đồng minh trong phạm vi 40 thước nhận tốc độ di chuyển +25 thước, cung cấp 5% Giới hạn sinh lực làm Sinh lực tạm thời; ngay khi thi triển giúp toàn đội miễn nhiễm tấn công cơ hội trong 1 lượt.",
+              "11": "Giúp đồng minh trong phạm vi 40 thước nhận tốc độ di chuyển +25 thước, cung cấp 6% Giới hạn sinh lực làm Sinh lực tạm thời; ngay khi thi triển giúp toàn đội miễn nhiễm tấn công cơ hội trong 1 lượt.",
+              "12": "Giúp đồng minh trong phạm vi 45 thước nhận tốc độ di chuyển +25 thước, cung cấp 6% Giới hạn sinh lực làm Sinh lực tạm thời; ngay khi thi triển giúp toàn đội miễn nhiễm tấn công cơ hội trong 2 lượt.",
+              "13": "Giúp đồng minh trong phạm vi 45 thước nhận tốc độ di chuyển +30 thước, cung cấp 7% Giới hạn sinh lực làm Sinh lực tạm thời; ngay khi thi triển toàn đội miễn nhiễm tấn công cơ hội trong 2 lượt.",
+              "14": "Giúp đồng minh trong phạm vi 50 thước nhận tốc độ di chuyển +30 thước, cung cấp 7% Giới hạn sinh lực làm Sinh lực tạm thời; toàn đội miễn nhiễm tấn công cơ hội trong 2 lượt và hoàn toàn miễn nhiễm trói buộc địa hình thường.",
+              "15": "Giúp đồng minh trong phạm vi 50 thước nhận tốc độ di chuyển +30 thước, cung cấp 8% Giới hạn sinh lực làm Sinh lực tạm thời; trong thời gian hiệu lực toàn đội miễn nhiễm làm chậm, tấn công cơ hội, đồng thời nhận một lần bảo hộ tự động hóa giải phán định ngã gục hoặc khống chế."
+            },
+            "阶位": "基础"
+          }
+        ],
+        "转职": [
+          {
+            "名称": "Tinh Mạch Tuyệt Đối",
+            "类型": "职业特殊",
+            "描述": "Kích hoạt khí trường bẩm sinh của thần tượng, thiết lập quy tắc cốt lõi thu hút sự tiếp ứng của người hâm mộ thông qua màn trình diễn sân khấu.",
+            "特殊效果": {
+              "1": "Mỗi trận chiến 1 lần, nhận buff [Khai Màn Biểu Diễn], duy trì suốt trận chiến. Hiệu ứng buff [Khai Màn Biểu Diễn]: với mỗi tầng [Lượng Người Hâm Mộ], toàn bộ kiểm định Mị lực của bản thân +1"
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Bước Trượt Tỏa Sáng",
+            "类型": "主动",
+            "描述": "Nhanh chóng trượt bước di chuyển trên chiến trường theo nhịp điệu, gây sát thương cho kẻ địch trên đường đi hoặc tại điểm dừng chân.",
+            "特殊效果": {
+              "1": "Lướt đi 15 thước, kẻ địch trúng đòn trên đường đi phải vượt qua cứu thua Nhanh nhẹn, thất bại sẽ chịu hiệu chỉnh -1 cho lần kiểm định Nhanh nhẹn tiếp theo, duy trì 1 lượt.",
+              "2": "Lướt đi 15 thước, thất bại cứu thua Nhanh nhẹn sẽ chịu hiệu chỉnh -2 cho lần kiểm định Nhanh nhẹn tiếp theo, duy trì 1 lượt.",
+              "3": "Lướt đi 20 thước, thất bại cứu thua Nhanh nhẹn sẽ chịu hiệu chỉnh -2 cho lần kiểm định Nhanh nhẹn tiếp theo, duy trì 1 lượt.",
+              "4": "Lướt đi 20 thước, thất bại cứu thua Nhanh nhẹn sẽ chịu hiệu chỉnh -3 cho lần kiểm định Nhanh nhẹn tiếp theo, duy trì 1 lượt.",
+              "5": "Lướt đi 20 thước, thất bại cứu thua Nhanh nhẹn khiến kiểm định Nhanh nhẹn chịu hiệu chỉnh -3 trong 2 lượt; sau khi lướt xong bản thân nhận thêm 1 điểm hiệu chỉnh AC, duy trì 2 lượt.",
+              "6": "Lướt đi 25 thước, thất bại cứu thua Nhanh nhẹn khiến kiểm định Nhanh nhẹn chịu hiệu chỉnh -3 trong 2 lượt; bản thân nhận thêm 1 điểm hiệu chỉnh AC, duy trì 2 lượt.",
+              "7": "Lướt đi 25 thước, thất bại cứu thua Nhanh nhẹn khiến kiểm định Nhanh nhẹn chịu hiệu chỉnh -4 trong 2 lượt; bản thân nhận thêm 2 điểm hiệu chỉnh AC, duy trì 2 lượt.",
+              "8": "Lướt đi 25 thước, thất bại cứu thua Nhanh nhẹn khiến kiểm định Nhanh nhẹn chịu hiệu chỉnh -4 trong 2 lượt; bản thân nhận thêm 2 điểm hiệu chỉnh AC, duy trì 3 lượt.",
+              "9": "Lướt đi 30 thước, thất bại cứu thua Nhanh nhẹn khiến kiểm định Nhanh nhẹn chịu hiệu chỉnh -4 trong 2 lượt; bản thân nhận thêm 2 điểm hiệu chỉnh AC, duy trì 3 lượt.",
+              "10": "Lướt đi 30 thước, thất bại cứu thua Nhanh nhẹn khiến kiểm định Nhanh nhẹn chịu hiệu chỉnh -5 trong 2 lượt; bản thân nhận 3 điểm AC duy trì 2 lượt; sát thương cuối cùng gây ra dọc đường cộng thêm +5%.",
+              "11": "Lướt đi 30 thước, kiểm định Nhanh nhẹn của địch chịu hiệu chỉnh -5 trong 3 lượt; bản thân nhận 3 điểm AC duy trì 2 lượt; sát thương cuối cùng gây ra dọc đường +7%.",
+              "12": "Lướt đi 35 thước, kiểm định Nhanh nhẹn của địch chịu hiệu chỉnh -5 trong 3 lượt; bản thân nhận 3 điểm AC duy trì 2 lượt; sát thương cuối cùng gây ra dọc đường +9%.",
+              "13": "Lướt đi 35 thước, kiểm định Nhanh nhẹn của địch chịu hiệu chỉnh -6 trong 3 lượt; bản thân nhận 3 điểm AC duy trì 3 lượt; sát thương cuối cùng dọc đường +11%.",
+              "14": "Lướt đi 40 thước, kiểm định Nhanh nhẹn của địch chịu hiệu chỉnh -6 trong 3 lượt; bản thân nhận 4 điểm AC duy trì 3 lượt; sát thương cuối cùng dọc đường +13%.",
+              "15": "Lướt đi 40 thước, kiểm định Nhanh nhẹn của địch chịu hiệu chỉnh -6 trong 3 lượt; bản thân nhận 4 điểm AC duy trì 3 lượt; sát thương cuối cùng dọc đường +15%, đồng thời cưỡng ép mục tiêu trúng đòn mất trọng tâm [Ngã gục]."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Điệp Khúc Chữa Lành",
+            "类型": "特殊",
+            "描述": "Cất lên giai điệu êm dịu chữa lành đồng minh xung quanh, dùng tiếng hát thuần khiết gột rửa khói lửa chiến trường.",
+            "特殊效果": {
+              "1": "Hồi phục cho mọi đồng minh trong phạm vi 20 thước lượng sinh lực tương đương 4% Giới hạn sinh lực của họ.",
+              "2": "Hồi phục cho mọi đồng minh trong phạm vi 25 thước lượng sinh lực tương đương 4% Giới hạn sinh lực của họ.",
+              "3": "Hồi phục cho mọi đồng minh trong phạm vi 25 thước lượng sinh lực tương đương 5% Giới hạn sinh lực của họ.",
+              "4": "Hồi phục cho mọi đồng minh trong phạm vi 30 thước lượng sinh lực tương đương 5% Giới hạn sinh lực của họ.",
+              "5": "Hồi phục cho mọi đồng minh trong phạm vi 30 thước lượng sinh lực tương đương 5% Giới hạn sinh lực của họ; cung cấp thêm 4 điểm Sinh lực tạm thời cho tất cả mục tiêu được chữa lành, duy trì 2 lượt.",
+              "6": "Hồi phục cho mọi đồng minh trong phạm vi 35 thước lượng sinh lực tương đương 6% Giới hạn sinh lực của họ; cung cấp thêm 6 điểm Sinh lực tạm thời, duy trì 2 lượt.",
+              "7": "Hồi phục cho mọi đồng minh trong phạm vi 35 thước lượng sinh lực tương đương 6% Giới hạn sinh lực của họ; cung cấp thêm 6 điểm Sinh lực tạm thời, duy trì 3 lượt.",
+              "8": "Hồi phục cho mọi đồng minh trong phạm vi 40 thước lượng sinh lực tương đương 7% Giới hạn sinh lực của họ; cung cấp thêm 8 điểm Sinh lực tạm thời, duy trì 3 lượt.",
+              "9": "Hồi phục cho mọi đồng minh trong phạm vi 40 thước lượng sinh lực tương đương 7% Giới hạn sinh lực của họ; cung cấp thêm 8 điểm Sinh lực tạm thời, duy trì 4 lượt.",
+              "10": "Hồi phục cho đồng minh trong phạm vi 45 thước 8% Giới hạn sinh lực; cung cấp thêm 10 điểm Sinh lực tạm thời, duy trì 4 lượt; khi thi triển tự động kích hoạt thanh tẩy 1 trạng thái bất lợi cho từng đồng minh trong phạm vi hiệu lực, hiệu ứng thanh tẩy này sau khi kích hoạt sẽ vào hồi chiêu 3 lượt.",
+              "11": "Hồi phục cho đồng minh trong phạm vi 45 thước 9% Giới hạn sinh lực; cung cấp thêm 10 điểm Sinh lực tạm thời, duy trì 4 lượt; tự động kích hoạt thanh tẩy 1 trạng thái bất lợi, sau khi kích hoạt vào hồi chiêu 3 lượt.",
+              "12": "Hồi phục cho đồng minh trong phạm vi 50 thước 9% Giới hạn sinh lực; cung cấp thêm 12 điểm Sinh lực tạm thời, duy trì 4 lượt; tự động thanh tẩy 1 trạng thái bất lợi, sau khi kích hoạt vào hồi chiêu 3 lượt.",
+              "13": "Hồi phục cho đồng minh trong phạm vi 50 thước 10% Giới hạn sinh lực; cung cấp thêm 12 điểm Sinh lực tạm thời, duy trì 5 lượt; tự động thanh tẩy 1 trạng thái bất lợi, sau khi kích hoạt vào hồi chiêu 3 lượt.",
+              "14": "Hồi phục cho đồng minh trong phạm vi 60 thước 10% Giới hạn sinh lực; cung cấp thêm 15 điểm Sinh lực tạm thời, duy trì 5 lượt; tự động thanh tẩy 1 trạng thái bất lợi, sau khi kích hoạt vào hồi chiêu 3 lượt.",
+              "15": "Hồi phục cho đồng minh trong phạm vi 60 thước 12% Giới hạn sinh lực; cung cấp thêm 18 điểm Sinh lực tạm thời, duy trì 5 lượt; tự động thanh tẩy tối đa 2 trạng thái bất lợi cho mỗi đồng minh, sau khi kích hoạt hiệu ứng này vào hồi chiêu 3 lượt."
+            },
+            "阶位": "转职"
+          }
+        ],
+        "进阶": [
+          {
+            "名称": "Âm Bạo Quãng Cao",
+            "类型": "主动",
+            "描述": "Phóng ra sóng âm cao tần hình nón, gây sát thương cho địch và làm lộ sơ hở giáp trụ, tăng sát thương mục tiêu phải chịu về sau.",
+            "特殊效果": {
+              "1": "Phóng ra sóng âm hình nón 20 thước, mục tiêu trúng đòn phải vượt qua cứu thua Sức mạnh nếu không sẽ loạng choạng ngắn hạn; sát thương cuối cùng phe ta gây lên mục tiêu ở lượt sau tăng +5%.",
+              "2": "Phóng ra sóng âm hình nón 20 thước, mục tiêu gặp cứu thua Sức mạnh khó hơn; sát thương cuối cùng phe ta gây lên mục tiêu ở đòn tiếp theo tăng +5%.",
+              "3": "Phóng ra sóng âm hình nón 25 thước, nếu cứu thua thất bại, đòn tiếp theo của phe ta gây lên mục tiêu có sát thương cuối cùng tăng +5%.",
+              "4": "Phóng ra sóng âm hình nón 25 thước, nếu cứu thua thất bại, đòn đầu tiên của phe ta gây lên mục tiêu có sát thương cuối cùng tăng +7%.",
+              "5": "Phóng ra sóng âm hình nón 30 thước, cứu thua thất bại khiến sát thương cuối cùng của đòn đầu tiên tăng +7%; khi sở hữu 2 tầng [Lượng Người Hâm Mộ], đòn tấn công đầu tiên của bản thân vào đầu lượt sau có Lợi thế kiểm định trúng đích.",
+              "6": "Phóng ra sóng âm hình nón 30 thước, cứu thua thất bại khiến sát thương cuối cùng của đòn đầu tiên tăng +9%; khi sở hữu 2 tầng [Lượng Người Hâm Mộ], đòn tấn công đầu tiên của bản thân vào đầu lượt sau có Lợi thế kiểm định trúng đích.",
+              "7": "Phóng ra sóng âm hình nón 35 thước, cứu thua thất bại khiến sát thương cuối cùng của đòn đầu tiên tăng +9%; khi sở hữu 2 tầng [Lượng Người Hâm Mộ], bản thân và 1 đồng minh có Lợi thế ở đòn tấn công đầu lượt sau.",
+              "8": "Phóng ra sóng âm hình nón 35 thước, cứu thua thất bại khiến sát thương cuối cùng của đòn đầu tiên tăng +11%; khi sở hữu 2 tầng [Lượng Người Hâm Mộ], bản thân và 2 đồng minh có Lợi thế tấn công.",
+              "9": "Phóng ra sóng âm hình nón 40 thước, cứu thua thất bại khiến sát thương cuối cùng của đòn đầu tiên tăng +11%; khi sở hữu 3 tầng [Lượng Người Hâm Mộ], các đòn tấn công vật lý kế tiếp làm giảm 1 điểm ngưỡng dưới kiểm định cứu thua Thể chất của mục tiêu.",
+              "10": "Phóng ra sóng âm hình nón 45 thước, nếu địch thất bại cứu thua, các đòn tấn công vật lý tiếp theo gây sát thương cuối cùng +15%; khi sở hữu 3 tầng [Lượng Người Hâm Mộ], kèm thêm chấn động âm trầm khiến cứu thua Thể chất của mục tiêu -2, đòn tấn công tiếp theo của bản thân chắc chắn có Lợi thế kiểm định."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Vũ Đạo Nhiệt Huyết",
+            "类型": "特殊",
+            "描述": "Bản thân bước vào giai đoạn trình diễn vũ đạo sôi động, dùng phong thái sân khấu rực rỡ thổi bùng sĩ khí đồng minh, cung cấp điểm cộng toàn diện về độ chính xác tấn công và kháng tính cho đồng đội xung quanh.",
+            "召唤物名称": "Đoàn Vũ Công Toàn Ảnh",
+            "特殊效果": {
+              "1": "Vũ đạo sôi động duy trì 2 lượt, dùng tiết tấu hào hứng giúp đồng minh trong phạm vi 15 thước xung quanh nhận +1 điểm cộng cho mọi kiểm định tấn công.",
+              "2": "Vũ đạo sôi động duy trì 3 lượt, giúp đồng minh trong phạm vi 15 thước xung quanh nhận +1 điểm cộng cho mọi kiểm định tấn công.",
+              "3": "Vũ đạo sôi động duy trì 3 lượt, giúp đồng minh trong phạm vi 20 thước xung quanh nhận +2 điểm cộng cho mọi kiểm định tấn công.",
+              "4": "Vũ đạo sôi động duy trì 4 lượt, giúp đồng minh trong phạm vi 20 thước xung quanh nhận +2 điểm cộng kiểm định tấn công; đồng thời ban hiệu chỉnh tuyệt vời +1 cho mọi cứu thua thuộc tính.",
+              "5": "Vũ đạo sôi động duy trì 4 lượt, giúp đồng minh trong phạm vi 25 thước xung quanh nhận +3 điểm cộng kiểm định tấn công; ban hiệu chỉnh +1 cho mọi cứu thua thuộc tính.",
+              "6": "Vũ đạo sôi động duy trì 5 lượt, giúp đồng minh trong phạm vi 25 thước xung quanh nhận +3 điểm cộng kiểm định tấn công; hiệu chỉnh +1 mọi cứu thua, đồng thời ngay khi thi triển xua tan [Trói buộc] thường trong phạm vi.",
+              "7": "Vũ đạo sôi động duy trì 5 lượt, giúp đồng minh trong phạm vi 30 thước xung quanh nhận +4 điểm cộng kiểm định tấn công; hiệu chỉnh +1 mọi cứu thua, ngay khi thi triển xua tan [Trói buộc] thường.",
+              "8": "Vũ đạo sôi động duy trì 6 lượt, giúp đồng minh trong phạm vi 30 thước xung quanh nhận +4 điểm cộng kiểm định tấn công; hiệu chỉnh +2 mọi cứu thua, ngay khi thi triển xua tan [Trói buộc] và [Choáng].",
+              "9": "Vũ đạo sôi động duy trì 6 lượt, giúp đồng minh trong phạm vi 35 thước xung quanh nhận +5 điểm cộng kiểm định tấn công; hiệu chỉnh +2 mọi cứu thua, ngay khi thi triển xua tan [Trói buộc] và [Choáng].",
+              "10": "Vũ đạo sôi động duy trì 7 lượt, giúp đồng minh trong phạm vi 40 thước xung quanh nhận +5 điểm cộng kiểm định tấn công; hiệu chỉnh +2 mọi cứu thua; kích hoạt cộng hưởng hạ màn, khiến đòn đánh trúng tiếp theo của đồng minh trong phạm vi nhận thêm +15% sát thương cuối cùng."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Nhịp Điệu Cổ Vũ",
+            "类型": "特殊",
+            "描述": "Trình bày ca khúc vui tươi, tăng mạnh tốc độ phản ứng và sự nhanh nhẹn cho đồng minh xung quanh.",
+            "特殊效果": {
+              "1": "Ban cho đồng minh trong bán kính 20 thước hiệu chỉnh +1 kiểm định tiên công, duy trì 3 lượt.",
+              "2": "Ban cho đồng minh trong bán kính 20 thước hiệu chỉnh +2 kiểm định tiên công, duy trì 3 lượt.",
+              "3": "Ban cho đồng minh trong bán kính 25 thước hiệu chỉnh +2 kiểm định tiên công, duy trì 3 lượt.",
+              "4": "Ban cho đồng minh trong bán kính 25 thước hiệu chỉnh +3 kiểm định tiên công, duy trì 3 lượt.",
+              "5": "Ban cho đồng minh trong bán kính 30 thước hiệu chỉnh +3 kiểm định tiên công, kiểm định cứu thua Nhanh nhẹn có Lợi thế, duy trì 3 lượt.",
+              "6": "Ban cho đồng minh trong bán kính 30 thước hiệu chỉnh +4 kiểm định tiên công, cứu thua Nhanh nhẹn có Lợi thế, duy trì 4 lượt.",
+              "7": "Ban cho đồng minh trong bán kính 35 thước hiệu chỉnh +4 kiểm định tiên công, cứu thua Nhanh nhẹn có Lợi thế, duy trì 4 lượt.",
+              "8": "Ban cho đồng minh trong bán kính 35 thước hiệu chỉnh +5 kiểm định tiên công, cứu thua Nhanh nhẹn có Lợi thế, duy trì 4 lượt; trong thời gian hiệu lực đòn tấn công vật lý tiếp theo của đồng minh có Lợi thế.",
+              "9": "Ban cho đồng minh trong bán kính 40 thước hiệu chỉnh +5 kiểm định tiên công, cứu thua Nhanh nhẹn có Lợi thế, duy trì 5 lượt; trong thời gian hiệu lực đòn tấn công vật lý tiếp theo của đồng minh có Lợi thế.",
+              "10": "Ban cho đồng minh trong bán kính 40 thước hiệu chỉnh +6 kiểm định tiên công, cứu thua Nhanh nhẹn có Lợi thế, duy trì 5 lượt; đồng minh miễn nhiễm tấn công cơ hội trong lượt này và đòn đánh trúng tiếp theo nhận thêm +15% sát thương cuối cùng."
+            },
+            "阶位": "进阶"
+          }
+        ],
+        "必杀": [
+          {
+            "名称": "Tâm Điểm Ánh Đèn Sân Khấu",
+            "类型": "主动",
+            "描述": "Triệu gọi đèn chiếu rọi chuẩn xác vào mục tiêu, gây sát thương và khiến chúng không thể ẩn nấp. Kẻ địch bị giam dưới luồng sáng sẽ phơi bày mặt yếu ớt nhất.",
+            "特殊效果": {
+              "1": "Khóa chặt khu vực bán kính 15 thước để tấn công, phá giải tàng hình của địch, đồng thời khiến mục tiêu chịu Bất lợi và phe ta nhận Lợi thế trong lần kiểm định tấn công tiếp theo nhắm vào mục tiêu đó.",
+              "2": "Khóa chặt bán kính 20 thước để tấn công, phá giải tàng hình của địch, trong 2 lượt mọi kiểm định tấn công nhắm vào mục tiêu đó đều nhận thêm hiệu chỉnh +1.",
+              "3": "Khóa chặt bán kính 20 thước để tấn công, phá giải tàng hình, trong 2 lượt mọi kiểm định tấn công nhắm vào mục tiêu đó đều nhận thêm hiệu chỉnh +2.",
+              "4": "Khóa chặt bán kính 25 thước để tấn công, phá giải tàng hình, trong 3 lượt kiểm định tấn công nhận hiệu chỉnh +2; nếu mục tiêu không ở trạng thái che chắn, kèm thêm [Trói buộc] 1 lượt.",
+              "5": "Khóa chặt bán kính 25 thước để tấn công, phá giải tàng hình, trong 3 lượt kiểm định tấn công nhận hiệu chỉnh +3; khi không che chắn kèm thêm [Trói buộc] 1 lượt, sát thương cuối cùng lần này cộng thêm +15%.",
+              "6": "Khóa chặt bán kính 30 thước để tấn công, phá giải tàng hình, trong 4 lượt kiểm định tấn công nhận hiệu chỉnh +3; khi không che chắn kèm thêm [Trói buộc] 2 lượt, sát thương cuối cùng lần này cộng thêm +20%.",
+              "7": "Khóa chặt bán kính 35 thước để tấn công, phá giải tàng hình, trong 4 lượt kiểm định tấn công nhận hiệu chỉnh +4; khi không che chắn kèm thêm [Mù lòa] không cần cứu thua trong 1 lượt, sát thương cuối cùng lần này tăng cực mạnh thêm +30%."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Cường Tập Micro",
+            "类型": "主动",
+            "描述": "Ném mạnh chân micro kích nổ sóng âm hủy diệt thuần túy ngay phía trước, đập tan độ cứng phòng ngự của đối thủ phía trước, qua đó mở trần sát thương bùng nổ và khích lệ trận tuyến.",
+            "特殊效果": {
+              "1": "Kích phát đòn sóng âm hủy diệt theo đường thẳng 15 thước phía trước, sau khi trúng làm cộng hưởng giáp mục tiêu; một đòn trọng kích vật lý kế tiếp của phe ta giáng lên địch nhận thêm +5% sát thương cuối cùng.",
+              "2": "Kích phát đòn sóng âm hủy diệt 20 thước phía trước, sau khi trúng cung cấp +10% sát thương cuối cùng cho chiến kỹ vật lý đầu tiên của phe ta trong 1 lượt tiếp theo.",
+              "3": "Kích phát đòn sóng âm hủy diệt 20 thước phía trước, trong 1 lượt tiếp theo đòn trọng kích vật lý đầu tiên gây sát thương cuối cùng +10%, đồng thời bản thân nhận một lần Lợi thế cứu thua Nhanh nhẹn.",
+              "4": "Kích phát đòn sóng âm hủy diệt 25 thước phía trước, trong 1 lượt tiếp theo đòn trọng kích vật lý gây sát thương cuối cùng +15%, Thể chất và Cảm nhận của mục tiêu bị cưỡng ép rơi vào trạng thái áp chế.",
+              "5": "Kích phát đòn sóng âm hủy diệt 25 thước phía trước, trong 1 lượt sát thương vật lý mục tiêu phải chịu tăng +15% sát thương cuối cùng; nếu bản thân sở hữu 3 tầng [Lượng Người Hâm Mộ], kích hoạt thêm chấn động hồi âm lần hai, đòn cận chiến tiếp theo của toàn đội kèm thêm +5%.",
+              "6": "Kích phát đòn sóng âm hủy diệt 30 thước phía trước, trong 2 lượt sát thương cuối cùng mục tiêu phải chịu đảm bảo +15%; khi sở hữu 3 tầng [Lượng Người Hâm Mộ], đồng đội nhận hồi âm chấn động lần hai sẽ được cộng thêm +5% khi kết toán đòn cận chiến tiếp theo.",
+              "7": "Kích phát đòn âm bạo trọng trường 35 thước phía trước, ngay cả khi địch vượt qua cứu thua Thể chất vẫn phải chịu khuếch đại sát thương +20% trong 1 vòng tiếp theo; nếu đang giữ 2 tầng [Lượng Người Hâm Mộ], kích hoạt cộng hưởng xung tầm trung: tăng trần cứng sát thương cuối cùng đòn đánh trực diện của bản thân trong lượt này thêm +25%, đồng thời tước bỏ khả năng phản sát thương giáp của mục tiêu trúng đòn, sau đó vào hồi chiêu 3 lượt."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Hát Bù Trở Lại Sân Khấu",
+            "类型": "特殊",
+            "描述": "Dẫn dắt kỳ tích sinh mệnh lực, hồi sinh đồng minh hấp hối trở lại chiến trường và ban cho họ sự bảo hộ tuyệt đối trong thời gian ngắn.",
+            "特殊效果": {
+              "1": "Giúp 1 đồng minh hấp hối trong phạm vi 10 thước hồi phục 10% Giới hạn sinh lực HP, xóa bỏ ghi chép thất bại cứu thua tử vong; giới hạn 1 lần mỗi nghỉ dài.",
+              "2": "Giúp 1 đồng minh hấp hối trong phạm vi 15 thước hồi phục 15% Giới hạn sinh lực HP, giải trừ trạng thái trọng thương; giới hạn 1 lần mỗi nghỉ dài.",
+              "3": "Giúp đồng minh hấp hối trong phạm vi 15 thước hồi phục 15% HP, sau khi hồi sinh nhận AC+2, duy trì 2 lượt; giới hạn 1 lần mỗi nghỉ dài.",
+              "4": "Giúp đồng minh hấp hối trong phạm vi 20 thước hồi phục 20% HP, sau khi hồi sinh nhận AC+2, duy trì 2 lượt; giới hạn 1 lần mỗi nghỉ ngắn.",
+              "5": "Giúp đồng minh hấp hối trong phạm vi 20 thước hồi phục 20% HP, mức tăng AC nâng lên +3 duy trì 3 lượt; kèm thêm 15% giảm toàn bộ sát thương duy trì 2 lượt; giới hạn 1 lần mỗi nghỉ ngắn.",
+              "6": "Giúp đồng minh hấp hối trong phạm vi 25 thước hồi phục 25% HP, sau khi hồi phục ban AC+3 và 15% giảm toàn bộ sát thương duy trì 3 lượt; giới hạn 1 lần mỗi nghỉ ngắn.",
+              "7": "Giúp tối đa 2 đồng minh hấp hối trong phạm vi 30 thước hồi phục 30% HP tối đa, trong 2 lượt sau mọi kiểm định đều có Lợi thế cực đại; giới hạn 1 lần mỗi nghỉ dài và không cộng dồn với các hiệu ứng hồi sinh khác."
+            },
+            "阶位": "必杀"
+          }
+        ],
+        "奥义": [
+          {
+            "名称": "Đường Âm Bạch Kim",
+            "类型": "特殊",
+            "描述": "Dẫn dắt cộng hưởng toàn đội trải ra một hành lang khu vực đường âm tuyệt đối khổng lồ, giúp đồng minh đi lại thông suốt không cản trở, ban khả năng xuyên phá và cơ động chiến trường cực cao.",
+            "特殊效果": {
+              "1": "Mở khu vực đường âm tuyệt đối 20x40 thước duy trì 2 lượt, đồng minh trong khu vực nhận tốc độ di chuyển +10 thước và miễn nhiễm hình phạt di chuyển từ địa hình khó đi hoặc địa hình bị ma pháp can thiệp.",
+              "2": "Mở khu vực đường âm 25x50 thước duy trì 2 lượt, đồng minh nhận tốc độ di chuyển +15 thước, bỏ qua địa hình khó đi và trực tiếp miễn nhiễm ảnh hưởng của trạng thái [Trói buộc].",
+              "3": "Mở khu vực đường âm 30x60 thước duy trì 3 lượt, đồng minh nhận tốc độ di chuyển +15 thước, hoàn toàn miễn nhiễm làm chậm và hiệu ứng cưỡng ép dịch chuyển không phải cấp Huyền thoại; khi thi triển nếu đã giữ 5 tầng [Lượng Người Hâm Mộ], tự động kích hoạt tăng tạm thời AC+2 cho toàn đội trong khu vực, sau khi kích hoạt vào hồi chiêu 3 lượt.",
+              "4": "Mở khu vực đường âm 30x60 thước duy trì 3 lượt, đồng minh nhận tốc độ di chuyển +20 thước, miễn nhiễm mọi hiệu ứng làm chậm và dịch chuyển; nếu đã giữ 5 tầng [Lượng Người Hâm Mộ], tự động kích hoạt giúp toàn đội AC+3, sau khi kích hoạt vào hồi chiêu 3 lượt.",
+              "5": "Mở đường âm cực giới 40x80 thước duy trì 4 lượt, đồng minh bên trong hoàn toàn miễn nhiễm khống chế dịch chuyển và mọi tấn công cơ hội; nếu đã giữ 5 tầng [Lượng Người Hâm Mộ], tự động kích hoạt ban bá thể ma pháp toàn diện cho đồng minh bước vào khu vực cùng Lợi thế tuyệt đối trong mọi kiểm định Sức mạnh và Nhanh nhẹn, sau khi kích hoạt hiệu ứng này vào hồi chiêu 3 lượt."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Lĩnh Vực Thiên Lại",
+            "类型": "特殊",
+            "描述": "Triển khai hào quang cường hóa bao phủ toàn sân, liên tục bồi bổ và nâng cao thuộc tính kiểm định của đồng minh.",
+            "特殊效果": {
+              "1": "Tạo hào quang 30 thước duy trì 5 lượt, cuối lượt đồng minh hồi phục 5% Giới hạn sinh lực HP, cứu thua Sức mạnh và Nhanh nhẹn nhận Lợi thế.",
+              "2": "Tạo hào quang 40 thước duy trì 5 lượt, cuối lượt đồng minh hồi phục 5% Giới hạn sinh lực HP, cứu thua Sức mạnh và Nhanh nhẹn nhận Lợi thế.",
+              "3": "Tạo hào quang 50 thước duy trì 6 lượt, mỗi lượt hồi phục 8% sinh lực, cứu thua bản thân có Lợi thế áp đảo, toàn đội trong hào quang giảm 1 Ngưỡng chí mạng.",
+              "4": "Tạo hào quang 60 thước duy trì 6 lượt, mỗi lượt hồi phục 8% sinh lực, Ngưỡng chí mạng -1; với mỗi 1 tầng [Lượng Người Hâm Mộ] đang sở hữu, kiểm định tấn công cốt lõi của đồng minh +1, tối đa cộng dồn đến +2.",
+              "5": "Tạo hào quang 80 thước duy trì 7 lượt, đồng minh nhận Lợi thế kháng tính bậc cao trước Mê hoặc; mỗi lượt hồi phục 10% HP tối đa, kiểm định tấn công cốt lõi của toàn đội khóa cứng cộng thêm +2, Ngưỡng chí mạng -1. Trong thời gian hào quang bao phủ, ban một lớp khiên chặn đòn tuyệt tử."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Sóng Âm Cuồng Nhiệt",
+            "类型": "主动",
+            "描述": "Bắn ra xung kích âm bạo khổng lồ, gây sát thương cho địch và cung cấp cường hóa mạnh mẽ cho toàn đội.",
+            "召唤物名称": "Đoàn Cổ Vũ Cuồng Nhiệt",
+            "特殊效果": {
+              "1": "Bắn ra âm bạo rộng 60 thước, sau khi trúng giúp toàn thể đồng minh nhận +1 kiểm định Sức mạnh và Nhanh nhẹn cốt lõi, duy trì 2 lượt.",
+              "2": "Bắn ra âm bạo rộng 80 thước, sau khi trúng đồng minh nhận +1 kiểm định Sức mạnh và Nhanh nhẹn, đợt phản kích đầu tiên gây thêm +5% sát thương cuối cùng, duy trì 2 lượt.",
+              "3": "Bắn ra âm bạo rộng 100 thước, đồng minh nhận +2 kiểm định hai thuộc tính cốt lõi, các đòn tấn công kế tiếp nhận +10% sát thương cuối cùng, duy trì 2 lượt; ban quyền ưu tiên thi triển cho chiến kỹ kế tiếp của đồng minh.",
+              "4": "Bắn ra âm bạo rộng 120 thước, đồng minh nhận +2 kiểm định hai thuộc tính cốt lõi, các đòn tấn công kế tiếp nhận +15% sát thương cuối cùng, duy trì 3 lượt; ban miễn nhiễm quấy nhiễu tấn công cơ hội và hiệu ứng lún địa hình.",
+              "5": "Bắn ra âm bạo rộng 150 thước, chấn nhiếp mạnh mẽ cục diện, toàn đội nhận +3 kiểm định Sức mạnh, Nhanh nhẹn cùng Lợi thế cứu thua song kháng; trong 2 lượt Ngưỡng chí mạng -1, dồn hỏa lực bùng nổ kèm trần cộng thêm tối đa +25% sát thương cuối cùng; tiêu hao 1 tầng [Lượng Người Hâm Mộ] để duy trì cộng hưởng đỉnh sóng chấn động toàn trường."
+            },
+            "阶位": "奥义"
+          }
+        ],
+        "觉醒一": [
+          {
+            "名称": "Đại Nhạc Hội Mái Vòm Tỏa Sáng",
+            "类型": "特殊",
+            "阶位": "觉醒一",
+            "描述": "Triển khai lĩnh vực khổng lồ tước bỏ buff của địch, cường hóa trận địa đồng minh.",
+            "特殊效果": {
+              "1": "Triển khai lĩnh vực 150 thước duy trì 3 lượt, cưỡng ép xóa sạch mọi trạng thái tăng ích tạm thời của địch và giảm 50% tốc độ di chuyển của chúng. Trong thời gian này thần tượng miễn nhiễm khống chế ma pháp cưỡng ép.",
+              "2": "Triển khai lĩnh vực 200 thước, làm suy yếu 20% giáp AC của kẻ địch trong phạm vi; trong thời gian này bản thân thần tượng nhận đặc quyền miễn giảm 50% toàn bộ sát thương.",
+              "3": "Triển khai cấm khu 300 thước, kèm hiệu ứng Câm lặng cấm địch thi pháp và xuyên thấu phòng tuyến kháng tính không phải cấp thần; khi lĩnh vực kết thúc, toàn đội phe ta hồi phục 30% sinh lực tối đa và thanh tẩy mọi trạng thái bất thường cùng bệnh tật nguyền rủa."
+            }
+          }
+        ],
+        "觉醒二": [
+          {
+            "名称": "Tiếng Hát Huyền Thoại Thời Đại",
+            "类型": "特殊",
+            "阶位": "觉醒二",
+            "描述": "Thiêu đốt tiềm năng ca hát tối thượng, không chừa đường lui mà ban cho toàn đội sự bảo hộ huyền thoại ngắn ngủi.",
+            "特殊效果": {
+              "1": "Giới hạn 1 lần mỗi nghỉ dài. Sau khi phát động giúp đồng minh trong 5 lượt nhận Lợi thế kiểm định cứu thua, đồng thời mọi kiểm định cơ bản đều có mức bảo đáy cưỡng ép không thấp hơn 10.",
+              "2": "Giới hạn 1 lần mỗi nghỉ dài. Triển khai bảo hộ [Đột Phá Thần Thánh] trong 8 lượt: toàn đội thi triển kỹ năng không tiêu hao, kiểm định d20 bảo đáy 15, toàn đội có 1 lần đặc quyền bất tử khóa ở mức 1 HP; ngay khoảnh khắc phát động hồi phục 40% Giới hạn sinh lực HP cho toàn bộ đồng minh."
+            }
+          }
+        ],
+        "觉醒三": [
+          {
+            "名称": "Thánh Ca Ánh Sao Vĩnh Hằng",
+            "类型": "特殊",
+            "阶位": "觉醒三",
+            "描述": "Bay lên quỹ đạo sao phóng thích thanh tẩy tối thượng, sát thương quy mô siêu lớn và trục xuất kẻ địch.",
+            "特殊效果": {
+              "1": "Bao phủ phạm vi 500 thước. Xóa sạch mọi buff bất thường trên phe ta, hồi đầy sinh lực đồng minh về giới hạn tối đa và đặt lại hồi chiêu toàn bộ ô kỹ năng, nhận khiên sinh lực tương đương 50% Giới hạn sinh lực. Kẻ địch phải vượt qua cứu thua Cảm nhận cực cao để kháng cự, thất bại sẽ cưỡng ép mất ý chí chiến đấu và bại trận, cứu thua thành công vẫn rơi vào trạng thái [Chấn nhiếp] và giảm 20% toàn bộ kháng thuộc tính; mục tiêu chịu ảnh hưởng có thể lặp lại cứu thua Cảm nhận vào cuối mỗi lượt, thành công sẽ lập tức chấm dứt trạng thái trừng phạt này."
+            }
+          }
+        ]
+      },
+      "skillTreeForClass": "Thần Tượng",
+      "lockedSkillMap": {
+        "Thần Tượng": {
+          "转职": {
+            "绝对星脉": {
+              "名称": "Tinh Mạch Tuyệt Đối",
+              "类型": "Đặc biệt nghề nghiệp",
+              "描述": "Kích hoạt khí trường bẩm sinh của thần tượng, thiết lập quy tắc cốt lõi thu hút sự tiếp ứng của người hâm mộ thông qua màn trình diễn sân khấu.",
+              "特殊效果": {
+                "1": "Mỗi trận chiến 1 lần, nhận buff [Khai Màn Biểu Diễn], duy trì suốt trận chiến. Hiệu ứng buff [Khai Màn Biểu Diễn]: với mỗi tầng [Lượng Người Hâm Mộ], toàn bộ kiểm định Mị lực của bản thân +1"
+              },
+              "阶位": "Chuyển chức"
+            }
+          }
+        }
+      },
+      "skillFlavorInput": "",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [],
+      "customTraits": [
+        {
+          "name": "Hộ giá!",
+          "effect": "Khi bắt đầu chiến đấu, bạn có thể chọn một nhân vật có Độ hảo cảm ≥40 để dịch chuyển họ tới chiến trường và tham gia chiến đấu. Yêu cầu làm đẹp: khi triệu hồi xuất ra một khối HTML độc lập bao gồm tầng trên cùng, dùng CSS đơn giản mô phỏng chất cảm nhẹ nhàng đắm chìm. Ảnh đứng nhân vật hộ vệ được triệu hồi trồi lên từ các hạt bụi sao, xung quanh rơi nhẹ các hạt lông vũ mềm mại. Tên hộ vệ hiển thị bằng phông chữ đặc biệt, nhấn mạnh bằng tông vàng nhạt dịu mắt, độ đậm chữ rõ ràng. Bên cạnh ảnh đứng đặt một câu thoại xuất trận của NPC đó trong bong bóng màu tối bán trong suốt, chữ trắng rõ nét thể hiện quyết tâm lúc này. Tương phản giữa chữ và nền phải rõ ràng, tuyệt đối không dùng lẫn toàn tối hoặc toàn sáng. Tổng thể đổ bóng mềm tối giản, kết hợp hoạt ảnh hạt trôi nổi chuyển tiếp mượt mà, tạo cảm giác nhẹ nhàng đắm chìm khi ý chí nhân vật giáng lâm."
+        }
+      ],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Xuất thân tùy chỉnh",
+        "desc": "",
+        "cardExpanded": false,
+        "tierIndex": 0
+      },
+      "starterShopSelection": [],
+      "selectedWorldview": "dragon",
+      "selectedOpening": "dragon_city_daily",
+      "customOpeningText": "",
+      "selectedCombatValueMode": "new",
+      "selectedDifficulty": "normal",
+      "customRace": {
+        "enabled": true,
+        "name": "Thần Tượng",
+        "trait1": {
+          "name": "Công Chúa Số Một Thế Giới",
+          "detail": "Bạn có thể chọn một nhân vật NPC đưa vào Danh sách gắn kết của mình, đồng thời tạo ra một đoạn cốt truyện sắp xếp cuộc gặp gỡ giữa hai người; Độ hảo cảm ban đầu của nhân vật đó sau khi chiêu mộ ít nhất lớn hơn 40 điểm. Khi bạn chạm vào đồng hành có Độ hảo cảm lớn hơn 40 điểm, bạn có thể cưỡng ép thay đổi cấp độ của họ thành ngang bằng với mình. Yêu cầu làm đẹp: khi ký kết xuất ra một khối HTML độc lập bao gồm tầng trên cùng, dùng CSS đơn giản mô phỏng chất cảm nhẹ nhàng đắm chìm. Cuộn giấy vân sáng từ từ mở ra, ảnh đứng nhân vật nâng lên từ bên trong, xung quanh bao bọc các hạt vàng nhạt. Tên nhân vật hiển thị bằng phông chữ đặc biệt, nhấn mạnh bằng tông vàng nhạt dịu mắt, độ đậm chữ rõ ràng. Phía dưới cuộn giấy đặt một câu lời thề khế ước của NPC đó, chữ trắng rõ nét trong bong bóng màu tối bán trong suốt, thể hiện quyết tâm kết lập gắn kết. Một luồng quang nhận ngang lóe qua, tương phản chữ và nền rõ ràng, đổ bóng mềm tối giản cùng chuyển tiếp mượt mà, tạo cảm giác nghi thức trang trọng khi khế ước thành lập.",
+          "negative": false
+        },
+        "trait2": {
+          "name": "Buổi Hòa Nhạc~ Khai Màn ☆",
+          "detail": "Bạn có thể tổ chức một buổi hòa nhạc và thực hiện ba vòng kiểm định Mị lực (Biểu diễn). Yêu cầu làm đẹp: mỗi vòng diễn xuất ra một khối HTML độc lập bao gồm tầng trên cùng, dùng CSS đơn giản mô phỏng chất cảm nhẹ nhàng đắm chìm. Bình luận chạy ngang hiển thị bằng phông chữ đặc biệt, nội dung là lời nhắn đa dạng của người hâm mộ (trêu đùa thiện ý, cổ vũ cuồng nhiệt, tỏ tình xúc động, v.v.), mỗi dòng bình luận đại diện một khán giả khác nhau, phong cách không trùng lặp. Tên bài hát của vòng này nhấn mạnh bằng tông vàng nhạt dịu mắt, độ đậm chữ rõ ràng. Lời bài hát chữ trắng đặt trong bong bóng bán trong suốt, tương phản chữ và nền rõ ràng, không dùng lẫn toàn tối hoặc toàn sáng. Đổ bóng mềm tối giản, chuyển tiếp mượt mà. Nền chuyển sắc bầu trời sao, dải đèn neon nhấp nhô, hạt sáng trôi nổi, tầng bình luận lướt chậm tạo bầu không khí hòa nhạc đắm chìm. Trong ba vòng kiểm định, mỗi lần thành công nhận 1 điểm Lượng Người Hâm Mộ và kích hoạt một vật phẩm tài trợ (độ hiếm chịu giới hạn cấp độ theo <Quy tắc tạo trang bị>), đồng thời nhận kinh nghiệm theo <Quy tắc điểm kinh nghiệm>: buổi hòa nhạc thành công 0/1/2/3 lần lần lượt tính theo điểm kinh nghiệm tiêu diệt Lính tạp/Tinh nhuệ/Thủ lĩnh/Lãnh chúa; thất bại không nhận Lượng Người Hâm Mộ và vật phẩm tài trợ nhưng vẫn nhận kinh nghiệm. Sau khi kết thúc, tổng hợp toàn bộ Lượng Người Hâm Mộ ghi nhận thành trạng thái độc lập [Lượng Người Hâm Mộ] để kỹ năng đọc chỉ số, giới hạn tích lũy tối đa 10 điểm. Yêu cầu làm đẹp kết toán: khi kết toán xuất ra một khối HTML độc lập bao gồm tầng trên cùng, dùng CSS đơn giản mô phỏng chất cảm nhẹ nhàng đắm chìm. Bình luận chạy ngang hiển thị bằng phông chữ đặc biệt, nội dung là lời chúc mừng cuồng nhiệt (như \"Tuyệt vời quá\", \"Mãi mãi ủng hộ cậu\"), mỗi dòng đại diện một khán giả khác nhau, phong cách không trùng lặp. Chỉ số tổng Lượng Người Hâm Mộ, kinh nghiệm nhận được và tên vật phẩm tài trợ nhấn mạnh bằng tông vàng nhạt dịu mắt, độ đậm chữ rõ ràng. Tương phản chữ và nền rõ ràng, không dùng lẫn toàn tối hoặc toàn sáng. Đổ bóng mềm tối giản, chuyển tiếp mượt mà. Nền trời sao tối nở rộ hạt pháo hoa, dải đèn neon nhấp nháy cao trào, chính giữa là chữ nghệ thuật hiển thị kết quả kết toán, tầng bình luận lướt nhanh rồi khép lại nhẹ nhàng. Sau khi buổi hòa nhạc kết thúc, bạn nhận debuff [Cạn Cảm Hứng] trong 7 ngày để ghi nhận thời gian hồi chiêu. Khi đang mang trạng thái [Cạn Cảm Hứng], bạn không thể tổ chức buổi hòa nhạc.",
+          "negative": false
+        }
+      },
+      "buildReview": {
+        "version": 11,
+        "result": {
+          "Tổng điểm": 76,
+          "Điểm cơ sở": 78,
+          "Điểm trừ bổ sung": {
+            "Diễn giải dài và dư thừa": {
+              "Điểm trừ": 0,
+              "Thuyết minh": "Bố cục văn bản gọn gàng, cơ chế rõ ràng dễ hiểu; tuy có mô tả dài nhưng không gây nặng nề khi chơi."
+            },
+            "Lạm cường và vượt cấp": {
+              "Điểm trừ": -2,
+              "Thuyết minh": "Một số ít hiệu ứng cộng dồn trần cứng sát thương hơi cao và vài khống chế cưỡng ép không cứu thua hơi vượt ngưỡng, chưa tạo thành vòng lặp lỗi nghiêm trọng."
+            },
+            "Tổng điểm trừ": -2
+          },
+          "Kết luận": "Sân khấu rực rỡ, hoàn thiện dễ chơi",
+          "Đánh giá một câu": "Hỗ trợ hào quang không tiêu hao giàu tính hình ảnh, cải tiến cơ chế tài nguyên tinh tế, chỉ cần tiết chế thêm về chỉ số.",
+          "Chấm điểm theo chiều": {
+            "Quy tắc và chỉ số": {
+              "Điểm": 15,
+              "Tối đa": 25,
+              "Thuyết minh": "Giai đoạn trung và hậu kỳ thường xuyên xuất hiện cộng +5 toàn diện và cộng dồn trực tiếp bội suất sát thương cuối cùng, chưa siết chặt hoàn toàn chỉ số cơ bản."
+            },
+            "Ranh giới và phản chế": {
+              "Điểm": 12,
+              "Tối đa": 15,
+              "Thuyết minh": "Kỹ năng Thức tỉnh đã bổ sung cứu thua tiếp theo hợp lý, nhưng bậc Cơ bản vẫn giữ hiệu ứng Mù lòa không cứu thua và tước đoạt Hành động phụ tuyệt đối thiếu quyền kháng cự."
+            },
+            "Lối chơi và liên động": {
+              "Điểm": 16,
+              "Tối đa": 20,
+              "Thuyết minh": "Khéo léo áp dụng cơ chế \"đạt điều kiện số tầng nhưng kích hoạt CD\" để thay thế tiêu hao, đáp ứng đúng yêu cầu tùy biến, vòng lặp chiến thuật khá mượt mà."
+            },
+            "Tự sự và nhập vai": {
+              "Điểm": 18,
+              "Tối đa": 20,
+              "Thuyết minh": "Từ Bảng Đèn Cổ Vũ đến Đại Nhạc Hội Mái Vòm Tỏa Sáng và Thánh Ca Quỹ Đạo Sao, dung hòa hoàn mỹ hình ảnh sân khấu biểu diễn với cơ chế kỹ năng, giàu sức căng."
+            },
+            "Trưởng thành và định vị": {
+              "Điểm": 17,
+              "Tối đa": 20,
+              "Thuyết minh": "Định vị tiến triển đều đặn theo cấp độ rất rõ ràng, chuyển tiếp tự nhiên từ hỗ trợ gây nhiễu đầu trận sang uy hiếp cấp Thần thoại cuối trận, đậm cảm giác định mệnh."
+            }
+          },
+          "Nhận xét": "Khung tổng thể của bản dựng toát lên sức hút nghề nghiệp xuất sắc, chuyển hóa thành công chủ đề cốt lõi \"buổi hòa nhạc\" thành định vị chiến thuật sắc nét. Nhờ ý tưởng tinh tế \"đạt điều kiện liền tự động kích hoạt hồi chiêu\", bản dựng đã hóa giải xuất sắc sự phản cảm của người chơi với cơ chế tiêu hao, duy trì tỷ lệ phủ hào quang và độ mượt di chuyển của bộ kỹ năng. Tuy nhiên, bên cạnh trải nghiệm nhập vai tuyệt vời, các hiệu ứng khống chế cứng vô điều kiện còn sót lại ở bậc thấp-trung cùng các khoản cộng kiểm định cơ bản và tăng sát thương tần suất cao diện rộng ở hậu kỳ hơi vượt tầm kiểm soát. Nếu bổ sung cứu thua cơ bản cho các hiệu ứng tuyệt đối còn sót lại và hạ nhẹ biên độ chỉ số, đây sẽ là một kiệt tác chuẩn mực gần như điểm tuyệt đối.",
+          "Điểm sáng": [
+            "Thiết lập nghề nghiệp mang hình ảnh sân khấu hoa lệ và đầy đặn",
+            "Dùng CD nội tại thay thế thành công cơ chế tiêu hao tài nguyên thông thường",
+            "Cảm giác trưởng thành hướng tới Thần thoại theo cấp độ cực kỳ mạch lạc"
+          ],
+          "Rủi ro": [
+            "Khống chế bậc thấp không cứu thua còn sót lại ở \"Bảng Đèn Cổ Vũ\" và một số kỹ năng",
+            "Một số hiệu ứng đặc biệt đồng thời cộng dồn mức phá trần sát thương khổng lồ",
+            "Điểm cộng kiểm định toàn diện quá cao và kéo dài dễ làm mất cân bằng trận đấu"
+          ],
+          "Hướng đề xuất": [
+            "Bổ sung cơ chế cứu thua cơ bản tương ứng cho một số hiệu ứng tối thượng bậc Cơ bản chưa điều chỉnh (như Mù lòa trực tiếp hoặc tước đoạt Hành động phụ).",
+            "Thu gọn các khoản cộng kiểm định trực tiếp cao tần suất lớn và mức tăng trần sát thương cuối cùng để phù hợp hơn với hệ sinh thái tính toán DND."
+          ]
+        },
+        "fingerprint": "{\"rubricVersion\":11,\"level\":1,\"worldview\":\"dragon\",\"race\":\"__custom__\",\"customRace\":{\"enabled\":true,\"name\":\"Thần Tượng\",\"trait1\":{\"name\":\"Công Chúa Số Một Thế Giới\",\"detail\":\"你初始获得一层[同伴招募]buff，每当你提升一级后，你进行1d5投掷，如果为1则获得一层[同伴招募]buff。你可以消耗一层[同伴招募]，选择一名NPC角色将其加入你的羁绊列表，并且创建一段剧情安排你们相识，该角色被招募后的好感度初始至少大于40点。招募时输出独立HTML块，含柔和星幕、半透明光纹卷轴，角色立绘从中浮升，绕淡金粒子，角色名衬线体微光，底部置半透明气泡台词。极简柔和阴影，平滑过渡。\",\"negative\":false},\"trait2\":{\"name\":\"Buổi Hòa Nhạc~ Khai Màn ☆\",\"detail\":\"你可召开一场演唱会，进行三轮魅力（表演）检定（基础DC15）。每轮需输出独立HTML块展示本轮演唱的歌名与一句歌词，歌名用艺术字体淡金微光，歌词以白字置于半透明暗色气泡内。三轮检定中每成功一次获得1点粉丝量，且触发一件赞助品（稀有度受<装备生产规则>等级限制）；失败不得粉丝量。结束后累积所有粉丝量记录为【粉丝量】状态，上限为10点。结算美化要求：三轮结束后输出独立HTML块，深色星空渐变背景，底部霓虹灯带起伏，中部艺术字体展示总粉丝量与打赏物品，环绕半透明弹幕式粉丝留言缓缓滚动。演唱会结束后，你获得[灵感缺失]debuff七天，在持有[灵感缺失]状态时，你无法召开演唱会。\",\"negative\":false}},\"identity\":\"__custom__\",\"customIdentity\":{\"enabled\":true,\"name\":\"Xuất thân tùy chỉnh\",\"desc\":\"\",\"cardExpanded\":false,\"tierIndex\":0},\"className\":\"Thần Tượng\",\"classSettings\":[\"Nghề tùy chỉnh\",\"Thần Tượng\",\"Triệu hồi/Hỗ trợ\",\"Micro\",\"\",\"请根据以下构筑评议局部优化现有技能树。保留职业定位、核心幻想、已有亮点以及所有未被意见点名的技能；只修改确实需要调整的技能，不要重新设计整棵技能树，不要强行添加资源循环、额外代价或团队功能。\\n\\n【角色与职业】\\n偶像 / 偶像 / Lv.1\\n\\n【总体评价】\\n充满舞台演出张力的成熟辅助构筑\\n\\n【五维反馈】\\n- 规则与数值（15/25）：各类增益数值合理，但核心资源[粉丝量]完全缺乏获取途径说明，导致依附其上的大量结算无法生效。\\n- 边界与反制（12/15）：光环和禁区均有明确的作用范围和持续回合限制，高阶强制效果符合对应阶段尺度。\\n- 玩法与联动（15/20）：铺设有利地形并释放群体增益的团队核心打法清晰；资源积攒机制缺失削弱了战术联动的完整感。\\n- 叙事与扮演（18/20）：特质的演出描述极具画面感，各类“安可、天籁、伴舞”等技能命名和机制高度契合偶像在都市世界观的职业幻想。\\n- 成长与定位（17/20）：中前期着手移速与增伤控制，中后期成功接驳极高阶的复活与传奇属性庇佑，终局觉醒神话感充足。\\n\\n【额外扣分】\\n- 无额外扣分\\n\\n【必须保留】\\n- 特质与技能名称深具偶像主题画面感\\n- 辅助技能矩阵功能齐全平滑\\n- 等级梯队与绝对能力限制把控得当\\n\\n【需要处理】\\n- 增益状态丰富但对跑团桌面记录略有追踪压力\\n\\n【修改方向】\\n1. 可将部分小幅防御与命中加值整合，避免为同队多名队员挂上不同的微小数值修饰器，进一步简化实战判定负荷。\"],\"traits\":[],\"customTraits\":[{\"name\":\"Hộ giá!\",\"effect\":\"你在战斗开始时，可以选择一名好感度≥40的角色，将其传送至战场并进入战斗。召唤时输出独立HTML块，含柔和径向渐变聚光灯、缓慢飘落星形粒子，召唤角色名称使用衬线字体淡金色光晕，登场台词置于半透明暗色气泡内，保持极简柔和阴影与平滑过渡。\"}],\"customExpertise\":[],\"skillTree\":{\"基础\":[{\"名称\":\"Nụ Hôn Gió Sóng Âm\",\"类型\":\"Chủ động\",\"描述\":\"偶像向前方抛出饱含魅力的飞吻，化作具象化的音波干扰敌人，除了创造破绽，还能为自己积攒人气。\",\"特殊效果\":{\"1\":\"命中目标后，自身获得1层[粉丝量]（上限5层）；使下回合内针对该目标的首次攻击检定获得优势。\",\"2\":\"命中目标后，自身获得1层[粉丝量]；使下回合内针对该目标的首次攻击检定获得优势，对其造成的最终伤害+5%。\",\"3\":\"命中且目标感知豁免失败时，自身获得1层[粉丝量]；下回合内针对其所有的攻击检定获得优势，最终伤害+5%。\",\"4\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；下回合内针对其所有的攻击检定均具优势，最终伤害+7%。\",\"5\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；下回合所有攻击优势且终伤+7%；若拥有2层及以上[粉丝量]，使目标下次攻击检定-2修正。\",\"6\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；两回合内所有攻击优势且终伤+7%；若拥有2层及以上[粉丝量]，使目标下次攻击检定-2修正。\",\"7\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；两回合内所有攻击优势且终伤+9%；若拥有2层及以上[粉丝量]，使目标下次攻击检定-2修正。\",\"8\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；两回合内所有攻击优势且终伤+9%；若拥有2层及以上[粉丝量]，使目标下两次攻击检定均受-2修正。\",\"9\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；两回合内所有攻击优势且终伤+10%；若拥有3层机以上[粉丝量]，目标下一次魅力豁免强行劣势。\",\"10\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；两回合内攻击检定额外+1修正且终伤+10%；若拥有3层以上[粉丝量]，目标下两次魅力豁免劣势。\",\"11\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；两回合内攻击检定额外+1修正且终伤+12%；若拥有3层以上[粉丝量]，目标下两次魅力豁免劣势。\",\"12\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；两回合内攻击检定额外+2修正且终伤+12%；拥有3层[粉丝量]迫使目标两回合内的魅力豁免均受劣势。\",\"13\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；两回合内攻击检定额外+2修正且终伤+14%；拥有3层[粉丝量]迫使目标两回合内的魅力豁免均受劣势。\",\"14\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；两回合内攻击检定额外+2修正且终伤+15%；拥有3层[粉丝量]迫使目标两回合内的魅力豁免均受劣势。\",\"15\":\"命中且感知豁免失败时，自身获得1层[粉丝量]；两回合内攻击检定额外+3修正且终伤+15%；拥有3层以上[粉丝量]时追加一次精神震荡豁免，失败剥夺其下1回合的附赠动作或反击权。\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Bảng Đèn Cổ Vũ\",\"类型\":\"Triệu hồi\",\"描述\":\"在指定位置投射一个散发耀眼光芒的应援灯牌，干扰敌人的注意力。\",\"召唤物名称\":\"Bảng Đèn Toàn Ảnh\",\"特殊效果\":{\"1\":\"Bảng đèn tồn tại trong 2 lượt, khiến kẻ địch trong phạm vi 15 thước xung quanh chịu Bất lợi trong lần kiểm định Cảm nhận tiếp theo.\",\"2\":\"Bảng đèn tồn tại trong 2 lượt, khiến kẻ địch trong phạm vi 15 thước xung quanh chịu Bất lợi trong mọi kiểm định Cảm nhận ở lượt sau.\",\"3\":\"Bảng đèn tồn tại trong 3 lượt, khiến kẻ địch trong phạm vi 15 thước xung quanh chịu Bất lợi trong mọi kiểm định Cảm nhận ở lượt sau.\",\"4\":\"灯牌持续存在3回合，使其周围15码内敌人感知检定遭受劣势，且感知相关豁免-1修正。\",\"5\":\"灯牌持续存在3回合，15码内敌人感知检定受劣势且豁免-1修正；每拥有1层[粉丝量]，为靠近灯牌的友军进入时提供1点临时生命值上限。\",\"6\":\"灯牌持续存在3回合，15码内敌人感知检定受劣势且豁免-2修正；每持有1层[粉丝量]，为靠近灯牌友方提供1点临时生命值。\",\"7\":\"灯牌持续存在4回合，15码内敌人感知检定受劣势且豁免-2修正；每持有1层[粉丝量]，为靠近灯牌友方提供1点临时生命值。\",\"8\":\"灯牌持续存在4回合，20码内敌人感知检定受劣势且豁免-2修正；每持有1层[粉丝量]，提供2点临时生命值。\",\"9\":\"灯牌持续存在4回合，20码内敌人感知检定受劣势且豁免-2修正；每持有1层[粉丝量]，提供2点临时生命值，退出范围则在下回合末失效。\",\"10\":\"灯牌持续存在5回合，20码内敌人感知相关豁免-3修正；每层提供2点临时生命；若自身拥有3层及以上[粉丝量]，迫使首次踏入范围的敌人通过体质豁免，否则[目盲]1回合。\",\"11\":\"灯牌持续存在5回合，20码内敌人感知豁免-3修正；每层提供3点临时生命；3层及以上时附带的体质豁免失败[目盲]持效1回合。\",\"12\":\"灯牌持续存在5回合，25码内敌人感知豁免-3修正；每层提供3点临时生命；3层及以上时附带的体质豁免失败[目盲]持效1回合。\",\"13\":\"灯牌持续存在6回合，25码内敌人感知豁免-3修正；每层提供4点临时生命；3层及以上时附带体质豁免，失败则[目盲]1回合。\",\"14\":\"灯牌持续存在6回合，25码内敌人感知相关豁免-3修正，且针对灯牌本体的攻击检定受劣势；每层提供4点临时生命；3层及以上时附带体质豁免，失败[目盲]1回合。\",\"15\":\"灯牌持续存在7回合，30码内敌人感知相关豁免-3修正且攻击灯牌受劣势；每层提供5点临时生命；3层及以上时强迫敌人通过高难度的体质豁免，失败则[目盲]2回合。\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Ngâm Nga Vui Tươi\",\"类型\":\"Đặc biệt\",\"描述\":\"Dùng một khúc ngân nga êm tai để chuyên tâm khích lệ phòng tuyến, mang lại không gian di chuyển linh hoạt và lá chắn sinh lực cho đồng minh dưới trướng.\",\"特殊效果\":{\"1\":\"Giúp đồng minh trong phạm vi 20 thước xung quanh nhận tốc độ di chuyển +5 thước, duy trì 2 lượt.\",\"2\":\"Giúp đồng minh trong phạm vi 20 thước xung quanh nhận tốc độ di chuyển +10 thước, duy trì 2 lượt.\",\"3\":\"Giúp đồng minh trong phạm vi 25 thước xung quanh nhận tốc độ di chuyển +10 thước, duy trì 2 lượt; khi thi triển cung cấp cho đồng minh lượng Sinh lực tạm thời bằng 2% Giới hạn sinh lực của họ.\",\"4\":\"使周围25码内友军获得移动速度+15码，持续2回合；为友方提供生命上限2%的临时生命值。\",\"5\":\"使25码内友军获得移速+15码，提供生命上限3%的临时生命值；自身每持有1层[粉丝量]，使移速效果总时长额外延长1回合。\",\"6\":\"使30码内友军获得移速+15码，提供生命上限3%的临时生命值；每持有1层[粉丝量]，移速效果延长1回合。\",\"7\":\"使30码内友军获得移速+20码，提供生命上限4%的临时生命值；每持有1层[粉丝量]，移速效果延长1回合。\",\"8\":\"使35码内友军获得移速+20码，提供生命上限4%的临时生命值；每持有1层[粉丝量]，移速效果延长1回合且覆盖期内免疫减速。\",\"9\":\"使35码内友军获得移速+20码，提供生命上限5%的临时生命值；每持有1层[粉丝量]，移速效果延长1回合且覆盖期内免疫减速。\",\"10\":\"使40码内友军获得移速+25码，提供生命上限5%的临时生命值；拥有2层及以上[粉丝量]时，施放瞬间使全员免受借机攻击的影响1回合。\",\"11\":\"使40码内友军获得移速+25码，提供生命上限6%的临时生命值；拥有2层及以上[粉丝量]时，施放瞬间使全员免受借机攻击的影响1回合。\",\"12\":\"使45码内友军获得移速+25码，提供生命上限6%的临时生命值；拥有2层及以上[粉丝量]时，施放瞬间使全员免受借机攻击的影响2回合。\",\"13\":\"使45码内友军获得移速+30码，提供生命上限7%的临时生命值；拥有2层及以上[粉丝量]时，全员免受借机攻击影响2回合。\",\"14\":\"使50码内友军获得移速+30码，提供生命上限7%的临时生命值；拥有3层及以上[粉丝量]时，全员免受借机攻击影响2回合并彻底免疫普通地形束缚。\",\"15\":\"使50码内友军获得移速+30码，提供生命上限8%的临时生命值；拥有3层以上[粉丝量]且效果覆盖期间，全员免疫减速、借机攻击并获得一次自动抵消倒地或控制判定的机会。\"},\"阶位\":\"Cơ bản\"}],\"转职\":[{\"名称\":\"Tinh Mạch Tuyệt Đối\",\"类型\":\"Đặc biệt nghề nghiệp\",\"描述\":\"Kích hoạt khí trường bẩm sinh của thần tượng, thiết lập quy tắc cốt lõi thu hút sự tiếp ứng của người hâm mộ thông qua màn trình diễn sân khấu.\",\"特殊效果\":{\"1\":\"Mỗi trận chiến 1 lần, nhận buff [Khai Màn Biểu Diễn], duy trì suốt trận chiến. Hiệu ứng buff [Khai Màn Biểu Diễn]: với mỗi tầng [Lượng Người Hâm Mộ], toàn bộ kiểm định Mị lực của bản thân +1\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Bước Trượt Tỏa Sáng\",\"类型\":\"Chủ động\",\"描述\":\"Nhanh chóng trượt bước di chuyển trên chiến trường theo nhịp điệu, gây sát thương cho kẻ địch trên đường đi hoặc tại điểm dừng chân.\",\"特殊效果\":{\"1\":\"Lướt đi 15 thước, kẻ địch trúng đòn trên đường đi phải vượt qua cứu thua Nhanh nhẹn, thất bại sẽ chịu hiệu chỉnh -1 cho lần kiểm định Nhanh nhẹn tiếp theo, duy trì 1 lượt.\",\"2\":\"Lướt đi 15 thước, thất bại cứu thua Nhanh nhẹn sẽ chịu hiệu chỉnh -2 cho lần kiểm định Nhanh nhẹn tiếp theo, duy trì 1 lượt.\",\"3\":\"Lướt đi 20 thước, thất bại cứu thua Nhanh nhẹn sẽ chịu hiệu chỉnh -2 cho lần kiểm định Nhanh nhẹn tiếp theo, duy trì 1 lượt.\",\"4\":\"Lướt đi 20 thước, thất bại cứu thua Nhanh nhẹn sẽ chịu hiệu chỉnh -3 cho lần kiểm định Nhanh nhẹn tiếp theo, duy trì 1 lượt.\",\"5\":\"冲刺20码，敏捷豁免失败则敏捷检定-3修正，持续2回合；冲刺结束后自身每拥有1层[粉丝量]，额外获得1点AC修正，持续1回合。\",\"6\":\"冲刺25码，敏捷豁免失败则敏捷检定-3修正，持续2回合；自身每拥有1层[粉丝量]，额外获得1点AC修正，持续1回合。\",\"7\":\"冲刺25码，敏捷豁免失败则敏捷检定-4修正，持续2回合；自身每拥有1层[粉丝量]，额外获得1点AC修正，持续1回合。\",\"8\":\"冲刺25码，敏捷豁免失败则敏捷检定-4修正，持续2回合；自身每拥有1层[粉丝量]，额外获得1点AC修正，持续2回合。\",\"9\":\"冲刺30码，敏捷豁免失败则敏捷检定-4修正，持续2回合；自身每拥有1层[粉丝量]，额外获得1点AC修正，持续2回合。\",\"10\":\"冲刺30码，敏捷豁免失败则敏捷检定-5修正，持续2回合；每层获得1点AC持续2回合；若拥有3层以上[粉丝量]，对沿途造成的最终伤害+5%。\",\"11\":\"冲刺30码，敌方敏捷检定-5修正，持续3回合；每层提供1点AC持续2回合；拥有3层以上时最终伤害+7%。\",\"12\":\"冲刺35码，敌方敏捷检定-5修正，持续3回合；每层提供1点AC持续2回合；拥有3层以上时最终伤害+9%。\",\"13\":\"冲刺35码，敌方敏捷检定-6修正，持续3回合；每层提供1点AC持续3回合；拥有3层以上时最终伤害+11%。\",\"14\":\"冲刺40码，敌方敏捷检定-6修正，持续3回合；每层提供1点AC持续3回合；拥有3层以上时最终伤害+13%。\",\"15\":\"冲刺40码，敌方敏捷检定-6修正，持续3回合；每层提供1点AC持续3回合；拥有3层以上时最终伤害+15%，并强制使受击者失去重心[倒地]。\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Điệp Khúc Chữa Lành\",\"类型\":\"Đặc biệt\",\"描述\":\"演唱柔缓的旋律治愈身边友军，生命值恢复量受粉丝基础极大的加成。\",\"特殊效果\":{\"1\":\"Hồi phục cho mọi đồng minh trong phạm vi 20 thước lượng sinh lực tương đương 4% Giới hạn sinh lực của họ.\",\"2\":\"Hồi phục cho mọi đồng minh trong phạm vi 25 thước lượng sinh lực tương đương 4% Giới hạn sinh lực của họ.\",\"3\":\"Hồi phục cho mọi đồng minh trong phạm vi 25 thước lượng sinh lực tương đương 5% Giới hạn sinh lực của họ.\",\"4\":\"Hồi phục cho mọi đồng minh trong phạm vi 30 thước lượng sinh lực tương đương 5% Giới hạn sinh lực của họ.\",\"5\":\"恢复30码内所有友军相当于生命值上限5%的生命值；自身每持有1层[粉丝量]，额外为受治愈者提供2点临时生命值，持续2回合。\",\"6\":\"恢复35码内所有友军相当于生命值上限6%的生命值；每持有1层[粉丝量]，提供3点临时生命值，持续2回合。\",\"7\":\"恢复35码内所有友军相当于生命值上限6%的生命值；每持有1层[粉丝量]，提供3点临时生命值，持续3回合。\",\"8\":\"恢复40码内所有友军相当于生命值上限7%的生命值；每持有1层[粉丝量]，提供4点临时生命值，持续3回合。\",\"9\":\"恢复40码内所有友军相当于生命值上限7%的生命值；每持有1层[粉丝量]，提供4点临时生命值，持续4回合。\",\"10\":\"恢复45码内友军生命值上限8%的生命值；每层提供5点临时生命，持续4回合；施放时若已持有1层[粉丝量]，自动激活净化有效范围内每一位友方的1个负面异常状态，该净化效果触发后陷入三回合冷却。\",\"11\":\"恢复45码内友军生命值上限9%的生命值；每层提供5点临时生命，持续4回合；若已持有1层[粉丝量]，自动激活净化1个负面异常，触发后陷入三回合冷却。\",\"12\":\"恢复50码内友军生命值上限9%的生命值；每层提供6点临时生命，持续4回合；若已持有1层[粉丝量]，自动激活净化1个负面异常，触发后陷入三回合冷却。\",\"13\":\"恢复50码内友军生命值上限10%的生命值；每层提供6点临时生命，持续5回合；若已持有1层[粉丝量]，自动激活净化1个负面异常，触发后陷入三回合冷却。\",\"14\":\"恢复60码内友军生命值上限10%的生命值；每层提供7点临时生命，持续5回合；若已持有1层[粉丝量]，自动激活净化1个负面异常，触发后陷入三回合冷却。\",\"15\":\"恢复60码内友军生命值上限12%的生命值；每层提供8点临时生命，持续5回合；若已持有1层[粉丝量]，自动激活净化每一位友方最多2个负面异常状态，触发后该效果陷入三回合冷却。\"},\"阶位\":\"Chuyển chức\"}],\"进阶\":[{\"名称\":\"Âm Bạo Quãng Cao\",\"类型\":\"Chủ động\",\"描述\":\"Phóng ra sóng âm cao tần hình nón, gây sát thương cho địch và làm lộ sơ hở giáp trụ, tăng sát thương mục tiêu phải chịu về sau.\",\"特殊效果\":{\"1\":\"Phóng ra sóng âm hình nón 20 thước, mục tiêu trúng đòn phải vượt qua cứu thua Sức mạnh nếu không sẽ loạng choạng ngắn hạn; sát thương cuối cùng phe ta gây lên mục tiêu ở lượt sau tăng +5%.\",\"2\":\"Phóng ra sóng âm hình nón 20 thước, mục tiêu gặp cứu thua Sức mạnh khó hơn; sát thương cuối cùng phe ta gây lên mục tiêu ở đòn tiếp theo tăng +5%.\",\"3\":\"Phóng ra sóng âm hình nón 25 thước, nếu cứu thua thất bại, đòn tiếp theo của phe ta gây lên mục tiêu có sát thương cuối cùng tăng +5%.\",\"4\":\"Phóng ra sóng âm hình nón 25 thước, nếu cứu thua thất bại, đòn đầu tiên của phe ta gây lên mục tiêu có sát thương cuối cùng tăng +7%.\",\"5\":\"Phóng ra sóng âm hình nón 30 thước, cứu thua thất bại khiến sát thương cuối cùng của đòn đầu tiên tăng +7%; khi sở hữu 2 tầng [Lượng Người Hâm Mộ], đòn tấn công đầu tiên của bản thân vào đầu lượt sau có Lợi thế kiểm định trúng đích.\",\"6\":\"Phóng ra sóng âm hình nón 30 thước, cứu thua thất bại khiến sát thương cuối cùng của đòn đầu tiên tăng +9%; khi sở hữu 2 tầng [Lượng Người Hâm Mộ], đòn tấn công đầu tiên của bản thân vào đầu lượt sau có Lợi thế kiểm định trúng đích.\",\"7\":\"Phóng ra sóng âm hình nón 35 thước, cứu thua thất bại khiến sát thương cuối cùng của đòn đầu tiên tăng +9%; khi sở hữu 2 tầng [Lượng Người Hâm Mộ], bản thân và 1 đồng minh có Lợi thế ở đòn tấn công đầu lượt sau.\",\"8\":\"Phóng ra sóng âm hình nón 35 thước, cứu thua thất bại khiến sát thương cuối cùng của đòn đầu tiên tăng +11%; khi sở hữu 2 tầng [Lượng Người Hâm Mộ], bản thân và 2 đồng minh có Lợi thế tấn công.\",\"9\":\"Phóng ra sóng âm hình nón 40 thước, cứu thua thất bại khiến sát thương cuối cùng của đòn đầu tiên tăng +11%; khi sở hữu 3 tầng [Lượng Người Hâm Mộ], các đòn tấn công vật lý kế tiếp làm giảm 1 điểm ngưỡng dưới kiểm định cứu thua Thể chất của mục tiêu.\",\"10\":\"Phóng ra sóng âm hình nón 45 thước, nếu địch thất bại cứu thua, các đòn tấn công vật lý tiếp theo gây sát thương cuối cùng +15%; khi sở hữu 3 tầng [Lượng Người Hâm Mộ], kèm thêm chấn động âm trầm khiến cứu thua Thể chất của mục tiêu -2, đòn tấn công tiếp theo của bản thân chắc chắn có Lợi thế kiểm định.\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Vũ Đạo Nhiệt Huyết\",\"类型\":\"Đặc biệt\",\"描述\":\"Bản thân bước vào giai đoạn trình diễn vũ đạo sôi động, dùng phong thái sân khấu rực rỡ thổi bùng sĩ khí đồng minh, cung cấp điểm cộng toàn diện về độ chính xác tấn công và kháng tính cho đồng đội xung quanh.\",\"召唤物名称\":\"Đoàn Vũ Công Toàn Ảnh\",\"特殊效果\":{\"1\":\"Vũ đạo sôi động duy trì 2 lượt, dùng tiết tấu hào hứng giúp đồng minh trong phạm vi 15 thước xung quanh nhận +1 điểm cộng cho mọi kiểm định tấn công.\",\"2\":\"Vũ đạo sôi động duy trì 3 lượt, giúp đồng minh trong phạm vi 15 thước xung quanh nhận +1 điểm cộng cho mọi kiểm định tấn công.\",\"3\":\"Vũ đạo sôi động duy trì 3 lượt, giúp đồng minh trong phạm vi 20 thước xung quanh nhận +2 điểm cộng cho mọi kiểm định tấn công.\",\"4\":\"热舞持续4回合，使周围20码内友军的攻击检定获得+2加值；自身每持有1层[粉丝量]，赋予其全属性豁免+1的绝佳调整。\",\"5\":\"热舞持续4回合，使周围25码内友军攻击检定+3加值；每持有1层[粉丝量]，赋予其全豁免+1调整。\",\"6\":\"热舞持续5回合，使周围25码内友军攻击检定+3加值；每持有1层[粉丝量]，赋予其全豁免+1调整，且施放瞬间驱散范围内普通[束缚]。\",\"7\":\"热舞持续5回合，使周围30码内友军攻击检定+4加值；每持有1层[粉丝量]，赋予其全豁免+1调整，施放瞬间驱散普通[束缚]。\",\"8\":\"热舞持续6回合，使周围30码内友军攻击检定+4加值；每持有1层[粉丝量]，赋予其全豁免+2调整，施放瞬间驱散[束缚]与[晕眩]。\",\"9\":\"热舞持续6回合，使周围35码内友军攻击检定+5加值；每持有1层[粉丝量]，赋予全豁免+2调整，施放瞬间驱散[束缚]与[晕眩]。\",\"10\":\"热舞持续7回合，使周围40码内友军攻击检定+5加值；每持有1层[粉丝量]，赋予全豁免+2调整；施用时若已有3层[粉丝量]，触发谢幕共鸣使友军下一次命中所造成的最终伤害额外+15%。\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Nhịp Điệu Cổ Vũ\",\"类型\":\"Đặc biệt\",\"描述\":\"Trình bày ca khúc vui tươi, tăng mạnh tốc độ phản ứng và sự nhanh nhẹn cho đồng minh xung quanh.\",\"特殊效果\":{\"1\":\"Ban cho đồng minh trong bán kính 20 thước hiệu chỉnh +1 kiểm định tiên công, duy trì 3 lượt.\",\"2\":\"Ban cho đồng minh trong bán kính 20 thước hiệu chỉnh +2 kiểm định tiên công, duy trì 3 lượt.\",\"3\":\"Ban cho đồng minh trong bán kính 25 thước hiệu chỉnh +2 kiểm định tiên công, duy trì 3 lượt.\",\"4\":\"Ban cho đồng minh trong bán kính 25 thước hiệu chỉnh +3 kiểm định tiên công, duy trì 3 lượt.\",\"5\":\"Ban cho đồng minh trong bán kính 30 thước hiệu chỉnh +3 kiểm định tiên công, kiểm định cứu thua Nhanh nhẹn có Lợi thế, duy trì 3 lượt.\",\"6\":\"Ban cho đồng minh trong bán kính 30 thước hiệu chỉnh +4 kiểm định tiên công, cứu thua Nhanh nhẹn có Lợi thế, duy trì 4 lượt.\",\"7\":\"Ban cho đồng minh trong bán kính 35 thước hiệu chỉnh +4 kiểm định tiên công, cứu thua Nhanh nhẹn có Lợi thế, duy trì 4 lượt.\",\"8\":\"赋予半径35码内友军先攻检定+5修正，敏捷豁免具优势，持续4回合；拥有1层[粉丝量]时，目标下次物理攻击具优势。\",\"9\":\"赋予半径40码内友军先攻检定+5修正，敏捷豁免具优势，持续5回合；拥有1层[粉丝量]时，目标下次物理攻击具优势。\",\"10\":\"赋予半径40码内友军先攻检定+6修正，敏捷豁免具优势，持续5回合；拥有2层[粉丝量]时，友军本回合免疫借机攻击且下次命中最终伤害额外+15%。\"},\"阶位\":\"Nâng cao\"}],\"必杀\":[{\"名称\":\"Tâm Điểm Ánh Đèn Sân Khấu\",\"类型\":\"Chủ động\",\"描述\":\"呼唤聚光灯精准打向目标，造成伤害并使其无所遁形。\",\"特殊效果\":{\"1\":\"Khóa chặt khu vực bán kính 15 thước để tấn công, phá giải tàng hình của địch, đồng thời khiến mục tiêu chịu Bất lợi và phe ta nhận Lợi thế trong lần kiểm định tấn công tiếp theo nhắm vào mục tiêu đó.\",\"2\":\"Khóa chặt bán kính 20 thước để tấn công, phá giải tàng hình của địch, trong 2 lượt mọi kiểm định tấn công nhắm vào mục tiêu đó đều nhận thêm hiệu chỉnh +1.\",\"3\":\"锁定20码半径打击，破除敌方隐形，2回合内针对该目标的攻击检定均额外+2修正。\",\"4\":\"锁定25码半径打击，破除隐形，3回合内攻击检定+2修正；拥有4层及以上[粉丝量]时，对目标附加[束缚]1回合。\",\"5\":\"锁定25码半径打击，破除隐形，3回合内攻击检定+3修正；拥有4层以上[粉丝量]时附加[束缚]1回合，本次造成最终伤害额外+15%。\",\"6\":\"锁定30码半径打击，破除隐形，4回合内攻击检定+3修正；拥有4层以上[粉丝量]时附加[束缚]2回合，最终伤害额外+20%。\",\"7\":\"锁定35码半径打击，破除隐形，4回合内攻击检定+4修正；拥有4层以上[粉丝量]时，本次最终伤害额外+30%，并附加无豁免[目盲]1回合。\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Cường Tập Micro\",\"类型\":\"Chủ động\",\"描述\":\"Ném mạnh chân micro kích nổ sóng âm hủy diệt thuần túy ngay phía trước, đập tan độ cứng phòng ngự của đối thủ phía trước, qua đó mở trần sát thương bùng nổ và khích lệ trận tuyến.\",\"特殊效果\":{\"1\":\"Kích phát đòn sóng âm hủy diệt theo đường thẳng 15 thước phía trước, sau khi trúng làm cộng hưởng giáp mục tiêu; một đòn trọng kích vật lý kế tiếp của phe ta giáng lên địch nhận thêm +5% sát thương cuối cùng.\",\"2\":\"Kích phát đòn sóng âm hủy diệt 20 thước phía trước, sau khi trúng cung cấp +10% sát thương cuối cùng cho chiến kỹ vật lý đầu tiên của phe ta trong 1 lượt tiếp theo.\",\"3\":\"Kích phát đòn sóng âm hủy diệt 20 thước phía trước, trong 1 lượt tiếp theo đòn trọng kích vật lý đầu tiên gây sát thương cuối cùng +10%, đồng thời bản thân nhận một lần Lợi thế cứu thua Nhanh nhẹn.\",\"4\":\"Kích phát đòn sóng âm hủy diệt 25 thước phía trước, trong 1 lượt tiếp theo đòn trọng kích vật lý gây sát thương cuối cùng +15%, Thể chất và Cảm nhận của mục tiêu bị cưỡng ép rơi vào trạng thái áp chế.\",\"5\":\"Kích phát đòn sóng âm hủy diệt 25 thước phía trước, trong 1 lượt sát thương vật lý mục tiêu phải chịu tăng +15% sát thương cuối cùng; nếu bản thân sở hữu 3 tầng [Lượng Người Hâm Mộ], kích hoạt thêm chấn động hồi âm lần hai, đòn cận chiến tiếp theo của toàn đội kèm thêm +5%.\",\"6\":\"Kích phát đòn sóng âm hủy diệt 30 thước phía trước, trong 2 lượt sát thương cuối cùng mục tiêu phải chịu đảm bảo +15%; khi sở hữu 3 tầng [Lượng Người Hâm Mộ], đồng đội nhận hồi âm chấn động lần hai sẽ được cộng thêm +5% khi kết toán đòn cận chiến tiếp theo.\",\"7\":\"Kích phát đòn âm bạo trọng trường 35 thước phía trước, ngay cả khi địch vượt qua cứu thua Thể chất vẫn phải chịu khuếch đại sát thương +20% trong 1 vòng tiếp theo; nếu đang giữ 2 tầng [Lượng Người Hâm Mộ], kích hoạt cộng hưởng xung tầm trung: tăng trần cứng sát thương cuối cùng đòn đánh trực diện của bản thân trong lượt này thêm +25%, đồng thời tước bỏ khả năng phản sát thương giáp của mục tiêu trúng đòn, sau đó vào hồi chiêu 3 lượt.\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Hát Bù Trở Lại Sân Khấu\",\"类型\":\"Đặc biệt\",\"描述\":\"引导生命力奇迹，复苏濒死友军重返战场。\",\"特殊效果\":{\"1\":\"需1层[粉丝量]即可发动。使10码内一名濒死友军恢复生命上限10%HP，抹除死亡豁免失败记录；长休限用1次。\",\"2\":\"需1层[粉丝量]即可发动。使15码内一名濒死友军恢复生命上限15%HP，解除重伤状态；长休限用1次。\",\"3\":\"需1层[粉丝量]即可发动。使15码内濒死友军恢复15%HP，复苏后使其AC+2，持续2回合；长休限用1次。\",\"4\":\"需1层[粉丝量]即可发动。使20码内濒死友军恢复20%HP，复苏后使其AC+2，持续2回合；短休限用1次。\",\"5\":\"需1层[粉丝量]即可发动。使20码内濒死友军恢复20%HP，AC增幅升至+3持续3回合；拥有5层时，附加15%全伤害减免持续2回合。\",\"6\":\"需1层[粉丝量]即可发动。使25码内濒死友军恢复25%HP，复原后赋予AC+3与15%全伤害减免持续3回合；短休限用1次。\",\"7\":\"需1层[粉丝量]即可发动。使30码内最多2名濒死友方恢复30%上限的HP，之后2回合内所有检定具极大优势；长休限用1次。\"},\"阶位\":\"Tuyệt sát\"}],\"奥义\":[{\"名称\":\"Đường Âm Bạch Kim\",\"类型\":\"Đặc biệt\",\"描述\":\"Dẫn dắt cộng hưởng toàn đội trải ra một hành lang khu vực đường âm tuyệt đối khổng lồ, giúp đồng minh đi lại thông suốt không cản trở, ban khả năng xuyên phá và cơ động chiến trường cực cao.\",\"特殊效果\":{\"1\":\"Mở khu vực đường âm tuyệt đối 20x40 thước duy trì 2 lượt, đồng minh trong khu vực nhận tốc độ di chuyển +10 thước và miễn nhiễm hình phạt di chuyển từ địa hình khó đi hoặc địa hình bị ma pháp can thiệp.\",\"2\":\"Mở khu vực đường âm 25x50 thước duy trì 2 lượt, đồng minh nhận tốc độ di chuyển +15 thước, bỏ qua địa hình khó đi và trực tiếp miễn nhiễm ảnh hưởng của trạng thái [Trói buộc].\",\"3\":\"Mở khu vực đường âm 30x60 thước duy trì 3 lượt, đồng minh nhận tốc độ di chuyển +15 thước, hoàn toàn miễn nhiễm làm chậm và hiệu ứng cưỡng ép dịch chuyển không phải cấp Huyền thoại; khi thi triển nếu đã giữ 5 tầng [Lượng Người Hâm Mộ], tự động kích hoạt tăng tạm thời AC+2 cho toàn đội trong khu vực, sau khi kích hoạt vào hồi chiêu 3 lượt.\",\"4\":\"Mở khu vực đường âm 30x60 thước duy trì 3 lượt, đồng minh nhận tốc độ di chuyển +20 thước, miễn nhiễm mọi hiệu ứng làm chậm và dịch chuyển; nếu đã giữ 5 tầng [Lượng Người Hâm Mộ], tự động kích hoạt giúp toàn đội AC+3, sau khi kích hoạt vào hồi chiêu 3 lượt.\",\"5\":\"Mở đường âm cực giới 40x80 thước duy trì 4 lượt, đồng minh bên trong hoàn toàn miễn nhiễm khống chế dịch chuyển và mọi tấn công cơ hội; nếu đã giữ 5 tầng [Lượng Người Hâm Mộ], tự động kích hoạt ban bá thể ma pháp toàn diện cho đồng minh bước vào khu vực cùng Lợi thế tuyệt đối trong mọi kiểm định Sức mạnh và Nhanh nhẹn, sau khi kích hoạt hiệu ứng này vào hồi chiêu 3 lượt.\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Lĩnh Vực Thiên Lại\",\"类型\":\"Đặc biệt\",\"描述\":\"Triển khai hào quang cường hóa bao phủ toàn sân, liên tục bồi bổ và nâng cao thuộc tính kiểm định của đồng minh.\",\"特殊效果\":{\"1\":\"Tạo hào quang 30 thước duy trì 5 lượt, cuối lượt đồng minh hồi phục 5% Giới hạn sinh lực HP, cứu thua Sức mạnh và Nhanh nhẹn nhận Lợi thế.\",\"2\":\"Tạo hào quang 40 thước duy trì 5 lượt, cuối lượt đồng minh hồi phục 5% Giới hạn sinh lực HP, cứu thua Sức mạnh và Nhanh nhẹn nhận Lợi thế.\",\"3\":\"Tạo hào quang 50 thước duy trì 6 lượt, mỗi lượt hồi phục 8% sinh lực, cứu thua bản thân có Lợi thế áp đảo, toàn đội trong hào quang giảm 1 Ngưỡng chí mạng.\",\"4\":\"Tạo hào quang 60 thước duy trì 6 lượt, mỗi lượt hồi phục 8% sinh lực, Ngưỡng chí mạng -1; với mỗi 1 tầng [Lượng Người Hâm Mộ] đang sở hữu, kiểm định tấn công cốt lõi của đồng minh +1, tối đa cộng dồn đến +2.\",\"5\":\"Tạo hào quang 80 thước duy trì 7 lượt, đồng minh nhận Lợi thế kháng tính bậc cao trước Mê hoặc; mỗi lượt hồi phục 10% HP tối đa, kiểm định tấn công cốt lõi của toàn đội khóa cứng cộng thêm +2, Ngưỡng chí mạng -1. Trong thời gian hào quang bao phủ, ban một lớp khiên chặn đòn tuyệt tử.\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Sóng Âm Cuồng Nhiệt\",\"类型\":\"Chủ động\",\"描述\":\"Bắn ra xung kích âm bạo khổng lồ, gây sát thương cho địch và cung cấp cường hóa mạnh mẽ cho toàn đội.\",\"召唤物名称\":\"Đoàn Cổ Vũ Cuồng Nhiệt\",\"特殊效果\":{\"1\":\"Bắn ra âm bạo rộng 60 thước, sau khi trúng giúp toàn thể đồng minh nhận +1 kiểm định Sức mạnh và Nhanh nhẹn cốt lõi, duy trì 2 lượt.\",\"2\":\"Bắn ra âm bạo rộng 80 thước, sau khi trúng đồng minh nhận +1 kiểm định Sức mạnh và Nhanh nhẹn, đợt phản kích đầu tiên gây thêm +5% sát thương cuối cùng, duy trì 2 lượt.\",\"3\":\"Bắn ra âm bạo rộng 100 thước, đồng minh nhận +2 kiểm định hai thuộc tính cốt lõi, các đòn tấn công kế tiếp nhận +10% sát thương cuối cùng, duy trì 2 lượt; ban quyền ưu tiên thi triển cho chiến kỹ kế tiếp của đồng minh.\",\"4\":\"Bắn ra âm bạo rộng 120 thước, đồng minh nhận +2 kiểm định hai thuộc tính cốt lõi, các đòn tấn công kế tiếp nhận +15% sát thương cuối cùng, duy trì 3 lượt; ban miễn nhiễm quấy nhiễu tấn công cơ hội và hiệu ứng lún địa hình.\",\"5\":\"Bắn ra âm bạo rộng 150 thước, chấn nhiếp mạnh mẽ cục diện, toàn đội nhận +3 kiểm định Sức mạnh, Nhanh nhẹn cùng Lợi thế cứu thua song kháng; trong 2 lượt Ngưỡng chí mạng -1, dồn hỏa lực bùng nổ kèm trần cộng thêm tối đa +25% sát thương cuối cùng; tiêu hao 1 tầng [Lượng Người Hâm Mộ] để duy trì cộng hưởng đỉnh sóng chấn động toàn trường.\"},\"阶位\":\"Áo nghĩa\"}],\"觉醒一\":[{\"名称\":\"Đại Nhạc Hội Mái Vòm Tỏa Sáng\",\"类型\":\"Đặc biệt\",\"阶位\":\"Thức tỉnh I\",\"描述\":\"Triển khai lĩnh vực khổng lồ tước bỏ buff của địch, cường hóa trận địa đồng minh.\",\"特殊效果\":{\"1\":\"Triển khai lĩnh vực 150 thước duy trì 3 lượt, cưỡng ép xóa sạch mọi trạng thái tăng ích tạm thời của địch và giảm 50% tốc độ di chuyển của chúng. Trong thời gian này thần tượng miễn nhiễm khống chế ma pháp cưỡng ép.\",\"2\":\"Triển khai lĩnh vực 200 thước, làm suy yếu 20% giáp AC của kẻ địch trong phạm vi; trong thời gian này bản thân thần tượng nhận đặc quyền miễn giảm 50% toàn bộ sát thương.\",\"3\":\"Triển khai cấm khu 300 thước, kèm hiệu ứng Câm lặng cấm địch thi pháp và xuyên thấu phòng tuyến kháng tính không phải cấp thần; khi lĩnh vực kết thúc, toàn đội phe ta hồi phục 30% sinh lực tối đa và thanh tẩy mọi trạng thái bất thường cùng bệnh tật nguyền rủa.\"}}],\"觉醒二\":[{\"名称\":\"Tiếng Hát Huyền Thoại Thời Đại\",\"类型\":\"Đặc biệt\",\"阶位\":\"Thức tỉnh II\",\"描述\":\"燃烧终极粉丝资源，赋予全队短暂的传奇庇佑。\",\"特殊效果\":{\"1\":\"满5层[粉丝量]方可发动。发动后让友军5回合内获得豁免检定优势，且一切检定拥有强制不低于10的基础保底值。\",\"2\":\"满5层[粉丝量]方可发动。展开8回合[神圣突破]防护：全体技能施放不消耗职业资源，d20检定保底15，免死1次锁定在1HP；额外恢复全部友军40%HP。\"}}],\"觉醒三\":[{\"名称\":\"Thánh Ca Ánh Sao Vĩnh Hằng\",\"类型\":\"Đặc biệt\",\"阶位\":\"Thức tỉnh III\",\"描述\":\"Bay lên quỹ đạo sao phóng thích thanh tẩy tối thượng, sát thương quy mô siêu lớn và trục xuất kẻ địch.\",\"特殊效果\":{\"1\":\"Bao phủ phạm vi 500 thước. Xóa sạch mọi buff bất thường trên phe ta, hồi đầy sinh lực đồng minh về giới hạn tối đa và đặt lại hồi chiêu toàn bộ ô kỹ năng, nhận khiên sinh lực tương đương 50% Giới hạn sinh lực. Kẻ địch phải vượt qua cứu thua Cảm nhận cực cao để kháng cự, thất bại sẽ cưỡng ép mất ý chí chiến đấu và bại trận, cứu thua thành công vẫn rơi vào trạng thái [Chấn nhiếp] và giảm 20% toàn bộ kháng thuộc tính; mục tiêu chịu ảnh hưởng có thể lặp lại cứu thua Cảm nhận vào cuối mỗi lượt, thành công sẽ lập tức chấm dứt trạng thái trừng phạt này.\"}}]}}",
+        "bonusRP": 10,
+        "bonusAttributePoints": 2
+      }
+    }
+  }
+}

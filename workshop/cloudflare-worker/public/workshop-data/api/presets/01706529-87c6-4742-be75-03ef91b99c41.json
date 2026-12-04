@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "01706529-87c6-4742-be75-03ef91b99c41",
+    "ownerId": "803269066319331328",
+    "ownerName": "伊藤诚",
+    "author": "伊藤诚",
+    "authorAvatar": "",
+    "name": "Điều Tra Viên (Quỷ Bí Địa Hải)",
+    "title": "Điều Tra Viên (Quỷ Bí Địa Hải)",
+    "intro": "Tôi là một nhà nghiên cứu văn hóa dân gian, tôi sắp bắt đầu tung kiểm định Linh Cảm đây",
+    "coverUrl": "/api/presets/01706529-87c6-4742-be75-03ef91b99c41/cover",
+    "className": "Điều Tra Viên",
+    "race": "Nhân loại",
+    "tags": [
+      "Chơi ý tưởng"
+    ],
+    "likes": 2,
+    "liked": false,
+    "downloads": 7,
+    "status": "published",
+    "createdAt": "2026-10-22 03:20:15",
+    "updatedAt": "2026-10-22 03:20:15",
+    "lastLikedAt": "2026-10-26 17:05:57",
+    "lastDownloadedAt": "2026-11-22 14:36:28",
+    "activityAt": "2026-11-22 14:36:28",
+    "presetData": {
+      "name": "",
+      "class": "Điều Tra Viên",
+      "customClassName": "Điều Tra Viên",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Nhân loại"
+      },
+      "customClassStyle": "Phong cách Tiếng Gọi Của Cthulhu, tìm kiếm manh mối, giải mở bí ẩn",
+      "backstory": "",
+      "selectedCustomLevel": 10
+    },
+    "downloadUrl": "/api/presets/01706529-87c6-4742-be75-03ef91b99c41/file"
+  }
+}

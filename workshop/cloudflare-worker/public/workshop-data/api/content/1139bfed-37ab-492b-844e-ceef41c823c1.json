@@ -1,0 +1,53 @@
+{
+  "ok": true,
+  "item": {
+    "id": "1139bfed-37ab-492b-844e-ceef41c823c1",
+    "type": "extension",
+    "ownerId": "1131195952670199878",
+    "ownerName": "繁星今天睡大觉",
+    "author": "繁星今天睡大觉",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1131195952670199878/e8bf5dbbb5d43db76353e16ad57f7302.png?size=128",
+    "name": "Mở Rộng Thế Giới Nghề Đại Phản Diện Thiên Mệnh · Siêu Phẩm 3A Ma Vương Nhà Tôi Làm Sao Có Thể Mềm Mại Đáng Yêu Thế Này【V2.0】",
+    "title": "Mở Rộng Thế Giới Nghề Đại Phản Diện Thiên Mệnh · Siêu Phẩm 3A Ma Vương Nhà Tôi Làm Sao Có Thể Mềm Mại Đáng Yêu Thế Này【V2.0】",
+    "intro": "Cuộc chiến với Ma tộc kéo dài hàng nghìn năm cuối cùng đã khép lại bằng chiến thắng của Nhân loại và Thú tộc, thế giới từ đó bước sang một kỷ nguyên hoàn toàn mới, đứng trên đỉnh cao thế giới là Nhân loại và Thú tộc.\nTrong hoàn cảnh ấy, Nhân loại chẳng hề có thể kê cao gối ngủ; sự lớn mạnh từng ngày của Thú tộc cũng đang đe dọa sự tồn vong của Nhân loại.\nCâu chuyện diễn ra trong bối cảnh ấy: một cô gái mang huyết mạch Ma Vương dưới sự truy đuổi của Giáo hội đã đặt chân đến đế đô của Đế Quốc Odin nhân loại và gặp gỡ Loren — một kẻ xuyên không. Thế nhưng kẻ truy sát cô gái đến đây không chỉ có Giáo hội thề tiêu diệt Ma tộc, mà còn có Ma Thần Hội nắm giữ sức mạnh của bảy mươi hai trụ Ma Thần. Các Ma Thần cổ xưa dần thức tỉnh, thế lực bí ẩn dòm ngó toàn bộ thế giới, một cuộc phân tranh vạn năm trước lại một lần nữa kéo màn theo sự hồi sinh của một vị Ma Vương cổ xưa.\nDũng Giả rốt cuộc tồn tại vì điều gì? Sứ mệnh của Ma Vương lại là gì……\nAI trích xuất chính văn, AI điều chỉnh Worldbook, AI sửa EJS, đây chính là siêu phẩm 3A\nhttps://wwbqj.lanzout.com/i0FQW4f97asj\nMật khẩu:59f3",
+    "overviewText": "Cách chơi: Tải về nhập vào, hiện chưa làm lối vào mở đầu, có thể tùy ý chọn một thế giới mình thích rồi vào điện thoại nhỏ chuyển đổi thế giới quan, sau đó tự bịa lý do xuyên không.\nMẹo: Có thể trích xuất lịch sử trò chuyện hiện tại của mình, ép AI tạo một đoạn văn bản liệt kê vật tư trong túi đồ, dùng để sau khi nhập lịch sử trò chuyện vào thẻ mới thì tìm Tet khôi phục đồ trong túi đồ.\nCách chơi khuyên dùng: Dùng Đại Phản Diện Thiên Mệnh trong Xưởng Sáng Tạo nói với AI rằng bạn muốn đến thế giới này, các nghề khác tự bịa.\n【Nhớ đổi thế giới quan trong điện thoại nhỏ】",
+    "coverUrl": "/api/content/1139bfed-37ab-492b-844e-ceef41c823c1/cover",
+    "tags": [
+      "Cốt truyện",
+      "Đời thường",
+      "Phiêu lưu",
+      "Chiến đấu",
+      "Thế giới quan"
+    ],
+    "triggerWords": [
+      "1"
+    ],
+    "contentSections": [
+      {
+        "id": "cw-section-1794098868209-5",
+        "kind": "overview",
+        "content": "Cách chơi: Tải về nhập vào, hiện chưa làm lối vào mở đầu, có thể tùy ý chọn một thế giới mình thích rồi vào điện thoại nhỏ chuyển đổi thế giới quan, sau đó tự bịa lý do xuyên không.\nMẹo: Có thể trích xuất lịch sử trò chuyện hiện tại của mình, ép AI tạo một đoạn văn bản liệt kê vật tư trong túi đồ, dùng để sau khi nhập lịch sử trò chuyện vào thẻ mới thì tìm Tet khôi phục đồ trong túi đồ.\nCách chơi khuyên dùng: Dùng Đại Phản Diện Thiên Mệnh trong Xưởng Sáng Tạo nói với AI rằng bạn muốn đến thế giới này, các nghề khác tự bịa.\n【Nhớ đổi thế giới quan trong điện thoại nhỏ】",
+        "triggerWords": []
+      },
+      {
+        "id": "cw-section-1794098868209-4",
+        "kind": "content",
+        "content": "V1.0\nSửa bug tự động đẩy tiến trình và tự nhảy về thế giới quan cũ\nBắt đầu và tạm dừng do người chơi kiểm soát; AI chỉ quyết toán chương hiện tại theo \"Điều kiện kết thúc phân đoạn\".\nSau khi AI quyết toán chỉ ghi \"Chương hiện tại đã hoàn thành, Kiểm soát chương Chờ mở\", sẽ không tự động mở chương tiếp theo.\nChương bị bỏ qua hiển thị là Đã bỏ qua.\nKhóa thế giới quan và chặn AI tự lùi lại cũng đã có hiệu lực.\nV2.0\nSửa hàng loạt BUG linh tinh",
+        "triggerWords": [
+          "1"
+        ]
+      }
+    ],
+    "worldbookPositionType": "after_character_definition",
+    "worldbookDepth": 0,
+    "worldbookOrder": 401,
+    "likes": 3,
+    "liked": false,
+    "contentText": "V1.0\nSửa bug tự động đẩy tiến trình và tự nhảy về thế giới quan cũ\nBắt đầu và tạm dừng do người chơi kiểm soát; AI chỉ quyết toán chương hiện tại theo \"Điều kiện kết thúc phân đoạn\".\nSau khi AI quyết toán chỉ ghi \"Chương hiện tại đã hoàn thành, Kiểm soát chương Chờ mở\", sẽ không tự động mở chương tiếp theo.\nChương bị bỏ qua hiển thị là Đã bỏ qua.\nKhóa thế giới quan và chặn AI tự lùi lại cũng đã có hiệu lực.\nV2.0\nSửa hàng loạt BUG linh tinh",
+    "status": "published",
+    "createdAt": "2026-11-08 00:54:50",
+    "updatedAt": "2026-11-08 17:58:21",
+    "lastLikedAt": "2026-11-29 03:51:24",
+    "activityAt": "2026-11-29 03:51:24"
+  }
+}

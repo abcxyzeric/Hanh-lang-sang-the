@@ -18,13 +18,13 @@
       "Đơn mục tiêu",
       "Song tu"
     ],
-    "likes": 1,
+    "likes": 3,
     "liked": false,
-    "downloads": 53,
+    "downloads": 200,
     "status": "published",
     "createdAt": "2026-04-02 12:06:07",
-    "updatedAt": "2026-05-24 10:06:20",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 13:29:10",
+    "lastLikedAt": "2026-07-22 09:54:41",
     "presetData": {
       "name": "Vệ Tịch",
       "class": "Luyện Khí Sĩ",
@@ -37,6 +37,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/dfb3982a-b38a-4ade-83e7-c246f5428f69/file"
+    "downloadUrl": "/api/presets/dfb3982a-b38a-4ade-83e7-c246f5428f69/file",
+    "lastDownloadedAt": "2026-12-02 14:35:24",
+    "activityAt": "2026-12-02 14:35:24"
   }
 }

@@ -9,7 +9,7 @@
     "updatedAt": 1774361727153,
     "data": {
       "name": "Megumin",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 14,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới Chợ Vách Cảng Hoàn Uyên · Bờ biển ngoài",
       "class": "Pháp sư bạo liệt",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Pháp sư bạo liệt",
       "customClassStyle": "",
       "customClassWeapon": "Pháp trượng",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "ExplosionⅠ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đã là nền tảng, vậy hãy trở về căn nguyên. Ma lực của ta chính là khúc dạo đầu của sự sụp đổ.",
             "特殊效果": {
               "1": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 12 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác.",
@@ -55,40 +55,40 @@
               "14": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 10 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác.",
               "15": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 10 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Ngòi nổ - Ngâm xướng đỏ thẫm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bằng máu của ta, mở khóa cấm kỵ.",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Chọn 1 viên xúc xắc trong danh sách để tung [d4/d6/d8/d10/d12] (nếu không chỉ định thì mặc định d4); nếu đang có trạng thái [Phong ấn], giảm số tầng [Phong ấn] theo điểm số. Nếu số tầng thành số âm, đặt lại về giới hạn tối đa, cộng thêm 3 tầng [Phong ấn], đồng thời nhận 1 tầng [Hiệu chỉnh]: lần sau khi số tầng thành số âm, bắt buộc đổi số tầng thành 0."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Xúc tác - Hấp thu",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nuốt trọn cả tiếng than khóc trong bầu không khí.",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Thực hiện kiểm định Trí lực DC10; thành công nhận 1 tầng [Tràn đầy] (có thể cộng dồn); thất bại nhận 1 tầng [Suy yếu] (có thể cộng dồn). [Tràn đầy]: xúc xắc sát thương của phát [Explosion] kế tiếp +2; [Suy yếu]: sát thương của phát [Explosion] kế tiếp giảm 10%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Tạo hình - Hiệu chuẩn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Đó là khóa mục tiêu mà ngay cả thần linh cũng không thể thoát.",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Thực hiện kiểm định Trí lực DC10; thành công nhận [Khóa mục tiêu] (có thể cộng dồn), thất bại nhận [Lệch hướng] (có thể cộng dồn). [Khóa mục tiêu]: kiểm định trúng đòn của phát [Explosion] kế tiếp +5; [Lệch hướng]: ngưỡng bạo kích của phát [Explosion] kế tiếp +3."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Explosion Ⅱ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hỡi vực sâu đen hơn bóng tối, u ám hơn màn đêm, hãy dùng đóa hồng liên này tẩy sạch thế gian!",
             "特殊效果": {
               "1": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 15 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác.",
@@ -107,40 +107,40 @@
               "14": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 13 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác.",
               "15": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 13 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Ứng trước - Vận may mạnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Ngay cả xúc xắc của vận mệnh cũng phải cúi đầu trước ý chí của ta.",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Xem 5 điểm số đầu trong bể xúc xắc, đổi điểm số lớn nhất lên vị trí đầu tiên."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Xúc tác - Nén ma lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dồn muôn vàn ma lực vào một điểm, rồi sau đó -- sụp đổ.",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Thực hiện kiểm định Trí lực DC12; thành công nhận 1 tầng [Thăng cấp] (có thể cộng dồn), thất bại nhận 1 tầng [Tịt ngòi] (có thể cộng dồn). [Thăng cấp]: số mặt xúc xắc sát thương của phát [Explosion] kế tiếp +3 (ví dụ 2d8 -> 2d11); [Tịt ngòi]: lực tấn công cơ bản của phát [Explosion] kế tiếp giảm 10%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Ngòi nổ - Giải trừ cấm kỵ",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Không cần chờ đợi, hủy diệt sẽ giáng xuống ngay tức khắc.",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Nếu hiện đang có trạng thái [Phong ấn] và số tầng <= 3, có thể trực tiếp đưa số tầng về 0, đồng thời trừ số hành động tương ứng với số tầng; nếu lượt này không đủ thì trừ tiếp sang lượt sau."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Explosion Ⅲ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nghiệp hỏa từ nơi sâu nhất địa ngục sẽ đưa tất cả trở về hư vô.",
             "特殊效果": {
               "1": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 18 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác.",
@@ -154,40 +154,40 @@
               "9": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 16 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác.",
               "10": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 16 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Ứng trước - Thấu chi tương lai",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dù phải thấu chi mặt trời của ngày mai, ta cũng sẽ đổi lấy ánh rực rỡ của khoảnh khắc này.",
             "特殊效果": {
               "1": "Hành động phụ. Thấu chi số hành động của lượt sau; mỗi lần thấu chi 1 hành động sẽ nhận 1 tầng [Suy nhược]: AC bản thân giảm 3 điểm, kéo dài 1 lượt. Nếu không chỉ định thì mặc định 1 lần."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Xúc tác - Khuếch đại tối thượng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Đây mới là... mạnh nhất của ta!",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Thực hiện kiểm định Trí lực DC14; thành công nhận 1 tầng [Cực ý] (có thể cộng dồn), thất bại nhận 1 tầng [Thoái hóa] (có thể cộng dồn). [Cực ý]: sát thương cuối cùng của phát [Explosion] kế tiếp +80%; [Thoái hóa]: hệ số kỹ năng của phát [Explosion] kế tiếp x0.9 (nhiều tầng nhân dồn)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Tạo hình - Thuật thức xuyên thấu",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Không có gì có thể ngăn cản con đường bạo liệt của ta.",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Thực hiện kiểm định Trí lực DC14; thành công nhận 1 tầng [Xuyên thấu] (có thể cộng dồn), thất bại nhận 1 tầng [Sương mù] (có thể cộng dồn). [Xuyên thấu]: xuyên thấu ma pháp của phát [Explosion] kế tiếp +10%; [Sương mù]: kiểm định trúng đòn của phát [Explosion] kế tiếp -3."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Explosion Ⅳ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trời đất đổi sắc, vạn tượng sụp đổ, đây chính là ánh sáng chung cuộc.",
             "特殊效果": {
               "1": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 21 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác.",
@@ -198,40 +198,40 @@
               "6": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 19 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác.",
               "7": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 19 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Ứng trước - Thấu chi ma lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tuy không muốn làm vậy, nhưng vì ma pháp bạo liệt... hãy hiến dâng cả sinh mệnh đi!",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Lập tức giảm 12 tầng [Phong ấn], đồng thời nhận [Cuồng nhiệt]: bắt đầu từ lượt sau, cuối mỗi lượt nếu chưa phóng thích [Explosion], trừ 10% HP hiện tại; nếu 3 lượt liên tiếp chưa phóng thích, nhân vật lập tức rơi vào trạng thái [Trọng thương] (HP giảm xuống 10%)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Xúc tác - Bạo liệt cực hạn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Hãy để thế giới cảm nhận nỗi đau!",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Thực hiện kiểm định Trí lực DC16; thành công nhận 1 tầng [Bạo liệt] (có thể cộng dồn), thất bại nhận 1 tầng [Mù mắt] (có thể cộng dồn). [Bạo liệt]: sát thương bạo kích của phát [Explosion] kế tiếp +100%; [Mù mắt]: kiểm định trúng đòn của phát [Explosion] kế tiếp chịu bất lợi."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Tạo hình - Khóa hủy diệt",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Ngôi sao báo tử của ngươi đã lóe sáng rồi.",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Thực hiện kiểm định Trí lực DC16; thành công nhận 1 tầng [Tử cáo] (có thể cộng dồn), thất bại nhận 1 tầng [Quấy nhiễu] (có thể cộng dồn). [Tử cáo]: ngưỡng bạo kích của phát [Explosion] kế tiếp -5; [Quấy nhiễu]: hệ số trúng đòn của phát [Explosion] kế tiếp x0.9 (nhiều tầng nhân dồn)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Explosion Ⅴ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Explosion------!!!!!! (chỗ này đáng lẽ phải có tiếng vọng)",
             "特殊效果": {
               "1": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 24 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác.",
@@ -240,41 +240,41 @@
               "4": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 23 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác.",
               "5": "Chủ động AOE diện rộng. Sau khi phóng thích, nhận 22 tầng [Phong ấn] và trạng thái [Ngâm xướng]. [Phong ấn]: trước khi số tầng về 0, không thể phóng thích [Explosion]; [Ngâm xướng]: chỉ có thể giải trừ khi [Phong ấn] đã về 0 và kỹ năng đã được phóng thích; trong thời gian này không thể dùng Explosion bậc khác."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Ứng trước - Soán cải",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Ta chính là quy tắc.",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Tung 1d20, phong tồn hai điểm số đầu tiên vào [Bàn tay thần] cho tới khi chiến đấu kết thúc. Khi xảy ra kiểm định (bất kể địch hay ta), bạn có thể lấy ra 1 điểm số để thay thế giá trị kiểm định."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Xúc tác - Sâm La Vạn Tượng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Đây chính là... ma pháp bạo liệt tối thượng!",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Thực hiện kiểm định Trí lực DC18; thành công nhận [Song tấu] (có thể cộng dồn), thất bại nhận [Đứt dây] (có thể cộng dồn). [Song tấu]: phát [Explosion] kế tiếp gây thêm 1 lần sát thương nổ bằng 50% giá trị sát thương; [Đứt dây]: số lượng xúc xắc sát thương của phát [Explosion] kế tiếp giảm một nửa (làm tròn lên)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Tạo hình - Sụp đổ tuyệt đối",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Không vật chất nào có thể còn lại sau một đòn này.",
             "特殊效果": {
               "1": "Chủ động đặc biệt. Thực hiện kiểm định Trí lực DC18; thành công nhận [Yên diệt] (có thể cộng dồn): phát [Explosion] kế tiếp chuyển thành sát thương chuẩn; thất bại nhận [Trì hóa] (có thể cộng dồn): hệ số trúng đòn của phát [Explosion] kế tiếp bị khóa ở 0.5."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Cuồng nhiệt Hồng Ma",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Cộng hưởng của dòng máu Hồng Ma Tộc, giải phóng khát vọng cực độ với bạo liệt.",
             "特殊效果": {
               "1": "Lập tức giảm 16 tầng [Phong ấn]; trong trận chiến này, khi thi triển bất kỳ kỹ năng loại xúc tác, tạo hình, ngòi nổ hoặc ứng trước nào, nếu kiểm định thuộc tính thất bại, có thể cưỡng ép trừ 10% sinh mệnh để đảo thành thành công.",
@@ -286,8 +286,8 @@
         "觉醒二": [
           {
             "名称": "Bạo liệt tinh cực",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Kích phát năng lượng hội tụ ở cấp thiên thể, vượt khỏi thủy triều ma lực thông thường.",
             "特殊效果": {
               "1": "Sau khi phóng thích, trong trận chiến này, mỗi lần phóng thích thành công Explosion sẽ nhận 1 tầng [Nghiệp hỏa] (có thể cộng dồn): sát thương cuối cùng tăng 50%.",
@@ -298,8 +298,8 @@
         "觉醒三": [
           {
             "名称": "Bạo liệt sáng thế",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Vạn vật khởi đầu từ kỳ điểm, rồi cũng sẽ trở về kỳ điểm.",
             "特殊效果": {
               "1": "Chủ động phóng thích. Bỏ qua và xóa toàn bộ [Phong ấn] hiện tại, cưỡng ép thấu chi toàn bộ sinh mệnh và điểm hành động; bản thân rơi vào cận tử HP=1, mắc trạng thái [Kiệt lực] và rời khỏi chiến đấu. Gây đòn hủy diệt lên toàn bộ chiến trường; hệ số sát thương cơ bản cộng dồn theo số tầng phong ấn đã xóa, mỗi tầng cung cấp 30% sát thương cuối cùng, gây sát thương chuẩn AOE diện rộng bỏ qua toàn bộ giảm sát thương."
@@ -313,7 +313,7 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Quý duệ trời sinh",
+        "Quý Tộc Bẩm Sinh",
         "Ma nhãn"
       ],
       "customTraits": [

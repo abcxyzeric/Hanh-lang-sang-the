@@ -1,0 +1,475 @@
+{
+  "exportedAt": "2026-07-29T14:54:08.417Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1785336778614",
+    "name": "Học Sinh Cao Trung (Tu Sĩ Chuyển Thế) (1.08)",
+    "timestamp": 1785336778614,
+    "createdAt": 1785336778614,
+    "updatedAt": 1785336778614,
+    "data": {
+      "name": "",
+      "gender": "男性",
+      "age": 17,
+      "race": "__custom__",
+      "identity": "__custom__",
+      "avatar": "",
+      "attributes": {
+        "strength": 10,
+        "dexterity": 10,
+        "constitution": 10,
+        "intelligence": 15,
+        "wisdom": 15,
+        "charisma": 13
+      },
+      "backstory": "",
+      "selectedLevelMode": "custom",
+      "selectedCustomLevel": 11,
+      "selectedSpawnPoint": "Nam Kinh",
+      "selectedAmberSpawn": null,
+      "selectedJiuzhouSpawn": null,
+      "selectedDragonSpawn": {
+        "名称": "Nam Kinh",
+        "大陆": "Thế giới hiện đại",
+        "区域": "Nam Kinh",
+        "场所": "Nam Kinh",
+        "层级": "Đô thị thường nhật / Nơi mọi thứ bắt đầu",
+        "地区等级": "★☆☆☆☆",
+        "危险等级": "★☆☆☆☆",
+        "地貌特征": "Tường thành nhà Minh ôm trọn phố cổ, hồ Huyền Vũ, núi Tử Kim và sông Tần Hoài cắt những khu phố dày đặc thành mặt nước và bóng cây xanh. Khu vực Cổ Lâu có hàng ngô đồng che rợp khuôn viên cũ Đại học Nam Kinh, dãy phòng học cũ và tường viện cơ quan; lối đi ngầm Tân Nhai Khẩu nối liền trung tâm thương mại, tàu điện ngầm và tòa nhà văn phòng; Tân khu Giang Bắc trải rộng ra ngoài bằng các khu dân cư mới, khu công nghiệp và những con đường thênh thang. Mùa mưa phùn không khí ẩm dính, nắng nóng đỉnh điểm mùa hè đè nặng lên gạch thành và mặt đường nhựa, còn mùa thu hương hoa quế sẽ theo tường trường lan qua mấy con phố.",
+        "聚落描述": "Học sinh trường Trung học Sĩ Lan xoay quanh thi cử, câu lạc bộ, hội văn học, tự học tối và họp phụ huynh suốt cả năm; sinh viên Đại học Nam Kinh đi lại giữa khu Cổ Lâu, phòng thí nghiệm, thư viện và nơi thực tập. Xe buýt khu công viên phần mềm qua sông từ sáng sớm, tiểu thương chợ rau quen khẩu vị từng gia đình quanh đó; hàng xếp số bệnh viện, khách du lịch điểm danh thắng và khách gia đình cuối tuần đều có khung giờ cao điểm riêng. Quan hệ hàng xóm kéo dài qua nhóm phụ huynh, nhóm ban quản lý tòa nhà và khách quen buôn bán; chuyển trường, thuê nhà, khám sức khỏe, kỷ yếu cựu học sinh, đăng ký định danh quán net và lịch sử ra vào cổng đại học đều có thể để lại manh mối.",
+        "周边威胁": "",
+        "地点类型": "Thành phố lớn",
+        "节点ID": "city_hometown",
+        "地图层级": 0
+      },
+      "selectedJiuzhouSect": "",
+      "class": "Tu Tiên Giả",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Tu Tiên Giả",
+      "customClassStyle": "Cây kỹ năng chủ yếu tập trung nhận tự cường hóa và tài nguyên cốt lõi của nghề nghiệp [Linh Khí], còn sát thương chủ yếu dựa vào kỹ năng tài nguyên do bản thân tự lĩnh ngộ.",
+      "customClassWeapon": "",
+      "customClassCombatStyle": "Dạng hỗn hợp",
+      "skillTree": {
+        "基础": [
+          {
+            "名称": "Thổ Nạp Dẫn Khí",
+            "类型": "特殊",
+            "描述": "Vận chuyển nội tức, giao cảm linh khí trời đất, mỗi lượt nhận thêm nhiều tầng [Linh Khí].",
+            "特殊效果": {
+              "1": "Sau khi sử dụng lập tức nhận 1 tầng [Linh Khí], vào trạng thái [Thổ Nạp] duy trì 2 lượt: đầu mỗi lượt nhận thêm 1 tầng [Linh Khí].",
+              "2": "Sau khi sử dụng lập tức nhận 1 tầng [Linh Khí], [Thổ Nạp] duy trì 2 lượt: đầu mỗi lượt nhận thêm 2 tầng [Linh Khí].",
+              "3": "Sau khi sử dụng lập tức nhận 2 tầng [Linh Khí], [Thổ Nạp] duy trì 2 lượt: đầu mỗi lượt nhận thêm 2 tầng [Linh Khí].",
+              "4": "Sau khi sử dụng lập tức nhận 2 tầng [Linh Khí], [Thổ Nạp] duy trì 3 lượt: đầu mỗi lượt nhận thêm 2 tầng [Linh Khí].",
+              "5": "Sau khi sử dụng lập tức nhận 2 tầng [Linh Khí], [Thổ Nạp] duy trì 3 lượt: đầu mỗi lượt nhận thêm 3 tầng [Linh Khí].",
+              "6": "Sau khi sử dụng lập tức nhận 3 tầng [Linh Khí], [Thổ Nạp] duy trì 3 lượt: đầu mỗi lượt nhận thêm 3 tầng [Linh Khí].",
+              "7": "Sau khi sử dụng lập tức nhận 3 tầng [Linh Khí], [Thổ Nạp] duy trì 4 lượt: đầu mỗi lượt nhận thêm 3 tầng [Linh Khí].",
+              "8": "Sau khi sử dụng lập tức nhận 3 tầng [Linh Khí], [Thổ Nạp] duy trì 4 lượt: đầu mỗi lượt nhận thêm 4 tầng [Linh Khí].",
+              "9": "Sau khi sử dụng lập tức nhận 4 tầng [Linh Khí], [Thổ Nạp] duy trì 4 lượt: đầu mỗi lượt nhận thêm 4 tầng [Linh Khí].",
+              "10": "Sau khi sử dụng lập tức nhận 4 tầng [Linh Khí], [Thổ Nạp] duy trì 5 lượt: đầu mỗi lượt nhận thêm 4 tầng [Linh Khí].",
+              "11": "Sau khi sử dụng lập tức nhận 4 tầng [Linh Khí], [Thổ Nạp] duy trì 5 lượt: đầu mỗi lượt nhận thêm 5 tầng [Linh Khí].",
+              "12": "Sau khi sử dụng lập tức nhận 5 tầng [Linh Khí], [Thổ Nạp] duy trì 5 lượt: đầu mỗi lượt nhận thêm 5 tầng [Linh Khí].",
+              "13": "Sau khi sử dụng lập tức nhận 5 tầng [Linh Khí], [Thổ Nạp] duy trì 6 lượt: đầu mỗi lượt nhận thêm 5 tầng [Linh Khí].",
+              "14": "Sau khi sử dụng lập tức nhận 5 tầng [Linh Khí], [Thổ Nạp] duy trì 6 lượt: đầu mỗi lượt nhận thêm 6 tầng [Linh Khí].",
+              "15": "Sau khi sử dụng lập tức nhận 6 tầng [Linh Khí], [Thổ Nạp] duy trì 6 lượt: đầu mỗi lượt nhận thêm 6 tầng [Linh Khí]."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Linh Quang Tráo",
+            "类型": "特殊",
+            "描述": "Tiêu hao [Linh Khí] dệt nên linh quang hộ thể, tạo khiên hấp thụ sát thương cho bản thân hoặc một đồng minh.",
+            "特殊效果": {
+              "1": "Tiêu hao 3 tầng [Linh Khí], tạo khiên cho một đồng minh hấp thụ lượng sát thương bằng 3% giới hạn sinh lực của họ, duy trì 1 phút.",
+              "2": "Tiêu hao 3 tầng [Linh Khí], lượng hấp thụ của khiên tăng lên 4% giới hạn sinh lực, duy trì 1 phút.",
+              "3": "Tiêu hao 3 tầng [Linh Khí], khiên 4%; khi khiên tồn tại mục tiêu nhận cộng thêm +1 AC.",
+              "4": "Tiêu hao 4 tầng [Linh Khí], khiên 5%, AC +1.",
+              "5": "Tiêu hao 4 tầng [Linh Khí], khiên 5%, AC +2.",
+              "6": "Tiêu hao 4 tầng [Linh Khí], khiên 6%, AC +2; khi khiên tồn tại mục tiêu có lợi thế ở kiểm định miễn nhiễm chống phép thuật.",
+              "7": "Tiêu hao 5 tầng [Linh Khí], khiên 6%, AC +2, lợi thế miễn nhiễm phép thuật.",
+              "8": "Tiêu hao 5 tầng [Linh Khí], khiên 7%, AC +2, lợi thế miễn nhiễm phép thuật.",
+              "9": "Tiêu hao 5 tầng [Linh Khí], khiên 7%, AC +3, lợi thế miễn nhiễm phép thuật.",
+              "10": "Tiêu hao 6 tầng [Linh Khí], khiên 8%, AC +3, lợi thế miễn nhiễm phép thuật; khi khiên bị đánh vỡ, kẻ tấn công phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại bị mù 1 lượt, thành công không bị ảnh hưởng.",
+              "11": "Tiêu hao 6 tầng [Linh Khí], khiên 8%, AC +3, lợi thế miễn nhiễm phép thuật; khi khiên vỡ kích hoạt miễn nhiễm mù.",
+              "12": "Tiêu hao 6 tầng [Linh Khí], khiên 9%, AC +3, lợi thế miễn nhiễm phép thuật; khi khiên vỡ kích hoạt miễn nhiễm mù; khi thi triển gỡ thêm một trạng thái bất lợi trên mục tiêu.",
+              "13": "Tiêu hao 7 tầng [Linh Khí], khiên 9%, AC +4, lợi thế miễn nhiễm phép thuật; khi khiên vỡ kích hoạt miễn nhiễm mù, gỡ một trạng thái bất lợi.",
+              "14": "Tiêu hao 7 tầng [Linh Khí], khiên 10%, AC +4, lợi thế miễn nhiễm phép thuật; khi khiên vỡ kích hoạt miễn nhiễm mù, gỡ một trạng thái bất lợi; khi khiên tồn tại mục tiêu miễn dịch [Hoảng Sợ].",
+              "15": "Tiêu hao 8 tầng [Linh Khí], khiên 10%, AC +4, lợi thế miễn nhiễm phép thuật; khi khiên vỡ kích hoạt miễn nhiễm mù, gỡ một trạng thái bất lợi, miễn dịch [Hoảng Sợ]; khiên này không thể bị giải trừ hay xóa bỏ."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Thần Thức Điểm Hóa",
+            "类型": "特殊",
+            "描述": "Ngưng tụ một tia [Linh Khí] thành ấn ký linh thức, nhận lợi thế ở đòn tấn công tiếp theo và gắn dấu ấn [Linh Vận].",
+            "特殊效果": {
+              "1": "Tiêu hao 2 tầng [Linh Khí], kiểm định tấn công tiếp theo của bạn có lợi thế; sau khi đánh trúng gắn dấu ấn [Linh Vận], duy trì 1 phút. Mỗi lượt lần đầu bất kỳ đồng minh nào đánh trúng mục tiêu mang [Linh Vận] sẽ hồi cho bạn 1 tầng [Linh Khí].",
+              "2": "Tiêu hao 2 tầng [Linh Khí], đòn đánh có lợi thế gắn [Linh Vận]; đồng minh đánh trúng hồi 2 tầng [Linh Khí].",
+              "3": "Tiêu hao 2 tầng [Linh Khí], hồi 2 tầng; mục tiêu mang [Linh Vận] chịu bất lợi khi thực hiện miễn nhiễm Nhanh nhẹn.",
+              "4": "Tiêu hao 1 tầng [Linh Khí], hồi 2 tầng, bất lợi miễn nhiễm Nhanh nhẹn.",
+              "5": "Tiêu hao 1 tầng [Linh Khí], hồi 3 tầng, bất lợi miễn nhiễm Nhanh nhẹn.",
+              "6": "Tiêu hao 1 tầng [Linh Khí], hồi 3 tầng; mục tiêu mang [Linh Vận] chịu phạt -1d4 cho mọi kiểm định miễn nhiễm.",
+              "7": "Tiêu hao 1 tầng [Linh Khí], hồi 3 tầng, miễn nhiễm -1d4; [Linh Vận] không thể bị giải trừ hay gỡ bỏ.",
+              "8": "Tiêu hao 1 tầng [Linh Khí], hồi 4 tầng, miễn nhiễm -1d4, không thể gỡ bỏ.",
+              "9": "Tiêu hao 1 tầng [Linh Khí], hồi 4 tầng, miễn nhiễm -1d6, không thể gỡ bỏ.",
+              "10": "Không tiêu hao [Linh Khí], hồi 4 tầng, miễn nhiễm -1d6.",
+              "11": "Không tiêu hao [Linh Khí], hồi 5 tầng, miễn nhiễm -1d6.",
+              "12": "Không tiêu hao [Linh Khí], hồi 5 tầng, miễn nhiễm -1d6; khi [Linh Vận] kết thúc, mục tiêu phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại sẽ rơi vào [Hoang Mang] 1 lượt, thành công không bị ảnh hưởng.",
+              "13": "Không tiêu hao [Linh Khí], hồi 5 tầng, miễn nhiễm -1d6; khi [Linh Vận] kết thúc, mục tiêu miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận) thất bại sẽ bị [Chấn Nhiếp] 1 lượt, thành công không bị ảnh hưởng.",
+              "14": "Không tiêu hao [Linh Khí], hồi 5 tầng, miễn nhiễm Cảm nhận thất bại bị [Chấn Nhiếp] 1 lượt, khi mục tiêu bị [Chấn Nhiếp] thì AC của nó không tính trị điều chỉnh Nhanh nhẹn; thành công không có hiệu ứng phụ.",
+              "15": "Không tiêu hao [Linh Khí], hồi 5 tầng, miễn nhiễm Cảm nhận thất bại bị [Chấn Nhiếp] 1 lượt, khi mục tiêu bị [Chấn Nhiếp] thì AC không tính trị điều chỉnh Nhanh nhẹn; khi mục tiêu tử vong, [Linh Vận] lan sang một kẻ địch ngẫu nhiên trong 5 yard."
+            },
+            "阶位": "基础"
+          }
+        ],
+        "转职": [
+          {
+            "名称": "Căn Bản Công Pháp",
+            "类型": "职业特殊",
+            "描述": "Pháp môn nền tảng của Tu Tiên Giả, tự động vận chuyển mỗi lượt để nhận nhiều tầng [Linh Khí]. Giới hạn số tầng [Linh Khí] là (Cấp độ + 10).",
+            "特殊效果": {
+              "1": "Đầu mỗi lượt, bạn tự động nhận 3 tầng [Linh Khí]."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Linh Khí Hóa Dịch",
+            "类型": "特殊",
+            "描述": "Nén và tinh lọc linh khí mạnh mẽ, chuyển hóa số tầng [Linh Khí] hiện tại thành trạng thái [Linh Dịch] duy trì lâu hơn, nâng cao nhiều năng lực của bản thân.",
+            "特殊效果": {
+              "1": "Tiêu hao một nửa số tầng [Linh Khí] hiện tại (làm tròn lên), vào trạng thái [Linh Dịch] duy trì 1 phút: AC +1, kiểm định miễn nhiễm toàn thuộc tính +1, đầu mỗi lượt nhận 2 tầng [Linh Khí].",
+              "2": "AC +2, miễn nhiễm +1, mỗi lượt 2 tầng.",
+              "3": "AC +2, miễn nhiễm +2, mỗi lượt 2 tầng.",
+              "4": "AC +2, miễn nhiễm +2, mỗi lượt 2 tầng; đòn tấn công của bạn khi đánh trúng gắn thêm [Linh Áp]: mục tiêu phải miễn nhiễm Cảm nhận, thất bại sẽ chịu [Uy Áp] 1 lượt.",
+              "5": "AC +2, miễn nhiễm +2, mỗi lượt 3 tầng, [Linh Áp].",
+              "6": "AC +3, miễn nhiễm +2, mỗi lượt 3 tầng, [Linh Áp]; miễn dịch trạng thái [Chậm Chạp].",
+              "7": "AC +3, miễn nhiễm +3, mỗi lượt 3 tầng, [Linh Áp], miễn dịch [Chậm Chạp].",
+              "8": "AC +3, miễn nhiễm +3, mỗi lượt 4 tầng, [Linh Áp], miễn dịch [Chậm Chạp] và [Hoảng Sợ].",
+              "9": "AC +4, miễn nhiễm +3, mỗi lượt 4 tầng, miễn dịch [Chậm Chạp][Hoảng Sợ]; [Linh Áp] đồng thời khiến kiểm định tấn công tiếp theo của mục tiêu -1d4.",
+              "10": "AC +4, miễn nhiễm +4, mỗi lượt 4 tầng, miễn dịch [Chậm Chạp][Hoảng Sợ][Mê Hoặc]; [Linh Áp] kiểm định tấn công -1d4.",
+              "11": "AC +4, miễn nhiễm +4, mỗi lượt 5 tầng, miễn dịch [Chậm Chạp][Hoảng Sợ][Mê Hoặc]; [Linh Áp] khiến kiểm định miễn nhiễm của mục tiêu chịu bất lợi.",
+              "12": "AC +5, miễn nhiễm +4, mỗi lượt 5 tầng, các miễn dịch trên, [Linh Áp] bất lợi miễn nhiễm; toàn bộ sát thương bạn gây ra tăng +5% sát thương cuối.",
+              "13": "AC +5, miễn nhiễm +5, mỗi lượt 5 tầng, các miễn dịch trên, [Linh Áp] bất lợi miễn nhiễm, sát thương cuối +10%.",
+              "14": "AC +5, miễn nhiễm +5, mỗi lượt 6 tầng, các miễn dịch trên, [Linh Áp] bất lợi miễn nhiễm, sát thương cuối +10%.",
+              "15": "AC +6, miễn nhiễm +5, mỗi lượt 6 tầng, các miễn dịch trên, [Linh Áp] bất lợi miễn nhiễm, sát thương cuối +15%; trạng thái [Linh Dịch] không thể bị giải trừ."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Dẫn Khí Quy Nguyên",
+            "类型": "特殊",
+            "description": "Tiêu hao [Linh Khí] hóa thành nguyên khí sinh mệnh tinh thuần, hồi phục sinh lực cho bản thân hoặc một đồng minh.",
+            "特殊效果": {
+              "1": "Tiêu hao 3 tầng [Linh Khí], chạm vào một sinh vật, hồi 10% giới hạn sinh lực của nó.",
+              "2": "Tiêu hao 3 tầng, hồi 11% giới hạn sinh lực.",
+              "3": "Tiêu hao 3 tầng, hồi 11%, đồng thời giải trừ một hiệu ứng trúng độc hoặc bệnh tật trên mục tiêu.",
+              "4": "Tiêu hao 4 tầng, hồi 12%, giải trừ một loại trúng độc hoặc bệnh tật.",
+              "5": "Tiêu hao 4 tầng, hồi 12%, giải trừ một loại trúng độc hoặc bệnh tật, mục tiêu nhận thêm sinh lực tạm thời bằng Cấp độ của bạn + trị điều chỉnh Cảm nhận.",
+              "6": "Tiêu hao 4 tầng, hồi 12%, giải trừ một loại, sinh lực tạm thời; kiểm định miễn nhiễm tiếp theo của mục tiêu có lợi thế.",
+              "7": "Tiêu hao 5 tầng, hồi 13%, giải trừ một loại, sinh lực tạm thời, lợi thế miễn nhiễm.",
+              "8": "Tiêu hao 5 tầng, hồi 13%, giải trừ một loại, sinh lực tạm thời, lợi thế miễn nhiễm; nếu sinh lực mục tiêu dưới một nửa, lượng hồi phục tăng gấp đôi.",
+              "9": "Tiêu hao 5 tầng, hồi 14%, giải trừ toàn bộ hiệu ứng trúng độc, bệnh tật và nguyền rủa, sinh lực tạm thời, lợi thế miễn nhiễm, dưới nửa máu nhân đôi.",
+              "10": "Tiêu hao 5 tầng, hồi 14%, giải trừ toàn bộ trúng độc, bệnh tật và nguyền rủa, sinh lực tạm thời, dưới nửa máu nhân đôi.",
+              "11": "Tiêu hao 6 tầng, hồi 15%, giải trừ mọi trạng thái bất lợi, sinh lực tạm thời nhân đôi, dưới nửa máu nhân đôi.",
+              "12": "Tiêu hao 6 tầng, hồi 15%, giải trừ mọi trạng thái bất lợi, sinh lực tạm thời tăng gấp ba, dưới nửa máu nhân đôi.",
+              "13": "Tiêu hao 6 tầng, hồi 15%, có thể đồng thời chọn bản thân và một đồng minh làm mục tiêu (tiêu hao giữ nguyên), giải trừ mọi trạng thái bất lợi, sinh lực tạm thời gấp ba, dưới nửa máu nhân đôi.",
+              "14": "Tiêu hao 6 tầng, hồi 15%, hai mục tiêu, giải trừ mọi bất lợi, sinh lực tạm thời gấp ba, dưới nửa máu nhân đôi.",
+              "15": "Tiêu hao 7 tầng, hồi 15%, có thể dùng lên hai sinh vật bất kỳ trong tầm nhìn, giải trừ mọi bất lợi, sinh lực tạm thời gấp ba, dưới nửa máu nhân đôi."
+            },
+            "阶位": "转职",
+            "描述": "Tiêu hao [Linh Khí] hóa thành nguyên khí sinh mệnh tinh thuần, hồi phục sinh lực cho bản thân hoặc một đồng minh."
+          }
+        ],
+        "进阶": [
+          {
+            "名称": "Thiên Nhân Giao Cảm",
+            "类型": "特殊",
+            "描述": "Cộng hưởng cùng trời đất, hiệu suất thu nhận [Linh Khí] tăng gấp đôi trong thời gian ngắn và khó bị ngắt khi thi pháp.",
+            "特殊效果": {
+              "1": "Vào trạng thái [Giao Cảm] duy trì 3 lượt: lượng [Linh Khí] nhận từ mọi nguồn tăng gấp đôi (tính các kỹ năng khác trước), kiểm định tập trung của bạn có lợi thế.",
+              "2": "Duy trì 3 lượt, nhận [Linh Khí] gấp đôi, lợi thế tập trung; đầu mỗi lượt lập tức nhận 2 tầng [Linh Khí].",
+              "3": "Duy trì 4 lượt, nhận [Linh Khí] gấp đôi, lượt đầu lập tức nhận 2 tầng, lợi thế tập trung.",
+              "4": "Duy trì 4 lượt, gấp đôi, đầu mỗi lượt nhận 3 tầng [Linh Khí], lợi thế tập trung và miễn nhiễm Mị lực.",
+              "5": "Duy trì 4 lượt, gấp đôi, mỗi lượt 3 tầng, lợi thế tập trung và miễn nhiễm Mị lực; thuật pháp của bạn không thể bị phản chế.",
+              "6": "Duy trì 5 lượt, gấp đôi, mỗi lượt 3 tầng, lợi thế miễn nhiễm Mị lực, không thể bị phản chế.",
+              "7": "Duy trì 5 lượt, gấp đôi, mỗi lượt 4 tầng, không thể bị phản chế; đồng minh trong 10 yard nhận +1 cho kiểm định miễn nhiễm.",
+              "8": "Duy trì 5 lượt, gấp đôi, mỗi lượt 4 tầng, không thể bị phản chế, miễn nhiễm đồng minh +1; khi bạn chịu sát thương, DC kiểm định tập trung không tăng theo sát thương.",
+              "9": "Duy trì 6 lượt, gấp đôi, mỗi lượt 5 tầng, không thể bị phản chế, miễn nhiễm đồng minh +2, tập trung không tăng DC theo sát thương.",
+              "10": "Duy trì 6 lượt, gấp đôi, mỗi lượt 5 tầng, không thể bị phản chế, miễn nhiễm đồng minh +2, tập trung không tăng DC theo sát thương; trong thời gian [Giao Cảm], nếu số tầng [Linh Khí] thấp hơn một nửa giới hạn, cuối mỗi lượt lập tức nhận 5 tầng [Linh Khí]."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Chân Nguyên Cương Khí",
+            "类型": "特殊",
+            "描述": "Tiêu hao lượng lớn [Linh Khí] tạo thành cương khí hộ thể trên bề mặt cơ thể, nhận kháng tính với đòn tấn công phi phép thuật và gây [Uy Áp] lên kẻ địch áp sát.",
+            "特殊效果": {
+              "1": "Tiêu hao 15 tầng [Linh Khí], nhận [Chân Nguyên Cương Khí] duy trì 1 phút: bạn có kháng tính với sát thương từ đòn tấn công phi phép thuật; kẻ địch bắt đầu lượt trong 5 yard quanh bạn phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại chịu [Uy Áp] 1 lượt (kiểm định tấn công -1d4, tốc độ di chuyển giảm một nửa), thành công không bị ảnh hưởng.",
+              "2": "Tiêu hao 14 tầng, phạm vi [Uy Áp] mở rộng lên 10 yard; DC miễn nhiễm không đổi, thất bại chịu [Uy Áp], thành công không bị ảnh hưởng.",
+              "3": "Tiêu hao 14 tầng, 10 yard; mục tiêu bị [Uy Áp] không thể thực hiện phản ứng.",
+              "4": "Tiêu hao 13 tầng, 10 yard, [Uy Áp] không thể phản ứng; bạn có lợi thế ở kiểm định miễn nhiễm chống đòn tấn công tầm xa phi phép thuật.",
+              "5": "Tiêu hao 13 tầng, 15 yard, [Uy Áp] không thể phản ứng, lợi thế miễn nhiễm tầm xa.",
+              "6": "Tiêu hao 12 tầng, 15 yard; khi chống lại đòn tấn công phi phép thuật AC của bạn +2; mục tiêu bị [Uy Áp] không thể sử dụng dịch chuyển.",
+              "7": "Tiêu hao 12 tầng, 20 yard, AC +2, [Uy Áp] không thể dịch chuyển.",
+              "8": "Tiêu hao 11 tầng, 20 yard, AC +3, [Uy Áp] không thể dịch chuyển; khi kẻ địch dùng đòn tấn công phi phép thuật đánh bạn nhưng trượt sẽ bị đánh ngã.",
+              "9": "Tiêu hao 10 tầng, 20 yard, AC +3, [Uy Áp] không thể dịch chuyển, đánh trượt bị ngã; lần đầu chịu sát thương phép mỗi lượt sẽ nhận 5 điểm sinh lực tạm thời.",
+              "10": "Tiêu hao 10 tầng, 20 yard, AC +4, [Uy Áp] không thể dịch chuyển, đánh trượt bị ngã và kích hoạt đòn đánh cơ hội của bạn, sinh lực tạm thời tăng lên 10 điểm."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Linh Lục Hộ Thân",
+            "类型": "召唤",
+            "描述": "Dùng [Linh Khí] hóa thành nhiều đạo linh lục xoay quanh thân thể; linh lục có thể tự động làm suy yếu kẻ địch tấn công và cường hóa phòng ngự của bản thân.",
+            "召唤物名称": "Hộ Thân Linh Lục",
+            "特殊效果": {
+              "1": "Tiêu hao 5 tầng [Linh Khí], triệu hồi 3 lá linh lục, duy trì 1 phút. Mỗi lá linh lục tăng +1 AC cho bạn; bạn có thể dùng phản ứng tiêu hao một lá linh lục để khiến một kiểm định tấn công nhắm vào bạn chịu bất lợi, tối đa một lần mỗi lượt.",
+              "2": "Tiêu hao 5 tầng [Linh Khí], triệu hồi 4 lá linh lục, mỗi lá +1 AC; mỗi lượt tối đa hai lần, bạn có thể dùng phản ứng tiêu hao linh lục để gây bất lợi cho đòn tấn công.",
+              "3": "Tiêu hao 5 tầng [Linh Khí], triệu hồi 4 lá linh lục, AC +1/lá; mỗi lượt tối đa hai lần phản ứng bất lợi; miễn nhiễm Cảm nhận của bạn nhận +2.",
+              "4": "Tiêu hao 5 tầng [Linh Khí], triệu hồi 5 lá linh lục, AC +1/lá; mỗi lượt tối đa hai lần phản ứng bất lợi, miễn nhiễm Cảm nhận +2.",
+              "5": "Tiêu hao 5 tầng [Linh Khí], triệu hồi 5 lá linh lục; mỗi lượt tối đa ba lần phản ứng bất lợi, miễn nhiễm Cảm nhận +2, khi linh lục tồn tại bạn miễn dịch [Hoảng Sợ].",
+              "6": "Tiêu hao 5 tầng [Linh Khí], triệu hồi 6 lá linh lục; mỗi lượt tối đa ba lần phản ứng bất lợi, miễn nhiễm Cảm nhận +2, miễn dịch [Hoảng Sợ] và [Mê Hoặc].",
+              "7": "Tiêu hao 5 tầng [Linh Khí], triệu hồi 7 lá linh lục; mỗi lượt tối đa bốn lần phản ứng bất lợi, miễn nhiễm Cảm nhận +3, miễn dịch [Hoảng Sợ][Mê Hoặc]; bạn có thể dùng phản ứng tiêu hao một lá linh lục để thử phản chế một phép thuật đơn thể nhắm vào bạn, bạn phải thực hiện một kiểm định thuộc tính thi pháp đối kháng DC thi pháp của người thi triển (8 + điểm thành thạo người thi triển + trị điều chỉnh thuộc tính thi pháp), thành công thì phép thuật bị hóa giải.",
+              "8": "Tiêu hao 5 tầng [Linh Khí], triệu hồi 8 lá linh lục; mỗi lượt tối đa bốn lần phản ứng bất lợi, miễn nhiễm Cảm nhận +3, miễn dịch [Hoảng Sợ][Mê Hoặc], có thể phản chế phép thuật; mỗi khi bạn bị tấn công mà đối phương đánh trượt, kẻ tấn công chịu sát thương tinh thần bằng trị điều chỉnh Cảm nhận của bạn.",
+              "9": "Tiêu hao 5 tầng [Linh Khí], triệu hồi 9 lá linh lục; mỗi lượt tối đa năm lần phản ứng bất lợi, miễn nhiễm Cảm nhận +4, các miễn dịch trên, có thể phản chế phép thuật, đánh trượt bị phản sát thương; khi linh lục tồn tại bạn không thể bị đánh úp.",
+              "10": "Tiêu hao 5 tầng [Linh Khí], triệu hồi 10 lá linh lục; mỗi lượt tối đa năm lần phản ứng bất lợi, miễn nhiễm Cảm nhận +4, các miễn dịch trên, có thể phản chế phép thuật, đánh trượt bị phản sát thương, không thể bị đánh úp; khi sinh lực của bạn giảm xuống 0, có thể tiêu hao toàn bộ linh lục để giữ sinh lực ở mức 1 thay vì 0 (tối đa 1 lần mỗi lần triệu hồi)."
+            },
+            "阶位": "进阶"
+          }
+        ],
+        "必杀": [
+          {
+            "名称": "Tử Phủ Nguyên Anh",
+            "类型": "召唤",
+            "描述": "Dùng [Linh Khí] ngưng tụ hóa thân thứ hai — Nguyên Anh. Nguyên Anh có thể độc lập thi triển một số kỹ năng bậc thấp và gánh bớt sát thương thay bản thể.",
+            "召唤物名称": "Nguyên Anh",
+            "特殊效果": {
+              "1": "Tiêu hao 20 tầng [Linh Khí], triệu hồi Nguyên Anh có sinh lực bằng một nửa giới hạn sinh lực của bạn, AC = AC của bạn - 2. Nguyên Anh có tiên công độc lập (dùng cộng thêm tiên công của bạn) và hành động dưới sự điều khiển của bạn. Mỗi lượt Nguyên Anh có thể thi triển Thổ Nạp Dẫn Khí một lần (hiệu quả tương đương cấp độ của bạn). Khi bạn chịu sát thương, có thể dùng phản ứng chuyển một nửa sát thương sang cho Nguyên Anh.",
+              "2": "Nguyên Anh còn có thể thi triển Linh Quang Tráo (tương đương cấp độ của bạn).",
+              "3": "Nguyên Anh có thể thi triển Dẫn Khí Quy Nguyên một lần mỗi ngày (tương đương cấp độ của bạn, tiêu hao [Linh Khí] của bạn).",
+              "4": "Sinh lực của Nguyên Anh tăng lên 75% giới hạn sinh lực của bạn; giới hạn chuyển sát thương tăng lên 75%.",
+              "5": "Nguyên Anh mỗi ngày nhận một lần Thiên Nhân Giao Cảm (hiệu quả cấp 5), không tiêu hao tài nguyên của bạn.",
+              "6": "Sinh lực Nguyên Anh 90%, giới hạn chuyển sát thương 90%; Nguyên Anh có thể tiêu hao hành động để hỗ trợ đồng đội, giúp kiểm định tấn công tiếp theo của họ có lợi thế.",
+              "7": "Sinh lực Nguyên Anh bằng giới hạn tối đa của bạn, giới hạn chuyển sát thương 100%; khi Nguyên Anh bị phá hủy, bạn có thể lập tức tiêu hao 10 tầng [Linh Khí] để tái tạo Nguyên Anh (tối đa 1 lần trong cùng một lần triệu hồi)."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Chưởng Thiên Phong Ấn",
+            "类型": "特殊",
+            "描述": "Tiêu hao toàn bộ [Linh Khí] để triển khai lãnh địa phong ấn; kẻ địch trong lãnh địa liên tục chịu trạng thái [Áp Chế], còn đồng minh nhận hồi phục sinh lực tạm thời.",
+            "特殊效果": {
+              "1": "Tiêu hao toàn bộ [Linh Khí] (ít nhất 10 tầng), triển khai lãnh địa phong ấn bán kính 20 yard, duy trì 1 phút. Kẻ địch khi bước vào lãnh địa phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại sẽ rơi vào [Áp Chế] (tốc độ di chuyển giảm một nửa, không thể thực hiện phản ứng), thành công không bị ảnh hưởng, duy trì cho đến khi rời khỏi lãnh địa. Đồng minh bắt đầu lượt trong lãnh địa nhận 5 điểm sinh lực tạm thời.",
+              "2": "Sinh lực tạm thời tăng lên 8 điểm.",
+              "3": "Kiểm định tấn công của kẻ địch trong lãnh địa chịu bất lợi.",
+              "4": "Sinh lực tạm thời 10 điểm; đồng minh trong lãnh địa miễn dịch [Hoảng Sợ] và [Mê Hoặc].",
+              "5": "Đầu mỗi lượt kẻ địch trong lãnh địa phải thực hiện lại miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại chịu [Uy Áp] và cộng dồn hiệu ứng giảm một nửa tốc độ, khi giảm về 0 sẽ không thể di chuyển, thành công sẽ gỡ một tầng cộng dồn.",
+              "6": "Sinh lực tạm thời 15 điểm; mỗi lần kẻ địch miễn nhiễm thất bại sẽ chịu sát thương tinh thần bằng trị điều chỉnh Cảm nhận của bạn.",
+              "7": "Sinh lực tạm thời 20 điểm; bán kính lãnh địa mở rộng lên 30 yard; kiểm định miễn nhiễm của kẻ địch trong lãnh địa chịu bất lợi."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Ngũ Hành Tạo Hóa",
+            "类型": "特殊",
+            "description": "Dùng [Linh Khí] tái tạo ngũ hành, chọn một nguyên tố để bản thân nhận phụ ma sát thương nguyên tố và xuyên kháng tương ứng.",
+            "特殊效果": {
+              "1": "Tiêu hao 8 tầng [Linh Khí], chọn một nguyên tố (Lửa, Băng, Sét, Axit, Độc), duy trì 10 phút. Mọi đòn tấn công đều kèm thêm sát thương nguyên tố đó, sát thương cuối +10%; khi đối kháng kháng tính nguyên tố đó, kiểm định miễn nhiễm của mục tiêu -2.",
+              "2": "Sát thương cuối +15%, miễn nhiễm mục tiêu -3.",
+              "3": "Sát thương cuối +15%, miễn nhiễm -3; bạn bỏ qua kháng tính của mục tiêu đối với nguyên tố đó.",
+              "4": "Sát thương cuối +20%, miễn nhiễm -4; bạn coi miễn dịch nguyên tố đó là kháng tính, và coi kháng tính là không có kháng tính.",
+              "5": "Sát thương cuối +25%, miễn nhiễm -4, xuyên miễn dịch.",
+              "6": "Sát thương cuối +30%, miễn nhiễm -5, xuyên miễn dịch.",
+              "7": "Sát thương cuối +35%, miễn nhiễm -5, xuyên miễn dịch; đòn tấn công của bạn gây thêm trạng thái bất lợi nguyên tố tương ứng (như Lửa: thiêu đốt 1 lượt, Băng: tốc độ di chuyển giảm một nửa 1 lượt)."
+            },
+            "阶位": "必杀"
+          }
+        ],
+        "奥义": [
+          {
+            "名称": "Độ Kiếp Chân Ý",
+            "类型": "特殊",
+            "描述": "Dẫn sức mạnh thiên kiếp rót vào thân thể, tức khắc nhận lượng lớn tầng [Linh Khí], nhưng mỗi lượt chịu sát thương sét.",
+            "特殊效果": {
+              "1": "Lập tức nhận 30 tầng [Linh Khí], sau đó cuối mỗi lượt chịu 2d10 sát thương sét, duy trì 3 lượt (có thể chủ động kết thúc).",
+              "2": "Nhận 35 tầng [Linh Khí], mỗi lượt 2d10 sát thương sét, duy trì 3 lượt.",
+              "3": "Nhận 40 tầng [Linh Khí], sát thương sét giảm còn 2d8, duy trì 3 lượt.",
+              "4": "Nhận 45 tầng [Linh Khí], sát thương 2d8, duy trì 4 lượt, đồng thời trong thời gian duy trì bạn nhận kháng sét.",
+              "5": "Nhận 50 tầng [Linh Khí], sát thương giảm còn 1d8, duy trì 4 lượt, kháng sét; khi trạng thái kết thúc bùng nổ bán kính 15 yard lấy bạn làm tâm, kẻ địch trong phạm vi miễn nhiễm Nhanh nhẹn thất bại sẽ bị đánh ngã."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Đại Đạo Luân Âm",
+            "类型": "特殊",
+            "描述": "Miệng tụng chân ngôn đại đạo, toàn bộ đồng minh xung quanh nhận lợi thế kiểm định toàn thuộc tính và giải trừ hiệu ứng hoảng sợ cùng mê hoặc.",
+            "特殊效果": {
+              "1": "Tiêu hao 10 tầng [Linh Khí], toàn bộ đồng minh trong 30 yard nhận lợi thế ở kiểm định tấn công, kiểm định thuộc tính và kiểm định miễn nhiễm, duy trì 1 phút; lập tức giải trừ trạng thái [Hoảng Sợ] và [Mê Hoặc] cho đồng minh.",
+              "2": "Đồng thời giải trừ trạng thái [Tê Liệt] và [Chấn Nhiếp].",
+              "3": "Đồng minh chịu ảnh hưởng nhận thêm cộng thêm +2 AC.",
+              "4": "Giải trừ mọi trạng thái khống chế tinh thần, đồng thời giúp đồng minh miễn dịch [Hoảng Sợ] và [Mê Hoặc] trong thời gian duy trì.",
+              "5": "Lợi thế kiểm định toàn thuộc tính chuyển thành lợi thế mọi kiểm định d20; mỗi lượt lần đầu đồng minh kiểm định thất bại có thể tung lại một lần."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Tiên Thiên Nhất Khí",
+            "类型": "召唤",
+            "描述": "Tách tiên thiên chân khí trong cơ thể hóa thành khối khí thực thể; khối khí tự động truy kích kẻ địch, gây sát thương và hấp thụ [Linh Khí].",
+            "召唤物名称": "Tiên Thiên Khí Đoàn",
+            "特殊效果": {
+              "1": "Triệu hồi một Tiên Thiên Khí Đoàn, duy trì 1 phút. Khí đoàn có tiên công độc lập (dùng cộng thêm tiên công của bạn) và hành động dưới sự điều khiển của bạn. Mỗi lượt khí đoàn có thể di chuyển 30 yard và chạm vào kẻ địch, gây 2d10 + trị điều chỉnh Cảm nhận của bạn sát thương tinh thần và hồi cho bạn 3 tầng [Linh Khí]; mục tiêu bị chạm phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại nhận [Khí Trệ] 1 lượt (tốc độ di chuyển giảm một nửa, kiểm định tấn công -2), thành công không bị ảnh hưởng.",
+              "2": "Sát thương tăng lên 2d12 + trị điều chỉnh Cảm nhận, hồi 4 tầng [Linh Khí]; [Khí Trệ] khiến mục tiêu không thể sử dụng dịch chuyển.",
+              "3": "Sát thương tăng lên 3d8 + trị điều chỉnh Cảm nhận, hồi 5 tầng [Linh Khí]; tốc độ di chuyển khí đoàn tăng lên 40 yard; [Khí Trệ] đồng thời khiến kiểm định miễn nhiễm của mục tiêu -1d4.",
+              "4": "Sát thương tăng lên 3d10 + trị điều chỉnh Cảm nhận, hồi 5 tầng [Linh Khí]; mỗi lượt khí đoàn có thể chạm tối đa 2 mục tiêu.",
+              "5": "Sát thương tăng lên 4d8 + trị điều chỉnh Cảm nhận, hồi 6 tầng [Linh Khí]; khi chạm vào kẻ địch đang chịu [Khí Trệ], kỹ năng tiêu hao [Linh Khí] tiếp theo của bạn giảm 5 tầng cần thiết (tối thiểu 1 tầng)."
+            },
+            "阶位": "奥义"
+          }
+        ],
+        "觉醒一": [
+          {
+            "名称": "Pháp Thiên Tượng Địa",
+            "类型": "特殊",
+            "阶位": "觉醒一",
+            "描述": "Tạm thời hiển hiện pháp tướng Pháp Thiên Tượng Địa, hình thể phóng lớn, tăng cường miễn nhiễm Sức mạnh và Thể chất, tiêu hao [Linh Khí] giảm một nửa.",
+            "特殊效果": {
+              "1": "Hình thể biến thành cỡ Lớn, duy trì 1 phút. Miễn nhiễm Sức mạnh và miễn nhiễm Thể chất có lợi thế, toàn bộ kỹ năng tiêu hao [Linh Khí] giảm một nửa số tầng cần thiết (làm tròn xuống); tầm với tấn công cận chiến +5 yard.",
+              "2": "Thời gian duy trì kéo dài lên 10 phút; lợi thế miễn nhiễm chuyển thành cộng thêm +4, đồng thời kiểm định thuộc tính Sức mạnh nhận +4.",
+              "3": "Thời gian duy trì 1 giờ; kiểm định và miễn nhiễm Sức mạnh +6, miễn nhiễm Thể chất +4; miễn dịch [Làm Chậm] và [Trói Buộc], tiêu hao [Linh Khí] giảm một nửa; kẻ địch trong 30 yard chịu bất lợi khi kiểm định tấn công nhắm vào bạn và đồng minh."
+            }
+          }
+        ],
+        "觉醒二": [
+          {
+            "名称": "Đạo Pháp Tự Nhiên",
+            "类型": "特殊",
+            "阶位": "觉醒二",
+            "描述": "Tâm hợp với đạo, mọi cử chỉ đều thuận theo lẽ tự nhiên; khi vận dụng linh khí có thể nhận phản hồi và gây nhiễu loạn kẻ địch.",
+            "特殊效果": {
+              "1": "Vào trạng thái [Đạo Pháp Tự Nhiên], duy trì 1 phút. Mỗi khi bạn tiêu hao [Linh Khí] dùng kỹ năng, tung d20, nếu kết quả ≥ 15 sẽ hoàn trả một nửa số tầng đã tiêu hao (làm tròn xuống); sau khi đòn tấn công của bạn đánh trúng, kiểm định tấn công hoặc kiểm định thuộc tính tiếp theo của mục tiêu (do bạn chọn) chịu bất lợi trong 1 lượt.",
+              "2": "Ngưỡng hoàn trả d20 giảm xuống 12; sau khi đòn tấn công của bạn đánh trúng, kiểm định tập trung của mục tiêu trong 1 lượt chịu bất lợi, đồng thời kiểm định tấn công và kiểm định sát thương tiếp theo của nó cũng chịu bất lợi."
+            }
+          }
+        ],
+        "觉醒三": [
+          {
+            "名称": "Dĩ Thân Hợp Đạo",
+            "类型": "特殊",
+            "阶位": "觉醒三",
+            "描述": "Hòa hợp cùng đại đạo, hóa thành chính pháp tắc, nhận hiệu ứng gần như vô địch, kéo dài toàn bộ hiệu ứng có lợi nhưng sau khi dùng cần nghỉ dài để hồi phục.",
+            "特殊效果": {
+              "1": "Bạn hợp nhất cùng đại đạo trong 2 lượt. Trong thời gian này miễn dịch mọi sát thương và trạng thái bất lợi, thời gian duy trì của toàn bộ hiệu ứng có lợi hiện tại kéo dài gấp 3 lần (không tính kỹ năng này), số tầng [Linh Khí] của bạn lập tức hồi đầy tới giới hạn. Sau khi sử dụng phải hoàn thành một lần nghỉ dài mới có thể dùng lại kỹ năng này."
+            }
+          }
+        ]
+      },
+      "skillTreeForClass": "Tu Tiên Giả",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "Vui lòng dựa theo phần đánh giá xây dựng dưới đây để tối ưu cục bộ cây kỹ năng hiện có. Giữ nguyên định vị nghề nghiệp, bản sắc cốt lõi, điểm sáng sẵn có và toàn bộ các kỹ năng không bị góp ý nêu tên; chỉ sửa những kỹ năng thực sự cần điều chỉnh, không thiết kế lại toàn bộ cây kỹ năng, không gượng ép thêm vòng lặp tài nguyên, cái giá phụ hay chức năng đội nhóm.\n\n[Nhân vật & Nghề nghiệp]\nTu Tiên Giả / Tu Tiên Giả / Lv.10\n\n[Đánh giá tổng thể]\nChủ đề tu tiên rõ nét, vòng tuần hoàn linh khí mượt mà, một số câu chữ hiệu ứng cần làm rõ thêm.\n\n[Phản hồi 5 chiều]\n- Quy tắc & Chỉ số (19/25): Kết toán khá rõ ràng, DC và miễn nhiễm đầy đủ; 'bỏ qua AC cộng thêm' của Thần Thức Điểm Hóa và trạng thái bất lợi nguyên tố Ngũ Hành chưa ghi miễn nhiễm cần bổ sung.\n- Ranh giới & Khắc chế (13/15): Tiêu hao linh khí và giới hạn nghỉ dài hợp lý, trạng thái vô địch có hồi chiêu rõ ràng; phản chế và không thể giải trừ đều nằm đúng bậc.\n- Lối chơi & Liên kết (17/20): Vòng lặp nhận linh khí -> tiêu hao -> triệu hồi, hồi máu, phụ ma rõ ràng; Nguyên Anh, Linh Lục, Khí Đoàn mang lại chiến thuật đa dạng.\n- Tự sự & Nhập vai (17/20): Chuyển thế thức tỉnh, đặt tên cảnh giới và hình ảnh kỹ năng rất mạnh; móc câu như Lữ Khách Dị Giới làm nổi bật thân phận tu tiên.\n- Tăng trưởng & Định vị (18/20): Bậc thang trưởng thành từ Thổ Nạp nhập cảnh đến Hợp Đạo phân minh; sát thương xuyên miễn dịch bậc Tuyệt sát hơi nhẹ tay nhưng vẫn trong bậc hợp lý.\n\n[Trừ điểm bổ sung]\n- Không có điểm trừ bổ sung\n\n[Bắt buộc giữ lại]\n- Vòng tuần hoàn linh khí thống nhất, phản hồi nhận và tiêu hao rõ ràng\n- Vật triệu hồi phong phú, Nguyên Anh gánh sát thương và thi pháp nổi bật\n- Cảnh giới tu tiên khớp với bậc kỹ năng, giàu tính hình ảnh\n\n[Cần xử lý]\n- Cụm \"bỏ qua AC cộng thêm\" giai đoạn cuối của Thần Thức Điểm Hóa chưa rõ nghĩa, dễ gây tranh cãi quy tắc\n\n[Hướng chỉnh sửa]\n1. Làm rõ \"bỏ qua AC cộng thêm\" của Thần Thức Điểm Hóa là bỏ qua thêm một phần AC cụ thể hoặc đổi thành lợi thế tấn công, tránh trúng tuyệt đối.",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [],
+      "customTraits": [
+        {
+          "name": "Tiên Phàm Chi Biệt",
+          "effect": "Thuận là phàm, nghịch là tiên. Việc càng khó khăn, bạn càng có thể vượt qua nó. Mọi kiểm định đều nhận cộng thêm (dc/5), làm tròn lên. Khi dc > 20, kiểm định có lợi thế."
+        }
+      ],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Tu Tiên Giả Chuyển Thế",
+        "desc": "Kiếp trước bạn là một Tu Tiên Giả, sau khi chết chuyển sinh tới thế giới này. Cho đến cách đây không lâu bạn vẫn chỉ là một học sinh lớp 12 bình thường, nhưng ngay vài ngày trước, bạn đã thức tỉnh thành công túc thế trí tuệ và nhớ lại ký ức kiếp trước.",
+        "cardExpanded": true,
+        "tierIndex": 0
+      },
+      "starterShopSelection": [],
+      "selectedWorldview": "dragon",
+      "selectedOpening": "dragon_custom",
+      "customOpeningText": "Hôm nay, bạn vẫn lên lớp ở trường như mọi khi. Tan học về nhà, bạn ngồi xếp bằng trên giường thổ nạp dẫn khí, tiến vào trạng thái thiên nhân giao cảm. Ý thức của bạn bay lên độ cao vô tận, tiến vào bí cảnh Thiên Đạo (thử thách, không xuất hiện nhân vật minh họa), chuẩn bị Nhập Đạo (thức tỉnh đạo lộ, chọn hướng đạo lộ)",
+      "selectedCombatValueMode": "new",
+      "selectedDifficulty": "hard",
+      "customRace": {
+        "enabled": true,
+        "name": "Học Sinh Cao Trung (Tu Sĩ Chuyển Thế)",
+        "trait1": {
+          "name": "Tiên Đạo Chuyển Thế",
+          "detail": "Đạo lộ, thử thách, mọi năng lực liên quan (như yếu tố, năng lực đạo lộ...) cùng các vật phẩm chế tạo ra (như giả kim, rèn đúc...) đều sẽ mang phong cách \"Trung Hoa cổ đại\" và \"tu tiên hóa\". Tầng bậc đạo lộ từ thấp đến cao tương ứng: Nhập Đạo, Trúc Cơ, Kim Đan, Nguyên Anh, Hóa Thần, Phản Hư, Hợp Thể, Độ Kiếp, Đại Thừa, Phi Thăng (không cần sửa bảng chỉ số thực tế). Định dạng đặt tên khi chọn đạo lộ đổi thành \"XXY Đạo\": XX là phân loại nhỏ gồm hai chữ Hán-Việt; Y là đại loại như \"Tiên\", \"Ma\", \"Yêu\", \"Cổ\", \"Phù\"... gồm một chữ. Đại loại giữa các hướng đạo lộ khác nhau tuyệt đối không được trùng lặp, định dạng tên đạo lộ phải chính xác.",
+          "negative": false
+        },
+        "trait2": {
+          "name": "Đốn Ngộ",
+          "detail": "Giá trị kiểm định cuối cùng của Trí lực và Cảm nhận × 2. Kiểm định Trí lực và Cảm nhận có lợi thế. Khi bạn thử lĩnh ngộ kỹ năng, nếu đại thành công sẽ tính là [Đốn Ngộ], phẩm chất kỹ năng +1. Mỗi lần mở đạo lộ và tiến giai, bạn đều giao cảm với trời đất để lĩnh ngộ 1 kỹ năng tài nguyên liên quan đến đạo lộ. Các kỹ năng này khi phát động đều cần tiêu hao một số tầng [Linh Khí] nhất định. Phẩm chất kỹ năng tùy theo tầng bậc đạo lộ: bậc 1-2 cấp Hiếm, bậc 3-4 cấp Xuất sắc, bậc 5-6 cấp Truyền thuyết, bậc 7-8 cấp Sử thi, bậc 9-10 cấp Thần thoại.",
+          "negative": false
+        }
+      },
+      "buildReview": {
+        "version": 11,
+        "result": {
+          "Tổng điểm": 84,
+          "Điểm cơ sở": 84,
+          "Điểm trừ bổ sung": {
+            "Diễn giải dài và dư thừa": {
+              "Điểm trừ": 0,
+              "Thuyết minh": "Vai trò kỹ năng phân minh, linh khí là tài nguyên duy nhất, không có cơ chế trùng lặp hay gánh nặng theo dõi nghiêm trọng."
+            },
+            "Lạm cường và vượt cấp": {
+              "Điểm trừ": 0,
+              "Thuyết minh": "Không thấy lỗ hổng hệ thống như kích hoạt vô hạn, kết liễu không miễn nhiễm hay vô địch vĩnh viễn; hiệu ứng bậc cao phù hợp quy mô cuối game."
+            },
+            "Tổng điểm trừ": 0
+          },
+          "Kết luận": "Tuần hoàn linh khí, chuẩn mực tu tiên",
+          "Đánh giá một câu": "Chủ đề tu tiên rõ nét, vòng tuần hoàn linh khí mượt mà, một số câu chữ hiệu ứng cần làm rõ thêm.",
+          "Chấm điểm theo chiều": {
+            "Quy tắc và chỉ số": {
+              "Điểm": 19,
+              "Tối đa": 25,
+              "Thuyết minh": "Kết toán khá rõ ràng, DC và miễn nhiễm đầy đủ; 'bỏ qua AC cộng thêm' của Thần Thức Điểm Hóa và trạng thái bất lợi nguyên tố Ngũ Hành chưa ghi miễn nhiễm cần bổ sung."
+            },
+            "Ranh giới và phản chế": {
+              "Điểm": 13,
+              "Tối đa": 15,
+              "Thuyết minh": "Tiêu hao linh khí và giới hạn nghỉ dài hợp lý, trạng thái vô địch có hồi chiêu rõ ràng; phản chế và không thể giải trừ đều nằm đúng bậc."
+            },
+            "Lối chơi và liên động": {
+              "Điểm": 17,
+              "Tối đa": 20,
+              "Thuyết minh": "Vòng lặp nhận linh khí -> tiêu hao -> triệu hồi, hồi máu, phụ ma rõ ràng; Nguyên Anh, Linh Lục, Khí Đoàn mang lại chiến thuật đa dạng."
+            },
+            "Tự sự và nhập vai": {
+              "Điểm": 17,
+              "Tối đa": 20,
+              "Thuyết minh": "Chuyển thế thức tỉnh, đặt tên cảnh giới và hình ảnh kỹ năng rất mạnh; móc câu như Lữ Khách Dị Giới làm nổi bật thân phận tu tiên."
+            },
+            "Trưởng thành và định vị": {
+              "Điểm": 18,
+              "Tối đa": 20,
+              "Thuyết minh": "Bậc thang trưởng thành từ Thổ Nạp nhập cảnh đến Hợp Đạo phân minh; sát thương xuyên miễn dịch bậc Tuyệt sát hơi nhẹ tay nhưng vẫn trong bậc hợp lý."
+            }
+          },
+          "Nhận xét": "Bộ xây dựng tu tiên này lấy Linh Khí làm tài nguyên thống nhất, có đường cong tăng trưởng trọn vẹn từ Thổ Nạp Dẫn Khí đến Dĩ Thân Hợp Đạo; các vật triệu hồi như Nguyên Anh, Linh Lục, Khí Đoàn mang lại lựa chọn chiến thuật phong phú, mạch tự sự tu tiên xuyên suốt, vòng lặp nhận và tiêu hao linh khí gọn gàng mạnh mẽ. Khuyết điểm chính hiện tập trung ở mô tả vài kỹ năng: cụm \"bỏ qua AC cộng thêm\" giai đoạn cao của Thần Thức Điểm Hóa chưa rõ nghĩa, còn trạng thái bất lợi nguyên tố của Ngũ Hành Tạo Hóa thiếu miễn nhiễm, dễ gây tranh cãi khi chơi thực tế. Ngoài ra phần tăng sát thương cuối thường trực khá cao ở bậc Tuyệt sát nên đặt thêm điều kiện để khớp hơn với định vị bùng nổ theo bậc. Tổng thể không có vượt cấp nghiêm trọng hay dư thừa, phong cách nhất quán, lối chơi tập trung, là hình mẫu Tu Tiên Giả ổn định và tinh chỉnh tốt, tổng điểm 84.",
+          "Điểm sáng": [
+            "Vòng tuần hoàn linh khí thống nhất, phản hồi nhận và tiêu hao rõ ràng",
+            "Vật triệu hồi phong phú, Nguyên Anh gánh sát thương và thi pháp nổi bật",
+            "Cảnh giới tu tiên khớp với bậc kỹ năng, giàu tính hình ảnh"
+          ],
+          "Rủi ro": [
+            "Cụm \"bỏ qua AC cộng thêm\" giai đoạn cuối của Thần Thức Điểm Hóa chưa rõ nghĩa, dễ gây tranh cãi quy tắc",
+            "Trạng thái bất lợi nguyên tố của Ngũ Hành Tạo Hóa chưa đặt miễn nhiễm, có rủi ro tự động gắn khống chế",
+            "Cộng +35% sát thương cuối thường trực ở bậc Tuyệt sát hơi dồi dào, có thể làm kỳ vọng sát thương đều quá cao"
+          ],
+          "Hướng đề xuất": [
+            "Làm rõ \"bỏ qua AC cộng thêm\" của Thần Thức Điểm Hóa là bỏ qua thêm một phần AC cụ thể hoặc đổi thành lợi thế tấn công, tránh trúng tuyệt đối.",
+            "Thêm miễn nhiễm Thể chất/Nhanh nhẹn cho trạng thái bất lợi nguyên tố (thiêu đốt, đóng băng...) của Ngũ Hành Tạo Hóa, chỉ có hiệu lực khi thất bại.",
+            "Đổi phần tăng sát thương cuối tỷ lệ cao của Ngũ Hành Tạo Hóa sang tiêu hao nhiều linh khí hơn hoặc bùng nổ có giới hạn để khớp hơn với bậc Tuyệt sát."
+          ]
+        },
+        "fingerprint": "{\"rubricVersion\":11,\"level\":10,\"worldview\":\"dragon\",\"race\":\"__custom__\",\"customRace\":{\"enabled\":true,\"name\":\"Tu Tiên Giả\",\"trait1\":{\"name\":\"Tiên Đạo Chuyển Thế\",\"detail\":\"你的灵魂来自一方未知的修仙世界，所有获得道途相关能力(例如要素，道途能力等)以及制造的物品(例如炼金、锻造等)都会变得“修仙风格化”。道途阶层由低至高对应为：入道、筑基、金丹、元婴、化神、返虚、合体、渡劫、大乘、飞升(不用实际更改面版)。道途选择的命名风格改为[xxy道]：xx是“无情”“合欢”“五行”等元素，y是“仙”“魔”“剑”“符”等大类。\",\"negative\":false},\"trait2\":{\"name\":\"Đốn Ngộ\",\"detail\":\"智力和感知检定值×2。智力和感知检定获得优势。当你尝试领悟技能时，若是大成功则视作[顿悟]，技能品质+1。你每次道途进阶都会与天地交感，领悟1个道途相关的资源技能。技能品质视乎道途阶层，1-2阶稀有级、3-4阶卓越级、5-6阶传说级、7-8阶史诗级、9-10阶神话级。\",\"negative\":false}},\"identity\":\"__custom__\",\"customIdentity\":{\"enabled\":true,\"name\":\"Tu Tiên Giả Chuyển Thế\",\"desc\":\"你前世是一名修仙者，死后转生到这个世界。就在几天前，你成功觉醒宿世智慧，想起前世记忆。\",\"cardExpanded\":true,\"tierIndex\":0},\"className\":\"Tu Tiên Giả\",\"classSettings\":[\"Nghề tùy chỉnh\",\"Tu Tiên Giả\",\"Dạng hỗn hợp\",\"\",\"Cây kỹ năng chủ yếu tập trung nhận tự cường hóa và tài nguyên cốt lõi của nghề nghiệp [Linh Khí], còn sát thương chủ yếu dựa vào kỹ năng tài nguyên do bản thân tự lĩnh ngộ.\",\"请根据以下构筑评议局部优化现有技能树。保留职业定位、核心幻想、已有亮点以及所有未被意见点名的技能；只修改确实需要调整的技能，不要重新设计整棵技能树，不要强行添加资源循环、额外代价或团队功能。\\n\\n【角色与职业】\\n修仙者 / 修仙者 / Lv.10\\n\\n【总体评价】\\n灵气循环分明，攻防辅召多元一体，修仙叙事与战术联动和谐统一。\\n\\n【五维反馈】\\n- 规则与数值（21/25）：各技能数值结算清晰，控制效果DC定义完整，治疗/护盾比例、最终伤害加成均符合系统基准，未违反硬规则。\\n- 边界与反制（13/15）：灵气消耗、次数限制、反应消耗与长休冷却设定合理，致盲、反制均已配备对抗检定，仅少数高阶绝对边界需注意长期战影响。\\n- 玩法与联动（17/20）：灵气获取→强化→消耗循环鲜明，护盾、治疗、召唤、领域、附魔等提供多元战术选择，技能衔接流畅，体验集中且不缺深度。\\n- 叙事与扮演（17/20）：修仙转世、境界命名与技能画面感极强，种族特质和异界来客提供充足剧情钩子，职业幻想贯穿始终。\\n- 成长与定位（19/20）：阶位分配严谨，从吐纳入境到以身合道逐级兑现修仙主题，无越级或成长倒退，后期神话尺度符合终局预期。\\n\\n【额外扣分】\\n- 无额外扣分\\n\\n【必须保留】\\n- 灵气统一资源贯穿全期，循环简明\\n- 元婴、炁团、灵箓多召唤物战术丰富\\n- 修仙境界与阶位同步，画面感强\\n\\n【需要处理】\\n- 反制法术DC公式需与DM统一协商平衡\\n\\n【修改方向】\\n1. 反制法术检定DC可明确为施法属性对抗，避免与被动DC混用产生歧义。\\n2. 召唤物行动细则可补充独立先攻与操控规则，保持回合流畅度。\"],\"traits\":[{\"name\":\"Lữ Khách Dị Giới\",\"cost\":10,\"category\":\"easter_egg\",\"type\":\"origin\",\"icon\":\"ri-global-line\",\"desc\":\"你来自另一个世界。\",\"effect\":\"对本世界常识检定劣势，但拥有[异界知识]：可尝试用智力检定解决本世界无解的问题。开局额外附赠一件异界遗物。\",\"flavor\":\"「这个世界的规则...和我知道的不太一样。」\"}],\"customTraits\":[{\"name\":\"Tiên Phàm Chi Biệt\",\"effect\":\"Thuận là phàm, nghịch là tiên. Việc càng khó khăn, bạn càng có thể vượt qua nó. Mọi kiểm định đều nhận cộng thêm (dc/5), làm tròn lên. Khi dc > 20, kiểm định có lợi thế.\"}],\"customExpertise\":[],\"skillTree\":{\"基础\":[{\"名称\":\"Thổ Nạp Dẫn Khí\",\"类型\":\"Đặc biệt\",\"描述\":\"Vận chuyển nội tức, giao cảm linh khí trời đất, mỗi lượt nhận thêm nhiều tầng [Linh Khí].\",\"特殊效果\":{\"1\":\"Sau khi sử dụng lập tức nhận 1 tầng [Linh Khí], vào trạng thái [Thổ Nạp] duy trì 2 lượt: đầu mỗi lượt nhận thêm 1 tầng [Linh Khí].\",\"2\":\"Sau khi sử dụng lập tức nhận 1 tầng [Linh Khí], [Thổ Nạp] duy trì 2 lượt: đầu mỗi lượt nhận thêm 2 tầng [Linh Khí].\",\"3\":\"Sau khi sử dụng lập tức nhận 2 tầng [Linh Khí], [Thổ Nạp] duy trì 2 lượt: đầu mỗi lượt nhận thêm 2 tầng [Linh Khí].\",\"4\":\"Sau khi sử dụng lập tức nhận 2 tầng [Linh Khí], [Thổ Nạp] duy trì 3 lượt: đầu mỗi lượt nhận thêm 2 tầng [Linh Khí].\",\"5\":\"Sau khi sử dụng lập tức nhận 2 tầng [Linh Khí], [Thổ Nạp] duy trì 3 lượt: đầu mỗi lượt nhận thêm 3 tầng [Linh Khí].\",\"6\":\"Sau khi sử dụng lập tức nhận 3 tầng [Linh Khí], [Thổ Nạp] duy trì 3 lượt: đầu mỗi lượt nhận thêm 3 tầng [Linh Khí].\",\"7\":\"Sau khi sử dụng lập tức nhận 3 tầng [Linh Khí], [Thổ Nạp] duy trì 4 lượt: đầu mỗi lượt nhận thêm 3 tầng [Linh Khí].\",\"8\":\"Sau khi sử dụng lập tức nhận 3 tầng [Linh Khí], [Thổ Nạp] duy trì 4 lượt: đầu mỗi lượt nhận thêm 4 tầng [Linh Khí].\",\"9\":\"Sau khi sử dụng lập tức nhận 4 tầng [Linh Khí], [Thổ Nạp] duy trì 4 lượt: đầu mỗi lượt nhận thêm 4 tầng [Linh Khí].\",\"10\":\"Sau khi sử dụng lập tức nhận 4 tầng [Linh Khí], [Thổ Nạp] duy trì 5 lượt: đầu mỗi lượt nhận thêm 4 tầng [Linh Khí].\",\"11\":\"Sau khi sử dụng lập tức nhận 4 tầng [Linh Khí], [Thổ Nạp] duy trì 5 lượt: đầu mỗi lượt nhận thêm 5 tầng [Linh Khí].\",\"12\":\"Sau khi sử dụng lập tức nhận 5 tầng [Linh Khí], [Thổ Nạp] duy trì 5 lượt: đầu mỗi lượt nhận thêm 5 tầng [Linh Khí].\",\"13\":\"Sau khi sử dụng lập tức nhận 5 tầng [Linh Khí], [Thổ Nạp] duy trì 6 lượt: đầu mỗi lượt nhận thêm 5 tầng [Linh Khí].\",\"14\":\"Sau khi sử dụng lập tức nhận 5 tầng [Linh Khí], [Thổ Nạp] duy trì 6 lượt: đầu mỗi lượt nhận thêm 6 tầng [Linh Khí].\",\"15\":\"Sau khi sử dụng lập tức nhận 6 tầng [Linh Khí], [Thổ Nạp] duy trì 6 lượt: đầu mỗi lượt nhận thêm 6 tầng [Linh Khí].\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Linh Quang Tráo\",\"类型\":\"Đặc biệt\",\"描述\":\"Tiêu hao [Linh Khí] dệt nên linh quang hộ thể, tạo khiên hấp thụ sát thương cho bản thân hoặc một đồng minh.\",\"特殊效果\":{\"1\":\"Tiêu hao 3 tầng [Linh Khí], tạo khiên cho một đồng minh hấp thụ lượng sát thương bằng 3% giới hạn sinh lực của họ, duy trì 1 phút.\",\"2\":\"Tiêu hao 3 tầng [Linh Khí], lượng hấp thụ của khiên tăng lên 4% giới hạn sinh lực, duy trì 1 phút.\",\"3\":\"Tiêu hao 3 tầng [Linh Khí], khiên 4%; khi khiên tồn tại mục tiêu nhận cộng thêm +1 AC.\",\"4\":\"Tiêu hao 4 tầng [Linh Khí], khiên 5%, AC +1.\",\"5\":\"Tiêu hao 4 tầng [Linh Khí], khiên 5%, AC +2.\",\"6\":\"Tiêu hao 4 tầng [Linh Khí], khiên 6%, AC +2; khi khiên tồn tại mục tiêu có lợi thế ở kiểm định miễn nhiễm chống phép thuật.\",\"7\":\"Tiêu hao 5 tầng [Linh Khí], khiên 6%, AC +2, lợi thế miễn nhiễm phép thuật.\",\"8\":\"Tiêu hao 5 tầng [Linh Khí], khiên 7%, AC +2, lợi thế miễn nhiễm phép thuật.\",\"9\":\"Tiêu hao 5 tầng [Linh Khí], khiên 7%, AC +3, lợi thế miễn nhiễm phép thuật.\",\"10\":\"Tiêu hao 6 tầng [Linh Khí], khiên 8%, AC +3, lợi thế miễn nhiễm phép thuật; khi khiên bị đánh vỡ, kẻ tấn công phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại bị mù 1 lượt, thành công không bị ảnh hưởng.\",\"11\":\"Tiêu hao 6 tầng [Linh Khí], khiên 8%, AC +3, lợi thế miễn nhiễm phép thuật; khi khiên vỡ kích hoạt miễn nhiễm mù.\",\"12\":\"Tiêu hao 6 tầng [Linh Khí], khiên 9%, AC +3, lợi thế miễn nhiễm phép thuật; khi khiên vỡ kích hoạt miễn nhiễm mù; khi thi triển gỡ thêm một trạng thái bất lợi trên mục tiêu.\",\"13\":\"Tiêu hao 7 tầng [Linh Khí], khiên 9%, AC +4, lợi thế miễn nhiễm phép thuật; khi khiên vỡ kích hoạt miễn nhiễm mù, gỡ một trạng thái bất lợi.\",\"14\":\"Tiêu hao 7 tầng [Linh Khí], khiên 10%, AC +4, lợi thế miễn nhiễm phép thuật; khi khiên vỡ kích hoạt miễn nhiễm mù, gỡ một trạng thái bất lợi; khi khiên tồn tại mục tiêu miễn dịch [Hoảng Sợ].\",\"15\":\"Tiêu hao 8 tầng [Linh Khí], khiên 10%, AC +4, lợi thế miễn nhiễm phép thuật; khi khiên vỡ kích hoạt miễn nhiễm mù, gỡ một trạng thái bất lợi, miễn dịch [Hoảng Sợ]; khiên này không thể bị giải trừ hay xóa bỏ.\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Thần Thức Điểm Hóa\",\"类型\":\"Đặc biệt\",\"描述\":\"Ngưng tụ một tia [Linh Khí] thành ấn ký linh thức, nhận lợi thế ở đòn tấn công tiếp theo và gắn dấu ấn [Linh Vận].\",\"特殊效果\":{\"1\":\"Tiêu hao 2 tầng [Linh Khí], kiểm định tấn công tiếp theo của bạn có lợi thế; sau khi đánh trúng gắn dấu ấn [Linh Vận], duy trì 1 phút. Mỗi lượt lần đầu bất kỳ đồng minh nào đánh trúng mục tiêu mang [Linh Vận] sẽ hồi cho bạn 1 tầng [Linh Khí].\",\"2\":\"Tiêu hao 2 tầng [Linh Khí], đòn đánh có lợi thế gắn [Linh Vận]; đồng minh đánh trúng hồi 2 tầng [Linh Khí].\",\"3\":\"Tiêu hao 2 tầng [Linh Khí], hồi 2 tầng; mục tiêu mang [Linh Vận] chịu bất lợi khi thực hiện miễn nhiễm Nhanh nhẹn.\",\"4\":\"Tiêu hao 1 tầng [Linh Khí], hồi 2 tầng, bất lợi miễn nhiễm Nhanh nhẹn.\",\"5\":\"Tiêu hao 1 tầng [Linh Khí], hồi 3 tầng, bất lợi miễn nhiễm Nhanh nhẹn.\",\"6\":\"Tiêu hao 1 tầng [Linh Khí], hồi 3 tầng; mục tiêu mang [Linh Vận] chịu phạt -1d4 cho mọi kiểm định miễn nhiễm.\",\"7\":\"Tiêu hao 1 tầng [Linh Khí], hồi 3 tầng, miễn nhiễm -1d4; [Linh Vận] không thể bị giải trừ hay gỡ bỏ.\",\"8\":\"Tiêu hao 1 tầng [Linh Khí], hồi 4 tầng, miễn nhiễm -1d4, không thể gỡ bỏ.\",\"9\":\"Tiêu hao 1 tầng [Linh Khí], hồi 4 tầng, miễn nhiễm -1d6, không thể gỡ bỏ.\",\"10\":\"Không tiêu hao [Linh Khí], hồi 4 tầng, miễn nhiễm -1d6.\",\"11\":\"Không tiêu hao [Linh Khí], hồi 5 tầng, miễn nhiễm -1d6.\",\"12\":\"Không tiêu hao [Linh Khí], hồi 5 tầng, miễn nhiễm -1d6; khi [Linh Vận] kết thúc, mục tiêu phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại sẽ rơi vào [Hoang Mang] 1 lượt, thành công không bị ảnh hưởng.\",\"13\":\"Không tiêu hao [Linh Khí], hồi 5 tầng, miễn nhiễm -1d6; khi [Linh Vận] kết thúc, mục tiêu miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận) thất bại sẽ bị [Chấn Nhiếp] 1 lượt, thành công không bị ảnh hưởng.\",\"14\":\"不消耗[灵气]，回复5层，感知豁免失败[震慑]1回合，无视AC加值；成功则无额外效果。\",\"15\":\"不消耗[灵气]，回复5层，感知豁免失败[震慑]1回合，无视AC加值；目标死亡时[灵韵]传播至5码内一个随机敌人。\"},\"阶位\":\"Cơ bản\"}],\"转职\":[{\"名称\":\"Căn Bản Công Pháp\",\"类型\":\"Đặc biệt nghề nghiệp\",\"描述\":\"Pháp môn nền tảng của Tu Tiên Giả, tự động vận chuyển mỗi lượt để nhận nhiều tầng [Linh Khí]. Giới hạn số tầng [Linh Khí] là (Cấp độ + 10).\",\"特殊效果\":{\"1\":\"Đầu mỗi lượt, bạn tự động nhận 3 tầng [Linh Khí].\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Linh Khí Hóa Dịch\",\"类型\":\"Đặc biệt\",\"描述\":\"Nén và tinh lọc linh khí mạnh mẽ, chuyển hóa số tầng [Linh Khí] hiện tại thành trạng thái [Linh Dịch] duy trì lâu hơn, nâng cao nhiều năng lực của bản thân.\",\"特殊效果\":{\"1\":\"Tiêu hao một nửa số tầng [Linh Khí] hiện tại (làm tròn lên), vào trạng thái [Linh Dịch] duy trì 1 phút: AC +1, kiểm định miễn nhiễm toàn thuộc tính +1, đầu mỗi lượt nhận 2 tầng [Linh Khí].\",\"2\":\"AC +2, miễn nhiễm +1, mỗi lượt 2 tầng.\",\"3\":\"AC +2, miễn nhiễm +2, mỗi lượt 2 tầng.\",\"4\":\"AC +2, miễn nhiễm +2, mỗi lượt 2 tầng; đòn tấn công của bạn khi đánh trúng gắn thêm [Linh Áp]: mục tiêu phải miễn nhiễm Cảm nhận, thất bại sẽ chịu [Uy Áp] 1 lượt.\",\"5\":\"AC +2, miễn nhiễm +2, mỗi lượt 3 tầng, [Linh Áp].\",\"6\":\"AC +3, miễn nhiễm +2, mỗi lượt 3 tầng, [Linh Áp]; miễn dịch trạng thái [Chậm Chạp].\",\"7\":\"AC +3, miễn nhiễm +3, mỗi lượt 3 tầng, [Linh Áp], miễn dịch [Chậm Chạp].\",\"8\":\"AC +3, miễn nhiễm +3, mỗi lượt 4 tầng, [Linh Áp], miễn dịch [Chậm Chạp] và [Hoảng Sợ].\",\"9\":\"AC +4, miễn nhiễm +3, mỗi lượt 4 tầng, miễn dịch [Chậm Chạp][Hoảng Sợ]; [Linh Áp] đồng thời khiến kiểm định tấn công tiếp theo của mục tiêu -1d4.\",\"10\":\"AC +4, miễn nhiễm +4, mỗi lượt 4 tầng, miễn dịch [Chậm Chạp][Hoảng Sợ][Mê Hoặc]; [Linh Áp] kiểm định tấn công -1d4.\",\"11\":\"AC +4, miễn nhiễm +4, mỗi lượt 5 tầng, miễn dịch [Chậm Chạp][Hoảng Sợ][Mê Hoặc]; [Linh Áp] khiến kiểm định miễn nhiễm của mục tiêu chịu bất lợi.\",\"12\":\"AC +5, miễn nhiễm +4, mỗi lượt 5 tầng, các miễn dịch trên, [Linh Áp] bất lợi miễn nhiễm; toàn bộ sát thương bạn gây ra tăng +5% sát thương cuối.\",\"13\":\"AC +5, miễn nhiễm +5, mỗi lượt 5 tầng, các miễn dịch trên, [Linh Áp] bất lợi miễn nhiễm, sát thương cuối +10%.\",\"14\":\"AC +5, miễn nhiễm +5, mỗi lượt 6 tầng, các miễn dịch trên, [Linh Áp] bất lợi miễn nhiễm, sát thương cuối +10%.\",\"15\":\"AC +6, miễn nhiễm +5, mỗi lượt 6 tầng, các miễn dịch trên, [Linh Áp] bất lợi miễn nhiễm, sát thương cuối +15%; trạng thái [Linh Dịch] không thể bị giải trừ.\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Dẫn Khí Quy Nguyên\",\"类型\":\"Đặc biệt\",\"description\":\"Tiêu hao [Linh Khí] hóa thành nguyên khí sinh mệnh tinh thuần, hồi phục sinh lực cho bản thân hoặc một đồng minh.\",\"特殊效果\":{\"1\":\"Tiêu hao 3 tầng [Linh Khí], chạm vào một sinh vật, hồi 10% giới hạn sinh lực của nó.\",\"2\":\"Tiêu hao 3 tầng, hồi 11% giới hạn sinh lực.\",\"3\":\"Tiêu hao 3 tầng, hồi 11%, đồng thời giải trừ một hiệu ứng trúng độc hoặc bệnh tật trên mục tiêu.\",\"4\":\"Tiêu hao 4 tầng, hồi 12%, giải trừ một loại trúng độc hoặc bệnh tật.\",\"5\":\"Tiêu hao 4 tầng, hồi 12%, giải trừ một loại trúng độc hoặc bệnh tật, mục tiêu nhận thêm sinh lực tạm thời bằng Cấp độ của bạn + trị điều chỉnh Cảm nhận.\",\"6\":\"Tiêu hao 4 tầng, hồi 12%, giải trừ một loại, sinh lực tạm thời; kiểm định miễn nhiễm tiếp theo của mục tiêu có lợi thế.\",\"7\":\"Tiêu hao 5 tầng, hồi 13%, giải trừ một loại, sinh lực tạm thời, lợi thế miễn nhiễm.\",\"8\":\"Tiêu hao 5 tầng, hồi 13%, giải trừ một loại, sinh lực tạm thời, lợi thế miễn nhiễm; nếu sinh lực mục tiêu dưới một nửa, lượng hồi phục tăng gấp đôi.\",\"9\":\"Tiêu hao 5 tầng, hồi 14%, giải trừ toàn bộ hiệu ứng trúng độc, bệnh tật và nguyền rủa, sinh lực tạm thời, lợi thế miễn nhiễm, dưới nửa máu nhân đôi.\",\"10\":\"Tiêu hao 5 tầng, hồi 14%, giải trừ toàn bộ trúng độc, bệnh tật và nguyền rủa, sinh lực tạm thời, dưới nửa máu nhân đôi.\",\"11\":\"Tiêu hao 6 tầng, hồi 15%, giải trừ mọi trạng thái bất lợi, sinh lực tạm thời nhân đôi, dưới nửa máu nhân đôi.\",\"12\":\"Tiêu hao 6 tầng, hồi 15%, giải trừ mọi trạng thái bất lợi, sinh lực tạm thời tăng gấp ba, dưới nửa máu nhân đôi.\",\"13\":\"Tiêu hao 6 tầng, hồi 15%, có thể đồng thời chọn bản thân và một đồng minh làm mục tiêu (tiêu hao giữ nguyên), giải trừ mọi trạng thái bất lợi, sinh lực tạm thời gấp ba, dưới nửa máu nhân đôi.\",\"14\":\"Tiêu hao 6 tầng, hồi 15%, hai mục tiêu, giải trừ mọi bất lợi, sinh lực tạm thời gấp ba, dưới nửa máu nhân đôi.\",\"15\":\"Tiêu hao 7 tầng, hồi 15%, có thể dùng lên hai sinh vật bất kỳ trong tầm nhìn, giải trừ mọi bất lợi, sinh lực tạm thời gấp ba, dưới nửa máu nhân đôi.\"},\"阶位\":\"Chuyển chức\",\"描述\":\"Tiêu hao [Linh Khí] hóa thành nguyên khí sinh mệnh tinh thuần, hồi phục sinh lực cho bản thân hoặc một đồng minh.\"}],\"进阶\":[{\"名称\":\"Thiên Nhân Giao Cảm\",\"类型\":\"Đặc biệt\",\"描述\":\"Cộng hưởng cùng trời đất, hiệu suất thu nhận [Linh Khí] tăng gấp đôi trong thời gian ngắn và khó bị ngắt khi thi pháp.\",\"特殊效果\":{\"1\":\"Vào trạng thái [Giao Cảm] duy trì 3 lượt: lượng [Linh Khí] nhận từ mọi nguồn tăng gấp đôi (tính các kỹ năng khác trước), kiểm định tập trung của bạn có lợi thế.\",\"2\":\"Duy trì 3 lượt, nhận [Linh Khí] gấp đôi, lợi thế tập trung; đầu mỗi lượt lập tức nhận 2 tầng [Linh Khí].\",\"3\":\"Duy trì 4 lượt, nhận [Linh Khí] gấp đôi, lượt đầu lập tức nhận 2 tầng, lợi thế tập trung.\",\"4\":\"Duy trì 4 lượt, gấp đôi, đầu mỗi lượt nhận 3 tầng [Linh Khí], lợi thế tập trung và miễn nhiễm Mị lực.\",\"5\":\"Duy trì 4 lượt, gấp đôi, mỗi lượt 3 tầng, lợi thế tập trung và miễn nhiễm Mị lực; thuật pháp của bạn không thể bị phản chế.\",\"6\":\"Duy trì 5 lượt, gấp đôi, mỗi lượt 3 tầng, lợi thế miễn nhiễm Mị lực, không thể bị phản chế.\",\"7\":\"Duy trì 5 lượt, gấp đôi, mỗi lượt 4 tầng, không thể bị phản chế; đồng minh trong 10 yard nhận +1 cho kiểm định miễn nhiễm.\",\"8\":\"Duy trì 5 lượt, gấp đôi, mỗi lượt 4 tầng, không thể bị phản chế, miễn nhiễm đồng minh +1; khi bạn chịu sát thương, DC kiểm định tập trung không tăng theo sát thương.\",\"9\":\"Duy trì 6 lượt, gấp đôi, mỗi lượt 5 tầng, không thể bị phản chế, miễn nhiễm đồng minh +2, tập trung không tăng DC theo sát thương.\",\"10\":\"Duy trì 6 lượt, gấp đôi, mỗi lượt 5 tầng, không thể bị phản chế, miễn nhiễm đồng minh +2, tập trung không tăng DC theo sát thương; trong thời gian [Giao Cảm], nếu số tầng [Linh Khí] thấp hơn một nửa giới hạn, cuối mỗi lượt lập tức nhận 5 tầng [Linh Khí].\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Chân Nguyên Cương Khí\",\"类型\":\"Đặc biệt\",\"描述\":\"Tiêu hao lượng lớn [Linh Khí] tạo thành cương khí hộ thể trên bề mặt cơ thể, nhận kháng tính với đòn tấn công phi phép thuật và gây [Uy Áp] lên kẻ địch áp sát.\",\"特殊效果\":{\"1\":\"Tiêu hao 15 tầng [Linh Khí], nhận [Chân Nguyên Cương Khí] duy trì 1 phút: bạn có kháng tính với sát thương từ đòn tấn công phi phép thuật; kẻ địch bắt đầu lượt trong 5 yard quanh bạn phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại chịu [Uy Áp] 1 lượt (kiểm định tấn công -1d4, tốc độ di chuyển giảm một nửa), thành công không bị ảnh hưởng.\",\"2\":\"Tiêu hao 14 tầng, phạm vi [Uy Áp] mở rộng lên 10 yard; DC miễn nhiễm không đổi, thất bại chịu [Uy Áp], thành công không bị ảnh hưởng.\",\"3\":\"Tiêu hao 14 tầng, 10 yard; mục tiêu bị [Uy Áp] không thể thực hiện phản ứng.\",\"4\":\"Tiêu hao 13 tầng, 10 yard, [Uy Áp] không thể phản ứng; bạn có lợi thế ở kiểm định miễn nhiễm chống đòn tấn công tầm xa phi phép thuật.\",\"5\":\"Tiêu hao 13 tầng, 15 yard, [Uy Áp] không thể phản ứng, lợi thế miễn nhiễm tầm xa.\",\"6\":\"Tiêu hao 12 tầng, 15 yard; khi chống lại đòn tấn công phi phép thuật AC của bạn +2; mục tiêu bị [Uy Áp] không thể sử dụng dịch chuyển.\",\"7\":\"Tiêu hao 12 tầng, 20 yard, AC +2, [Uy Áp] không thể dịch chuyển.\",\"8\":\"Tiêu hao 11 tầng, 20 yard, AC +3, [Uy Áp] không thể dịch chuyển; khi kẻ địch dùng đòn tấn công phi phép thuật đánh bạn nhưng trượt sẽ bị đánh ngã.\",\"9\":\"Tiêu hao 10 tầng, 20 yard, AC +3, [Uy Áp] không thể dịch chuyển, đánh trượt bị ngã; lần đầu chịu sát thương phép mỗi lượt sẽ nhận 5 điểm sinh lực tạm thời.\",\"10\":\"Tiêu hao 10 tầng, 20 yard, AC +4, [Uy Áp] không thể dịch chuyển, đánh trượt bị ngã và kích hoạt đòn đánh cơ hội của bạn, sinh lực tạm thời tăng lên 10 điểm.\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Linh Lục Hộ Thân\",\"类型\":\"Triệu hồi\",\"描述\":\"Dùng [Linh Khí] hóa thành nhiều đạo linh lục xoay quanh thân thể; linh lục có thể tự động làm suy yếu kẻ địch tấn công và cường hóa phòng ngự của bản thân.\",\"召唤物名称\":\"Hộ Thân Linh Lục\",\"特殊效果\":{\"1\":\"Tiêu hao 5 tầng [Linh Khí], triệu hồi 3 lá linh lục, duy trì 1 phút. Mỗi lá linh lục tăng +1 AC cho bạn; bạn có thể dùng phản ứng tiêu hao một lá linh lục để khiến một kiểm định tấn công nhắm vào bạn chịu bất lợi, tối đa một lần mỗi lượt.\",\"2\":\"Tiêu hao 5 tầng [Linh Khí], triệu hồi 4 lá linh lục, mỗi lá +1 AC; mỗi lượt tối đa hai lần, bạn có thể dùng phản ứng tiêu hao linh lục để gây bất lợi cho đòn tấn công.\",\"3\":\"Tiêu hao 5 tầng [Linh Khí], triệu hồi 4 lá linh lục, AC +1/lá; mỗi lượt tối đa hai lần phản ứng bất lợi; miễn nhiễm Cảm nhận của bạn nhận +2.\",\"4\":\"Tiêu hao 5 tầng [Linh Khí], triệu hồi 5 lá linh lục, AC +1/lá; mỗi lượt tối đa hai lần phản ứng bất lợi, miễn nhiễm Cảm nhận +2.\",\"5\":\"Tiêu hao 5 tầng [Linh Khí], triệu hồi 5 lá linh lục; mỗi lượt tối đa ba lần phản ứng bất lợi, miễn nhiễm Cảm nhận +2, khi linh lục tồn tại bạn miễn dịch [Hoảng Sợ].\",\"6\":\"Tiêu hao 5 tầng [Linh Khí], triệu hồi 6 lá linh lục; mỗi lượt tối đa ba lần phản ứng bất lợi, miễn nhiễm Cảm nhận +2, miễn dịch [Hoảng Sợ] và [Mê Hoặc].\",\"7\":\"Tiêu hao 5 tầng [Linh Khí], triệu hồi 7 lá linh lục; mỗi lượt tối đa bốn lần phản ứng bất lợi, miễn nhiễm Cảm nhận +3, miễn dịch [Hoảng Sợ][Mê Hoặc]; bạn có thể dùng phản ứng tiêu hao một lá linh lục để thử phản chế một phép thuật đơn thể nhắm vào bạn, bạn phải thực hiện một kiểm định thuộc tính thi pháp đối kháng DC thi pháp của người thi triển (8 + điểm thành thạo người thi triển + trị điều chỉnh thuộc tính thi pháp), thành công thì phép thuật bị hóa giải.\",\"8\":\"Tiêu hao 5 tầng [Linh Khí], triệu hồi 8 lá linh lục; mỗi lượt tối đa bốn lần phản ứng bất lợi, miễn nhiễm Cảm nhận +3, miễn dịch [Hoảng Sợ][Mê Hoặc], có thể phản chế phép thuật; mỗi khi bạn bị tấn công mà đối phương đánh trượt, kẻ tấn công chịu sát thương tinh thần bằng trị điều chỉnh Cảm nhận của bạn.\",\"9\":\"Tiêu hao 5 tầng [Linh Khí], triệu hồi 9 lá linh lục; mỗi lượt tối đa năm lần phản ứng bất lợi, miễn nhiễm Cảm nhận +4, các miễn dịch trên, có thể phản chế phép thuật, đánh trượt bị phản sát thương; khi linh lục tồn tại bạn không thể bị đánh úp.\",\"10\":\"Tiêu hao 5 tầng [Linh Khí], triệu hồi 10 lá linh lục; mỗi lượt tối đa năm lần phản ứng bất lợi, miễn nhiễm Cảm nhận +4, các miễn dịch trên, có thể phản chế phép thuật, đánh trượt bị phản sát thương, không thể bị đánh úp; khi sinh lực của bạn giảm xuống 0, có thể tiêu hao toàn bộ linh lục để giữ sinh lực ở mức 1 thay vì 0 (tối đa 1 lần mỗi lần triệu hồi).\"},\"阶位\":\"Nâng cao\"}],\"必杀\":[{\"名称\":\"Tử Phủ Nguyên Anh\",\"类型\":\"Triệu hồi\",\"描述\":\"Dùng [Linh Khí] ngưng tụ hóa thân thứ hai — Nguyên Anh. Nguyên Anh có thể độc lập thi triển một số kỹ năng bậc thấp và gánh bớt sát thương thay bản thể.\",\"召唤物名称\":\"Nguyên Anh\",\"特殊效果\":{\"1\":\"Tiêu hao 20 tầng [Linh Khí], triệu hồi Nguyên Anh có sinh lực bằng một nửa giới hạn sinh lực của bạn, AC = AC của bạn - 2. Nguyên Anh có tiên công độc lập (dùng cộng thêm tiên công của bạn) và hành động dưới sự điều khiển của bạn. Mỗi lượt Nguyên Anh có thể thi triển Thổ Nạp Dẫn Khí một lần (hiệu quả tương đương cấp độ của bạn). Khi bạn chịu sát thương, có thể dùng phản ứng chuyển một nửa sát thương sang cho Nguyên Anh.\",\"2\":\"Nguyên Anh còn có thể thi triển Linh Quang Tráo (tương đương cấp độ của bạn).\",\"3\":\"Nguyên Anh có thể thi triển Dẫn Khí Quy Nguyên một lần mỗi ngày (tương đương cấp độ của bạn, tiêu hao [Linh Khí] của bạn).\",\"4\":\"Sinh lực của Nguyên Anh tăng lên 75% giới hạn sinh lực của bạn; giới hạn chuyển sát thương tăng lên 75%.\",\"5\":\"Nguyên Anh mỗi ngày nhận một lần Thiên Nhân Giao Cảm (hiệu quả cấp 5), không tiêu hao tài nguyên của bạn.\",\"6\":\"Sinh lực Nguyên Anh 90%, giới hạn chuyển sát thương 90%; Nguyên Anh có thể tiêu hao hành động để hỗ trợ đồng đội, giúp kiểm định tấn công tiếp theo của họ có lợi thế.\",\"7\":\"Sinh lực Nguyên Anh bằng giới hạn tối đa của bạn, giới hạn chuyển sát thương 100%; khi Nguyên Anh bị phá hủy, bạn có thể lập tức tiêu hao 10 tầng [Linh Khí] để tái tạo Nguyên Anh (tối đa 1 lần trong cùng một lần triệu hồi).\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Chưởng Thiên Phong Ấn\",\"类型\":\"Đặc biệt\",\"描述\":\"Tiêu hao toàn bộ [Linh Khí] để triển khai lãnh địa phong ấn; kẻ địch trong lãnh địa liên tục chịu trạng thái [Áp Chế], còn đồng minh nhận hồi phục sinh lực tạm thời.\",\"特殊效果\":{\"1\":\"Tiêu hao toàn bộ [Linh Khí] (ít nhất 10 tầng), triển khai lãnh địa phong ấn bán kính 20 yard, duy trì 1 phút. Kẻ địch khi bước vào lãnh địa phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại sẽ rơi vào [Áp Chế] (tốc độ di chuyển giảm một nửa, không thể thực hiện phản ứng), thành công không bị ảnh hưởng, duy trì cho đến khi rời khỏi lãnh địa. Đồng minh bắt đầu lượt trong lãnh địa nhận 5 điểm sinh lực tạm thời.\",\"2\":\"Sinh lực tạm thời tăng lên 8 điểm.\",\"3\":\"Kiểm định tấn công của kẻ địch trong lãnh địa chịu bất lợi.\",\"4\":\"Sinh lực tạm thời 10 điểm; đồng minh trong lãnh địa miễn dịch [Hoảng Sợ] và [Mê Hoặc].\",\"5\":\"Đầu mỗi lượt kẻ địch trong lãnh địa phải thực hiện lại miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại chịu [Uy Áp] và cộng dồn hiệu ứng giảm một nửa tốc độ, khi giảm về 0 sẽ không thể di chuyển, thành công sẽ gỡ một tầng cộng dồn.\",\"6\":\"Sinh lực tạm thời 15 điểm; mỗi lần kẻ địch miễn nhiễm thất bại sẽ chịu sát thương tinh thần bằng trị điều chỉnh Cảm nhận của bạn.\",\"7\":\"Sinh lực tạm thời 20 điểm; bán kính lãnh địa mở rộng lên 30 yard; kiểm định miễn nhiễm của kẻ địch trong lãnh địa chịu bất lợi.\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Ngũ Hành Tạo Hóa\",\"类型\":\"Đặc biệt\",\"description\":\"Dùng [Linh Khí] tái tạo ngũ hành, chọn một nguyên tố để bản thân nhận phụ ma sát thương nguyên tố và xuyên kháng tương ứng.\",\"特殊效果\":{\"1\":\"Tiêu hao 8 tầng [Linh Khí], chọn một nguyên tố (Lửa, Băng, Sét, Axit, Độc), duy trì 10 phút. Mọi đòn tấn công đều kèm thêm sát thương nguyên tố đó, sát thương cuối +10%; khi đối kháng kháng tính nguyên tố đó, kiểm định miễn nhiễm của mục tiêu -2.\",\"2\":\"Sát thương cuối +15%, miễn nhiễm mục tiêu -3.\",\"3\":\"Sát thương cuối +15%, miễn nhiễm -3; bạn bỏ qua kháng tính của mục tiêu đối với nguyên tố đó.\",\"4\":\"Sát thương cuối +20%, miễn nhiễm -4; bạn coi miễn dịch nguyên tố đó là kháng tính, và coi kháng tính là không có kháng tính.\",\"5\":\"Sát thương cuối +25%, miễn nhiễm -4, xuyên miễn dịch.\",\"6\":\"Sát thương cuối +30%, miễn nhiễm -5, xuyên miễn dịch.\",\"7\":\"Sát thương cuối +35%, miễn nhiễm -5, xuyên miễn dịch; đòn tấn công của bạn gây thêm trạng thái bất lợi nguyên tố tương ứng (như Lửa: thiêu đốt 1 lượt, Băng: tốc độ di chuyển giảm một nửa 1 lượt).\"},\"阶位\":\"Tuyệt sát\"}],\"奥义\":[{\"名称\":\"Độ Kiếp Chân Ý\",\"类型\":\"Đặc biệt\",\"描述\":\"Dẫn sức mạnh thiên kiếp rót vào thân thể, tức khắc nhận lượng lớn tầng [Linh Khí], nhưng mỗi lượt chịu sát thương sét.\",\"特殊效果\":{\"1\":\"Lập tức nhận 30 tầng [Linh Khí], sau đó cuối mỗi lượt chịu 2d10 sát thương sét, duy trì 3 lượt (có thể chủ động kết thúc).\",\"2\":\"Nhận 35 tầng [Linh Khí], mỗi lượt 2d10 sát thương sét, duy trì 3 lượt.\",\"3\":\"Nhận 40 tầng [Linh Khí], sát thương sét giảm còn 2d8, duy trì 3 lượt.\",\"4\":\"Nhận 45 tầng [Linh Khí], sát thương 2d8, duy trì 4 lượt, đồng thời trong thời gian duy trì bạn nhận kháng sét.\",\"5\":\"Nhận 50 tầng [Linh Khí], sát thương giảm còn 1d8, duy trì 4 lượt, kháng sét; khi trạng thái kết thúc bùng nổ bán kính 15 yard lấy bạn làm tâm, kẻ địch trong phạm vi miễn nhiễm Nhanh nhẹn thất bại sẽ bị đánh ngã.\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Đại Đạo Luân Âm\",\"类型\":\"Đặc biệt\",\"描述\":\"Miệng tụng chân ngôn đại đạo, toàn bộ đồng minh xung quanh nhận lợi thế kiểm định toàn thuộc tính và giải trừ hiệu ứng hoảng sợ cùng mê hoặc.\",\"特殊效果\":{\"1\":\"Tiêu hao 10 tầng [Linh Khí], toàn bộ đồng minh trong 30 yard nhận lợi thế ở kiểm định tấn công, kiểm định thuộc tính và kiểm định miễn nhiễm, duy trì 1 phút; lập tức giải trừ trạng thái [Hoảng Sợ] và [Mê Hoặc] cho đồng minh.\",\"2\":\"Đồng thời giải trừ trạng thái [Tê Liệt] và [Chấn Nhiếp].\",\"3\":\"Đồng minh chịu ảnh hưởng nhận thêm cộng thêm +2 AC.\",\"4\":\"Giải trừ mọi trạng thái khống chế tinh thần, đồng thời giúp đồng minh miễn dịch [Hoảng Sợ] và [Mê Hoặc] trong thời gian duy trì.\",\"5\":\"Lợi thế kiểm định toàn thuộc tính chuyển thành lợi thế mọi kiểm định d20; mỗi lượt lần đầu đồng minh kiểm định thất bại có thể tung lại một lần.\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Tiên Thiên Nhất Khí\",\"类型\":\"Triệu hồi\",\"描述\":\"Tách tiên thiên chân khí trong cơ thể hóa thành khối khí thực thể; khối khí tự động truy kích kẻ địch, gây sát thương và hấp thụ [Linh Khí].\",\"召唤物名称\":\"Tiên Thiên Khí Đoàn\",\"特殊效果\":{\"1\":\"Triệu hồi một Tiên Thiên Khí Đoàn, duy trì 1 phút. Khí đoàn có tiên công độc lập (dùng cộng thêm tiên công của bạn) và hành động dưới sự điều khiển của bạn. Mỗi lượt khí đoàn có thể di chuyển 30 yard và chạm vào kẻ địch, gây 2d10 + trị điều chỉnh Cảm nhận của bạn sát thương tinh thần và hồi cho bạn 3 tầng [Linh Khí]; mục tiêu bị chạm phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại nhận [Khí Trệ] 1 lượt (tốc độ di chuyển giảm một nửa, kiểm định tấn công -2), thành công không bị ảnh hưởng.\",\"2\":\"Sát thương tăng lên 2d12 + trị điều chỉnh Cảm nhận, hồi 4 tầng [Linh Khí]; [Khí Trệ] khiến mục tiêu không thể sử dụng dịch chuyển.\",\"3\":\"Sát thương tăng lên 3d8 + trị điều chỉnh Cảm nhận, hồi 5 tầng [Linh Khí]; tốc độ di chuyển khí đoàn tăng lên 40 yard; [Khí Trệ] đồng thời khiến kiểm định miễn nhiễm của mục tiêu -1d4.\",\"4\":\"Sát thương tăng lên 3d10 + trị điều chỉnh Cảm nhận, hồi 5 tầng [Linh Khí]; mỗi lượt khí đoàn có thể chạm tối đa 2 mục tiêu.\",\"5\":\"Sát thương tăng lên 4d8 + trị điều chỉnh Cảm nhận, hồi 6 tầng [Linh Khí]; khi chạm vào kẻ địch đang chịu [Khí Trệ], kỹ năng tiêu hao [Linh Khí] tiếp theo của bạn giảm 5 tầng cần thiết (tối thiểu 1 tầng).\"},\"阶位\":\"Áo nghĩa\"}],\"觉醒一\":[{\"名称\":\"Pháp Thiên Tượng Địa\",\"类型\":\"Đặc biệt\",\"阶位\":\"Thức tỉnh I\",\"描述\":\"Tạm thời hiển hiện pháp tướng Pháp Thiên Tượng Địa, hình thể phóng lớn, tăng cường miễn nhiễm Sức mạnh và Thể chất, tiêu hao [Linh Khí] giảm một nửa.\",\"特殊效果\":{\"1\":\"Hình thể biến thành cỡ Lớn, duy trì 1 phút. Miễn nhiễm Sức mạnh và miễn nhiễm Thể chất có lợi thế, toàn bộ kỹ năng tiêu hao [Linh Khí] giảm một nửa số tầng cần thiết (làm tròn xuống); tầm với tấn công cận chiến +5 yard.\",\"2\":\"Thời gian duy trì kéo dài lên 10 phút; lợi thế miễn nhiễm chuyển thành cộng thêm +4, đồng thời kiểm định thuộc tính Sức mạnh nhận +4.\",\"3\":\"Thời gian duy trì 1 giờ; kiểm định và miễn nhiễm Sức mạnh +6, miễn nhiễm Thể chất +4; miễn dịch [Làm Chậm] và [Trói Buộc], tiêu hao [Linh Khí] giảm một nửa; kẻ địch trong 30 yard chịu bất lợi khi kiểm định tấn công nhắm vào bạn và đồng minh.\"}}],\"觉醒二\":[{\"名称\":\"Đạo Pháp Tự Nhiên\",\"类型\":\"Đặc biệt\",\"阶位\":\"Thức tỉnh II\",\"描述\":\"Tâm hợp với đạo, mọi cử chỉ đều thuận theo lẽ tự nhiên; khi vận dụng linh khí có thể nhận phản hồi và gây nhiễu loạn kẻ địch.\",\"特殊效果\":{\"1\":\"Vào trạng thái [Đạo Pháp Tự Nhiên], duy trì 1 phút. Mỗi khi bạn tiêu hao [Linh Khí] dùng kỹ năng, tung d20, nếu kết quả ≥ 15 sẽ hoàn trả một nửa số tầng đã tiêu hao (làm tròn xuống); sau khi đòn tấn công của bạn đánh trúng, kiểm định tấn công hoặc kiểm định thuộc tính tiếp theo của mục tiêu (do bạn chọn) chịu bất lợi trong 1 lượt.\",\"2\":\"Ngưỡng hoàn trả d20 giảm xuống 12; sau khi đòn tấn công của bạn đánh trúng, kiểm định tập trung của mục tiêu trong 1 lượt chịu bất lợi, đồng thời kiểm định tấn công và kiểm định sát thương tiếp theo của nó cũng chịu bất lợi.\"}}],\"觉醒三\":[{\"名称\":\"Dĩ Thân Hợp Đạo\",\"类型\":\"Đặc biệt\",\"阶位\":\"Thức tỉnh III\",\"描述\":\"Hòa hợp cùng đại đạo, hóa thành chính pháp tắc, nhận hiệu ứng gần như vô địch, kéo dài toàn bộ hiệu ứng có lợi nhưng sau khi dùng cần nghỉ dài để hồi phục.\",\"特殊效果\":{\"1\":\"Bạn hợp nhất cùng đại đạo trong 2 lượt. Trong thời gian này miễn dịch mọi sát thương và trạng thái bất lợi, thời gian duy trì của toàn bộ hiệu ứng có lợi hiện tại kéo dài gấp 3 lần (không tính kỹ năng này), số tầng [Linh Khí] của bạn lập tức hồi đầy tới giới hạn. Sau khi sử dụng phải hoàn thành một lần nghỉ dài mới có thể dùng lại kỹ năng này.\"}}]}}",
+        "bonusRP": 10,
+        "bonusAttributePoints": 2
+      }
+    }
+  }
+}

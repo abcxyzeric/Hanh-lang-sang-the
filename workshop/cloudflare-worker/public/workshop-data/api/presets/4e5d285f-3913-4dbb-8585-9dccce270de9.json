@@ -5,7 +5,7 @@
     "ownerId": "1330999889575936045",
     "ownerName": "Rem",
     "author": "Rem",
-    "authorAvatar": "https://cdn.discordapp.com/avatars/1330999889575936045/9eea3e987422379fb9adeb1815809840.png?size=128",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1330999889575936045/e6eb229e8db4ff2314be57979e2197a3.png?size=128",
     "name": "Hồn Minh Giáp Sắt · Mordekaiser",
     "title": "Hồn Minh Giáp Sắt · Mordekaiser",
     "intro": "Đây là một cỗ máy xay thịt tử thần lấy chiến nuôi chiến: hoàn toàn từ bỏ trị liệu thông thường, dựa vào việc điên cuồng rút lấy linh hồn kẻ địch để chuyển hóa thành lượng khiên khổng lồ cuồn cuộn không dứt, rồi thông qua “Tuyệt cảnh luân hồi” cô lập tuyệt đối để cưỡng ép cướp đoạt thuộc tính phe địch, cuối cùng nghiền nát chúng cả hồn lẫn xác, biến chúng thành đại quân vong linh phục vụ cho ngươi và cốt long!",
@@ -19,13 +19,13 @@
       "Nghiền ép bằng sức mạnh",
       "Duy trì"
     ],
-    "likes": 3,
+    "likes": 12,
     "liked": false,
-    "downloads": 27,
+    "downloads": 169,
     "status": "published",
     "createdAt": "2026-05-05 18:33:42",
-    "updatedAt": "2026-05-21 07:40:09",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-13 15:05:31",
+    "lastLikedAt": "2026-10-05 04:17:15",
     "presetData": {
       "name": "Mordekaiser",
       "class": "Chúa Tể Minh Giới",
@@ -38,6 +38,8 @@
       "backstory": "Khi còn sống, hắn là quân phiệt tàn bạo Sahn Uzal; sau khi chết, hắn phát hiện bờ bên kia chỉ là một vùng hoang vu. Dựa vào ý chí khủng khiếp cự tuyệt tiêu vong, hắn dùng linh hồn người chết để đúc nên đế quốc minh giới Mitna Rachnun, rồi trói linh hồn bản thân lên bộ hắc thiết giáp không thể phá hủy, trở thành chân chủ duy nhất thống ngự sinh và tử. Hắn không tin vào số mệnh, chỉ tin vào sắt thép và thống trị. Câu nói kinh điển: “Đúc lại, quy nhất. Ta, chính là thiên mệnh!” “Vận mệnh, chúa tể, lừa gạt. Cái chết, chẳng qua chỉ là điểm khởi đầu của ta.”",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/4e5d285f-3913-4dbb-8585-9dccce270de9/file"
+    "downloadUrl": "/api/presets/4e5d285f-3913-4dbb-8585-9dccce270de9/file",
+    "lastDownloadedAt": "2026-12-01 16:22:04",
+    "activityAt": "2026-12-01 16:22:04"
   }
 }

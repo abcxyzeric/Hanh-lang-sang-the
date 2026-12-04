@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "2612ab80-108a-4e71-b191-f7a65d57782b",
+    "ownerId": "1353743377421701223",
+    "ownerName": "Agsent",
+    "author": "Agsent",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1353743377421701223/5a614714a35a630b3501990cedac7872.png?size=128",
+    "name": "Thần Tượng",
+    "title": "Thần Tượng",
+    "intro": "[Tham khảo Chủ Nhà và Streamer để làm giao diện làm đẹp cho buổi hòa nhạc, ký hợp đồng NPC, triệu hồi NPC]\nNghề hỗ trợ thiên về Mị lực chuyên gắn kết thân mật và triệu hồi NPC; thiên phú nghề nghiệp giúp nhanh chóng gặp gỡ NPC và tăng độ hảo cảm ban đầu để bắt đầu thân thiết.\nThiên phú còn lại cho phép tổ chức buổi hòa nhạc, thu hút người hâm mộ để cường hóa năng lực hỗ trợ của bản thân, đồng thời nhận kinh nghiệm và vật tư.\nCách chiến đấu là dùng đặc chất tùy chỉnh để triệu hồi các NPC có độ hảo cảm cao hỗ trợ chiến đấu.",
+    "coverUrl": "/api/presets/2612ab80-108a-4e71-b191-f7a65d57782b/cover",
+    "className": "Thần Tượng",
+    "race": "Thần Tượng",
+    "tags": [
+      "Triệu hồi",
+      "Hỗ trợ",
+      "Làm đẹp",
+      "Thần Tượng"
+    ],
+    "likes": 6,
+    "liked": false,
+    "downloads": 67,
+    "status": "published",
+    "createdAt": "2026-07-13 14:31:26",
+    "updatedAt": "2026-07-13 14:36:47",
+    "lastLikedAt": "2026-11-01 18:59:35",
+    "lastDownloadedAt": "2026-11-04 15:21:29",
+    "activityAt": "2026-11-04 15:21:29",
+    "presetData": {
+      "name": "",
+      "class": "Thần Tượng",
+      "customClassName": "Thần Tượng",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Thần Tượng"
+      },
+      "customClassStyle": "",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/2612ab80-108a-4e71-b191-f7a65d57782b/file"
+  }
+}

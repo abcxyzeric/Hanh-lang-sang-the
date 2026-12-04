@@ -9,7 +9,7 @@
     "updatedAt": 1775144239647,
     "data": {
       "name": "Mộ Dung Biện",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 23,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo nổi trung tâm · hẻm sau Thành bang Bạch Thạch",
       "class": "“Hiệp”",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "“Hiệp”",
       "customClassStyle": "",
       "customClassWeapon": "Quyền chưởng/kiếm/trường thương",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Dã Cầu Quyền",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chiêu thức [Điều hòa]. Quyền pháp bí ẩn số một thiên hạ do tiền bối Tiểu Hà Mễ để lại trước khi xuyên sang dị giới. Nhìn qua giống kiểu quyền đánh loạn trong một trận ẩu đả đầu đường, đầy sơ hở và khiến người ta bật cười. Nhưng nghe đồn, khi luyện tới đại thành và chọc thủng lớp giấy cửa sổ cuối cùng, nó sẽ đạt tới cảnh giới đại xảo bất công, trở về chân phác, thiết quyền vô địch.",
             "特殊效果": {
               "1": "[Vụng về] [10% + cấp bản thân*1%] hệ số kỹ năng, gây sát thương vật lý đơn thể.",
@@ -63,7 +63,7 @@
           },
           {
             "名称": "Lục Mạch Thần Kiếm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Điều hòa], gây sát thương vật lý đơn thể tầm xa. Tuyệt học tối cao của họ Đoàn Đại Lý. Dùng nội lực hùng hậu hóa thành kiếm khí vô hình, rót vào đầu ngón tay, lúc ẩn lúc hiện, sắc bén hơn cả danh phong nhân gian. Khi sáu mạch cùng phát, kiếm khí như thanh long xuất thủy, linh động khắp bốn phương, đan thành lưới kiếm khiến kẻ địch không còn đường tránh.",
             "特殊效果": {
               "1": "Nhận thêm [cấp bản thân*20%] hệ số kỹ năng; khi thi triển liên tục, không chịu giảm trị số trúng đòn do liên kích. Tung 1d6 để quyết định một hiệu quả đặc biệt kèm theo lần công kích này: 1: [Thiếu Thương Kiếm] sát thương cuối cùng tăng 50%; 2: [Thương Dương Kiếm] kiểm định công kích +2; 3: [Trung Xung Kiếm] xúc xắc sát thương lấy giá trị tối đa; 4: [Quan Xung Kiếm] loại sát thương chuyển thành sát thương chuẩn; 5: [Thiếu Xung Kiếm] sau khi phóng thích, bản thân AC+2; 6: [Thiếu Trạch Kiếm] sau khi trúng đích, kiểm định công kích kế tiếp của mục tiêu -2.",
@@ -90,7 +90,7 @@
           },
           {
             "名称": "Cửu Âm Chân Kinh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nội công [Điều hòa]. Đạo trời bớt chỗ dư mà bù chỗ thiếu, vì vậy hư thắng thực, thiếu thắng thừa. Ý kinh rộng, lý kinh sâu, thú vị thâm áo. Tượng trời đất phân lập, dấu hiệu âm dương bày hàng, nguyên do biến hóa hiện rõ, điềm sống chết được sáng tỏ.",
             "特殊效果": {
               "1": "[Tổng cương] Sát thương cuối cùng tăng 10%. [Tồi Kiên Quyết] Công kích cơ bản nhận thêm giá trị bằng [điều chỉnh Sức mạnh*2]. [Bí quyết bế khí] Nhận năng lực thở dưới nước.",
@@ -117,7 +117,7 @@
           },
           {
             "名称": "Thiên Bí Quyết Điểm Giải Huyệt",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Thiên điểm huyệt và bí quyết giải huyệt trong Cửu Âm Chân Kinh. Bạn tinh thông huyệt vị cơ thể người, có thể điểm huyệt và giải huyệt với đơn vị loại người. Bao gồm nhưng không giới hạn ở huyệt định thân, huyệt nhuyễn ma, huyệt câm, huyệt cười, huyệt mê hồn, huyệt thất cấm và tử huyệt.",
             "特殊效果": {
               "1": "[Điểm huyệt] Đơn vị bị điểm huyệt cần thực hiện miễn trừ Thể chất (DC = giá trị thuộc tính Cảm nhận của bản thân), nếu không sẽ rơi vào hiệu quả của huyệt vị tương ứng. Nếu là tử huyệt, gây sát thương vật lý với hệ số [100% + cấp bản thân*30%] và kèm sát thương chuẩn bằng 15% sinh mệnh tối đa của mục tiêu. [Giải huyệt] Dùng giải huyệt có thể loại bỏ trạng thái dị thường do điểm huyệt gây ra."
@@ -125,7 +125,7 @@
           },
           {
             "名称": "Đại Pháp Di Hồn",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Kỳ thuật nhiếp lấy tâm hồn trong Cửu Âm Chân Kinh, dùng tinh thần lực mạnh mẽ để quấy nhiễu ý chí mục tiêu. Luyện tới chỗ sâu, chỉ cần hai mắt giao nhau cũng có thể khiến kẻ ý chí yếu chịu tổn thương tâm thần, rơi vào hoảng hốt, thậm chí ngoan ngoãn nghe lệnh người thi thuật.",
             "特殊效果": {
               "1": "Có thể chuyển bất kỳ đơn vị trung lập hoặc đơn vị địch nào thành đồng minh răm rắp nghe lời bạn. Đơn vị bị thi triển Đại Pháp Di Hồn cần thực hiện miễn trừ Cảm nhận (DC = giá trị thuộc tính Cảm nhận của bản thân)."
@@ -133,7 +133,7 @@
           },
           {
             "名称": "Đại Phục Ma Quyền",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Thuần dương], chỉ dùng được với [Nam tướng], thi triển gây sát thương vật lý đơn thể. Quyền pháp cực cương cực mạnh trong Cửu Âm Chân Kinh. Khi xuất quyền, kình khí cuồn cuộn như dời non lấp biển, như Kim Cang phục ma, sấm động nghìn quân. Theo tu vi càng sâu, kình thuần dương hóa thành cương khí chí dương, không chỉ chế địch thủ thắng mà còn mượn nội kình bồi bổ ngược lại bản thân.",
             "特殊效果": {
               "1": "[Đạo cao một thước] Nhận thêm [cấp bản thân*30%] hệ số kỹ năng. Hồi phục 10% sinh mệnh của bản thân. Công kích cơ bản nhận thêm giá trị bằng [tổng điều chỉnh Thể chất và Cảm nhận]. Nếu Thể chất của mục tiêu thấp hơn Thể chất bản thân, mỗi thấp hơn 1 điểm, sát thương cuối cùng +30%. [Ma cao một trượng] Sát thương lên sinh vật thuộc tính tối như tà ma, bất tử được nhân đôi.",
@@ -155,7 +155,7 @@
           },
           {
             "名称": "Cửu Âm Thần Trảo",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Huyền âm], chỉ dùng được với [Nữ tướng], gây sát thương vật lý đơn thể. Tuyệt kỹ đoạt mệnh khiến người nghe tên đã khiếp sợ trong Cửu Âm Chân Kinh, còn gọi là Tồi Kiên Thần Trảo. Năm ngón phát kình, không gì cứng mà không phá, nghiền đầu não kẻ địch như xuyên qua đất mục. Trong bóng trảo tung bay, nó đủ sức bóp nát bia đá, phá nội giáp của người.",
             "特殊效果": {
               "1": "[Kim Ty Thủ Quyết] Nhận thêm [cấp bản thân*30%] hệ số kỹ năng. Gây [Cấm trị liệu] lên mục tiêu trúng đòn. Công kích cơ bản nhận thêm giá trị bằng [tổng điều chỉnh Nhanh nhẹn và Cảm nhận]. Nếu Thể chất mục tiêu cao hơn 10 điểm, mỗi cao hơn 1 điểm, sát thương cuối cùng +20%. [Nhiếp hồn chế phách] Sát thương lên sinh vật thuộc tính sáng như tín ngưỡng, thánh linh được nhân đôi.",
@@ -179,7 +179,7 @@
         "转职": [
           {
             "名称": "Điệp Mộng Vân Thích",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Chí âm], chỉ dùng được với [Nữ tướng], gây sát thương vật lý trong vùng quạt cận chiến. Thân như bướm màu vờn hoa, bước chân biến ảo như khói mây. Cước pháp này nhẹ nhàng linh động, hư thực cùng sinh; kẻ trúng chiêu như rơi vào mộng cảnh trên mây, không biết mình đang ở nơi nào. Tuy chiêu thức mềm mại đẹp đẽ, nội kình chí âm ẩn bên trong lại có thể thấu xương đả thương người.",
             "特殊效果": {
               "1": "[Tiền trần mộng đẹp] Nhận thêm [cấp bản thân*20%] hệ số kỹ năng. [Ngọc dung sầu hoa thẹn] Nếu là động tác công kích cuối cùng trong vòng này, kiểm định công kích +3.",
@@ -206,7 +206,7 @@
           },
           {
             "名称": "Hàng Long Thập Bát Chưởng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Chí dương], chỉ dùng được với [Nam tướng], gây sát thương vật lý trong vùng hình chữ nhật (nếu có hiệu quả [Chấn động trăm dặm] thì chuyển thành phạm vi toàn sân). Đây là bảo vật trấn bang của Cái Bang trong thế giới võ hiệp Kim Dung, được xưng là chưởng pháp cương mãnh số một thiên hạ. Chiêu thức cổ phác bình dị, không chút hoa xảo, nhưng thực chất là đại xảo bất công, chứa kình khí mênh mông rung trời chuyển đất. Một chưởng đánh ra, thấp thoáng tiếng rồng ngâm; không mượn xảo kình, chỉ dùng chưởng lực bá đạo thuần túy nghiền nát mọi phòng ngự như bẻ cành khô phá gỗ mục.",
             "特殊效果": {
               "1": "[Thời thừa lục long] Nhận thêm [cấp bản thân*20%] hệ số kỹ năng. [Đột như kỳ lai] Nếu là động tác công kích đầu tiên trong vòng này, ngưỡng bạo kích -3.",
@@ -233,7 +233,7 @@
           },
           {
             "名称": "Đẩu Chuyển Tinh Di",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chiêu thức [Điều hòa]. Tuyệt học gia truyền của họ Mộ Dung, tinh yếu nằm ở việc mượn lực đánh lực. Bất kể đối phương thi triển võ thuật cao sâu đến đâu, đều có thể chuyển trả lực đạo ấy ngược lại chính đối phương. Cái gọi là dùng đạo của người trả lại thân người, khiến đối thủ khó lòng phòng bị.",
             "特殊效果": {
               "1": "[Duy Nam Hữu Cơ] Sau khi dùng, hóa giải sát thương kế tiếp sắp tới (không chịu sát thương), rồi vận công trả lại chiêu thức gây [100% + (cấp bản thân + kết quả tung kiểm định công kích lần này của mục tiêu + tổng điểm xúc xắc sát thương của mục tiêu)*5%] sát thương dự kiến cho nguồn sát thương hoặc mục tiêu chỉ định khác. [Duy Bắc Hữu Đẩu] Khi công kích của đồng đội không trúng, bạn có thể vận công vặn chuyển lực đạo khiến công kích đó cưỡng chế trúng mục tiêu và sát thương cuối cùng +100%.",
@@ -260,7 +260,7 @@
           },
           {
             "名称": "Tiểu Vô Tướng Công",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nội công [Điều hòa]. Bí truyền không truyền ra ngoài của phái Tiêu Dao, võ học Đạo gia cao thâm. Nó tinh vi sâu xa, lấy \"không bám hình tướng, không dấu vết để tìm\" làm tôn chỉ tối cao. Công pháp này tự thân không lộ núi hiện nước, nhưng bao hàm vạn tượng; người tu luyện chỉ cần hiểu rõ hình mạo chiêu thức của võ công thiên hạ, liền có thể lấy công này làm căn cơ để cưỡng ép thôi động. Khi chân khí lưu chuyển, biến hóa muôn vàn, lấy giả loạn thật, thậm chí thường mạnh hơn cả võ học nguyên bản, khiến kẻ địch hoàn toàn không lần ra môn lộ.",
             "特殊效果": {
               "1": "[Chỉ hươu làm ngựa] Có thể mô phỏng thi triển chiêu thức kỹ năng từng nhìn thấy. [Tựa đúng mà sai] Hệ số kỹ năng của chiêu mô phỏng bằng 50% hệ số gốc.",
@@ -287,7 +287,7 @@
           },
           {
             "名称": "Cửu Dương Thần Công",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nội công [Điều hòa]. Kỳ thư nội khí chí cao vô thượng của võ lâm. Sau khi luyện thành, chân khí trong cơ thể như mặt trời cháy lớn, chí cương chí dương, chư tà bất xâm; không chỉ có thể hóa giải mọi âm hàn kỳ độc trong thiên hạ, mà chân khí còn sinh sôi không dứt, hồi khí cực nhanh. Khi đối địch lại càng là \"mặc hắn mạnh cứ mạnh, gió mát lướt qua sườn núi; mặc hắn ngang cứ ngang, trăng sáng soi sông lớn\". Cửu Dương chân khí hóa thành tử khí mờ ảo tự động hộ thể, gặp mạnh càng mạnh, khi chịu ngoại lực đánh vào có thể tức khắc sinh ra lực phản chấn cực lớn, vô hình làm địch bị thương.",
             "特殊效果": {
               "1": "[Kim Cang bất hoại] Công kích đầu tiên mỗi vòng hồi phục 10% sinh mệnh tối đa. [Súc cốt quy tức] Miễn dịch ngã xuống và cưỡng chế dịch chuyển.",
@@ -314,7 +314,7 @@
           },
           {
             "名称": "Thái Cực Quyền Kiếm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Điều hòa]. Khi thi triển, tiêu hao hành động của lượt hiện tại, không gây sát thương ngay mà tiến vào [Thái Cực giá thế]; kiếm vũ hoặc quyền thế tạo thành khí trường Thái Cực, khi thỏa điều kiện sẽ phản kích gây sát thương vật lý. \"Thái Cực xoay tròn, liên miên bất tuyệt; dùng ý không dùng lực, Thái Cực hóa vô hình.\" Đây là lý âm dương Thái Cực của Trương Tam Phong phái Võ Đang. Chiêu này không trọng sát phạt mà trọng hóa giải, lấy tĩnh chế động, lấy nhu khắc cương. Một khi bị tập kích, nó có thể trong chớp mắt dùng bốn lạng bạt nghìn cân, không chỉ dỡ bỏ mạnh mẽ khí lực của địch, mà còn mượn lực đánh lực, tung phản kích sấm sét đúng lúc lực cũ của địch đã hết, lực mới chưa sinh.",
             "特殊效果": {
               "1": "[Hoài trung bão nguyệt] Nhận thêm [cấp bản thân*20%] hệ số kỹ năng, áp dụng cho mọi [Phản kích] do chiêu thức này kích hoạt. [Thái Cực viên chuyển] [Thái Cực giá thế] kéo dài 3 vòng. Trong thời gian giữ giá thế, mọi kiểm định của mục tiêu địch xung quanh rơi vào [Bất lợi]. Bản thân chủ động dùng chiêu thức công kích khác sẽ sớm cắt đứt giá thế này. [Bốn lạng bạt nghìn cân]: Trong thời gian [Thái Cực giá thế], khi kẻ địch thực hiện kiểm định công kích, lập tức thực hiện một lần kiểm định công kích để đối kháng.\n· Nếu kiểm định của địch > kiểm định bản thân: bản thân mượn thế hóa lực, sát thương phải chịu lần này giảm 30%, đồng thời khiến kiểm định công kích tiếp sau của kẻ công kích -2, có thể cộng dồn lặp lại cho đến khi giá thế kết thúc.\n· Nếu kiểm định của địch ≤ kiểm định bản thân: bản thân hóa giải hoàn hảo thế công, sát thương phải chịu lần này giảm 50%, đồng thời lập tức dùng hệ số của [Hoài trung bão nguyệt] để phát động một lần [Phản kích] lên mục tiêu.",
@@ -343,7 +343,7 @@
         "进阶": [
           {
             "名称": "Tham Hợp Chỉ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Điều hòa], gây sát thương vật lý nhóm tầm xa. Chỉ pháp bí truyền của họ Mộ Dung Cô Tô. Dùng nội kình mềm mại kích phát qua không trung; nhìn như nhẹ nhàng vô lực, thực ra sát cơ ẩn giấu. Chỉ lực như mưa xuân thấm đất, vào thân mới hiện vẻ dữ dội, là sát chiêu thanh nhã đoạt mạng người giữa lúc cười nói.",
             "特殊效果": {
               "1": "[Thổi mộng Tham Hợp già] Nhận thêm [cấp bản thân*20%] hệ số kỹ năng. [Trả lại bóng trong] Sau khi dùng chiêu này, nhận năng lực truy kích: khi lượt của kẻ địch kết thúc, lập tức bỏ qua hồi chiêu và miễn phí dùng chiêu này để truy kích.",
@@ -365,7 +365,7 @@
           },
           {
             "名称": "Tiên Thiên Công",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nội công [Chí dương], chỉ có hiệu lực khi [Nam tướng] vận chuyển. Tâm pháp nội công chí cao vô thượng của Đạo gia, chú trọng sinh sôi không dứt, tiên thiên chân khí hộ thể.",
             "特殊效果": {
               "1": "[Tiên thiên nhất khí] Khi dùng chiêu thức [Thuần dương] hoặc [Chí dương], xúc xắc sát thương +1.",
@@ -387,7 +387,7 @@
           },
           {
             "名称": "Thái Thanh Kiếm Pháp",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Thuần dương], chỉ [Nam tướng] thi triển được, gây sát thương vật lý trong phạm vi cận chiến. Kiếm pháp chí thuần chí chính của Đạo môn. Kiếm ý theo Thái Thanh chân khí lưu chuyển, trong thủ có công, kéo dài không dứt. Nó không đặt sát phạt làm việc đầu tiên, mà nhằm khắc chế lệ khí của địch, hóa giải thế công cuồng bạo của đối phương.",
             "特殊效果": {
               "1": "[Thái Thanh chân ý] Nhận thêm [cấp bản thân*15%] hệ số kỹ năng. [Thượng thiện nhược thủy] Mục tiêu trúng đòn sát thương cuối cùng -20%, đồng thời không thể bạo kích.",
@@ -409,7 +409,7 @@
           },
           {
             "名称": "Quỳ Hoa Bảo Điển",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nội công [Chí âm], chỉ có hiệu lực khi [Nữ tướng] vận chuyển. Võ học tuyệt thế tàn khuyết nhưng quỷ dị, tàn độc, được bạn từng bước bổ toàn và suy diễn, đoạt tạo hóa trời đất, dùng tốc độ vượt khỏi lẽ thường để nghiền ép đối thủ.",
             "特殊效果": {
               "1": "[Thiên nhân hóa sinh] Khi dùng chiêu thức [Huyền âm] hoặc [Chí âm], xúc xắc sát thương +1.",
@@ -431,7 +431,7 @@
           },
           {
             "名称": "Quỳ Hoa Châm Pháp",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Huyền âm], chỉ [Nữ tướng] thi triển được, gây sát thương vật lý/độc tố tầm xa trong phạm vi. Chỗ mạnh của châm pháp này nằm ở việc ép tiềm năng cơ thể người tới cực hạn, khí kình như kim, thân pháp như quỷ. Người tu luyện sẽ có ảo giác như mình thao túng thời gian; giữa lúc giơ tay nhấc chân, đầu kẻ địch đã rơi xuống đất.",
             "特殊效果": {
               "1": "[Phi châm dẫn tuyến] Nhận thêm [cấp bản thân*15%] hệ số kỹ năng. [Âm phong thực cốt] Mục tiêu trúng đòn nhận bất lợi ở kiểm định công kích và rơi vào [Trúng độc], đầu mỗi vòng mất 5% sinh mệnh tối đa.",
@@ -455,7 +455,7 @@
         "必杀": [
           {
             "名称": "Chân · Việt Nữ Kiếm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Chí âm], chỉ [Nữ tướng] thi triển được, gây sát thương vật lý/băng thuộc tính trong phạm vi lấy bản thân làm tâm. Kiếm pháp này vốn không có chiêu thức cố định, hoàn toàn lấy ý vận hành. Khi thi triển, nhiệt độ xung quanh đột ngột hạ xuống, chân khí băng thuộc tính theo kiếm ý cuộn dậy; nhẹ nhàng như Tây Thi giặt lụa, nhưng lại ẩn chứa sát lực đáng sợ đủ để kết thúc một cuộc chiến.",
             "特殊效果": {
               "1": "[Ba nghìn giáp Việt] Nhận thêm [cấp bản thân*20%] hệ số kỹ năng. [Bạch Viên truyền kiếm] Mỗi khi giới hạn sinh mệnh của mục tiêu cao hơn giới hạn sinh mệnh của bản thân 1%, sát thương cuối cùng +0.1%.",
@@ -472,7 +472,7 @@
           },
           {
             "名称": "Bắc Minh Thần Công",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nội công [Điều hòa]. “Phía bắc nơi cùng tận có biển sâu gọi là Minh Hải, cũng là Thiên Trì. Trong đó có cá, bề rộng mấy nghìn dặm, chưa ai biết nó tu luyện đến đâu.” Công pháp này lấy toàn bộ huyệt đạo trên cơ thể người làm dẫn, thu nạp chân khí của trời đất muôn vật làm của mình. Ý cảnh mênh mông như biển lớn, trăm sông quy về một mối; bất kể loại nội lực nào nhập thể, tất cả đều hóa thành Bắc Minh chân khí. Công lực kẻ địch càng sâu, phần ta đoạt được càng dày, đúng là hóa cảnh của câu “Bắc Minh có cá, tên là Côn”.",
             "特殊效果": {
               "1": "[Cõi bắc cùng tận] [500%+cấp bản thân*30%] hệ số kỹ năng, gây sát thương vật lý đơn thể, kèm sát thương chuẩn bằng [(sinh mệnh tối đa của bản thân+sinh mệnh tối đa của mục tiêu)*10%]. [Trăm sông về biển] Bản thân hồi phục lượng sinh mệnh tương đương sát thương chuẩn. [Bắc Minh nạp hư] Sau khi trúng mục tiêu, đánh cắp 1 xúc xắc sát thương và 50% toàn thuộc tính của mục tiêu; không cộng dồn, kéo dài đến hết chiến đấu.",
@@ -489,7 +489,7 @@
           },
           {
             "名称": "Thần Chiếu Kinh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nội công [Điều hòa]. Tâm pháp nội gia chí thuần chí chính trong thiên hạ. Công pháp này không phô trương, chân khí trong trẻo, sâu dài và tự nhiên như vốn có. Khi luyện tới hóa cảnh, sinh cơ trong cơ thể liên miên không dứt; không chỉ có thể lặng lẽ chế địch thủ thắng, mà còn có hiệu quả kỳ diệu như cây khô gặp xuân, cải tử hồi sinh.",
             "特殊效果": {
               "1": "[Vô Ảnh Thần Quyền] Khi vận chuyển, đòn đánh thường có lợi thế và hệ số sát thương tăng [cấp bản thân*10%]. [Liên Thành Kiếm Pháp] Khi vận chuyển, mọi giảm trị phải chịu trong kiểm định công kích đều bị đảo thành cộng trị cùng giá trị.",
@@ -506,7 +506,7 @@
           },
           {
             "名称": "Chân · Nhạc Gia Thương",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Chí dương], chỉ [Nam tướng] thi triển được, gây sát thương vật lý/hỏa thuộc tính trong phạm vi lấy bản thân làm tâm. Thương pháp này do Nhạc Phi, danh tướng chống Kim thời Nam Tống, sáng tạo; nó không phải kỹ nghệ tranh đấu giang hồ mà là thuật chém giết trên chiến trường. Mũi thương xuất ra như giao long rời nước, thế tựa sấm cuộn, hòa lẫn chiến hồn sắt máu và chân khí nóng rực. Một khi thi triển, đất quanh mình đều hóa thành tiêu thổ, đúng với khí phách vô địch của câu “chí lớn đói ăn thịt Hồ, cười nói khát uống máu Hung Nô”.",
             "特殊效果": {
               "1": "[Mãn Giang Hồng] Nhận thêm [cấp bản thân*20%] hệ số kỹ năng. [Chớ để nhàn trôi] Sau khi thi triển, lập tức thi triển lại chiêu này một lần, không chịu ảnh hưởng giảm trúng đích.",
@@ -525,7 +525,7 @@
         "奥义": [
           {
             "名称": "Lục Mạch Thần Kiếm · Sáu Kiếm Cùng Phát",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức [Điều hòa], khi thi triển gây sát thương phạm vi toàn sân. Đây là tuyệt học khí kiếm chí cao vô thượng của họ Đoàn Đại Lý. Nó không còn giới hạn ở một ngón một kiếm, mà là sáu mạch cùng thông, kiếm khí từ mười ngón tay tung hoành va chạm.",
             "特殊效果": {
               "1": "[Kiếm khí tung hoành] Nhận thêm [cấp bản thân*20%] hệ số kỹ năng; chiêu thức này [chắc chắn trúng]. [Sáu mạch quán thông] Kèm toàn bộ tăng ích và hiệu quả đặc biệt của Lục Mạch Thần Kiếm.",
@@ -537,7 +537,7 @@
           },
           {
             "名称": "Thái Huyền Chân Kinh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nội công [Điều hòa]. Thần công vô thượng khắc trên vách đá đảo Hiệp Khách, dung hợp toàn bộ kinh mạch huyệt đạo trong thân thể với ý cảnh thơ cổ. Khi vận chuyển không để lại dấu vết, có thể thăng hoa mọi chiêu thức đã học trong đời thành trạng thái tùy tâm sở dục, mang uy lực kinh thế của cảnh giới trở về chân phác.",
             "特殊效果": {
               "1": "[Bạch Thủ Thái Huyền Kinh] Sau khi vận chuyển, bản thân nhận cộng thêm sát thương cuối cùng [số vòng chiến đấu*20%], kéo dài đến hết chiến đấu. [Nghìn dặm không lưu dấu] Mỗi 1 điểm chênh lệch giữa tổng toàn thuộc tính của mục tiêu và bản thân cung cấp 4% sát thương cuối cùng. [Dẫu chết xương hiệp vẫn thơm] Mỗi khi mất 1% sinh mệnh, nhận 2 điểm công kích cơ bản. [Uy danh rực rỡ thành Đại Lương] Sau khi dùng chiêu thức hạ sát mục tiêu, lập tức thi triển lại chiêu thức vừa hạ sát mục tiêu; có thể kích hoạt lặp lại và bỏ qua hồi chiêu.",
@@ -549,7 +549,7 @@
           },
           {
             "名称": "Thái Huyền Chân Kinh · Thiên Thư Không Chữ",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Kỹ năng phi chiến đấu. Bắt nguồn từ cảnh giới tối cao “đắc ý quên hình, trở về chân phác” của Thái Huyền Chân Kinh. Ý Thái Huyền vốn không có khuôn thức cố định; cỏ cây khô tốt, thác bay suối chảy, muôn thú tranh đấu, thậm chí trăm vẻ đời thường nơi phố chợ đều có thể nhập vào võ học. Người học được pháp này đã triệt để phá vỡ lồng giam võ học thế tục, có thể lấy cảm ngộ trong hành trình vực sâu hoặc tia linh quang nơi tuyệt cảnh khi giao thủ với cường địch để thôi diễn trong tâm trí, tự sáng tạo chiêu thức công pháp độc bộ thiên hạ.",
             "特殊效果": {
               "1": "[Tháo kiếm đặt ngang trước gối] Khi không ở trạng thái chiến đấu, bạn không cần đạo sư hay bí kíp; có thể dựa trên một trải nghiệm sâu sắc gần đây, như trận tử chiến vượt qua sống chết, quan sát kỳ quan địa mạo lạ thường, chứng kiến sức mạnh đáng sợ của chủng tộc thượng vị, lắng nghe tiếng vọng vĩnh hằng của luồng khí vực sâu, hoặc những buồn vui ly hợp đến cực hạn, để tiến hành [thôi diễn võ học]. Cần thực hiện kiểm định [Cảm nhận], DC do phẩm chất kỹ năng bạn muốn sáng tạo quyết định. [Giấu sâu công và danh] Sau khi kiểm định thành công, tạo ra một [kỹ năng tài nguyên] tùy chỉnh chuyên thuộc."
@@ -559,8 +559,8 @@
         "觉醒一": [
           {
             "名称": "Quần Hiệp Kim Dung · Thiên Thư Bảo Giám",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Mười bốn bộ kỳ thư tuyệt thế. Khi bút hạ xuống, gió mưa kinh động; khi mực đã khô, càn khôn định hình. Gây sát thương chuẩn phạm vi toàn sân và nhận hiệu quả kéo dài đến hết chiến đấu.",
             "特殊效果": {
               "1": "[Phi Tuyết Liên Thiên Xạ Bạch Lộc] Nhận thêm [cấp bản thân*30%] hệ số kỹ năng, kèm sát thương chuẩn bằng 20% sinh mệnh tối đa của địch. [Tiếu Thư Thần Hiệp Ỷ Bích Uyên] Miễn dịch trạng thái dị thường và hiệu quả khống chế; AC+10; mọi sát thương gây thêm sát thương chuẩn bằng [sát thương cuối cùng*60%]. Kéo dài đến hết chiến đấu.",

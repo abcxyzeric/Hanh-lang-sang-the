@@ -1,0 +1,349 @@
+{
+  "exportedAt": "2026-07-19T10:46:43.861Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1784458003861",
+    "name": "Lục Nghiễn - Tinh Khu Giới Nhận Sứ",
+    "timestamp": 1784458003861,
+    "createdAt": 1784458003861,
+    "updatedAt": 1784458003861,
+    "data": {
+      "name": "Lục Nghiễn",
+      "race": "人类种",
+      "identity": null,
+      "attributes": {
+        "strength": 15,
+        "dexterity": 15,
+        "constitution": 15,
+        "intelligence": 8,
+        "wisdom": 8,
+        "charisma": 8
+      },
+      "backstory": "Vốn là một thiếu niên bình thường trong gia đình bình thường; năm mười bảy tuổi, khe nứt tai họa hư không bị phong ấn từ thượng cổ vỡ toang, cậu vô tình rơi vào bí cảnh và được thần binh truyền thừa hàng chục triệu năm \"Tinh Khu Đoạn Giới Nhận\" chọn trúng, trở thành người cầm đao cuối cùng trên thế gian. Chuyển đổi hình thái \"Tinh Khu Đoạn Giới Nhận\": 1. Ngụy trang thường nhật: Một chiếc vòng tay kim loại đen nhám không mấy nổi bật đeo trên cổ tay trái, chẳng khác gì trang sức bình thường, dùng để ẩn giấu khí tức hằng ngày; 2. Hình thái cận chiến: Một thanh đao thẳng lưỡi hẹp, thân đao trong suốt như lưu ly, chảy trôi ánh ngân hà, trọng lượng tùy tâm khống chế, nhẹ tựa cánh ve mà cũng nặng tựa vạn cân, nhát chém có thể cắt đứt phòng ngự vật lý và rào chắn năng lượng; 3. Hình thái viễn chiến: Tách ra thành hàng chục phi tiêu tinh nhận, điều khiển bằng ý niệm, khóa mục tiêu chuẩn xác, công thủ toàn diện; 4. Hình thái giới vực tối hậu: Triển khai kết giới tinh tú bán trong suốt; trong kết giới, cảm nhận, dự đoán và tốc độ phản ứng của Lục Nghiễn đều đẩy lên tối đa, mọi chiêu thức của kẻ địch đều bị suy diễn và dự phán trước.",
+      "class": "Tinh Khu Giới Nhận Sứ",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Tinh Khu Giới Nhận Sứ",
+      "customClassStyle": "",
+      "customClassWeapon": "",
+      "customClassCombatStyle": "",
+      "skillTree": {
+        "Tier1": [
+          {
+            "名称": "Tinh Mang Trực Thích",
+            "类型": "主动",
+            "描述": "Chiến kỹ đột kích mở đầu. Tiêu hao 10 điểm Tinh Khu Năng lao thẳng về phía trước đâm xuyên cự ly ngắn. Trong lúc lao tới tạm thời hư hóa hình thái vật chất để né một đòn tấn công, có thể tự điều chỉnh nhẹ hướng lao và xé toạc phòng ngự ngay khoảnh khắc đánh trúng.",
+            "特殊效果": {
+              "1": "Lao thẳng 3 thước, trong lúc lao nhận 10% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +1%.",
+              "2": "Lao thẳng 3 thước, trong lúc lao nhận 12% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +2%.",
+              "3": "Lao thẳng 3 thước, trong lúc lao nhận 14% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +3%.",
+              "4": "Lao thẳng 3 thước, trong lúc lao nhận 16% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +4%.",
+              "5": "Lao thẳng 3 thước, trong lúc lao nhận 18% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +5%.",
+              "6": "Lao thẳng 4 thước, trong lúc lao nhận 20% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +6%.",
+              "7": "Lao thẳng 4 thước, trong lúc lao nhận 22% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +7%.",
+              "8": "Lao thẳng 4 thước, trong lúc lao nhận 24% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +8%.",
+              "9": "Lao thẳng 4 thước, trong lúc lao nhận 26% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +9%.",
+              "10": "Lao thẳng 4 thước, trong lúc lao nhận 28% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +10%.",
+              "11": "Lao thẳng 5 thước, trong lúc lao nhận 30% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +11%.",
+              "12": "Lao thẳng 5 thước, trong lúc lao nhận 32% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +12%.",
+              "13": "Lao thẳng 5 thước, trong lúc lao nhận 34% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +13%.",
+              "14": "Lao thẳng 5 thước, trong lúc lao nhận 36% giảm sát thương vật lý; khi kỹ năng này đánh trúng mục tiêu, sát thương cuối cùng +14%.",
+              "15": "Lao thẳng 6 thước, trong lúc lao nhận [Hư Hóa] ngắn ngủi có thể né tránh 1 lần sát thương trực tiếp; khi kỹ năng này đánh trúng mục tiêu và gây đòn đánh điểm yếu, sát thương cuối cùng +15%."
+            }
+          },
+          {
+            "名称": "Hồ Quang Hoành Trảm",
+            "类型": "主动",
+            "描述": "Chiến kỹ quét ngang cự ly gần. Tiêu hao 10 điểm Tinh Khu Năng, vung vũ khí chém ra sóng xung kích tinh nhận hình vòng cung; nếu sóng xung kích va phải chướng ngại địa hình sẽ lập tức tiêu tán, chỉ kết toán một lần sát thương chém cực lớn lên kẻ bị lan trúng.",
+            "特殊效果": {
+              "1": "Vung ra sóng xung kích quét ngang có chiều sâu 3 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +1%.",
+              "2": "Vung ra sóng xung kích quét ngang có chiều sâu 3 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +2%.",
+              "3": "Vung ra sóng xung kích quét ngang có chiều sâu 3 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +3%.",
+              "4": "Vung ra sóng xung kích quét ngang có chiều sâu 4 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +4%.",
+              "5": "Vung ra sóng xung kích quét ngang có chiều sâu 4 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +5%.",
+              "6": "Vung ra sóng xung kích quét ngang có chiều sâu 4 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +6%.",
+              "7": "Vung ra sóng xung kích quét ngang có chiều sâu 5 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +7%.",
+              "8": "Vung ra sóng xung kích quét ngang có chiều sâu 5 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +8%.",
+              "9": "Vung ra sóng xung kích quét ngang có chiều sâu 5 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +9%.",
+              "10": "Vung ra sóng xung kích quét ngang có chiều sâu 6 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +10%.",
+              "11": "Vung ra sóng xung kích quét ngang có chiều sâu 6 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +11%.",
+              "12": "Vung ra sóng xung kích quét ngang có chiều sâu 6 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +12%.",
+              "13": "Vung ra sóng xung kích quét ngang có chiều sâu 7 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +13%.",
+              "14": "Vung ra sóng xung kích quét ngang có chiều sâu 7 thước; khi kiểm định chém đơn đánh trúng, sát thương cuối cùng +14%.",
+              "15": "Vung ra sóng xung kích quét ngang có chiều sâu 8 thước; đánh trúng không chỉ kèm sát thương cuối cùng +15%, mà còn khiến mục tiêu giảm -1 miễn trừ Nhanh nhẹn trong 1 lượt sau đó."
+            }
+          },
+          {
+            "名称": "Hình Thái Duệ Nhận",
+            "类型": "特殊",
+            "描述": "Động tác tái cấu trúc cơ học thân đao. Tiêu hao 8 điểm Tinh Khu Năng, giải mở cấu trúc nền của vòng tay để duỗi vũ khí thành thanh đao thẳng lưỡi hẹp. Can thiệp mạnh mẽ vào động tác tấn công cơ bản và mô hình kiểm định vật lý, thuận tiện thực hiện cắt chia điểm yếu tinh vi, có thể tự chuyển ngược lại bất cứ lúc nào.",
+            "特殊效果": {
+              "1": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 1 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +1 cộng thêm biểu hiện.",
+              "2": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 1 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +1 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 1 thước.",
+              "3": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 1 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +1 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 2 thước.",
+              "4": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 1 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +2 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 2 thước.",
+              "5": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 1.5 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +2 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 2 thước.",
+              "6": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 1.5 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +2 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 3 thước.",
+              "7": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 1.5 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +2 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 4 thước.",
+              "8": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 1.5 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +3 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 4 thước.",
+              "9": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 2 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +3 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 4 thước.",
+              "10": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 2 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +3 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 5 thước.",
+              "11": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 2 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +3 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 6 thước.",
+              "12": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 2 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +4 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 6 thước.",
+              "13": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 2.5 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +4 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 6 thước.",
+              "14": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 2.5 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +4 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 7 thước.",
+              "15": "Trong thời gian duy trì hình thái, tầm kiểm định đòn đánh cận chiến thường tăng 3 thước; kiểm định miễn trừ liên quan đến Nhanh nhẹn nhận +5 cộng thêm biểu hiện, tốc độ di chuyển bản thân tăng thêm 8 thước và miễn nhiễm hiệu ứng [Chậm Chạp]."
+            }
+          }
+        ],
+        "Tier2": [
+          {
+            "名称": "Tinh Giới Xu Nữu · Giải Cấu",
+            "类型": "职业特殊",
+            "描述": "Pháp môn đồng điệu năng lượng cốt lõi nhất của Tinh Khu Giới Nhận Sứ, triệt để vứt bỏ ma lực thông thường và phản hồi môi trường. Tự tay mở khóa tinh hạch thu nhỏ trong cơ thể, khiến bản thân cùng Đoạn Giới Nhận hình thành vòng khép kín đồng điệu hai chiều thuần túy, mở khóa hệ thống lưu trữ 100 điểm Tinh Khu Năng và quyền cưỡng chế biến đổi hình thái vật lý cơ bản.",
+            "特殊效果": {
+              "1": "Chuyển đổi hoàn toàn tài nguyên cơ bản thành [Tinh Khu Năng] giới hạn 100 điểm, mỗi lượt chiến đấu bất kể môi trường đều tự động hồi cố định 5 điểm; mỗi lần hạ gục kẻ địch có cấp bậc không thấp hơn bản thân được bổ sung thêm 10 điểm; Tinh Khu Năng không thể bị cắt giảm bởi bất kỳ giảm ích hạn chế hồi phục tài nguyên nào."
+            }
+          },
+          {
+            "名称": "Liệt Khích Xuyên Kích",
+            "类型": "主动",
+            "描述": "Trảm kỹ tập kích định điểm. Tiêu hao 22 điểm Tinh Khu Năng, tụ lực ngắn kéo giãn khe nứt không gian rồi đâm thẳng về phía trước. Khi xuyên thủng mục tiêu sẽ cưỡng chế khắc xuống một Ấn Ký Không Gian; ấn ký không gây mất máu duy trì, chỉ chờ thực hiện cộng hưởng không gian để tự kích nổ sau đó.",
+            "特殊效果": {
+              "1": "Đâm xuyên 5 thước và cưỡng chế gắn [Ấn Ký Không Gian] 1 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 1 thước, sát thương cuối cùng +1%.",
+              "2": "Đâm xuyên 5 thước và cưỡng chế gắn [Ấn Ký Không Gian] 1 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 1 thước, sát thương cuối cùng +2%.",
+              "3": "Đâm xuyên 5 thước và cưỡng chế gắn [Ấn Ký Không Gian] 2 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 1 thước, sát thương cuối cùng +3%.",
+              "4": "Đâm xuyên 6 thước và cưỡng chế gắn [Ấn Ký Không Gian] 2 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 1 thước, sát thương cuối cùng +4%.",
+              "5": "Đâm xuyên 6 thước và cưỡng chế gắn [Ấn Ký Không Gian] 2 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 1.5 thước, sát thương cuối cùng +5%.",
+              "6": "Đâm xuyên 6 thước và cưỡng chế gắn [Ấn Ký Không Gian] 2 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 1.5 thước, sát thương cuối cùng +6%.",
+              "7": "Đâm xuyên 7 thước và cưỡng chế gắn [Ấn Ký Không Gian] 3 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 1.5 thước, sát thương cuối cùng +7%.",
+              "8": "Đâm xuyên 7 thước và cưỡng chế gắn [Ấn Ký Không Gian] 3 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 2 thước, sát thương cuối cùng +8%.",
+              "9": "Đâm xuyên 7 thước và cưỡng chế gắn [Ấn Ký Không Gian] 3 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 2 thước, sát thương cuối cùng +9%.",
+              "10": "Đâm xuyên 8 thước và cưỡng chế gắn [Ấn Ký Không Gian] 3 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 2 thước, sát thương cuối cùng +10%.",
+              "11": "Đâm xuyên 8 thước và cưỡng chế gắn [Ấn Ký Không Gian] 4 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 2.5 thước, sát thương cuối cùng +11%.",
+              "12": "Đâm xuyên 8 thước và cưỡng chế gắn [Ấn Ký Không Gian] 4 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 2.5 thước, sát thương cuối cùng +12%.",
+              "13": "Đâm xuyên 9 thước và cưỡng chế gắn [Ấn Ký Không Gian] 4 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 2.5 thước, sát thương cuối cùng +13%.",
+              "14": "Đâm xuyên 9 thước và cưỡng chế gắn [Ấn Ký Không Gian] 4 lượt lên mục tiêu trúng đòn; chủ động kích nổ tại vị trí ấn ký gây sụp đổ trảm kích phạm vi 3 thước, sát thương cuối cùng +14%.",
+              "15": "Đâm xuyên 10 thước và cưỡng chế gắn [Ấn Ký Không Gian] 5 lượt lên mục tiêu trúng đòn; khi kích nổ cưỡng chế can thiệp điểm đứng kéo dịch chuyển ngẫu nhiên 1 thước, gây sụp đổ trảm kích phạm vi 3 thước, sát thương cuối cùng +15%."
+            }
+          },
+          {
+            "名称": "Tinh Văn Tù Lung",
+            "类型": "召唤",
+            "描述": "Kết giới kiềm chế chiến thuật. Tiêu hao 12 điểm Tinh Khu Năng, dựng một vòng rào chắn hư hóa cỡ nhỏ tại khu vực mục tiêu. Rào chắn không cản người thi triển đi xuyên qua nhưng sẽ chặn đứng di chuyển vật lý của địch; khi chạm vào hoặc cưỡng phá kết giới sẽ chịu sát thương phản chấn tinh năng dữ dội.",
+            "召唤物名称": "Rào Chắn Tinh Văn",
+            "特殊效果": {
+              "1": "Dựng kết giới bán kính 3 thước, chịu lượng sát thương tương đương 5% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +1%.",
+              "2": "Dựng kết giới bán kính 3 thước, chịu lượng sát thương tương đương 6% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +2%.",
+              "3": "Dựng kết giới bán kính 3 thước, chịu lượng sát thương tương đương 7% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +3%.",
+              "4": "Dựng kết giới bán kính 4 thước, chịu lượng sát thương tương đương 8% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +4%.",
+              "5": "Dựng kết giới bán kính 4 thước, chịu lượng sát thương tương đương 9% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +5%.",
+              "6": "Dựng kết giới bán kính 4 thước, chịu lượng sát thương tương đương 10% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +6%.",
+              "7": "Dựng kết giới bán kính 4 thước, chịu lượng sát thương tương đương 11% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +7%.",
+              "8": "Dựng kết giới bán kính 5 thước, chịu lượng sát thương tương đương 12% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +8%.",
+              "9": "Dựng kết giới bán kính 5 thước, chịu lượng sát thương tương đương 13% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +9%.",
+              "10": "Dựng kết giới bán kính 5 thước, chịu lượng sát thương tương đương 14% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +10%.",
+              "11": "Dựng kết giới bán kính 5 thước, chịu lượng sát thương tương đương 15% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +11%.",
+              "12": "Dựng kết giới bán kính 6 thước, chịu lượng sát thương tương đương 16% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +12%.",
+              "13": "Dựng kết giới bán kính 6 thước, chịu lượng sát thương tương đương 17% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +13%.",
+              "14": "Dựng kết giới bán kính 6 thước, chịu lượng sát thương tương đương 18% Giới hạn sinh lực của người thi triển sẽ vỡ; khi địch cưỡng phá hoặc xuyên qua chịu phản kích phản chấn, sát thương cuối cùng +14%.",
+              "15": "Dựng kết giới bán kính 6 thước, chịu lượng sát thương tương đương 20% Giới hạn sinh lực của người thi triển sẽ vỡ; cưỡng phá kết giới không chỉ chịu phản chấn sát thương cuối cùng +15%, mà còn phải vượt qua miễn trừ Thể chất nếu không lập tức chịu [Chậm Chạp] 1 lượt."
+            }
+          }
+        ],
+        "Tier3": [
+          {
+            "名称": "Toàn Nhận Hoàn Trảm",
+            "类型": "主动",
+            "描述": "Đòn kiềm chế liên tục. Tiêu hao 28 điểm Tinh Khu Năng, biến đổi cấu trúc thân đao thành hình vòng rồi ném ra. Phi nhận lơ lửng xoay tròn cắt chém, đồng thời có thể tự điều khiển bấm nút để đổi hướng bay thẳng ngược về, tiếp tục chém địch trên đường thu hồi; nếu gặp đòn đánh quá mạnh sẽ vỡ sớm.",
+            "特殊效果": {
+              "1": "Phi nhận ném xa tối đa 8 thước và lơ lửng duy trì 1 lượt, khi cắt xẻ trên đường quay về sát thương cuối cùng +10%; độ bền cấu trúc duy trì tương đương 5% Giới hạn sinh lực của người thi triển.",
+              "2": "Phi nhận ném xa tối đa 8 thước và lơ lửng duy trì 1 lượt, khi cắt xẻ trên đường quay về sát thương cuối cùng +12%; độ bền cấu trúc duy trì tương đương 6% Giới hạn sinh lực của người thi triển.",
+              "3": "Phi nhận ném xa tối đa 10 thước và lơ lửng duy trì 2 lượt, khi cắt xẻ trên đường quay về sát thương cuối cùng +14%; độ bền cấu trúc duy trì tương đương 7% Giới hạn sinh lực của người thi triển.",
+              "4": "Phi nhận ném xa tối đa 10 thước và lơ lửng duy trì 2 lượt, khi cắt xẻ trên đường quay về sát thương cuối cùng +16%; độ bền cấu trúc duy trì tương đương 8% Giới hạn sinh lực của người thi triển.",
+              "5": "Phi nhận ném xa tối đa 12 thước và lơ lửng duy trì 2 lượt, khi cắt xẻ trên đường quay về sát thương cuối cùng +18%; độ bền cấu trúc duy trì tương đương 10% Giới hạn sinh lực của người thi triển.",
+              "6": "Phi nhận ném xa tối đa 12 thước và lơ lửng duy trì 3 lượt, khi cắt xẻ trên đường quay về sát thương cuối cùng +20%; độ bền cấu trúc duy trì tương đương 12% Giới hạn sinh lực của người thi triển.",
+              "7": "Phi nhận ném xa tối đa 14 thước và lơ lửng duy trì 3 lượt, khi cắt xẻ trên đường quay về sát thương cuối cùng +22%; độ bền cấu trúc duy trì tương đương 14% Giới hạn sinh lực của người thi triển.",
+              "8": "Phi nhận ném xa tối đa 14 thước và lơ lửng duy trì 3 lượt, khi cắt xẻ trên đường quay về sát thương cuối cùng +24%; độ bền cấu trúc duy trì tương đương 16% Giới hạn sinh lực của người thi triển.",
+              "9": "Phi nhận ném xa tối đa 15 thước và lơ lửng duy trì 4 lượt, khi cắt xẻ trên đường quay về sát thương cuối cùng +26%; độ bền cấu trúc duy trì tương đương 18% Giới hạn sinh lực của người thi triển.",
+              "10": "Phi nhận ném xa tối đa 16 thước và lơ lửng duy trì 4 lượt, trong thời gian lơ lửng cho phép ra tối đa 2 lệnh đổi hướng quay về; đòn chém trên đường quay về ngoài sát thương cuối cùng +28% còn gắn bất lợi kiểm định tấn công 1 lượt cho kẻ bị lan trúng; độ bền cấu trúc tương đương 20% Giới hạn sinh lực của người thi triển."
+            }
+          },
+          {
+            "名称": "Hình Thái Toái Nhận",
+            "类型": "召唤",
+            "描述": "Giải cấu đồng điệu trận pháp. Tiêu hao 9 Tinh Khu Năng, tách vũ khí chính thành nhiều thanh Phù Du Tinh Nhận lơ lửng bên người. Không có thiết lập tự động tầm địch, hoàn toàn dựa vào việc tự nhập lệnh truy kích khóa từng phương vị phóng đi để phủ sát thương xuyên thấu.",
+            "召唤物名称": "Phù Du Tinh Nhận",
+            "特殊效果": {
+              "1": "Tạo 3 thanh Phù Du Tinh Nhận lơ lửng quanh bản thân trong 2 lượt; khi tự tay phóng từng thanh xuyên qua mục tiêu, lần bắn này kết toán sát thương cuối cùng +10%.",
+              "2": "Tạo 3 thanh Phù Du Tinh Nhận lơ lửng quanh bản thân trong 3 lượt; khi tự tay phóng từng thanh xuyên qua mục tiêu, lần bắn này kết toán sát thương cuối cùng +12%.",
+              "3": "Tạo 4 thanh Phù Du Tinh Nhận lơ lửng quanh bản thân trong 3 lượt; khi tự tay phóng từng thanh xuyên qua mục tiêu, lần bắn này kết toán sát thương cuối cùng +14%.",
+              "4": "Tạo 4 thanh Phù Du Tinh Nhận lơ lửng quanh bản thân trong 3 lượt; khi tự tay phóng từng thanh xuyên qua mục tiêu, lần bắn này kết toán sát thương cuối cùng +16%.",
+              "5": "Tạo 4 thanh Phù Du Tinh Nhận lơ lửng quanh bản thân trong 4 lượt; khi tự tay phóng từng thanh xuyên qua mục tiêu, lần bắn này kết toán sát thương cuối cùng +18% và ép mục tiêu bị -1 miễn trừ Nhanh nhẹn trong kiểm định lần đó.",
+              "6": "Tạo 5 thanh Phù Du Tinh Nhận lơ lửng quanh bản thân trong 4 lượt; khi tự tay phóng từng thanh xuyên qua mục tiêu, lần bắn này kết toán sát thương cuối cùng +20% và ép mục tiêu bị -1 miễn trừ Nhanh nhẹn trong kiểm định lần đó.",
+              "7": "Tạo 5 thanh Phù Du Tinh Nhận lơ lửng quanh bản thân trong 5 lượt; khi tự tay phóng từng thanh xuyên qua mục tiêu, lần bắn này kết toán sát thương cuối cùng +22% và ép mục tiêu bị -1 miễn trừ Nhanh nhẹn trong kiểm định lần đó.",
+              "8": "Tạo 5 thanh Phù Du Tinh Nhận lơ lửng quanh bản thân trong 5 lượt; khi tự tay phóng từng thanh xuyên qua mục tiêu, lần bắn này kết toán sát thương cuối cùng +24% và ép mục tiêu bị -2 miễn trừ Nhanh nhẹn trong kiểm định lần đó.",
+              "9": "Tạo 6 thanh Phù Du Tinh Nhận lơ lửng quanh bản thân trong 5 lượt; khi tự tay phóng từng thanh xuyên qua mục tiêu, lần bắn này kết toán sát thương cuối cùng +26% và ép mục tiêu bị -2 miễn trừ Nhanh nhẹn trong kiểm định lần đó.",
+              "10": "Tạo 6 thanh Phù Du Tinh Nhận lơ lửng quanh bản thân, thời hạn duy trì tăng lên 6 lượt và cho phép bắn liên thanh cộng dồn; kiểm định trúng đích sát thương cuối cùng +28%, hễ 2 thanh liên tiếp xuyên cắt chuẩn xác cùng một mục tiêu sẽ kích hoạt [Trói Buộc] giam cầm vật lý 1 lượt."
+            }
+          },
+          {
+            "名称": "Bản Nguyên Trọng Nhận",
+            "类型": "特殊",
+            "描述": "Cường đoạt hạng nặng giáng lâm. Tiêu hao 25 điểm Tinh Khu Năng, sau khi dẫn năng lượng ngắn ngủi sẽ phóng đại vũ khí cực độ thành Cự Giới Nhận, mở rộng cực lớn bề rộng đòn chém thường và khả năng phá vỡ phòng tuyến; cái giá phải trả là cơ động đột tiến và biên độ truy kích bị ức chế, giới hạn 10 giây, cũng có thể tự tay giải trừ.",
+            "特殊效果": {
+              "1": "Trong 10 giây duy trì hiệu lực hình thái, phạm vi vung chém cơ bản cưỡng chế mở rộng 2 thước nhưng mọi thủ đoạn đột tiến bị giảm 2 thước; khi liên kết động tác bổ xuống nhận sát thương cuối cùng +5%, đi kèm cái giá hở sườn -2 kiểm định miễn trừ Nhanh nhẹn của bản thân.",
+              "2": "Trong 10 giây duy trì hiệu lực hình thái, phạm vi vung chém cơ bản cưỡng chế mở rộng 2 thước, mức giảm thủ đoạn đột tiến thu hẹp còn 1 thước; khi liên kết động tác bổ xuống nhận sát thương cuối cùng +8%, đi kèm cái giá hở sườn -2 kiểm định miễn trừ Nhanh nhẹn của bản thân.",
+              "3": "Trong 12 giây duy trì hiệu lực hình thái, phạm vi vung chém cơ bản cưỡng chế mở rộng 3 thước, mức giảm thủ đoạn đột tiến vẫn là 1 thước; khi liên kết động tác bổ xuống nhận sát thương cuối cùng +11%, đi kèm cái giá hở sườn -1 kiểm định miễn trừ Nhanh nhẹn của bản thân.",
+              "4": "Trong 12 giây duy trì hiệu lực hình thái, phạm vi vung chém cơ bản cưỡng chế mở rộng 3 thước, mức giảm thủ đoạn đột tiến vẫn là 1 thước; khi liên kết động tác bổ xuống nhận sát thương cuối cùng +14%, đi kèm cái giá hở sườn -1 kiểm định miễn trừ Nhanh nhẹn của bản thân.",
+              "5": "Trong 14 giây duy trì hiệu lực hình thái, phạm vi vung chém cơ bản cưỡng chế mở rộng 4 thước, miễn trừ hoàn toàn mọi hình phạt giảm cơ động đột tiến; khi liên kết động tác bổ xuống nhận sát thương cuối cùng +17%, đi kèm cái giá hở sườn -1 kiểm định miễn trừ Nhanh nhẹn của bản thân.",
+              "6": "Trong 14 giây duy trì hiệu lực hình thái, phạm vi vung chém cơ bản cưỡng chế mở rộng 4 thước, miễn trừ hoàn toàn mọi hình phạt giảm cơ động đột tiến; khi liên kết động tác bổ xuống nhận sát thương cuối cùng +20%, không còn gánh bất kỳ cái giá giảm miễn trừ nào.",
+              "7": "Trong 16 giây duy trì hiệu lực hình thái, phạm vi vung chém cơ bản cưỡng chế mở rộng 5 thước; khi liên kết động tác bổ xuống nhận sát thương cuối cùng +23%, mọi động tác vung đao trực tiếp nhận kiểm định Sức mạnh lợi thế chống lại cứng đờ không phải hất tung.",
+              "8": "Trong 16 giây duy trì hiệu lực hình thái, phạm vi vung chém cơ bản cưỡng chế mở rộng 5 thước; khi liên kết động tác bổ xuống nhận sát thương cuối cùng +26%, đồng thời trọng nhận khổng lồ sở hữu man lực tuyệt đối bỏ qua và xuyên thủng 5% toàn bộ giáp của địch.",
+              "9": "Trong 18 giây duy trì hiệu lực hình thái, phạm vi vung chém cơ bản cưỡng chế mở rộng 6 thước; khi liên kết động tác bổ xuống nhận sát thương cuối cùng +29%, đồng thời trọng nhận khổng lồ sở hữu man lực tuyệt đối bỏ qua và xuyên thủng 10% toàn bộ giáp của địch.",
+              "10": "Trong 20 giây duy trì hiệu lực hình thái, phạm vi vung chém cơ bản cưỡng chế mở rộng 6 thước; khoảnh khắc đập nát bề mặt va chạm đầu tiên nhận sát thương cuối cùng +32%, nếu trực tiếp bổ vỡ khiên thường của địch sẽ cưỡng chế bổ sung kiểm định sụp đổ Sức mạnh khiến mục tiêu lập tức rơi vào [Choáng] 1 lượt."
+            }
+          }
+        ],
+        "Tier4": [
+          {
+            "名称": "Giới Không Tháp Súc",
+            "类型": "主动",
+            "描述": "Xé kéo trọng lực. Cưỡng chế giải phóng năng lượng vật lý trọng áp, rạch mở một trường trọng lực sụp đổ thu nhỏ tồn tại ngắn ngủi ở phía trước, liên tục hút kẻ địch xung quanh và dùng hư không vỡ vụn gây sát thương trảm kích dày đặc, tạo thời cơ hành quyết tập trung.",
+            "特殊效果": {
+              "1": "Rạch mở trường sụp đổ thu nhỏ bán kính 3 thước cách chính diện 5 thước duy trì 1 lượt; binh lính địch không thoát khỏi lực hút khi kết toán trảm kích tần số cao chịu sát thương cuối cùng +18%.",
+              "2": "Rạch mở trường sụp đổ thu nhỏ bán kính 3 thước cách chính diện 5 thước duy trì 1 lượt; binh lính địch không thoát khỏi lực hút khi kết toán trảm kích tần số cao chịu sát thương cuối cùng +20%, đồng thời giảm -1 miễn trừ Sức mạnh của mọi quân địch trong trường.",
+              "3": "Rạch mở trường sụp đổ thu nhỏ bán kính 4 thước cách chính diện 6 thước duy trì 1 lượt; binh lính địch không thoát khỏi lực hút khi kết toán trảm kích tần số cao chịu sát thương cuối cùng +22%, đồng thời giảm -1 miễn trừ Sức mạnh của mọi quân địch trong trường.",
+              "4": "Rạch mở trường sụp đổ thu nhỏ bán kính 4 thước cách chính diện 6 thước duy trì 2 lượt; binh lính địch không thoát khỏi lực hút khi kết toán trảm kích tần số cao chịu sát thương cuối cùng +24%, đồng thời giảm -2 miễn trừ Sức mạnh của mọi quân địch trong trường.",
+              "5": "Rạch mở trường sụp đổ thu nhỏ bán kính 5 thước cách chính diện 7 thước duy trì 2 lượt; binh lính địch không thoát khỏi lực hút khi kết toán trảm kích tần số cao chịu sát thương cuối cùng +26%, đồng thời giảm -2 miễn trừ Sức mạnh của mọi quân địch trong trường.",
+              "6": "Rạch mở trường sụp đổ thu nhỏ bán kính 5 thước cách chính diện 7 thước duy trì 2 lượt; binh lính địch không thoát khỏi lực hút khi kết toán trảm kích tần số cao chịu sát thương cuối cùng +28%, đồng thời giảm -3 miễn trừ Sức mạnh của mọi quân địch trong trường.",
+              "7": "Rạch mở trường sụp đổ thu nhỏ bán kính 6 thước cách chính diện 8 thước duy trì 3 lượt; cưỡng chế thực thi [Định Thân] và kéo hút tâm điểm lên nạn nhân ở tâm hình học; hành quyết sụp đổ toàn đoạn tăng mạnh sát thương cuối cùng +35% và khi kết toán bỏ qua hoàn toàn 30% khả năng né tránh của đối phương."
+            }
+          },
+          {
+            "名称": "Tinh Chấn Liên Trảm",
+            "类型": "主动",
+            "描述": "Áp chế liên hoàn bùng nổ. Đốt cháy năng lượng vượt mức rót vào chuôi đao tạo chấn nổ không gian, giữa những bước thuấn bộ dịch chuyển trút xuống loạt liên trảm vật lý trọng lực như cuồng phong bão táp lên phạm vi rộng xung quanh, tước bỏ tư thế tác chiến của kẻ địch bị bao phủ.",
+            "特殊效果": {
+              "1": "Chấn nổ cho phép thực hiện tổng cộng 2 lần thuấn thiểm thuận trảm cực tốc trong phạm vi 5 thước xung quanh; mục tiêu sống tiếp cận đao phong bị ép giảm 1 điểm kiểm định Cảm nhận, toàn bộ nhát chém trong chuỗi liên trảm nhận sát thương cuối cùng +18%.",
+              "2": "Chấn nổ cho phép thực hiện tổng cộng 2 lần thuấn thiểm thuận trảm cực tốc trong phạm vi 6 thước xung quanh; mục tiêu sống tiếp cận đao phong bị ép giảm 1 điểm kiểm định Cảm nhận, toàn bộ nhát chém trong chuỗi liên trảm nhận sát thương cuối cùng +20%.",
+              "3": "Chấn nổ cho phép thực hiện tổng cộng 3 lần thuấn thiểm thuận trảm cực tốc trong phạm vi 6 thước xung quanh; mục tiêu sống tiếp cận đao phong bị ép giảm 2 điểm kiểm định Cảm nhận, toàn bộ nhát chém trong chuỗi liên trảm nhận sát thương cuối cùng +22%.",
+              "4": "Chấn nổ cho phép thực hiện tổng cộng 3 lần thuấn thiểm thuận trảm cực tốc trong phạm vi 7 thước xung quanh; mục tiêu sống tiếp cận đao phong bị ép giảm 2 điểm kiểm định Cảm nhận, toàn bộ nhát chém trong chuỗi liên trảm nhận sát thương cuối cùng +24%.",
+              "5": "Chấn nổ cho phép thực hiện tổng cộng 4 lần thuấn thiểm thuận trảm cực tốc trong phạm vi 7 thước xung quanh; mục tiêu sống tiếp cận đao phong bị ép giảm 3 điểm kiểm định Cảm nhận, toàn bộ nhát chém trong chuỗi liên trảm nhận sát thương cuối cùng +26%.",
+              "6": "Chấn nổ cho phép thực hiện tổng cộng 4 lần thuấn thiểm thuận trảm cực tốc trong phạm vi 8 thước xung quanh; mục tiêu sống tiếp cận đao phong bị ép giảm 3 điểm kiểm định Cảm nhận, toàn bộ nhát chém trong chuỗi liên trảm nhận sát thương cuối cùng +28%.",
+              "7": "Chấn nổ cho phép xé toạc tới 5 lần trọng trảm tàn ảnh luân phiên cuồng loạn trong phạm vi cực rộng 8 thước; con mồi lạc lối trong lưỡi đao khiến suốt 1 lượt kế tiếp bị tước bỏ mọi hành động phản ứng trực tiếp, áp chế trảm kích cực hạn ban sát thương cuối cùng +35%."
+            }
+          },
+          {
+            "名称": "Điểm Neo Lệch Vị",
+            "类型": "特殊",
+            "描述": "Thân pháp chiến thuật bậc cao. Tiêu hao 30 điểm Tinh Khu Năng đánh dấu tối đa 3 tọa độ không gian vô hình trên chiến trường. Bản thân không sinh lợi ích tự động, chỉ dựa vào thao tác phản ứng cực hạn bấm lặp lại tiêu hao năng lượng để dịch chuyển tốc độ ánh sáng giữa các điểm neo nhằm thiết lập lại vị trí.",
+            "特殊效果": {
+              "1": "Đánh dấu tối đa 1 Điểm Neo Lệch Vị tồn tại 2 lượt, sau đó tự thực hiện mỗi lần dịch chuyển thoát thân cần chi thêm 10 điểm Tinh Khu Năng; sau khi tái định vị tiếp đất thành công, khiến đòn phản công cận chiến kế tiếp của bản thân lập tức nhận +2 kiểm định biểu hiện lợi thế.",
+              "2": "Đánh dấu tối đa 1 Điểm Neo Lệch Vị tồn tại 3 lượt, sau đó tự thực hiện mỗi lần dịch chuyển thoát thân cần chi thêm 9 điểm Tinh Khu Năng; sau khi tái định vị tiếp đất thành công, khiến đòn phản công cận chiến kế tiếp của bản thân lập tức nhận +2 kiểm định biểu hiện lợi thế.",
+              "3": "Đánh dấu tối đa 2 Điểm Neo Lệch Vị độc lập tồn tại 3 lượt, sau đó tự thực hiện mỗi lần dịch chuyển thoát thân cần chi thêm 8 điểm Tinh Khu Năng; sau khi tái định vị tiếp đất thành công, khiến đòn phản công cận chiến kế tiếp của bản thân lập tức nhận +3 kiểm định biểu hiện lợi thế.",
+              "4": "Đánh dấu tối đa 2 Điểm Neo Lệch Vị độc lập tồn tại 4 lượt, sau đó tự thực hiện mỗi lần dịch chuyển thoát thân cần chi thêm 7 điểm Tinh Khu Năng; sau khi tái định vị tiếp đất thành công, khiến đòn phản công cận chiến kế tiếp của bản thân lập tức nhận +3 kiểm định biểu hiện lợi thế và lập tức xóa sạch trói buộc [Làm Chậm] ở chân.",
+              "5": "Đánh dấu tối đa 3 Điểm Neo Lệch Vị đan xen tồn tại 4 lượt, sau đó tự thực hiện mỗi lần dịch chuyển thoát thân cần chi thêm 6 điểm Tinh Khu Năng; sau khi tái định vị tiếp đất thành công, khiến đòn phản công cận chiến kế tiếp của bản thân lập tức nhận +4 kiểm định biểu hiện lợi thế và lập tức xóa sạch trói buộc [Làm Chậm] ở chân.",
+              "6": "Đánh dấu tối đa 3 Điểm Neo Lệch Vị đan xen tồn tại 5 lượt, sau đó tự thực hiện mỗi lần dịch chuyển thoát thân cần chi thêm 5 điểm Tinh Khu Năng; sau khi tái định vị tiếp đất thành công, khiến đòn phản công cận chiến kế tiếp của bản thân lập tức nhận +4 kiểm định lợi thế đồng thời giải trừ phần lớn [Làm Chậm] và [Giam Cầm] tiếp đất thông thường.",
+              "7": "Đánh dấu tối đa 3 Điểm Neo Lệch Vị đan xen với thời lượng duy trì tới 6 lượt, bước nhảy siêu tốc qua lại chỉ tốn 4 điểm Tinh Khu Năng cực nhỏ; biến ảo đổi vị trí không chỉ tặng kèm mức cộng biểu hiện chí mạng lên tới +5, mà luồng xung ngược không gian dữ dội khi đạp chân trở lại hiện thế còn khiến quân địch trong bán kính điểm đáp đoản mạch chịu hình phạt [Dễ Tổn Thương] tạm thời khuếch đại thêm khoảng 10% mọi sát thương bổ sung."
+            }
+          }
+        ],
+        "Tier5": [
+          {
+            "名称": "Thiên Khích Đoạn Ảnh",
+            "类型": "主动",
+            "描述": "Ám sát đột kích phức hợp. Bước nhảy cận tốc độ ánh sáng trong phạm vi cực nhỏ, ẩn mất thực thể trong nháy mắt và lướt qua nhiều mục tiêu theo quỹ đạo gấp khúc để chém vào điểm yếu cốt lõi của chúng, tung ra nhiều lần kết toán chí mạng yếu hại trong thời gian cực ngắn.",
+            "特殊效果": {
+              "1": "Trong cự ly nhảy tối đa 10 thước cho phép đan chéo lướt xuyên qua bên sườn 2 quân địch còn sống; trong kiểm định khóa thân xác và xóa sổ khe không gian, sát thương cuối cùng tăng 20%.",
+              "2": "Trong cự ly nhảy tối đa 12 thước cho phép đan chéo lướt xuyên qua bên sườn 3 quân địch còn sống; trong kiểm định khóa thân xác và xóa sổ khe không gian, sát thương cuối cùng tăng 23%.",
+              "3": "Trong cự ly nhảy tối đa 14 thước cho phép đan chéo lướt xuyên qua bên sườn 3 quân địch còn sống; trong kiểm định khóa thân xác và xóa sổ khe không gian, sát thương cuối cùng tăng 26%, kẻ trúng chiêu do gân cốt đứt gãy nên cơ động bị ảnh hưởng và giảm 5 thước giới hạn di chuyển trong 1 lượt kế tiếp.",
+              "4": "Trong cự ly nhảy tối đa 16 thước cho phép đan chéo lướt xuyên qua bên sườn 4 quân địch còn sống; trong kiểm định khóa thân xác và xóa sổ khe không gian, sát thương cuối cùng tăng 29%, kẻ trúng chiêu do gân cốt đứt gãy nên cơ động bị ảnh hưởng và giảm 5 thước giới hạn di chuyển trong 1 lượt kế tiếp.",
+              "5": "Trong cự ly rộng tối đa 20 thước hành vân lưu thủy cắt xuyên liên hoàn tối đa tới 5 mục tiêu; trong suốt quá trình lướt cận tốc độ ánh sáng, cơ thể ở trạng thái bất khả xâm phạm không thể bị đánh trúng và ngắt mọi cảnh giới truy kích tầm thường, mổ xẻ xuyên thấu toàn diện một lần kết toán vọt lên sát thương cuối cùng +35%."
+            }
+          },
+          {
+            "名称": "Phá Diệt Tinh Luân",
+            "类型": "主动",
+            "描述": "Phóng động năng hủy diệt. Mở khóa quá tải tinh hạch dùng một tay xoay ném ra một quang luân động năng khổng lồ, cắt nát phòng ngự địa hình và cấu trúc thịt xương trên đường đi; khi quang luân tan rã tới cực hạn sẽ gây nội nổ không gian nghiền nát mọi vật cản thành tro bụi.",
+            "特殊效果": {
+              "1": "Quang luân trường động năng thuần túy phóng ra có bề rộng bay 4 thước tiến xa 15 thước, vụ nội nổ cuối đường lan rộng bán kính 5 thước; trên đường đi dùng bạo lực nghiền nát mọi rào chắn nhỏ có giới hạn chịu đòn mỗi lớp dưới 50 điểm, kết toán phá hủy xuyên thấu cho cộng thêm sát thương cuối cùng +20%.",
+              "2": "Quang luân trường động năng thuần túy phóng ra có bề rộng bay 5 thước tiến xa 18 thước, vụ nội nổ cuối đường lan rộng bán kính 6 thước; trên đường đi dùng bạo lực nghiền nát mọi rào chắn nhỏ có giới hạn chịu đòn mỗi lớp dưới 60 điểm, kết toán phá hủy xuyên thấu cho cộng thêm sát thương cuối cùng +23%.",
+              "3": "Quang luân trường động năng thuần túy phóng ra có bề rộng bay 6 thước tiến xa 20 thước, vụ nội nổ cuối đường lan rộng bán kính 7 thước; trên đường đi dùng bạo lực nghiền nát mọi hộ thể và rào chắn trung kiên có giới hạn chịu đòn mỗi lớp dưới 70 điểm, kết toán phá hủy xuyên thấu cho cộng thêm sát thương cuối cùng +26%.",
+              "4": "Quang luân trường động năng thuần túy phóng ra có bề rộng bay 7 thước tiến xa 25 thước, vụ nội nổ cuối đường lan rộng bán kính 8 thước; trên đường đi dùng bạo lực nghiền nát mọi hộ thể và rào chắn trung kiên có giới hạn chịu đòn mỗi lớp dưới 80 điểm, kết toán phá hủy xuyên thấu cho cộng thêm sát thương cuối cùng +29%.",
+              "5": "Quang luân ném ra có mặt cắt ngang mở rộng tới 8 thước đâm thẳng cực hạn 30 thước sâu vào lòng địch, vụ nội nổ hư không ở điểm cuối đạt bán kính thảm họa 10 thước; mọi tạo vật thông thường và khiên chắn trăm máu định cản đường đều bị xé nát như giấy mỏng và phán định giải cấu trực tiếp, nội nổ càn quét đẩy sát thương cuối cùng vọt tối đa lên +35%."
+            }
+          },
+          {
+            "名称": "Không Gian Bác Ly",
+            "类型": "主动",
+            "描述": "Kỹ năng xóa sổ định điểm. Ngưng thần rót tinh năng giai đoạn cuối, hội tụ sức mạnh lưu đày triệt để nhất lên thân đao; chỉ tung ra một nhát bổ thẳng mộc mạc, nhưng khoảnh khắc đánh trúng có thể giải cấu và xóa sổ cấu trúc không gian nơi đối phương đứng, gây sát thương trực tiếp cấp nghiền nát.",
+            "特殊效果": {
+              "1": "Khóa một mục tiêu gần nhất cách chính diện 3 thước tung một nhát bổ thẳng tử tuyến tuyệt sát; khi đao ba đánh trúng sẽ can thiệp sự tồn tại không gian khiến lớp giáp dày bị lột mất 20% hệ số giáp thường, kết toán phán quyết nghiền nát tăng sát thương cuối cùng +20%.",
+              "2": "Khóa một mục tiêu gần nhất cách chính diện 4 thước tung một nhát bổ thẳng tử tuyến tuyệt sát; khi đao ba đánh trúng sẽ can thiệp sự tồn tại không gian khiến lớp giáp dày bị lột mất 25% hệ số giáp thường, kết toán phán quyết nghiền nát tăng sát thương cuối cùng +23%.",
+              "3": "Khóa một mục tiêu gần nhất cách chính diện 5 thước tung một nhát bổ thẳng tử tuyến tuyệt sát; khi đao ba đánh trúng sẽ lột mất 30% hệ số giáp thường đồng thời ép mục tiêu mang thương tích chịu trạng thái [Trọng Thương] khó hồi phục như kịch độc, kết toán phán quyết nghiền nát tăng sát thương cuối cùng +26%.",
+              "4": "Khóa một mục tiêu gần nhất cách chính diện 6 thước tung một nhát bổ thẳng tử tuyến tuyệt sát; khi đao ba đánh trúng sẽ lột mất 35% hệ số giáp thường đồng thời ép mục tiêu mang thương tích chịu trạng thái [Trọng Thương] khó hồi phục như kịch độc, kết toán phán quyết nghiền nát tăng sát thương cuối cùng +29%.",
+              "5": "Kéo dài chiêu tuyệt mệnh vươn thẳng tới một cá thể chỉ định cách xa tới 8 thước; chỉ cần đánh trúng, không những vô điều kiện xé toạc nhiều lớp phản chế phòng ngự ma pháp trên thân mục tiêu, mà một khi mục tiêu không phải cấp Thủ lĩnh và HP cơ bản đã nguy kịch rơi dưới 15% liền trực tiếp phán định rơi vào thần diệt [Lưu Đày Hành Quyết]; vết thương bạo liệt lên kẻ sống sót thông thường tăng mạnh áp chế cho sát thương cuối cùng +35%."
+            }
+          }
+        ],
+        "觉醒": [
+          {
+            "名称": "Áo Nghĩa · Tinh Hạch Đoạn Thích",
+            "类型": "主动",
+            "描述": "Đòn đoạn tử cực hạn. Chi tiêu tới 60 điểm Tinh Khu Năng, cưỡng ép xé rách vòng khép kín thứ nguyên cự ly ngắn, thuấn bộ nhảy thẳng tới điểm mù sau lưng mục tiêu tung ra cú đâm xuyên vô song. Chiêu này mang động năng vật lý cực mạnh; nếu bị cản trở trong giai đoạn ra đòn vẫn có thể hủy bỏ và thu hồi phần năng lượng tiêu hao.",
+            "特殊效果": {
+              "1": "Thấu chi 60 Tinh Khu Năng phát động cú đâm cuồng bạo thuấn giáng từ điểm mù cự ly cực gần 10 thước; nếu bị can thiệp thô bạo giữa lúc tụ lực lập tức né tránh rút lui và hoàn trả 30 điểm tinh năng dự trữ; đánh trúng sẽ đâm thủng giác quan đối thủ kèm hình phạt suy yếu -3 hiệu chỉnh AC trong 1 lượt, đồng thời một đòn định cục cưỡng chế biểu hiện yếu hại và kết toán sát thương cuối cùng +30%.",
+              "2": "Thấu chi 60 Tinh Khu Năng phát động cú đâm cuồng bạo thuấn giáng từ điểm mù cự ly 15 thước; nếu bị can thiệp thô bạo giữa lúc tụ lực lập tức né tránh rút lui và hoàn trả 45 điểm tinh năng dự trữ; đánh trúng sẽ đâm thủng giác quan đối thủ kèm hình phạt phế phòng ngự cực độ -4 hiệu chỉnh AC kéo dài 2 lượt, một đòn định cục cưỡng chế biểu hiện yếu hại và kết toán sát thương cuối cùng +35%.",
+              "3": "Thấu chi 60 Tinh Khu Năng, bất chấp mọi vật cản, đâm thẳng cắt ngang 20 thước sinh tử tuyến, xuyên địa hình đánh thẳng điểm mù tử huyệt của mục tiêu tung ra tuyệt thế đoạn thích; ngay cả khi khoảnh khắc khởi thủ gặp phải đòn chí tử làm gián đoạn, tinh khu thần cách vẫn bảo toàn tuyệt đối, hoàn trả toàn bộ 60 điểm động năng tinh hạch đã bỏ ra, tuyệt không uổng phí; cú đâm đoạn không xuyên thấu sẽ thiêu rụi hoàn toàn khiên chắn và mọi hệ thống giảm sát thương của địch, xuyên thủng cực điểm phòng ngự, sát thương cuối cùng +40%, phòng ngự tan nát, một đòn định càn khôn."
+            },
+            "阶位": "觉醒一"
+          },
+          {
+            "名称": "Áo Nghĩa · Khung Vũ Lạc Nhận",
+            "类型": "主动",
+            "描述": "Thiêu đốt 65 điểm Tinh Khu Năng, đạp vỡ không gian dưới chân tung mình vọt lên đỉnh cao nhất của vòm trời, sức mạnh tinh hạch quanh thân sụp đổ ngưng tụ thành một thanh Đoạn Giới Trọng Nhận vắt ngang màn trời. Lấy vạn vật làm thớt, lấy bản thân làm búa sắt, cầm ngược cự nhận từ chín tầng trời lao xuống, cuốn theo đứt gãy trọng lực và dư chấn tinh chấn, khoảnh khắc tiếp đất kích nổ duy nhất một lần — cũng là lần cuối cùng — sát thương nổ diệt sát thuần túy. Vứt bỏ mọi kiềm chế duy trì hay liên kích hoa mỹ, chỉ vì một đòn định đỉnh càn khôn này.",
+            "特殊效果": {
+              "1": "Oanh kích trường vực phán quyết rộng lớn bán kính 25 thước ngay dưới điểm rơi, giáng xuống phán quyết kép: trấn áp trọng lực tuyệt đối và đứt gãy địa tầng. Mọi đơn vị địch trong phạm vi phải lập tức thực hiện một lần miễn trừ Sức mạnh DC 22; kẻ thất bại bị chấn bay lên không trung rơi vào trạng thái Mất Thăng Bằng kéo dài tới hết lượt kế tiếp của chúng, trong thời gian đó không thể hành động và sát thương gánh chịu tăng thêm 35%; kẻ thành công cũng bị làm chậm 50% trong 1 lượt. Sau khi tung đòn này, tinh hạch của người thi triển rơi vào kỳ bất ổn, trong 3 lượt kế tiếp tốc độ hồi Tinh Khu Năng và tốc độ hồi chiêu mọi kỹ năng đều giảm 60%.",
+              "2": "Sóng xung kích thiên thạch càn quét ngang toàn vùng không gian bán kính 35 thước, chấn vỡ xóa sổ hoàn toàn mọi công sự phòng ngự không gia cố trên bề mặt địa mạch (vật chắn phi ma pháp, khiên thường, công trình tạm thời...), toàn bộ kẻ địch trong khu vực rơi vào bất lợi miễn trừ Sức mạnh trong 2 lượt. Một đòn này từ bỏ mọi bước đệm liên kích và bào mòn mềm, nén toàn bộ xung kích hỗn độn trong tinh hạch vào một cú đánh duy nhất, trực tiếp tước bỏ các hiệu ứng bất tử, miễn tử, khóa máu trên mục tiêu khiến kiểm định sát thương lần này bỏ qua lớp bảo hộ trên, đồng thời sát thương kết toán cuối cùng tăng thêm 45%. Cú đánh cược tất tay này khiến người thi triển trong 3 lượt kế tiếp ngoài việc tài nguyên giảm một nửa còn bị giảm 40% tốc độ di chuyển và năng lực đột tiến, đồng thời trong thời gian đó không thể dùng bất kỳ kỹ năng nào có hiệu ứng dịch chuyển."
+            },
+            "阶位": "觉醒二"
+          },
+          {
+            "名称": "Áo Nghĩa · Tinh Tỏa Không Vực",
+            "类型": "召唤",
+            "描述": "Thiêu đốt 70 điểm Tinh Khu Pháp Độ, cụ thể hóa quy luật không gian hỗn độn phong tồn trong tinh hạch thành lĩnh vực chi phối tuyệt đối đường kính 40 thước. Trong lĩnh vực, mọi cấu trúc không gian đều bị đóng dấu ấn Tinh Khu, mọi quỹ đạo dịch chuyển của địch đều chịu phán quyết bởi ý chí của người thi triển.",
+            "召唤物名称": "Phong Tỏa Không Vực",
+            "特殊效果": {
+              "1": "Lĩnh vực duy trì 3 lượt, trong thời gian đó: 1. Bẻ Cong Dịch Chuyển: Điểm cuối của bất kỳ kỹ năng truyền tống, đột tiến, né tránh nào của địch đều bị cưỡng chế lệch đi ít nhất 5 thước, hướng lệch do người thi triển chọn; 2. Phản Chế Đả Kích: Nếu địch dùng kỹ năng dịch chuyển trong lĩnh vực, điểm đáp của chúng sẽ chịu nghiền áp tọa độ ngược của tinh hạch, lập tức chịu sát thương chuẩn bằng 15% Giới hạn sinh lực của chúng (bỏ qua kháng tính và khiên); 3. Tăng Cường Phược Sát: Đối với đơn vị địch đang bị làm chậm, bị định thân hoặc có Sinh lực dưới 50%, toàn bộ sát thương người thi triển gây ra cho chúng tăng thêm 40%; 4. Cưỡng Chế Hiện Hình: Mọi trạng thái ẩn nấp, tiềm hành, pha không gian trong lĩnh vực đều bị cưỡng chế giải trừ, đơn vị chịu ảnh hưởng không thể vào lại các trạng thái trên trong các lượt còn lại. Sau khi lĩnh vực tan biến, người thi triển bước vào trạng thái Quá Tải Tinh Hạch: kỹ năng này bị kéo dài hồi chiêu thêm 3 lượt, đồng thời Tinh Khu Năng còn lại bị cưỡng chế khóa về 0 trong 2 lượt, không thể thi triển bất kỳ kỹ năng nào tiêu hao Tinh Khu Năng."
+            },
+            "阶位": "觉醒三"
+          }
+        ]
+      },
+      "skillTreeForClass": "Tinh Khu Giới Nhận Sứ",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "",
+      "teammates": [],
+      "selectedTraits": [],
+      "customTraits": [
+        {
+          "name": "Tả Phong",
+          "effect": "Mỗi lượt 1 lần, khi bị đòn tấn công cận chiến đánh trúng, có thể tiêu hao Phản ứng để thực hiện kiểm định đỡ đòn. Kiểm định đỡ đòn = D20 + giá trị điều chỉnh thuộc tính chính + cộng thêm Độ thuần thục, không chịu ảnh hưởng của cộng thêm kiểm định tấn công, DC là kết quả kiểm định tấn công lần này của kẻ địch. Thành công thì giảm một nửa sát thương; cao hơn DC từ 5 điểm trở lên thì sát thương về 0."
+        },
+        {
+          "name": "Tiên Thủ Tất Sát",
+          "effect": "Lượt chiến đấu đầu tiên thứ tự hành động +5, sát thương cuối cùng của đòn tấn công đầu tiên +30%."
+        },
+        {
+          "name": "Được Tử Thần Ưu Ái",
+          "effect": "Khi Sinh lực giảm về 0 sẽ không tử vong hay hấp hối: thay vào đó nhận 1 tầng dấu ấn trạng thái [Nó Đang Đợi Ngươi] duy trì 1 ngày, sau đó hồi Sinh lực về 1. Mỗi tầng dấu ấn khiến toàn thuộc tính -5, kiểm định tấn công -5; dấu ấn có thể cộng dồn, tầng mới thêm sẽ làm mới thời gian duy trì của toàn bộ dấu ấn. Mang dấu ấn đi ngủ vào ban đêm sẽ tung 1D20, kết quả nhỏ hơn 10 sẽ kích hoạt trận chiến đặc biệt [Nó Đến Rồi]. Tử Thần là kẻ địch bậc Huyền thoại cùng cấp với người chơi, hình tượng là kỵ sĩ vô diện nhợt nhạt cưỡi bạch mã; không thể giao tiếp, không thể đàm phán, không thể chạy trốn, hệt như chính cái chết. Chỉ trong trận chiến với Tử Thần, khi Sinh lực người chơi giảm về 0 mới thật sự tử vong. Chiến thắng Tử Thần sẽ xóa sạch toàn bộ dấu ấn; sau đó thực hiện một lần kiểm định chiến lợi phẩm, kết quả lớn hơn 66 sẽ ngẫu nhiên nhận 1 món trong các di hài của Tử Thần như mắt, tim, hộp sọ, xương sườn, ngón tay..., tất cả đều là trang bị loại Đặc biệt phẩm chất Truyền thuyết."
+        }
+      ],
+      "customExpertise": [],
+      "starterShopSelection": [],
+      "selectedWorldview": "corridor",
+      "selectedOpening": "",
+      "customOpeningText": ""
+    }
+  }
+}

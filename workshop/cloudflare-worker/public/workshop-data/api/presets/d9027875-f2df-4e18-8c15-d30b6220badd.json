@@ -3,8 +3,8 @@
   "preset": {
     "id": "d9027875-f2df-4e18-8c15-d30b6220badd",
     "ownerId": "1349069598590500886",
-    "ownerName": "Tiểu Tị Tử Miêu",
-    "author": "Tiểu Tị Tử Miêu",
+    "ownerName": "小鼻子猫",
+    "author": "小鼻子猫",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1349069598590500886/24b46b775722f72aa742674e83571224.png?size=128",
     "name": "Thương Hành Giả",
     "title": "Thương Hành Giả",
@@ -18,13 +18,13 @@
       "Thương đấu thuật",
       "Bộc phát"
     ],
-    "likes": 25,
+    "likes": 88,
     "liked": false,
-    "downloads": 699,
+    "downloads": 2149,
     "status": "published",
     "createdAt": "2026-03-20 09:43:57",
-    "updatedAt": "2026-05-25 11:51:57",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 14:58:56",
+    "lastLikedAt": "2026-11-28 09:27:52",
     "presetData": {
       "name": "Lý Soái Tây",
       "class": "Thương Hành Giả",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/d9027875-f2df-4e18-8c15-d30b6220badd/file"
+    "downloadUrl": "/api/presets/d9027875-f2df-4e18-8c15-d30b6220badd/file",
+    "lastDownloadedAt": "2026-12-02 14:28:37",
+    "activityAt": "2026-12-02 14:28:37"
   }
 }

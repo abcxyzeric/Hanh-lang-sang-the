@@ -9,7 +9,7 @@
     "updatedAt": 1775053854942,
     "data": {
       "name": "Gwen Beckinsale",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo nổi trung tâm · hẻm sau thành bang Bạch Thạch",
       "class": "Chấp Hành Quan Xuất Tinh",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Chấp Hành Quan Xuất Tinh",
       "customClassStyle": "Nghề nghiệp bắt nguồn từ tình tiết AV Nhật Bản, chiến đấu bằng cách khiến phe địch xuất tinh hoặc đạt cao trào. Mọi thủ đoạn đều xuất phát từ động tác tình dục, trong chiến đấu phải dâm mỹ đến cực hạn.",
       "customClassWeapon": "Lỗ chân, âm hộ, miệng, hậu môn, dùng tay kích thích",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Phục vụ bằng tay",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tấn công đơn mục tiêu. Chấp hành quan dùng một tay nắm lấy gốc dương vật của mục tiêu, năm ngón tay thay phiên siết chặt, lòng bàn tay áp sát thân trụ rồi từ dưới chậm rãi vuốt lên; ngón cái liên tục xoay tròn ở rãnh quy đầu để nghiền ép vùng nhạy cảm, tay còn lại nhẹ nhàng xoa tinh hoàn để tăng kích thích. Bằng kỹ thuật tay chuẩn xác, cô phá vỡ phòng tuyến nửa thân dưới của mục tiêu. Khi mục tiêu đã ở trạng thái [màn dạo đầu], mỗi lần ngón tay siết lại đều khiến mục tiêu càng khó tập trung hơn.",
             "特殊效果": {
               "1": "Tấn công đơn mục tiêu, sau khi trúng sẽ áp 1 tầng [màn dạo đầu] kéo dài 2 hiệp (sát thương mục tiêu gây ra -10%, tối đa cộng dồn 5 tầng).",
@@ -55,11 +55,11 @@
               "14": "Tấn công đơn mục tiêu, sau khi trúng sẽ áp 1 tầng [màn dạo đầu] kéo dài 4 hiệp (sát thương mục tiêu gây ra -20%, tối đa cộng dồn 5 tầng); nếu mục tiêu đã ở trạng thái [màn dạo đầu], sát thương cuối cùng của đòn này +25%, đồng thời kiểm định trúng đòn của lần tấn công này +2.",
               "15": "Tấn công đơn mục tiêu, sau khi trúng sẽ áp 2 tầng [màn dạo đầu] kéo dài 5 hiệp (sát thương mục tiêu gây ra -20%, tối đa cộng dồn 5 tầng); nếu mục tiêu đã ở trạng thái [màn dạo đầu], sát thương cuối cùng của đòn này +25%, đồng thời kiểm định trúng đòn của lần tấn công này +2."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Song cước kẹp xuất footjob",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tấn công đơn mục tiêu. Chấp hành quan ngồi trước mặt mục tiêu, dùng hai lòng bàn chân kẹp lấy dương vật của mục tiêu; các ngón chân linh hoạt móc lấy đầu quy đầu để ấn xuống, vòm bàn chân áp sát thân trụ rồi trượt lên xuống cọ xát. Cảm giác khác nhau giữa tất lụa và chân trần đem lại kích thích phân tầng, còn làn da mịn dưới lòng bàn chân khi nghiền qua lỗ niệu đạo sẽ tạo cảm giác tê dại mãnh liệt. Kỹ năng này thích hợp tích lũy thêm khoái cảm trên nền mục tiêu đã có [màn dạo đầu].",
             "特殊效果": {
               "1": "Tấn công đơn mục tiêu, sau khi trúng sẽ cộng dồn 1 tầng [khoái cảm] kéo dài 2 hiệp (mỗi tầng khiến kiểm định trúng đòn của mục tiêu -1, tối đa cộng dồn 5 tầng).",
@@ -78,11 +78,11 @@
               "14": "Tấn công đơn mục tiêu, sau khi trúng sẽ cộng dồn 1 tầng [khoái cảm] kéo dài 5 hiệp (mỗi tầng khiến kiểm định trúng đòn của mục tiêu -1, tối đa cộng dồn 5 tầng); nếu mục tiêu đang ở trạng thái [màn dạo đầu], cộng dồn thêm 1 tầng [khoái cảm], đồng thời sát thương cuối cùng của đòn này +25%; khi [khoái cảm] đạt 3 tầng, mục tiêu cần tiến hành miễn trừ Thể chất, thất bại thì bị kèm 2 hiệp [trói buộc] (số lần hành động -1); kiểm định trúng đòn của lần tấn công này +2.",
               "15": "Tấn công đơn mục tiêu, sau khi trúng sẽ cộng dồn 2 tầng [khoái cảm] kéo dài 5 hiệp (mỗi tầng khiến kiểm định trúng đòn của mục tiêu -1, tối đa cộng dồn 5 tầng); nếu mục tiêu đang ở trạng thái [màn dạo đầu], cộng dồn thêm 1 tầng [khoái cảm], đồng thời sát thương cuối cùng của đòn này +30%; khi [khoái cảm] đạt 3 tầng, mục tiêu cần tiến hành miễn trừ Thể chất, thất bại thì bị kèm 2 hiệp [trói buộc] (số lần hành động -1); kiểm định trúng đòn của lần tấn công này +3."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Vuốt ve toàn thân",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kỹ năng đặc biệt đơn mục tiêu. Chấp hành quan áp sát cơ thể mục tiêu, hai tay bắt đầu từ bên cổ rồi trượt xuống dọc xương quai xanh; đầu ngón tay khẽ chạm núm vú, xoay tròn và xoa nắn, gốc bàn tay trượt theo eo xuống bụng dưới, các ngón tay như có như không lướt qua phía trên xương mu và mặt trong đùi, móng tay khẽ cào vùng đáy chậu. Cả chuỗi động tác chậm rãi, có tiết tấu, dùng tiếp xúc da thịt liên tục để đánh thức phản ứng nhạy cảm toàn thân của mục tiêu, tạo điều kiện cơ thể đầy đủ cho thế công sâu hơn về sau.",
             "特殊效果": {
               "1": "Áp trạng thái [rối loạn] kéo dài 2 hiệp lên mục tiêu (đòn tấn công không thể chọn chấp hành quan; nếu không có mục tiêu thì tấn công đồng đội hoặc bản thân, sát thương của đòn đó -80%.)",
@@ -101,13 +101,13 @@
               "14": "Áp trạng thái [rối loạn] kéo dài 3 hiệp lên mục tiêu (đòn tấn công không thể chọn chấp hành quan; nếu không có mục tiêu thì tấn công đồng đội hoặc bản thân, sát thương của đòn đó -20%.)",
               "15": "Áp trạng thái [rối loạn] kéo dài 4 hiệp lên mục tiêu (đòn tấn công không thể chọn chấp hành quan; nếu không có mục tiêu thì tấn công đồng đội hoặc bản thân, sát thương của đòn đó -20%, đồng thời khi bị áp [màn dạo đầu] sẽ cộng dồn thêm 1 tầng [khoái cảm].)"
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Deepthroat khẩu giao",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tấn công đơn mục tiêu. Chấp hành quan quỳ trước mặt mục tiêu, há miệng ngậm lấy quy đầu, đầu lưỡi xoay vài vòng quanh lỗ niệu đạo rồi bắt đầu nuốt vào, dần đưa toàn bộ dương vật vào sâu trong cổ họng. Cơ cổ họng co bóp liên tục ép thân trụ, mặt lưỡi áp sát mạch máu bên dưới và nghiền miết dọc đường; khi rút ra, môi siết chặt quanh rãnh quy đầu để mút mạnh. Nhịp nuốt nhả từ chậm chuyển nhanh, phối hợp với động tác nuốt chủ động của cổ họng để tạo kích thích dày đặc bằng áp lực. Với mục tiêu đang ở trạng thái [màn dạo đầu], hiệu quả càng rõ rệt; độ nhạy toàn thân đã bị vuốt ve đánh thức trước đó sẽ khiến mỗi lần khoang miệng siết lại bị phóng đại lên nhiều lần.",
             "特殊效果": {
               "1": "Tấn công đơn mục tiêu, sau khi trúng sẽ cộng dồn 1 tầng [khoái cảm] kéo dài 5 hiệp (mỗi tầng khiến kiểm định trúng đòn của mục tiêu -1, tối đa cộng dồn 5 tầng); nếu mục tiêu đang ở trạng thái [màn dạo đầu], sát thương cuối cùng của đòn này +10%.",
@@ -126,11 +126,11 @@
               "14": "Tấn công đơn mục tiêu, sau khi trúng sẽ cộng dồn 1 tầng [khoái cảm] kéo dài 5 hiệp (mỗi tầng khiến kiểm định trúng đòn của mục tiêu -1, tối đa cộng dồn 5 tầng); nếu mục tiêu đang ở trạng thái [màn dạo đầu], sát thương cuối cùng của đòn này +45%, đồng thời tiêu hao [màn dạo đầu] để cộng dồn thêm 2 tầng [khoái cảm]; kiểm định trúng đòn của lần tấn công này +2; khi [khoái cảm] đạt 4 tầng, mục tiêu cần tiến hành miễn trừ Thể chất, thất bại thì bị kèm [trói buộc] (không thể dùng phản ứng, kéo dài 2 hiệp).",
               "15": "Tấn công đơn mục tiêu, sau khi trúng sẽ cộng dồn 2 tầng [khoái cảm] kéo dài 5 hiệp (mỗi tầng khiến kiểm định trúng đòn của mục tiêu -1, tối đa cộng dồn 5 tầng); nếu mục tiêu đang ở trạng thái [màn dạo đầu], sát thương cuối cùng của đòn này +50%, đồng thời tiêu hao [màn dạo đầu] để cộng dồn thêm 2 tầng [khoái cảm]; kiểm định trúng đòn của lần tấn công này +3; khi [khoái cảm] đạt 4 tầng, mục tiêu cần tiến hành miễn trừ Thể chất, thất bại thì bị kèm [trói buộc] (không thể dùng phản ứng, kéo dài 2 hiệp) và trực tiếp tiến vào [cận đỉnh] (kéo dài 2 hiệp, mọi kiểm định của mục tiêu -2, không thể dùng phản ứng)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Kìm đỉnh nóng ruột",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kỹ năng đặc biệt đơn mục tiêu. Ngay khoảnh khắc mục tiêu sắp chạm tới điểm cận đỉnh xuất tinh, chấp hành quan đột ngột dừng mọi kích thích, dùng ngón cái và ngón trỏ siết chặt gốc dương vật để cắt đường xuất tinh, đồng thời tay kia ấn huyệt ở đáy chậu nhằm ức chế tinh dịch hồi lưu. Mục tiêu bị cưỡng ép ngắt cao trào sẽ rơi vào trạng thái nôn nóng và khát khao cực độ, phòng tuyến lý trí xuất hiện vết nứt nghiêm trọng. Kỹ thuật này là phương tiện then chốt để chuyển từ [khoái cảm] sang [cận đỉnh]; sau khi tích lũy đủ khoái cảm, chỉ một lần kìm đỉnh cũng có thể khiến mục tiêu hoàn toàn mất ý chí phản kháng.",
             "特殊效果": {
               "1": "Đơn mục tiêu, yêu cầu số tầng [khoái cảm] của mục tiêu ≥3 mới có thể thi triển. Tiêu hao toàn bộ tầng [khoái cảm] của mục tiêu, áp trạng thái [cận đỉnh] kéo dài 1 hiệp (mọi kiểm định -2, không thể dùng kỹ năng chủ động).",
@@ -149,22 +149,22 @@
               "14": "Đơn mục tiêu, yêu cầu số tầng [khoái cảm] của mục tiêu ≥2 mới có thể thi triển, kiểm định trúng đòn của lần tấn công này +3, sát thương cuối cùng +20%. Tiêu hao toàn bộ tầng [khoái cảm] của mục tiêu, áp trạng thái [cận đỉnh] kéo dài 1 hiệp (mọi kiểm định -3, không thể dùng kỹ năng chủ động); mỗi tầng [khoái cảm] bị tiêu hao khiến thời gian kéo dài của [cận đỉnh] tăng thêm 1 hiệp, tối đa tăng lên kéo dài 4 hiệp; khi áp [cận đỉnh], mục tiêu cần tiến hành miễn trừ Thể chất, thất bại thì bị kèm 1 hiệp [choáng] (không thể hành động).",
               "15": "Đơn mục tiêu, yêu cầu số tầng [khoái cảm] của mục tiêu ≥1 mới có thể thi triển, kiểm định trúng đòn của lần tấn công này +3, sát thương cuối cùng +20%. Tiêu hao toàn bộ tầng [khoái cảm] của mục tiêu, áp trạng thái [cận đỉnh] kéo dài 1 hiệp (sát thương phải chịu tăng 10%, mọi kiểm định -3, không thể dùng kỹ năng chủ động); mỗi tầng [khoái cảm] bị tiêu hao khiến thời gian kéo dài của [cận đỉnh] tăng thêm 1 hiệp, tối đa tăng lên kéo dài 4 hiệp; khi áp [cận đỉnh], mục tiêu cần tiến hành miễn trừ Thể chất, thất bại thì bị kèm 1 hiệp [choáng] (không thể hành động)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Xác nhận đối tượng chấp hành",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Kỹ năng đặc biệt nghề nghiệp đơn mục tiêu. Chấp hành quan dùng kỹ thuật thăm dò chính xác các vùng nhạy cảm trên toàn thân mục tiêu để đánh dấu vị trí điểm khoái cảm yếu nhất của họ. Mục tiêu được xác nhận sẽ phải chịu thêm áp lực khoái cảm từ chấp hành quan trong suốt trận chiến. Đây là chứng nhận tư cách của nghề Chấp Hành Quan Xuất Tinh, đại diện cho sự thấu hiểu tuyệt đối về cấu trúc khoái cảm của cơ thể người. Một khi đã bị xác nhận, việc thoát khỏi phán quyết xuất tinh chỉ còn là vấn đề thời gian.",
             "特殊效果": {
               "1": "Áp dấu ấn [đối tượng chấp hành] kéo dài cả trận lên một đơn vị (khi mục tiêu bị đánh dấu chịu đòn tấn công của chấp hành quan, số hiệp kéo dài của mọi trạng thái bất lợi +1, đồng thời kiểm định trúng đòn của chấp hành quan +2). Mỗi trận chiến chỉ có thể đánh dấu 1 mục tiêu."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Tư thế cưỡi vắt tinh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tấn công đơn mục tiêu. Chấp hành quan dạng chân ngồi lên người mục tiêu, dùng tay giữ dương vật nhắm thẳng cửa âm đạo của mình rồi chậm rãi ngồi xuống, nuốt trọn toàn bộ vào cơ thể. Sau khi ngồi vững, hai tay chống lên ngực mục tiêu, cô bắt đầu dùng lực eo nhấp lên xuống biên độ lớn; mỗi lần hạ xuống, thành âm đạo ôm chặt toàn bộ chiều dài thân trụ, cổ tử cung ở sâu nhất khẽ hôn lên đầu quy đầu. Động tác xoay eo khiến dương vật vẽ vòng trong cơ thể, các nếp gấp bên trong nghiền ép rãnh quy đầu nhạy cảm từ mọi góc độ. Quyền chủ đạo của tư thế cưỡi hoàn toàn nằm trong tay chấp hành quan; độ sâu, góc độ và tiết tấu của từng lần ra vào đều được kiểm soát tinh vi, bảo đảm mục tiêu tích lũy lượng khoái cảm lớn nhất trong thời gian ngắn nhất. Với mục tiêu đã tích lũy [khoái cảm], lớp âm đạo nóng ẩm và siết chặt chính là cú đánh cuối cùng nghiền nát lý trí.",
             "特殊效果": {
               "1": "Tấn công đơn mục tiêu, sau khi trúng sẽ áp trạng thái [cận đỉnh] kéo dài 1 hiệp (mọi kiểm định -3, không thể dùng kỹ năng chủ động); nếu mục tiêu có [khoái cảm] ≥3 tầng, sát thương cuối cùng của đòn này +15%.",
@@ -178,11 +178,11 @@
               "9": "Tấn công đơn mục tiêu, sau khi trúng sẽ áp trạng thái [cận đỉnh] kéo dài 1 hiệp (mọi kiểm định -3, không thể dùng kỹ năng chủ động); nếu mục tiêu có [khoái cảm] ≥3 tầng, sát thương cuối cùng của đòn này +30%, kiểm định trúng đòn +2; nếu mục tiêu đã ở trạng thái [cận đỉnh], số hiệp kéo dài của trạng thái gốc +1, sát thương cuối cùng cộng thêm +20%, đồng thời mục tiêu cần tiến hành miễn trừ Thể chất, thất bại thì bị kèm [trói buộc] (số lần hành động -1).",
               "10": "Tấn công đơn mục tiêu, sau khi trúng sẽ áp trạng thái [cận đỉnh] kéo dài 1 hiệp (mọi kiểm định -3, không thể dùng kỹ năng chủ động); nếu mục tiêu có [khoái cảm] ≥3 tầng, sát thương cuối cùng của đòn này +30%, kiểm định trúng đòn +2; nếu mục tiêu đã ở trạng thái [cận đỉnh], số hiệp kéo dài của trạng thái gốc +1, sát thương cuối cùng cộng thêm +20%, trực tiếp áp [cao trào] kéo dài 2 hiệp (không thể hành động, sát thương phải chịu tăng 20%)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Xuất trong từ phía sau",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tấn công đơn mục tiêu. Chấp hành quan để mục tiêu nằm sấp hoặc quỳ chống, rồi từ phía sau cưỡi lên phía trên mông; hai tay ban rộng âm hộ để tự kích thích, đồng thời đưa ngón tay vào hậu môn. Cô dùng ngón tay ấn chính xác vào vị trí tuyến tiền liệt để kích thích liên tục. Tay còn lại vòng ra phía trước nắm lấy dương vật của mục tiêu và vuốt đồng bộ, tạo thế bao vây khoái cảm hai mặt không còn đường trốn. Với mục tiêu đã ở trạng thái [khoái cảm], kích thích trực tiếp vào tuyến tiền liệt có thể vượt qua sự nhẫn nại có ý thức và phá tan chống cự từ bên trong cơ thể.",
             "特殊效果": {
               "1": "Tấn công đơn mục tiêu, sau khi trúng sẽ cộng dồn 1 tầng [khoái cảm] kéo dài 5 hiệp (mỗi tầng khiến kiểm định trúng đòn của mục tiêu -1, tối đa cộng dồn 5 tầng), đồng thời mục tiêu cần tiến hành miễn trừ Thể chất, thất bại thì bị kèm 1 hiệp [trói buộc] (số lần hành động -1).",
@@ -196,11 +196,11 @@
               "9": "Tấn công đơn mục tiêu, sau khi trúng sẽ cộng dồn 2 tầng [khoái cảm] kéo dài 5 hiệp (mỗi tầng khiến kiểm định trúng đòn của mục tiêu -1, tối đa cộng dồn 5 tầng), đồng thời mục tiêu cần tiến hành miễn trừ Thể chất, thất bại thì bị kèm 2 hiệp [trói buộc] (số lần hành động -1); sát thương cuối cùng của đòn này +25%; nếu mục tiêu đã ở trạng thái [trói buộc], kiểm định trúng đòn của lần tấn công này +2 và chắc chắn bạo kích.",
               "10": "Tấn công đơn mục tiêu, sau khi trúng sẽ cộng dồn 2 tầng [khoái cảm] kéo dài 5 hiệp (mỗi tầng khiến kiểm định trúng đòn của mục tiêu -1, tối đa cộng dồn 5 tầng), đồng thời mục tiêu cần tiến hành miễn trừ Thể chất, thất bại thì bị kèm 2 hiệp [trói buộc] (số lần hành động -1); sát thương cuối cùng của đòn này +25%; nếu mục tiêu đã ở trạng thái [trói buộc], đòn này chắc chắn trúng và chắc chắn bạo kích."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Cưỡng chế động dục",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kỹ năng đặc biệt đơn mục tiêu. Chấp hành quan dùng đầu ngón tay ấn vào các huyệt vùng nhạy cảm bí mật như sau tai, động mạch bên cổ, dưới nách, rìa quầng vú và bẹn, phối hợp nhịp thở thổi qua mặt trong vành tai. Bằng cách can thiệp chính xác vào thần kinh tự chủ, cô cưỡng ép đánh thức phản ứng động dục của cơ thể mục tiêu, khiến mục tiêu mất kiểm soát và bước vào trạng thái hưng phấn.",
             "特殊效果": {
               "1": "Kỹ năng đơn mục tiêu, tung 1d6 để chọn 1 DEBUFF (2 tầng [màn dạo đầu] hoặc [khoái cảm] kéo dài 5 hiệp, hoặc [rối loạn] kéo dài 1 hiệp).",
@@ -214,13 +214,13 @@
               "9": "Kỹ năng đơn mục tiêu, tung 1d4 để chọn 1 DEBUFF ([choáng] kéo dài 1 hiệp, [rối loạn] kéo dài 2 hiệp, [cận đỉnh] kéo dài 1 hiệp, hoặc [trói buộc] kéo dài 2 hiệp).",
               "10": "Kỹ năng đơn mục tiêu, tung 1d4 để chọn 1 DEBUFF ([choáng] kéo dài 1 hiệp, [cao trào] kéo dài 1 hiệp, [cận đỉnh] kéo dài 1 hiệp, hoặc [trói buộc] kéo dài 2 hiệp)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Đâm thẳng tử cung",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tấn công đơn mục tiêu. Chấp hành quan dùng tư thế truyền giáo, gác hai chân mục tiêu lên vai mình, điều chỉnh góc độ để dương vật nhắm thẳng vị trí cổ tử cung rồi dùng toàn bộ trọng lượng cơ thể ép xuống, thực hiện một lần xuyên vào sâu tới tận cùng. Xương chậu va mạnh hết lực vào xương mu của mục tiêu, đầu dương vật chuẩn xác thúc vào bên trong cổ tử cung, quy đầu phồng ép ở nơi sâu nhất của tử cung. Mục đích của đòn này là khiến mục tiêu cảm nhận cú xung kích khoái cảm không thể chống cự từ vị trí cốt lõi nhất của cơ thể; với mục tiêu đang ở trạng thái [cận đỉnh], đây là cọng rơm cuối cùng khiến họ sụp đổ hoàn toàn.",
             "特殊效果": {
               "1": "Tấn công đơn mục tiêu, mục tiêu mỗi có một trạng thái thì sát thương cuối cùng tăng 10%.",
@@ -231,11 +231,11 @@
               "6": "Tấn công đơn mục tiêu, mục tiêu mỗi có một trạng thái thì kiểm định trúng đòn của đòn này +3, sát thương cuối cùng tăng 30%.",
               "7": "Tấn công đơn mục tiêu, mục tiêu mỗi có một trạng thái thì kiểm định trúng đòn của đòn này +3, sát thương cuối cùng tăng 40%, đồng thời sau khi tấn công kết thúc sẽ áp trạng thái [cao trào] kéo dài 2 hiệp."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Tuyên cáo cưỡng chế xuất tinh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tấn công đơn mục tiêu. Khi mục tiêu đang ở trạng thái [cận đỉnh] hoặc [cao trào], chấp hành quan dùng toàn bộ kỹ thuật để phát động thế công tập trung cuối cùng. Hai tay, khoang miệng, âm đạo hoặc hậu môn đồng thời tác động lên dương vật, tinh hoàn và tuyến tiền liệt của mục tiêu, tạo kích thích tổng hợp không thể kháng cự từ ba hướng. Thành âm đạo co bóp có tiết tấu để ép thân trụ, một tay nhanh chóng xoa nắn tinh hoàn, môi ngậm lấy núm vú của mục tiêu và mút mạnh. Trong cơn bão khoái cảm toàn diện đó, cô tuyên cáo phán quyết chấp hành và cưỡng chế mục tiêu xuất tinh. Đây là chiêu kết thúc của toàn bộ chuỗi trạng thái tăng tiến, chuyển [cận đỉnh] thành [cao trào] và kích nổ sát thương lớn nhất.",
             "特殊效果": {
               "1": "Tấn công đơn mục tiêu, chỉ có thể phóng khi mục tiêu ở trạng thái [cận đỉnh]. Tiêu hao trạng thái [cận đỉnh] của mục tiêu, áp [cao trào] 1 hiệp (không thể hành động, sát thương phải chịu tăng 20%), sát thương cuối cùng của đòn này +40%.",
@@ -246,11 +246,11 @@
               "6": "Tấn công đơn mục tiêu, chỉ có thể phóng khi mục tiêu ở trạng thái [cận đỉnh]. Tiêu hao trạng thái [cận đỉnh] của mục tiêu, áp [cao trào] 2 hiệp (không thể hành động, sát thương phải chịu tăng 20%), sát thương cuối cùng của đòn này +80%, đồng thời kiểm định trúng đòn +2; nếu mục tiêu vốn đã ở trạng thái [cao trào] và lại bị đánh trúng, sát thương cuối cùng tăng thêm +25%, đồng thời thời gian kéo dài của [cao trào] +1 hiệp.",
               "7": "Tấn công đơn mục tiêu, chỉ có thể phóng khi mục tiêu ở trạng thái [cận đỉnh]. Tiêu hao trạng thái [cận đỉnh] của mục tiêu, áp [cao trào] 2 hiệp (không thể hành động, sát thương phải chịu tăng 20%), sát thương cuối cùng của đòn này +100%, đồng thời kiểm định trúng đòn +3; nếu mục tiêu vốn đã ở trạng thái [cao trào] và lại bị đánh trúng, sát thương cuối cùng tăng thêm +30%, thời gian kéo dài của [cao trào] +2 hiệp."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Vắt lấy hồi xuân",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kỹ năng đặc biệt đơn mục tiêu. Chấp hành quan làm chậm tiết tấu thế công, dùng thủ pháp vuốt ve dịu nhẹ mà liên tục để trấn an cơ thể mục tiêu. Bàn tay áp lên bụng dưới mục tiêu rồi chậm rãi xoa bóp, đầu ngón tay xoay vòng ở mặt trong đùi, đồng thời dùng nhịp vào nông chậm rãi để duy trì mức khoái cảm nền của mục tiêu không suy giảm. Bề ngoài, thủ pháp này như cho mục tiêu cơ hội thở dốc; thực tế lại thông qua kích thích cường độ thấp liên tục để duy trì số tầng [khoái cảm] không bị hao hụt, đồng thời giúp chấp hành quan tự hồi phục tinh lực từ thế công dữ dội, chuẩn bị cho đợt bộc phát tiếp theo.",
             "特殊效果": {
               "1": "Chọn bản thân và một mục tiêu để phóng, thời gian kéo dài của toàn bộ DEBUFF hiện tại trên mục tiêu tăng 2 hiệp; bản thân nhận trạng thái [hồi xuân] kéo dài 2 hiệp (trước hành động mỗi hiệp hồi 5% sinh mệnh tối đa).",
@@ -261,13 +261,13 @@
               "6": "Chọn bản thân và một mục tiêu để phóng, thời gian kéo dài của toàn bộ DEBUFF hiện tại trên mục tiêu tăng 4 hiệp; bản thân nhận trạng thái [hồi xuân] kéo dài 2 hiệp (trước hành động mỗi hiệp hồi 10% sinh mệnh tối đa).",
               "7": "Chọn bản thân và một mục tiêu để phóng, thời gian kéo dài của toàn bộ DEBUFF hiện tại trên mục tiêu tăng 5 hiệp; bản thân nhận trạng thái [hồi xuân] kéo dài 2 hiệp (trước hành động mỗi hiệp hồi 10% sinh mệnh tối đa)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Liên tục lên đỉnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chấp hành quan đặt mục tiêu vào tư thế hoàn toàn không thể phản kháng, dùng âm đạo hoặc hậu môn siết chặt dương vật và không rút ra; thành trong co rút dạng sóng với tần suất cực cao, từng đoạn ép đẩy từ gốc tới quy đầu. Đồng thời, cô dùng tay, chân và mọi nơi có thể bị đưa vào để vắt tinh dịch của toàn bộ kẻ địch trên sân. Sau lần mục tiêu bị cưỡng ép xuất tinh đầu tiên, cô không cho bất kỳ thời gian hồi phục nào mà lập tức tăng tốc tần suất co bóp bên trong, cưỡng ép tiếp tục tích lũy khoái cảm trong giai đoạn trơ lì cực kỳ nhạy cảm, buộc mọi mục tiêu xuất tinh liên tục cho tới khi cơ thể hoàn toàn mềm nhũn.",
             "特殊效果": {
               "1": "Tấn công toàn bộ kẻ địch trên sân và áp 2 hiệp [cận đỉnh]; nếu mục tiêu đã có [cận đỉnh] trên người thì áp 2 hiệp [cao trào].",
@@ -276,11 +276,11 @@
               "4": "Tấn công toàn bộ kẻ địch trên sân và áp 2 hiệp [cận đỉnh]; nếu mục tiêu đã có [cận đỉnh] trên người thì áp 2 hiệp [cao trào], sát thương cuối cùng lên mục tiêu đang ở trạng thái [cận đỉnh] hoặc [cao trào] +80%.",
               "5": "Tấn công toàn bộ kẻ địch trên sân và áp 2 hiệp [cận đỉnh]; nếu mục tiêu đã có [cận đỉnh] trên người thì áp 2 hiệp [cao trào], sát thương cuối cùng lên mục tiêu đang ở trạng thái [cận đỉnh] hoặc [cao trào] +120%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Xử hình tinh tận",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tấn công đơn mục tiêu. Kỹ thuật xử hình tối hậu của chấp hành quan. Sau khi nuốt trọn dương vật của mục tiêu vào trong cơ thể, cô khóa cứng xương chậu và không nhấp nữa, chuyển sang dùng các lớp co bóp sâu được kiểm soát chính xác bằng cơ thành trong để trực tiếp mát xa tuyến tiền liệt và thể hang dương vật, vắt sạch toàn bộ tinh dịch còn sót lại từ bên trong. Hai tay cô giữ chặt cổ tay mục tiêu ép bên thân, từ phía trên nhìn xuống mục tiêu đã bị áp chế hoàn toàn, dùng tư thái chủ đạo tuyệt đối để hoàn thành lần chấp hành cuối cùng của phán quyết xuất tinh. Trong những cơn ép sâu kéo dài không dứt, mục tiêu bị cưỡng ép bắn ra giọt cuối cùng, cơ thể hoàn toàn mất sức phản kháng. Kỹ năng này gây sát thương kết liễu mang tính hủy diệt lên mục tiêu thấp máu.",
             "特殊效果": {
               "1": "Tấn công đơn mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 50%, sát thương cuối cùng của đòn này +50%; nếu mục tiêu đang ở trạng thái [cao trào], hồi chiêu của kỹ năng này -1 hiệp.",
@@ -289,11 +289,11 @@
               "4": "Tấn công đơn mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 50%, sát thương cuối cùng của đòn này +100%; nếu mục tiêu đang ở trạng thái [cao trào], hồi chiêu của kỹ năng này -1 hiệp; nếu kỹ năng này giết mục tiêu, tự động phóng lại lên kẻ địch có lượng máu thấp nhất trên sân.",
               "5": "Tấn công đơn mục tiêu; nếu sinh mệnh mục tiêu thấp hơn 50%, sát thương cuối cùng của đòn này +100%; nếu mục tiêu đang ở trạng thái [cao trào], hồi chiêu của kỹ năng này -1 hiệp, đồng thời cần tiến hành miễn trừ Thể chất, thất bại thì HP trực tiếp giảm về 0; nếu kỹ năng này giết mục tiêu, tự động phóng lại lên kẻ địch có lượng máu thấp nhất trên sân."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Ám thị kích dục",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kỹ năng đặc biệt đơn mục tiêu. Chấp hành quan áp sát bên tai mục tiêu, dùng giọng hơi cực trầm và mờ ám phả vào trong tai, đồng thời để ngón tay trượt dọc cột sống từ xương cụt lên trên, lướt chậm qua từng đốt xương. Phối hợp với việc thổi và liếm liên tục ở gáy cùng sau tai, cô dùng ám thị kép bằng xúc giác và thính giác để can thiệp trực tiếp vào thần kinh trung ương của mục tiêu. Cơ thể mục tiêu dưới ám thị bước vào trạng thái cực kỳ nhạy cảm; mọi chạm nhẹ trên da đều bị phóng đại thành tín hiệu khoái cảm mãnh liệt. Đây là thủ đoạn khuếch đại cực hạn nhằm tạo cửa sổ chắc chắn trúng đòn cho chuỗi kết thúc.",
             "特殊效果": {
               "1": "Chấp hành quan nhận trạng thái [động dục] kéo dài 2 hiệp (kiểm định trúng đòn +2, sát thương cuối cùng +15%).",
@@ -302,14 +302,14 @@
               "4": "Chấp hành quan nhận trạng thái [động dục] kéo dài 4 hiệp (kiểm định trúng đòn +4, sát thương cuối cùng +45%).",
               "5": "Chấp hành quan nhận trạng thái [động dục] kéo dài 5 hiệp (kiểm định trúng đòn +5, sát thương cuối cùng +60%)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Thịnh yến nữ thể",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Chấp hành quan thức tỉnh sự thấu hiểu cực hạn về cấu trúc khoái cảm của cơ thể người, có thể nhìn thấu vị trí, mức nhạy cảm và phương thức kích thích tối ưu của mọi vùng nhạy cảm trên toàn thân mục tiêu. Sau khi thức tỉnh, mỗi lần chạm của chấp hành quan đều đánh trúng chính xác nút khoái cảm yếu ớt nhất của mục tiêu, khiến hiệu suất của toàn bộ vòng lặp trạng thái tăng mạnh.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, nhận trạng thái [thịnh yến nữ thể] kéo dài cả trận: sát thương cuối cùng của mọi kỹ năng +20%; số hiệp của mọi trạng thái bất lợi được áp +1.",
@@ -321,8 +321,8 @@
         "觉醒二": [
           {
             "名称": "Đóng cọc gieo giống",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Kỹ thức tỉnh đơn mục tiêu. Chấp hành quan phóng ra khí thế sắc dục áp đảo; sau khi bị bao phủ trong đó, ngưỡng khoái cảm của cơ thể mục tiêu bị cưỡng ép hạ xuống tới cực hạn. Những va chạm yếu ớt bình thường sẽ không tạo cảm giác gì, trong trạng thái này cũng biến thành kích thích mãnh liệt đến mức khó chịu đựng. Cơ thể mục tiêu trở thành một vùng nhạy cảm khổng lồ, mỗi đòn tấn công của chấp hành quan đều như nghiền trực tiếp lên trung khu thần kinh.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, nhận trạng thái [đóng cọc gieo giống]: trong trận chiến này, sát thương cuối cùng của mọi kỹ năng tấn công của chấp hành quan +35%; khi tấn công mục tiêu đang ở [khoái cảm], mỗi tầng [khoái cảm] tăng thêm 5% sát thương cuối cùng; trong thời gian [cận đỉnh], mọi miễn trừ của mục tiêu -2; khi tấn công mục tiêu đang ở [cao trào], tự động duy trì [cao trào] không tiêu tan.",
@@ -333,8 +333,8 @@
         "觉醒三": [
           {
             "名称": "Chi phối xuất tinh tuyệt đối",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Kỹ thức tỉnh đơn mục tiêu. Chấp hành quan đạt tới cảnh giới tối thượng của nghề nghiệp, giành được quyền chi phối tuyệt đối đối với xuất tinh và cao trào của mục tiêu. Trong trạng thái này, mục tiêu xuất tinh khi nào, xuất bao nhiêu, sau khi xuất xong có phải tiếp tục hay không, tất cả đều do chấp hành quan quyết định. Cơ thể mục tiêu trở thành phần kéo dài của ý chí chấp hành quan, không còn bất kỳ chỗ nào để phản kháng. Đòn tấn công đầu tiên sau thức tỉnh có thể trực tiếp đặt lại toàn bộ vòng lặp trạng thái, đưa chiến đấu vào giai đoạn kết thúc áp đảo.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, nhận trạng thái [chi phối xuất tinh] kéo dài cả trận: mọi đòn tấn công trúng đều kèm [cao trào] kéo dài 1 hiệp, sát thương cuối cùng +50%."

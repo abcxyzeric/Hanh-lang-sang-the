@@ -9,9 +9,9 @@
     "updatedAt": 1773600976326,
     "data": {
       "name": "",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 18,
-      "race": "Chủng Nguyệt Vịnh",
+      "race": "月咏种",
       "identity": "Kẻ bị bỏ rơi",
       "avatar": "",
       "attributes": {
@@ -27,7 +27,7 @@
       "selectedCustomLevel": 1,
       "selectedSpawnPoint": "Đảo Nổi Trung Tâm · hẻm sau Thành Bang Đá Trắng",
       "class": "Nhân Ngẫu Sư",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Nhân Ngẫu Sư",
       "customClassStyle": "Tái hiện và triệu hồi những kiệt tác thân thể xinh đẹp do chính mình sáng tạo, trao cho chúng linh hồn riêng. Dùng tơ ma lực để tấn công và điều khiển nhân ngẫu.",
       "customClassWeapon": "Tơ",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Đâm Quấn Tơ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ném sợi tơ sắc bén kèm ma lực để xuyên thủng kẻ địch, để lại chỉ dẫn cho các đòn tấn công nhân ngẫu sau đó. Là kỹ năng mở đầu ưu tú, phối hợp với khiêu khích của Ada để khống chế trước.",
             "特殊效果": {
               "1": "Tấn công kẻ địch trên đường thẳng 5 m phía trước; sau khi trúng, gắn 1 tầng dấu ấn [Tơ] lên mục tiêu.",
@@ -55,11 +55,11 @@
               "14": "Tấn công kẻ địch trên đường thẳng 5 m phía trước; sau khi trúng, gắn 1 tầng dấu ấn [Tơ] lên mục tiêu, đồng thời buộc mục tiêu miễn trừ Nhanh nhẹn; nếu thất bại, tốc độ giảm một nửa trong 1 vòng.",
               "15": "Tấn công kẻ địch trên đường thẳng 5 m phía trước; sau khi trúng, gắn 1 tầng dấu ấn [Tơ] lên mục tiêu, đồng thời buộc mục tiêu miễn trừ Nhanh nhẹn; nếu thất bại, mục tiêu bị [Trói buộc] 1 vòng."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Thiếu Nữ Sắt · Ada",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "召唤物名称": "Thiếu Nữ Sắt · Ada",
             "描述": "Ném ra tơ ma lực, kéo đến một cô gái tóc trắng mặc trọng giáp cao 1,3 m. Cô khoác váy giáp hầu gái bằng thép tinh xảo, cầm khiên lớn và trường kiếm, có lượng máu bằng 60% sinh mệnh tối đa của bạn. Khi xuất hiện, cô dùng trọng khiên nện xuống đất để thu hút hỏa lực địch, bảo vệ tuyến trước cho Nhân Ngẫu Sư mong manh.",
             "特殊效果": {
@@ -79,11 +79,11 @@
               "14": "Khi đáp xuống, kẻ địch trong phạm vi 8 m xung quanh phải miễn trừ Cảm nhận; nếu thất bại thì bị khiêu khích, cưỡng chế tấn công Ada, kéo dài 2 vòng. Khi đòn đánh thường của Ada trúng, gắn 1 tầng dấu ấn [Tơ] lên mục tiêu.",
               "15": "Khi đáp xuống, kẻ địch trong phạm vi 8 m xung quanh phải miễn trừ Cảm nhận; nếu thất bại thì bị khiêu khích, cưỡng chế tấn công Ada, kéo dài 2 vòng. Khi đòn đánh thường của Ada trúng, gắn 1 tầng dấu ấn [Tơ] lên mục tiêu."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Dây Điều Khiển Ma Lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Rót ma lực tinh thuần vào những sợi tơ điều khiển nhân ngẫu, trong thời gian ngắn cường hóa năng lực tác chiến của nhân ngẫu. Khi nhân ngẫu tấn công kẻ địch mang dấu ấn [Tơ], chúng nhận tăng ích toàn diện.",
             "特殊效果": {
               "1": "Sau khi chủ động bật, kéo dài 3 vòng: khi toàn bộ nhân ngẫu tấn công kẻ địch mang dấu ấn [Tơ], kiểm định trúng đòn +1, sát thương cuối cùng tăng 5%.",
@@ -102,22 +102,22 @@
               "14": "Sau khi chủ động bật, kéo dài 7 vòng: khi toàn bộ nhân ngẫu tấn công kẻ địch mang dấu ấn [Tơ], kiểm định trúng đòn +3, sát thương cuối cùng tăng 35%.",
               "15": "Sau khi chủ động bật, kéo dài 7 vòng: khi toàn bộ nhân ngẫu tấn công kẻ địch mang dấu ấn [Tơ], kiểm định trúng đòn +3, sát thương cuối cùng tăng 40%. Đồng thời toàn bộ đòn tấn công của nhân ngẫu bỏ qua 1 điểm AC của mục tiêu."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Cộng Hưởng Tơ Kéo",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Kích hoạt mạch lõi đặc hữu của Nhân Ngẫu Sư, thiết lập liên kết linh hồn với nhân ngẫu, khiến các đòn tấn công tiêu hao dấu ấn trở nên uy hiếp hơn. Cung cấp khả năng duy trì cho toàn bộ chuỗi liên chiêu.",
             "特殊效果": {
               "1": "Sau khi chủ động bật, kéo dài suốt trận chiến: mỗi khi nhân ngẫu trên sân tiêu hao dấu ấn [Tơ], hồi cho bạn lượng máu bằng 2% sinh mệnh tối đa của bạn, đồng thời đòn tấn công kế tiếp của nhân ngẫu đó có kiểm định trúng đòn +1."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Vũ Nương Dạ Anh · Chiyo",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "召唤物名称": "Vũ Nương Dạ Anh · Chiyo",
             "描述": "Dệt ra một vũ nương tóc đen nhỏ nhắn, tao nhã, cao 1 m. Cô mặc kimono tím sẫm lộng lẫy, cầm quạt xếp có ám khí, dùng vũ điệu uyển chuyển để ném phi châm tấn công tầm xa. Cô có lượng máu bằng 40% sinh mệnh tối đa của bạn, dùng để tiêu hao dấu ấn ở khoảng cách an toàn và gây sát thương cao.",
             "特殊效果": {
@@ -137,11 +137,11 @@
               "14": "Tầm tấn công phi châm của Chiyo là 15 m, đồng thời có thể tấn công 2 mục tiêu cùng lúc. Nếu mục tiêu mang dấu ấn [Tơ], tiêu hao 1 tầng dấu ấn, khiến sát thương cuối cùng của đòn này tăng 30%, đồng thời giảm AC của mục tiêu 2 điểm, kéo dài 2 vòng.",
               "15": "Tầm tấn công phi châm của Chiyo là 15 m, đồng thời có thể tấn công 2 mục tiêu cùng lúc. Nếu mục tiêu mang dấu ấn [Tơ], tiêu hao 1 tầng dấu ấn, khiến sát thương cuối cùng của đòn này tăng 30%, đồng thời giảm AC của mục tiêu 2 điểm, kéo dài 2 vòng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Kéo Giật Tơ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Điều khiển sợi tơ nối trên người kẻ địch, cưỡng ép phá vỡ thăng bằng và kéo chúng lại gần. Kế thừa dấu ấn do Đâm Quấn Tơ hoặc đòn đánh thường của Ada đem lại, lôi kẻ địch vào phạm vi tấn công.",
             "特殊效果": {
               "1": "Khi trúng, nếu mục tiêu mang dấu ấn [Tơ], cưỡng ép kéo mục tiêu 3 m về phía bản thân.",
@@ -160,11 +160,11 @@
               "14": "Khi trúng, nếu mục tiêu mang dấu ấn [Tơ], cưỡng ép kéo mục tiêu 3 m về phía bản thân, đồng thời khiến kiểm định tấn công kế tiếp của mục tiêu -1.",
               "15": "Khi trúng, nếu mục tiêu mang dấu ấn [Tơ], cưỡng ép kéo mục tiêu 3 m về phía bản thân, đồng thời khiến kiểm định tấn công kế tiếp của mục tiêu -1. Nếu mục tiêu va vào Ada trong lúc bị kéo, mục tiêu chịu thêm 1 lần sát thương va chạm và bị [Ngã xuống] 1 vòng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Kích Nổ Tơ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Rót ma lực quá tải vào kẻ địch mang dấu ấn hoặc nhân ngẫu của bản thân. Kích nổ dấu ấn [Tơ] để gây sát thương phạm vi, hoặc hy sinh nhân ngẫu để dẫn phát vụ nổ hủy diệt diện rộng. Phối hợp với khiêu khích tụ quái của Ada có thể gây trọng thương.",
             "特殊效果": {
               "1": "Kích nổ toàn bộ dấu ấn [Tơ] trên người mục tiêu, mỗi tầng dấu ấn gây sát thương ma pháp cho kẻ địch trong phạm vi 3 m xung quanh. Nếu chỉ định một nhân ngẫu trên sân, hy sinh nhân ngẫu đó, gây lượng lớn sát thương ma pháp cho kẻ địch trong phạm vi 5 m xung quanh, đồng thời cưỡng ép gắn 1 tầng dấu ấn [Tơ] cho nạn nhân.",
@@ -183,13 +183,13 @@
               "14": "Kích nổ toàn bộ dấu ấn [Tơ] trên người mục tiêu, mỗi tầng dấu ấn gây sát thương ma pháp cho kẻ địch trong phạm vi 3 m xung quanh. Nếu chỉ định một nhân ngẫu trên sân, hy sinh nhân ngẫu đó, gây lượng lớn sát thương ma pháp cho kẻ địch trong phạm vi 8 m xung quanh, cưỡng ép gắn 1 tầng dấu ấn [Tơ] cho nạn nhân, đồng thời buộc họ miễn trừ Thể chất; nếu thất bại thì bị [Đẩy lùi] 3 m.",
               "15": "Kích nổ toàn bộ dấu ấn [Tơ] trên người mục tiêu, mỗi tầng dấu ấn gây sát thương ma pháp cho kẻ địch trong phạm vi 3 m xung quanh. Nếu chỉ định một nhân ngẫu trên sân, hy sinh nhân ngẫu đó, gây lượng lớn sát thương ma pháp cho kẻ địch trong phạm vi 8 m xung quanh, cưỡng ép gắn 1 tầng dấu ấn [Tơ] cho nạn nhân, đồng thời buộc họ miễn trừ Thể chất; nếu thất bại thì bị [Đẩy lùi] 3 m và [Choáng] 1 vòng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Lưỡi Tơ Cắt Xé",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vung những sợi tơ phủ đầy lưỡi ma lực ra xung quanh, cắt nát kẻ địch áp sát. Có thể phối hợp với Ada tụ quái rồi sử dụng để nhanh chóng gắn dấu ấn trên phạm vi lớn.",
             "特殊效果": {
               "1": "Gây sát thương cho kẻ địch trong phạm vi 5 m quanh bản thân, đồng thời gắn 1 tầng dấu ấn [Tơ].",
@@ -203,11 +203,11 @@
               "9": "Gây sát thương cho kẻ địch trong phạm vi 5 m quanh bản thân, đồng thời gắn 1 tầng dấu ấn [Tơ]. Nếu mục tiêu đang bị Ada khiêu khích, giảm thêm 1 điểm AC, kéo dài 2 vòng.",
               "10": "Gây sát thương cho kẻ địch trong phạm vi 5 m quanh bản thân, đồng thời gắn 1 tầng dấu ấn [Tơ]. Nếu mục tiêu đang bị Ada khiêu khích, giảm thêm 1 điểm AC, kéo dài 2 vòng."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Dệt Lưới Hư Không",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Xé rách không gian, kéo ra vô số sợi tơ ma lực nhỏ mảnh từ hư không, hình thành một bức tường tơ ẩn mật phía trước.",
             "特殊效果": {
               "1": "Tạo một bức tường tơ dài 10 m, cao 3 m phía trước, kéo dài 2 vòng. Khi kẻ địch xuyên qua tường, họ phải miễn trừ Nhanh nhẹn; nếu thất bại thì bị gắn 1 tầng dấu ấn [Tơ] và tốc độ di chuyển giảm một nửa.",
@@ -221,11 +221,11 @@
               "9": "Tạo một bức tường tơ dài 10 m, cao 3 m phía trước, kéo dài 2 vòng. Khi kẻ địch xuyên qua tường, họ phải miễn trừ Nhanh nhẹn; nếu thất bại thì chịu sát thương xuyên thấu, bị gắn 2 tầng dấu ấn [Tơ] và tốc độ di chuyển giảm một nửa trong 1 vòng.",
               "10": "Tạo một bức tường tơ dài 15 m, cao 3 m phía trước, kéo dài 3 vòng. Khi kẻ địch xuyên qua tường, họ phải miễn trừ Nhanh nhẹn; nếu thất bại thì chịu sát thương xuyên thấu, bị gắn 2 tầng dấu ấn [Tơ] và tốc độ di chuyển giảm một nửa trong 1 vòng."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Khâu Linh Hồn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Bắn ra tơ linh hồn có lực xuyên thấu cực mạnh, khâu số mệnh của nhiều kẻ địch lại với nhau. Phối hợp kỹ năng sát thương phạm vi và đòn xuyên thấu của Chiyo để chia sẻ và lan truyền sát thương.",
             "特殊效果": {
               "1": "Bắn tơ về phía trước, nối tối đa 3 kẻ địch lại với nhau trong 2 vòng. Trong thời gian này, khi một kẻ trong số đó chịu sát thương, những kẻ bị nối còn lại chịu sát thương ma pháp bằng 10% sát thương cuối cùng của lần đó.",
@@ -239,13 +239,13 @@
               "9": "Bắn tơ về phía trước, nối tối đa 3 kẻ địch lại với nhau trong 2 vòng. Nếu mục tiêu mang dấu ấn [Tơ], tiêu hao 1 tầng dấu ấn để tăng thời lượng nối lên 3 vòng. Trong thời gian này, khi một kẻ trong số đó chịu sát thương, những kẻ bị nối còn lại chịu sát thương ma pháp bằng 10% sát thương cuối cùng của lần đó.",
               "10": "Bắn tơ về phía trước, nối tối đa 4 kẻ địch lại với nhau trong 2 vòng. Nếu mục tiêu mang dấu ấn [Tơ], tiêu hao 1 tầng dấu ấn để tăng thời lượng nối lên 3 vòng. Trong thời gian này, khi một kẻ trong số đó chịu sát thương, những kẻ bị nối còn lại chịu sát thương ma pháp bằng 15% sát thương cuối cùng của lần đó, đồng thời tốc độ di chuyển giảm 3 m."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Kẻ Gặt Máu · Claire",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "召唤物名称": "Kẻ Gặt Máu · Claire",
             "描述": "Dùng tơ kèm huyết ma pháp để triệu hồi một cô gái tóc đỏ yandere cao 1,5 m. Cô mặc váy Tây kiểu Gothic đỏ đen, hai tay kéo lê một lưỡi hái máu khổng lồ, có lượng máu bằng 50% sinh mệnh tối đa của bạn. Khi xuất hiện, cô quét ngang kẻ địch xung quanh; các đòn tấn công sau đó có thể hút sinh mệnh để hồi lại cho toàn đội. Phối hợp với tụ quái của Ada để thu hoạch phạm vi.",
             "特殊效果": {
@@ -257,11 +257,11 @@
               "6": "Phạm vi đánh thường là hình quạt 3 m. Khi tấn công trúng kẻ địch mang dấu ấn [Tơ], tiêu hao 1 tầng dấu ấn, chuyển 30% sát thương gây ra lần này thành lượng trị liệu, chia đều cho bản thân và toàn bộ nhân ngẫu trên sân.",
               "7": "Phạm vi đánh thường là hình quạt 3 m. Khi tấn công trúng kẻ địch mang dấu ấn [Tơ], tiêu hao 1 tầng dấu ấn, chuyển 30% sát thương gây ra lần này thành lượng trị liệu, chia đều cho bản thân và toàn bộ nhân ngẫu trên sân."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Hoán Đổi Khôi Lỗi",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trong thời khắc nguy cấp, kéo sợi tơ số mệnh để hoán đổi vị trí giữa bản thân và bất kỳ nhân ngẫu nào trên sân, rồi rót ma lực tinh thuần cho cô ấy, trao tư thái chiến thần ngắn ngủi. Đây là trục chiến lược cốt lõi để bảo mạng và chuyển thủ thành công.",
             "特殊效果": {
               "1": "Chọn 1 nhân ngẫu trên sân và lập tức hoán đổi vị trí với nhân ngẫu đó. Nhân ngẫu ấy nhận AC +1 trong 2 vòng. Mỗi trận 1 lần.",
@@ -272,11 +272,11 @@
               "6": "Chọn 1 nhân ngẫu trên sân và lập tức hoán đổi vị trí với nhân ngẫu đó. Nhân ngẫu ấy nhận AC +2, lợi thế kiểm định trúng đòn, sát thương cuối cùng +15% và hồi ngay 10% sinh mệnh tối đa trong 3 vòng. Mỗi trận 1 lần.",
               "7": "Chọn 1 nhân ngẫu trên sân và lập tức hoán đổi vị trí với nhân ngẫu đó. Nhân ngẫu ấy nhận AC +2, lợi thế kiểm định trúng đòn, sát thương cuối cùng +20% và hồi ngay 15% sinh mệnh tối đa trong 3 vòng. Mỗi trận 1 lần."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Thiên La Địa Võng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đan những sợi tơ rót ma lực thành tấm lưới khổng lồ rồi ném về phía trước, cắt xé và trói buộc con mồi bên trong. Dùng để khống chế quần thể và rải dấu ấn diện rộng trước khi Claire vào sân.",
             "特殊效果": {
               "1": "Dùng tơ ma lực bao phủ khu vực 7 m phía trước. Kẻ địch trong phạm vi trước hết bị gắn 1 tầng dấu ấn [Tơ], sau đó phải miễn trừ Nhanh nhẹn; nếu thất bại thì bị [Trói buộc] 1 vòng.",
@@ -287,13 +287,13 @@
               "6": "Dùng tơ ma lực bao phủ khu vực 7 m phía trước. Kẻ địch trong phạm vi trước hết bị gắn 1 tầng dấu ấn [Tơ], sau đó phải miễn trừ Nhanh nhẹn; nếu thất bại thì bị [Trói buộc] 1 vòng.",
               "7": "Dùng tơ ma lực bao phủ khu vực 7 m phía trước. Kẻ địch trong phạm vi trước hết bị gắn 1 tầng dấu ấn [Tơ], sau đó phải miễn trừ Nhanh nhẹn; nếu thất bại thì bị [Trói buộc] 1 vòng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Dây Tơ Đoạn Mệnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng những sợi tơ cực mảnh mà mắt thường không thể bắt được để cắt không gian, gây sát thương xuyên thấu bỏ qua phòng ngự. Đây là thủ đoạn gây sát thương cốt lõi trong giai đoạn bộc phát.",
             "特殊效果": {
               "1": "Gây sát thương cho toàn bộ kẻ địch trên đường thẳng 15 m phía trước; sát thương này bỏ qua 2 điểm AC của mục tiêu. Nếu mục tiêu mang dấu ấn [Tơ], giảm thêm 1 điểm AC của mục tiêu, kéo dài 2 vòng.",
@@ -302,11 +302,11 @@
               "4": "Gây sát thương cho toàn bộ kẻ địch trên đường thẳng 15 m phía trước; sát thương này bỏ qua 2 điểm AC của mục tiêu. Nếu mục tiêu mang dấu ấn [Tơ], giảm thêm 1 điểm AC của mục tiêu, kéo dài 2 vòng.",
               "5": "Gây sát thương cho toàn bộ kẻ địch trên đường thẳng 15 m phía trước; sát thương này bỏ qua 3 điểm AC của mục tiêu. Nếu mục tiêu mang dấu ấn [Tơ], tiêu hao 1 tầng dấu ấn, giảm thêm 2 điểm AC của mục tiêu và buộc mục tiêu miễn trừ Thể chất; nếu thất bại thì bị [Chảy máu] 2 vòng."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Đồng Bộ Nhân Ngẫu · Xử Hình",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ra lệnh cho toàn bộ nhân ngẫu trên sân từ bỏ động tác hiện tại, cùng phát động một đòn xuyên kích hiệp đồng liều thân vào mục tiêu bạn khóa định. Dùng để thu hoạch đơn mục tiêu sau khi dấu ấn đã chồng đầy.",
             "特殊效果": {
               "1": "Chỉ định 1 mục tiêu. Mỗi nhân ngẫu trên sân sẽ thêm 1 lần kiểm định sát thương lên mục tiêu đó. Nếu mục tiêu mang dấu ấn [Tơ], tiêu hao toàn bộ dấu ấn; mỗi tầng dấu ấn khiến sát thương cuối cùng của toàn bộ kiểm định sát thương lần này tăng 10%.",
@@ -315,12 +315,12 @@
               "4": "Chỉ định 1 mục tiêu. Mỗi nhân ngẫu trên sân sẽ thêm 1 lần kiểm định sát thương lên mục tiêu đó. Nếu mục tiêu mang dấu ấn [Tơ], tiêu hao toàn bộ dấu ấn; mỗi tầng dấu ấn khiến sát thương cuối cùng của toàn bộ kiểm định sát thương lần này tăng 10%.",
               "5": "Chỉ định 1 mục tiêu. Mỗi nhân ngẫu trên sân sẽ thêm 1 lần kiểm định sát thương lên mục tiêu đó, và lần tấn công này chắc chắn có lợi thế. Nếu mục tiêu mang dấu ấn [Tơ], tiêu hao toàn bộ dấu ấn; mỗi tầng dấu ấn khiến sát thương cuối cùng của toàn bộ kiểm định sát thương lần này tăng 15%, đồng thời buộc mục tiêu miễn trừ Thể chất; nếu thất bại thì rơi vào [Choáng] 1 vòng."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Vườn Tơ Định Mệnh",
-            "类型": "Chủ động",
-            "阶位": "Áo nghĩa",
+            "类型": "主动",
+            "阶位": "奥义",
             "描述": "Triển khai lĩnh vực ma lực chuyên thuộc của Nhân Ngẫu Sư, biến không gian xung quanh thành khu vườn phủ đầy sợi tơ ẩn mật. Liên tục gắn dấu ấn lên kẻ địch và hạn chế hành động của chúng, phối hợp với Đồng Bộ Nhân Ngẫu · Xử Hình để hoàn tất bộc phát tối thượng.",
             "特殊效果": {
               "1": "Triển khai lĩnh vực bán kính 15 m lấy bản thân làm trung tâm, kéo dài 3 vòng. Khi lĩnh vực mở ra, kẻ địch trong phạm vi chịu sát thương ma pháp; sau đó, cuối mỗi vòng, toàn bộ kẻ địch trong lĩnh vực bị gắn 1 tầng dấu ấn [Tơ], đồng thời tốc độ di chuyển giảm 3 m.",
@@ -334,9 +334,9 @@
         "觉醒一": [
           {
             "名称": "Cánh Cửa Chân Lý · Anima",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "召唤物名称": "Cánh Cửa Chân Lý · Anima",
-            "阶位": "Thức tỉnh một",
+            "阶位": "觉醒一",
             "描述": "Hiến tế lượng ma lực khổng lồ để mở Cánh Cửa Chân Lý, giáng lâm một nhân ngẫu thần tính thuần mỹ cao 2,4 m. Cô sở hữu thân thể nữ tính đẹp thuần khiết đến cực hạn, tóc vàng mắt xanh, sau lưng lơ lửng sáu lăng kính thần quang như đôi cánh tỏa hào quang thiêng liêng, có lượng máu bằng 80% sinh mệnh tối đa của bạn. Cô sẽ giáng xuống chùm sáng lăng kính tẩy rửa tội lỗi, tiếp nhận hoàn mỹ toàn bộ dấu ấn tơ đã tích lũy, thanh tẩy cả tội lỗi lẫn thân thể kẻ địch.",
             "特殊效果": {
               "1": "Khi Anima vào sân, sáu lăng kính đồng loạt bắn phá, gây sát thương hủy diệt cho kẻ địch trong phạm vi hình nón 20 m phía trước, đồng thời buộc họ miễn trừ Nhanh nhẹn; nếu thất bại thì bị [Mù] 2 vòng. Đòn đánh thường bằng chùm sáng lăng kính của Anima là sát thương phạm vi; mỗi lần tấn công tiêu hao toàn bộ dấu ấn [Tơ] trên mục tiêu, mỗi tầng bị tiêu hao khiến sát thương cuối cùng của lần đó tăng 10%.",
@@ -348,8 +348,8 @@
         "觉醒二": [
           {
             "名称": "Ngục Tơ Tuyệt Vọng · Xử Hình Chung Cuộc",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Lấy bản thân làm trung tâm bộc phát tơ ma lực vô tận, biến 50 m xung quanh thành lĩnh vực tuyệt vọng không thể thoát. Sau đó toàn bộ sợi tơ co rút dữ dội vào trong, giảo sát sạch kẻ địch.",
             "特殊效果": {
               "1": "Khi phóng thích, bỏ qua AC của kẻ địch để gây sát thương xuyên thấu diện rộng, cưỡng ép gắn 3 tầng dấu ấn [Tơ] cho toàn bộ mục tiêu trong phạm vi, đồng thời buộc họ miễn trừ Thể chất; nếu thất bại thì rơi vào trạng thái [Tê liệt] 1 vòng.",
@@ -360,8 +360,8 @@
         "觉醒三": [
           {
             "名称": "Kịch Trường Cơ Xảo · Vũ Điệu Hạ Màn",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Kéo toàn bộ chiến trường vào kịch trường cơ xảo lộng lẫy do chính tay bạn dựng nên. Bạn như vị thần tối cao ngồi sau màn, khảy sợi tơ số mệnh, khiến toàn bộ nhân ngẫu đồng thời lên sân, trình diễn một vũ khúc hạ màn tuyệt mỹ, hoa lệ và chí mạng.",
             "特殊效果": {
               "1": "Triển khai lĩnh vực kịch trường bán kính 50 m, kéo dài 3 vòng. Trong thời gian này, toàn bộ kẻ địch trên sân tự động bị gắn 1 tầng dấu ấn [Tơ] mỗi vòng, đồng thời mọi kiểm định miễn trừ thuộc tính đều chịu bất lợi. Khi lĩnh vực mở ra, triệu hồi Ada, Chiyo, Claire và Anima cùng phát động một lần hạ màn tề xạ bỏ qua toàn bộ AC của mục tiêu, gây sát thương hủy diệt, đồng thời kích nổ toàn bộ dấu ấn [Tơ] trên sân; mỗi tầng dấu ấn khiến sát thương hạ màn cuối cùng tăng 20%."

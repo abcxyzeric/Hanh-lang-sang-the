@@ -9,7 +9,7 @@
     "updatedAt": 1774060750476,
     "data": {
       "name": "Rimuru Tempest",
-      "gender": "Không",
+      "gender": "无",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới Chợ Vách Cảng Hoàn Uyên · Bờ biển ngoài",
       "class": "Ma Vương · Rimuru",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Ma Vương · Rimuru",
       "customClassStyle": "",
       "customClassWeapon": "Long Ma Đao/Long Thần Kiếm/vũ khí mô phỏng",
@@ -37,21 +37,21 @@
         "转职": [
           {
             "名称": "Vua Trí Tuệ",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Phân tích chiêu thức của kẻ địch, nhận được một kỹ năng tài nguyên.",
             "特殊效果": {
               "1": "Để Đại Hiền Giả phân tích chiêu thức của kẻ địch, nhận được một kỹ năng tài nguyên (kiểm định Trí lực)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Vua Bạo Thực",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Miệng vực sâu nuốt chửng vạn vật, tước đoạt tồn tại của kẻ địch và hóa thành thứ bản thân dùng được. Khi kẻ địch suy yếu, phát động xử quyết săn mồi chí mạng.",
             "特殊效果": {
               "1": "Rimuru có thể dùng một hành động để thử nuốt chửng sinh vật có sinh mệnh dưới 10% (kiểm định Sức mạnh, máu càng cao độ khó càng lớn). Nuốt chửng thành công thì mục tiêu chết trực tiếp; Rimuru nhận một đặc chất của sinh vật đó hoặc học được một pháp thuật mà sinh vật đó biết khi còn sống."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [],

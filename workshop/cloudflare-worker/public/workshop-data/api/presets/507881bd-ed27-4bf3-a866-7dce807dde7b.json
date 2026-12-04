@@ -3,8 +3,8 @@
   "preset": {
     "id": "507881bd-ed27-4bf3-a866-7dce807dde7b",
     "ownerId": "1429093155424309248",
-    "ownerName": "Cảnh",
-    "author": "Cảnh",
+    "ownerName": "景",
+    "author": "景",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1429093155424309248/c2ee46fc25af9df7c158c318e0cded34.png?size=128",
     "name": "Namikaze Minato",
     "title": "Namikaze Minato",
@@ -19,13 +19,13 @@
       "Triệu hồi",
       "Naruto"
     ],
-    "likes": 2,
+    "likes": 5,
     "liked": false,
-    "downloads": 65,
+    "downloads": 117,
     "status": "published",
     "createdAt": "2026-03-23 13:07:28",
-    "updatedAt": "2026-05-20 18:41:54",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-06 05:26:03",
+    "lastLikedAt": "2026-09-01 13:06:08",
     "presetData": {
       "name": "Namikaze Minato",
       "class": "Đệ Tứ Hokage",
@@ -36,6 +36,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/507881bd-ed27-4bf3-a866-7dce807dde7b/file"
+    "downloadUrl": "/api/presets/507881bd-ed27-4bf3-a866-7dce807dde7b/file",
+    "lastDownloadedAt": "2026-10-28 14:29:20",
+    "activityAt": "2026-10-28 14:29:20"
   }
 }

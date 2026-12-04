@@ -9,7 +9,7 @@
     "updatedAt": 1780828432918,
     "data": {
       "name": "Serenity",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 15,
       "race": "__custom__",
       "identity": "__custom__",
@@ -30,7 +30,7 @@
       "selectedJiuzhouSpawn": null,
       "selectedJiuzhouSect": "",
       "class": "Công chúa Mặt Trăng / Người bảo hộ Pha lê Bạc",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Công chúa Mặt Trăng / Người bảo hộ Pha lê Bạc",
       "customClassStyle": "",
       "customClassWeapon": "Quyền trượng Mặt Trăng (Cutie Moon Rod / Moon Stick), Pha lê Bạc, Vương miện Mặt Trăng",
@@ -39,7 +39,7 @@
         "基础": [
           {
             "名称": "Moon Tiara Action",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ném vương miện bay ngưng kết từ ánh trăng, đánh vào kẻ địch trên đường phía trước; khi trúng sẽ tạo hiệu quả câu thúc và để lại dấu.",
             "特殊效果": {
               "1": "sau khi trúng mục tiêu, gắn dấu [Nguyệt hoa] kéo dài 1 hiệp; tấn côngbịdấumục tiêukhi, kiểm định trúng +1, một lần trúngsát thương cuối +5%.",
@@ -58,11 +58,11 @@
               "14": "sau khi trúng mục tiêu, gắn dấu [Nguyệt hoa] kéo dài 4 hiệp; tấn côngbịdấumục tiêukhi, kiểm định trúng +4, một lần trúngsát thương cuối +25%.",
               "15": "sau khi trúng mục tiêu, gắn dấu [Nguyệt hoa] kéo dài 5 hiệp; tấn côngbịdấumục tiêukhi, kiểm định trúng +5, một lần trúngsát thương cuối +30%; lần đầukhi trúnggây thêmmục tiêumiễn trừ Nhanh nhẹnbất lợi."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Xuyên Thứ Sao Băng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng quyền trượng Mặt Trăng bắn ra mũi đâm ánh sao thon dài, xuyên qua kẻ địch trên đường thẳng.",
             "特殊效果": {
               "1": "tia sángxuyên thấuđường thẳngtrong 4 yardmọi kẻ địch, sau khi trúngkhiếnnótốc độ di chuyểngiảm 5 feet, vàđòn xuyên thấu lần nàysát thương cuối +3%.",
@@ -81,11 +81,11 @@
               "14": "tia sángxuyên thấuđường thẳngtrong 7 yardmọi kẻ địch, sau khi trúngkhiếnnótốc độ di chuyểngiảm 20 feet, nếumục tiêutrên ngườicó[Nguyệt hoa]dấu, thìlần nàysát thương cuối tăng thêm +17%.",
               "15": "tia sángxuyên thấuđường thẳngtrong 8 yardmọi kẻ địch, sau khi trúngkhiếnnótốc độ di chuyểngiảm 25 feet, nếumục tiêu có[Nguyệt hoa]dấu, thìlần nàysát thương cuối tăng thêm +25%, ngưỡng bạo kích -1."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Mê Tung Bóng Trăng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Mượn chỉ dẫn của ánh trăng để linh hoạt nhảy lùi, để lại tại chỗ một bẫy tinh vân phản quang.",
             "特殊效果": {
               "1": "về phíasaudịch chuyển 3 yard, tại chỗsinh rabẫy tinh vân; đạp trúng bẫy kẻ địchsẽtiến hànhmiễn trừ Nhanh nhẹn, thất bạithìTrói buộc 1 hiệp, bẫykích nổgâysát thương cuối +2%.",
@@ -104,22 +104,22 @@
               "14": "về phíasaudịch chuyển 7 yard, tại chỗsinh rabẫy tinh vân; đạp trúng bẫy kẻ địchsẽtiến hànhmiễn trừ Nhanh nhẹn, thất bạithìTrói buộc 3 hiệp, bẫykích nổgâysát thương cuối +30%.",
               "15": "về phíasaudịch chuyển 8 yard, tại chỗsinh rabẫy tinh vân; đạp trúng bẫy kẻ địchmiễn trừ Nhanh nhẹntrực tiếpbất lợi, thất bạithìTrói buộc 3 hiệpvàlập tứcgắn[Nguyệt hoa]dấu, kích nổsát thương cuối +35%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Ân ban Pha lê Bạc",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Kích hoạt liên kết sâu với Pha lê Bạc, chuyển đòn tấn công thường và kỹ năng cơ bản thành thuộc tính ánh trăng thần thánh, đồng thời mở cơ chế thu thập lõi [Nguyệt thực].",
             "特殊效果": {
               "1": "mọi đòn tấn công chuyển thành sát thương ánh sáng; khi trúngsẽởmục tiêucộng dồnsố tầngkhông giới hạn [Nguyệt thực]dấu.bất kỳcó[Nguyệt hoa]dấu mục tiêu ởchịukỹ năng nối tiếpsát thươngkhi, sẽtự độngkích nổtất cả[Nguyệt thực]số tầng, mỗitầngkhiếnlần đótấn công sát thương cuối tăng thêm +5%.kỹ năng này là khung cơ chế lõi, không thể nâng cấp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Moon Spiral Heart Attack",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dẫn dắt chùm sáng mãnh liệt dạng xoắn ốc cuốn về phía trước, là chiêu đột kích chủ lực để đối kháng nhóm dày đặc.",
             "特殊效果": {
               "1": "phóng thíchdài tới 6 yard chùm sáng xoắn ốc, trúng mục tiêu đang ở[Nguyệt hoa]trạng thái kẻ địchkhikích hoạtkích nổ, một lầnsát thương cuối tăng thêm +8%.",
@@ -138,11 +138,11 @@
               "14": "phóng thíchdài tới 10 yard chùm sáng xoắn ốc, trúng mục tiêu đang ở[Nguyệt hoa]trạng thái kẻ địchkhikích hoạtkích nổ, và khiếnmục tiêuAC -3, một lầnsát thương cuối tăng thêm +45%.",
               "15": "phóng thíchdài tới 12 yard chùm sáng xoắn ốc thân rộng, trúng mục tiêu đang ở[Nguyệt hoa]trạng thái kẻ địchkhikhông chỉkích nổsinh ralan phạm vi gấp đôi, hơn nữakhiếnmục tiêuACtrực tiếp -4, một lầnsát thương cuối tăng thêm +55%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Nước cầu nguyện trị liệu ánh trăng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Phóng ra ánh sáng có thể xoa dịu thương tích, trị liệu đồng minh trong phạm vi và thanh tẩy khí tức tiêu cực; khi ánh sáng lưu chuyển, nó sẽ cộng hưởng che chở với các dấu trên sân.",
             "特殊效果": {
               "1": "phóng thíchbán kính 4 yard trị liệuánh sáng; hồi phụcđồng minh[sinh mệnh hiện tạigiới hạn 5%] sinh mệnh tạm thời, xua tan 1 loạitrạng thái xấu.",
@@ -161,13 +161,13 @@
               "14": "phóng thíchbán kính 8 yard trị liệuánh sáng; hồi phụcđồng minh[sinh mệnh hiện tạigiới hạn 30%] sinh mệnh tạm thời, vật lý giảm sát thương +15%.",
               "15": "phóng thíchbán kính 10 yard ánh sáng trị liệu cực hiệu; hồi phụcđồng minh[sinh mệnh hiện tạigiới hạn 40%] sinh mệnh tạm thời, triệt đểthanh tẩytất cảhiệu ứng tiêu cựcvàkhóa địnhđồng minhhiện tạiHPkhông cònchịumột lầnvượt quátổng sinh mệnh 30% sát thương."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Mưa sao trời",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Triệu hồi trong khu vực chỉ định một trận thể sao trời do các sao băng mịn dệt thành, liên tục kiềm chế và áp chế kẻ địch trong vùng.",
             "特殊效果": {
               "1": "trận thểphủ lênbán kính 3 yard, kéo dài 2 hiệp; trong trậnkẻ địchmiễn trừ Nhanh nhẹnchịu -1 hiệu chỉnh, trận thểmỗilầnkích hoạtsát thươngkhisát thương cuối +5%.",
@@ -182,11 +182,11 @@
               "10": "trận thểphủ lênbán kính 6 yard, kéo dài 5 hiệp; trong trậnkẻ địchở trạng tháihoàn toàntrạng thái mắc kẹt(di chuyểngiảm một nửavàkhông thểné tránh), miễn trừ Nhanh nhẹnchịu -5 hiệu chỉnhvàAC -3, trận thểkhi kích nổsát thương cuối +60%."
             },
             "召唤物名称": "Trận thể Mưa Sao Trời",
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Màn sáng Pha lê Bạc Ảo",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Mượn sức mạnh của Pha lê Bạc Ảo để tạo một lớp bình chướng trong suốt và kiên cố, có thể chống đỡ và phản chế công kích ác ý.",
             "特殊效果": {
               "1": "làtất cả 4 yardtrong phạm vi đồng minhcung cấpquang tráo, kéo dài 2 hiệp; quang tráotồn tạikhivật lý giảm sát thương +5%, chịu khống chếkiểm định miễn trừ +1.",
@@ -200,11 +200,11 @@
               "9": "làtất cả 7 yardtrong phạm vi đồng minhcung cấpquang tráo, kéo dài 4 hiệp; quang tráotồn tạikhivật lý giảm sát thương +30%, vàphản hồi 30% chịu trực tiếpsát thương, kiểm định miễn trừ +5.",
               "10": "làtất cả 8 yardtrong phạm vi đồng minhcung cấpquang tráo, kéo dài 5 hiệp; quang tráotồn tạikhivật lývàma pháp giảm sát thươngđồng thời +40%, phản hồi 40% chịutrực tiếpsát thương, quang tráotrongtoàn viênthuộc tínhkiểm địnhưu thế."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Rainbow Moon Heartache",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng tốc độ cực nhanh triển khai chuỗi trọng kích ánh trăng lên mục tiêu, có phán định chí mạng với địch thủ đã bị chế ước.",
             "特殊效果": {
               "1": "xông vàocận chiếnvà phóng thíchđòn đánh liên tục, nếumục tiêutrên ngườicógiảmtốc độhoặcĐịnh thântrạng thái, thìlần nàysát thương cuối tăng thêm +12%.",
@@ -218,13 +218,13 @@
               "9": "xông vàocận chiếnvà phóng thíchđòn đánh liên tục, nếumục tiêutrên ngườicógiảmtốc độ、Định thânhoặcở trạng tháitrận thểcủagiữa, thìkích phátlần haivụ nổvànhậnphán định phá giáp, sát thương cuối tăng thêm +60%.",
               "10": "bỏ quakhoảng cáchxông tới thu hoạch; nếumục tiêu cóbất kỳbất thường xấu, lần đótấn côngphán định bạo kíchchắc chắnthành công, vàsát thương cuối tăng thêm +80% đồng thờihoàn toànnghiền nátnólá chắn tạm thời."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Starlight Honeymoon Therapy Kiss",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giáng xuống sóng sáng dịu dàng như nụ hôn nhưng chứa quy tắc hủy diệt cực lớn, là nghi thức xử quyết mạnh nhất nhắm vào cá thể thấp máu.",
             "特殊效果": {
               "1": "khi trúng mục tiêunếunósinh mệnhthấp hơn 10% phán địnhlàtrực tiếpxử quyết; nếuchưathấp hơnngưỡngtrị, thìgắn[Mù lòa]trạng thái 1 hiệp, vàlần nàysát thương cuối tăng thêm +15%.",
@@ -235,11 +235,11 @@
               "6": "khi trúng mục tiêunếunósinh mệnhthấp hơn 20% phán địnhlàtrực tiếpxử quyết, liên đớilân cận 4 yardsinh ravăng lanxử quyết; nếuchưathấp hơn, gắn[Mù lòa]trạng thái 2 hiệp, vàmục tiêutoàn thuộc tínhsuy giảm, sát thương cuối tăng thêm +70%.",
               "7": "chuỗi chém giết cường hiệu, mục tiêusinh mệnhthấp hơn 25% khiphát sinhxử quyết dây chuyềnhiệu quả; lênởsinh mệnh nguyên vẹn mục tiêu, cưỡng chế gắn[Câm lặng]và[Mù lòa]3 hiệp, vànàylầnđòn hôn chí mạngsát thương cuối tăng thêm +100%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Hào quang công chúa trăng non",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dẫn dắt trường chúc phúc trăng non trên đầu, tạo lĩnh vực gia trì tồn tại liên tục tại khu vực chỉ định.",
             "特殊效果": {
               "1": "triển khaibán kính 5 yard vầng sáng công chúalĩnh vực, kéo dài 3 hiệp; trong lĩnh vựcđồng minhkiểm định tấn công +3, tất cảsát thương cuối tăng 10%.",
@@ -250,11 +250,11 @@
               "6": "triển khaibán kính 7 yard vầng sáng công chúalĩnh vực, kéo dài 4 hiệp; trong lĩnh vựcđồng minhkiểm định tấn công +5, ngưỡng bạo kích -1, tất cảsát thương cuối tăng 40%, vàmỗi hiệpxua tan 1 tầngtrạng thái xấu.",
               "7": "hình thái lĩnh vực hoàn mỹ, phủ lênbán kính 10 yardkéo dài 5 hiệp; trong lĩnh vựcđồng minhtoàn phương vịmiễn nhiễmbất thường, kiểm địnhtrực tiếp nhận ưu thế, sát thương cuốicưỡng épkhuếch đại 60%, trong lĩnh vực mỗimộttầng[Nguyệt hoa]dấukích nổsẽvô điều kiệnbạo kích."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Ánh trăng chói lòa",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Mượn huy hiệu thủy thủ phục để đánh thức ảo ảnh các sao hộ vệ bốn phương giáng xuống tiền tuyến, triển khai hiệp công dày đặc vào trận địch.",
             "特殊效果": {
               "1": "triệu hồi 2 ngườiảo ảnh hộ vệtác chiếnkéo dài 2 hiệp; ảo ảnhmỗilầntấn côngđềucó thểkèm theotrì trệ nhẹhiệu quả, hiệp đồngmục tiêubịtấn côngkhisát thương cuối +10%.",
@@ -266,13 +266,13 @@
               "7": "ánh sao tụ lại bày trận, triệu hồi 5 ngườiảo ảnh chiến sĩ hộ vệtồn tại lâu dài 4 hiệp; sao ảocộng hưởngkhiếntrên sânmọi kỹ năngnhậnhiệp đồngkhuếch đại, ảo ảnhvây côngkế tiếp mục tiêumấtbảo hộ giáp(xem làtháo giáp), bịtập hỏasát thương cuối +90%."
             },
             "召唤物名称": "Ảo ảnh sao hộ vệ",
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Sức mạnh Pha lê Trăng Bạc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trút toàn bộ uy năng Pha lê Bạc trong cơ thể một lần, dùng ánh trắng như sóng thần gột rửa và bóc tách mọi ô uế trong tầm nhìn.",
             "特殊效果": {
               "1": "vung raphủ lên 12 yard phạm vi lớnsóng thần Nguyệt hoa.kích nổtrên sântất cảtồn tại[Nguyệt thực]và[Nguyệt hoa] kẻ địch, mỗitiêu hao 1 tầngấn ký, lần nàyđại chiêubộc phát sát thương cuối tăng thêm +15%.",
@@ -281,11 +281,11 @@
               "4": "vung raphủ lên 15 yard phạm vi lớnsóng thần Nguyệt hoa.mỗitiêu hao 1 tầngấn ký, đại chiêusát thương cuối tăng thêm +60%, vàởthanh toánsausinh ramộtvòngtiếp saudư basát thương.",
               "5": "chung mạtxóa sạchcơ chế, phủ lên 20 yardquét qua toàn tức.bất luậnsố tầngđềucưỡng chếkích nổđối phươnglõi, mỗitầngấn kýquy đổilàsát thương cuốibội suấttăng 100%, bịtrúng đơn vịsẽởChấn nhiếpphán địnhgiữacưỡng chếbỏ quakế tiếphiệp, gâycósức áp chế đứt tầng thần thánhthanh tẩy."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Ánh huy hoàng Mặt Trăng Vĩnh Hằng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Thể hiện lực thống ngự hoàng thất chân chính, tiến vào trạng thái thụ trì thần thánh, tăng mạnh mọi chiều sức mạnh cơ sở.",
             "特殊效果": {
               "1": "mởtư thái quang huykéo dài 3 hiệp, trong thời gianbản thânSức hấp dẫnvàTrí lựcliên quan kiểm định thi phápcộng trị +4, miễn nhiễmthông thườngvật lý giảmtốc độhiệu quả.",
@@ -294,11 +294,11 @@
               "4": "mởtư thái quang huykéo dài 4 hiệp, kiểm địnhcộng trị +12, bản thântiến vàovi huyền phùphán định (miễn nhiễmbẫy mặt đấthiệu quả), liên khóakỹ năngphát sinhbạo kíchkhisát thương cuối +50%.",
               "5": "tư thái thần thánh giáng lâm, kéo dài 5 hiệp.nàytrong thời giankhông chỉcác hạng mụckiểm địnhnhậncực caoưu thếvà +15 cộng trịcộng thêm, bản thântrực tiếpphản hồi 20% chịuphản hồi tiêu cực, vàmỗilầnkỹ năng chủ độngthi triểnsẽbỏ quamục tiêumột nửacủakháng tính nguyên tố, bất kỳthi phápdẫn tới kết cục cuối cùngđềugắnkhông thể xóa bỏ vết thương sáng tạosát thương (truy thêmsát thương cuối +80%)."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Thủ vệ Ánh sáng Hy vọng",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Lấy hy vọng sâu trong linh hồn làm hải đăng, triệu hồi trận liệt chén thánh khổng lồ trong truyền thuyết để làm trung tâm thủ hộ chiến trường.",
             "特殊效果": {
               "1": "triệu hồithần thánhChén Thánhtrận thểtồn tại 4 hiệp, bán kính 6 yard; ở trạng tháitrong khu vựcbất kỳchịumột đòn chí mạng đồng minhsẽgiữ lại 1 điểm HPvàcưỡng chếhồi phụcmột phần sinh mệnh tạm thời, Chén Thánhánh sángsẽkhiếnkẻ địch xâm phạmđầu ra cuốigiảm 10%.",
@@ -308,14 +308,14 @@
               "5": "nơi lánh nạn tuyệt đốicơ chếgiáng lâm.triệu hồiphủ lên 12 yard siêu khổng lồtrung khu Chén Thánh, kéo dài 6 hiệp; trong trậnphe mìnhnhân sựbỏ quabất kỳtức tửvàxử quyếtcơ chế, chịutrị liệukhihiệu nănggấp bốn lần.đồng thời, Chén Thánhvề phíangoàiphóng xạvòng đoạn tuyệt, khiếnngoài trậnthử đột phá quân địchởtiến vàochớp mắtcưỡng chếchịukhổng lồphán địnhsát thươngvàsuy yếu 50% cơ sởthuộc tính, hình thànhcông thủ hợp nhất cấp thế giớitrận địa."
             },
             "召唤物名称": "Trận liệt Chén Thánh Mặt Trăng thần thánh",
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Giải phóng Pha lê Bạc Mộng Ảo",
-            "阶位": "Thức tỉnh một",
-            "类型": "Chủ động",
+            "阶位": "觉醒一",
+            "类型": "主动",
             "描述": "Lần đầu bóc mở phong ấn sức mạnh, lấy tổn hại bản thân làm giá để giải phóng sức mạnh Pha lê Bạc Mộng Ảo ra xung quanh không giữ lại, khiến thời gian và không gian tạm dừng ngắn ngủi trong ánh sáng.",
             "特殊效果": {
               "1": "phóng thích thức tỉnh, khiếnxung quanhtrong 15 yard mọi kẻ địchrơi vàothời gian đình trệphán địnhkéo dài 1 hiệp (bỏ quakháng cự thông thường); trong thời gianlênnótrút xuống ánh sángthuộc tínhoanh kíchsát thương cuối +150%, nhưngthức tỉnhkết thúcsaubản thânrơi vào[Kiệt sức]trạng thái (hiệp saukhông thểdi chuyển).",
@@ -327,8 +327,8 @@
         "觉醒二": [
           {
             "名称": "Neo-Queen Serenity giáng lâm",
-            "阶位": "Thức tỉnh hai",
-            "类型": "Đặc biệt",
+            "阶位": "觉醒二",
+            "类型": "特殊",
             "描述": "Lột xác thành hình thái nữ vương tương lai, bộc lộ quyền năng trị liệu và khuếch đại tối hậu của thống trị và thống ngự, dẫn đồng bạn đi tới kỳ tích phản kích trong tuyệt cảnh.",
             "特殊效果": {
               "1": "biến thânlàTân hậu Serenity, kéo dài 4 hiệp.trong thời giantái tạochiến trườngquy tắc: loại bỏphe tatất cảđangchịu DOTsát thươngvànguyền rủa tiêu cực, vàtrong lĩnh vựcbất kỳ mộtđồng đội mọi kỹ năngkiểm địnhtrao[Hai xúc xắc lấy cao]ưu thế, phe tagây tất cảloạisát thươngởnócơ sởphía trênsát thương cuốilại +80%.",
@@ -339,8 +339,8 @@
         "觉醒三": [
           {
             "名称": "Cosmos Sailor Moon · Ánh sáng Ngân Hà",
-            "阶位": "Thức tỉnh ba",
-            "类型": "Chủ động",
+            "阶位": "觉醒三",
+            "类型": "主动",
             "描述": "Ánh sáng tinh thể sao kết nối bản nguyên toàn Ngân Hà, gọi lên kỳ tích xóa bỏ của thần tính tối cao. Trong cột sáng xông thẳng trời cao vượt qua tầm nhìn, thi hành chung tài thức tỉnh ba thuần túy nhất, không thể trái nghịch.",
             "特殊效果": {
               "1": "thẩm phán kết thúc thức tỉnh ba khởi động.dẫn dắt sức mạnh bản nguyên Ngân Hàhạ chiềuđòn đánhphủ lênthị giới toàn tứcchiến trường (50 yard).khoảnh khắc khởi động, lập tứcbốc hơi quét sạchmọi phe địchvật triệu hồi、trận địavàhiệu ứng đặc biệt địa hình, nghiền nátmạnh nhất lá chắn.tất cảđịchlênđơn thểchịuthanh tẩy thần ân, bắt buộctiến hànhđộ khó cực đoan hỗn hợpkiểm định miễn trừ.người không thông quahiện tạiHPcưỡng chếcắt giảm, vàchịutính hủy diệtánh saoquán chú, gâycơ sởhệ sốkhông thể ước lượng chân thậtxung kích tinh hệ (thể hiệnlàbạo kíchkhông thể tránh, vàlần đóphán quyếttối hậusát thương cuốiđáng sợ +800%).tức làkhiếnkẻ địchchịu quaxóa sổphán định, cũngsẽởnàyquang huy chói mắt áp báchkế tiếpvĩnh viễnmất 20% giới hạn sinh mệnh (trận chiến nàykhông thể hồi phục)vàrơi vàokhông thểcứu vãn tê liệt cứng đờtrạng thái.nàylàmột lầnviết lại quy tắc、tạo rakỳ tích điệu múa chung cục."

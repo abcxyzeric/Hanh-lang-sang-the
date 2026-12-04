@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "65527e2f-4626-4945-bd5f-5668c9a48410",
+    "ownerId": "1498364665175216309",
+    "ownerName": "night",
+    "author": "night",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1498364665175216309/ae92cadbb135bb03a7ac2e62e186bf72.png?size=128",
+    "name": "Akemi Homura",
+    "title": "Akemi Homura",
+    "intro": "Khởi đầu có sẵn một Soul Gem (Ngọc Linh Hồn), trong chủng tộc có quy tắc rơi Grief Seed (Hạt Giống Bi Ai) giúp cường hóa Ngọc Linh Hồn, hồi máu và nhận kinh nghiệm, đặc chất có cái lấy vũ khí miễn phí. Kèm theo Madoka, viết bừa một đoạn mở đầu, Ngọc Linh Hồn có thể biến thân (ghép đủ thứ một chút, biến thân chưa test sau này có thể viết thêm worldbook, thiết lập nhân vật mới viết được một nửa rảnh rồi tính tiếp qvq)\nMới thêm một đặc chất đổi ngoại hình trang bị, không thích có thể xóa hoặc tự sửa.\nChuyển Ngọc Linh Hồn sang xuất thân tùy chỉnh để tương thích với các mở đầu khác",
+    "coverUrl": "/api/presets/65527e2f-4626-4945-bd5f-5668c9a48410/cover",
+    "className": "Ma Pháp Thiếu Nữ",
+    "race": "Ma Pháp Thiếu Nữ",
+    "tags": [],
+    "likes": 6,
+    "liked": false,
+    "downloads": 39,
+    "status": "published",
+    "createdAt": "2026-07-17 17:11:06",
+    "updatedAt": "2026-07-25 17:37:17",
+    "lastLikedAt": "2026-09-15 19:36:47",
+    "lastDownloadedAt": "2026-10-31 09:52:23",
+    "activityAt": "2026-10-31 09:52:23",
+    "presetData": {
+      "name": "Akemi Homura",
+      "class": "Ma Pháp Thiếu Nữ",
+      "customClassName": "Ma Pháp Thiếu Nữ",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Ma Pháp Thiếu Nữ"
+      },
+      "customClassStyle": "Nghề tầm xa thiên về chiến thuật lấy năng lực ngưng đọng thời gian làm cốt lõi. Bản thân không có ma pháp tấn công trực tiếp, hoàn toàn dựa vào kho vũ khí quân sự hiện đại cất trong khiên để chiến đấu. Sau đó giải trừ ngưng đọng thời gian khiến toàn bộ sát thương kích nổ trong cùng một khoảnh khắc. Sở hữu năng lực quay ngược thời gian, có thể giữ lại ký ức để khởi động lại dòng thời gian. Cơ động cao, chiến thuật cao, sức bùng nổ tức thời cực mạnh. Hậu kỳ có thể lột xác thành hình thái Ác Ma thao túng ký ức và viết lại quy luật. Dưới đây là hiệu ứng kỹ năng đơn giản: Cơ bản - Bắn Súng Lục: Chủ động, dùng súng lục bắn liên thanh gây sát thương; Lựu Đạn Choáng: Chủ động, ném lựu đạn choáng gây sát thương và tạo [Choáng], kẻ địch phải qua kiểm định Cảm nhận, thất bại không thể hành động; Dịch Chuyển Ngưng Thời: Đặc biệt, dùng ngưng đọng thời gian kéo giãn khoảng cách và nhận Sinh lực tạm thời\n Chuyển chức - Ngưng Đọng Thời Gian: Đặc biệt nghề nghiệp, mỗi trận 1 lần dùng Hành động phụ bật ngưng đọng thời gian, hai đòn tấn công tiếp theo chắc chắn trúng và không tiêu hao số lần tấn công. yes! rpg: dùng rpg tấn công, trúng sẽ tạo 1 tầng [Mong Manh] tối đa 3 tầng, mỗi tầng giảm 1 AC mục tiêu\n Nâng cao - Triệu Hồi Cụm Súng Cối: triển khai một hệ thống súng cối tự động từ Khiên Thời Gian, liên tục bắn đạn pháo về khu vực mục tiêu ở xa. Gây sát thương aoe đồng thời có thể cộng dồn Mong Manh",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/65527e2f-4626-4945-bd5f-5668c9a48410/file"
+  }
+}

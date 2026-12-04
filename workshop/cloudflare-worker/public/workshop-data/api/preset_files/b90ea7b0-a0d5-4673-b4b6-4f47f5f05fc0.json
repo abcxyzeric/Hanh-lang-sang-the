@@ -9,7 +9,7 @@
     "updatedAt": 1778261019490,
     "data": {
       "name": "Vass",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -42,7 +42,7 @@
         "地图层级": 0
       },
       "class": "Ngự Ma Sứ",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Ngự Ma Sứ",
       "customClassStyle": "",
       "customClassWeapon": "Trường kiếm hệ pháp thuật",

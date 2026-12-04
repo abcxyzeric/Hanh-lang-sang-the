@@ -1,0 +1,467 @@
+{
+  "exportedAt": "2026-07-29T04:39:52.868Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1785299991441",
+    "name": "Học Sinh Cao Trung (1.03) final",
+    "timestamp": 1785299991441,
+    "createdAt": 1785299991441,
+    "updatedAt": 1785299991441,
+    "data": {
+      "name": "",
+      "gender": "男性",
+      "age": 17,
+      "race": "__custom__",
+      "identity": "__custom__",
+      "avatar": "",
+      "attributes": {
+        "strength": 8,
+        "dexterity": 10,
+        "constitution": 10,
+        "intelligence": 15,
+        "wisdom": 14,
+        "charisma": 15
+      },
+      "backstory": "",
+      "selectedLevelMode": "custom",
+      "selectedCustomLevel": 10,
+      "selectedSpawnPoint": "Tokyo",
+      "selectedAmberSpawn": null,
+      "selectedJiuzhouSpawn": null,
+      "selectedDragonSpawn": {
+        "名称": "Tokyo",
+        "大陆": "Thế giới hiện đại",
+        "区域": "Tokyo",
+        "场所": "Tokyo",
+        "层级": "Nội địa Xà Kỳ Bát Gia / Tiền tuyến Đông Á của Học viện",
+        "地区等级": "★★★★☆",
+        "危险等级": "★★★★☆",
+        "地貌特征": "Tuyến Yamanote ôm trọn trung tâm thành phố, những tòa cao ốc Marunouchi soi bóng xuống hào nước Hoàng cung, còn ánh đèn neon Shinjuku trong đêm mưa nhuộm mặt đường thành muôn sắc màu. Khu nhà gỗ Shitamachi, phố sách cũ Kanda, biển hiệu điện tử Akihabara, dòng người Shibuya và cầu cạn ven vịnh ghép nên một đô thị nhiều tầng lớp. Hơi ẩm mùa mưa bám sát cửa tàu điện ngầm, còn ngày nắng từ đài quan sát trên cao có thể trông thấy Núi Fuji cùng bóng tàu trên vịnh Tokyo.",
+        "聚落描述": "Nhân viên văn phòng chen chúc giờ cao điểm buổi sáng, nhân viên nhà ga giơ găng tay trắng giữ trật tự, học sinh mua cơm nắm ở cửa hàng tiện lợi, shipper len lỏi qua ngõ hẹp, ông chủ quán ăn đêm nhớ rõ chỗ ngồi của khách quen. Khu ngoài chợ Tsukiji chia cá từ tờ mờ sáng, nhà xuất bản thức đêm sửa bản in thử, xưởng anime chạy tiến độ giao hàng, còn tiền thuê nhà và đi lại đè nặng lên vai người trẻ. Chuyến tàu cuối, máy bán hàng tự động, cà phê trăm yên và khách sạn con nhộng chống đỡ nhịp sống mệt mỏi của thành phố.",
+        "周边威胁": "",
+        "地点类型": "Thành phố lớn",
+        "节点ID": "city_tokyo",
+        "地图层级": 0
+      },
+      "selectedJiuzhouSect": "",
+      "class": "Siêu Năng Lực Giả",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Siêu Năng Lực Giả",
+      "customClassStyle": "",
+      "customClassWeapon": "",
+      "customClassCombatStyle": "Dạng hỗn hợp",
+      "skillTree": {
+        "基础": [
+          {
+            "名称": "Phóng Thích Nguyên Chất",
+            "类型": "主动",
+            "描述": "Phóng nguyên chất ra ngoài dưới dạng năng lượng hoặc vật chất trực tiếp nhất. Phạm vi tấn công, loại sát thương và biểu hiện kèm theo phụ thuộc vào hệ thống năng lực của chính nhân vật. Có thể dùng để tiêu hao nhanh nguyên chất nhằm tạo cơ hội.",
+            "特殊效果": {
+              "1": "Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn của lần tấn công này +1; sau khi trúng mục tiêu nhận [Dễ Tổn Thương Nguyên Chất] 1 lượt: khiến đòn tấn công tiếp theo phải chịu tăng +5% sát thương cuối.",
+              "2": "Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn của lần tấn công này +2; [Dễ Tổn Thương Nguyên Chất] làm sát thương cuối +5%.",
+              "3": "Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn +2; [Dễ Tổn Thương Nguyên Chất] làm sát thương cuối +10%.",
+              "4": "Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn +2, [Dễ Tổn Thương Nguyên Chất] +10%; đồng thời kiểm định tấn công của mục tiêu -1 trong 1 lượt.",
+              "5": "Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn +3, [Dễ Tổn Thương Nguyên Chất] +10%, kiểm định tấn công của mục tiêu -1.",
+              "6": "Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn +3, [Dễ Tổn Thương Nguyên Chất] +15%, kiểm định tấn công của mục tiêu -1.",
+              "7": "Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn +3, [Dễ Tổn Thương Nguyên Chất] +15%, kiểm định tấn công của mục tiêu -2.",
+              "8": "Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn của đòn tấn công có lợi thế, [Dễ Tổn Thương Nguyên Chất] +15%, kiểm định tấn công của mục tiêu -2.",
+              "9": "Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn của đòn tấn công có lợi thế, [Dễ Tổn Thương Nguyên Chất] +15%, kiểm định tấn công của mục tiêu -2 và tốc độ di chuyển giảm một nửa trong 1 lượt.",
+              "10": "Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn có lợi thế, [Dễ Tổn Thương Nguyên Chất] +15%, tấn công mục tiêu -2, tốc độ giảm một nửa, đồng thời kiểm định miễn nhiễm tiếp theo của mục tiêu -1.",
+              "11": "Tiêu hao 1 tầng Nguyên chất, đòn tấn công này chuyển thành phạm vi hình nón 5 yard, toàn bộ mục tiêu trúng đòn nhận [Dễ Tổn Thương Nguyên Chất] 1 lượt +15%, tấn công -2, tốc độ giảm một nửa.",
+              "12": "Tiêu hao 1 tầng Nguyên chất, đòn tấn công chuyển thành hình nón 10 yard, toàn bộ mục tiêu trúng đòn nhận [Dễ Tổn Thương Nguyên Chất] +15%, tấn công -2, tốc độ giảm một nửa, miễn nhiễm -1.",
+              "13": "Tiêu hao 1 tầng Nguyên chất, hình nón 10 yard, toàn bộ mục tiêu trúng đòn nhận [Dễ Tổn Thương Nguyên Chất] +15%, tấn công -2, tốc độ giảm một nửa, miễn nhiễm -1, đồng thời có thể chọn một mục tiêu gắn thêm [Dấu Ấn Dòng Năng Lượng] 2 lượt.",
+              "14": "Có thể tiêu hao tối đa 2 tầng Nguyên chất, mỗi tầng tăng phạm vi hình nón thêm +5 yard (tối đa 20 yard), các hiệu ứng còn lại giống cấp 13.",
+              "15": "Tiêu hao 2 tầng Nguyên chất, hình nón 15 yard, toàn bộ mục tiêu trúng đòn nhận [Dễ Tổn Thương Nguyên Chất] +15%, tấn công -2, tốc độ giảm một nửa, miễn nhiễm -1, đồng thời mục tiêu chính nhận [Dấu Ấn Dòng Năng Lượng] 2 lượt và các mục tiêu phụ nhận [Chậm Chạp] 1 lượt."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Bản Nguyên Lưu Chuyển",
+            "类型": "特殊",
+            "描述": "Dẫn nguyên chất vào bên trong cơ thể, xây dựng vòng tuần hoàn năng lượng liên tục lưu chuyển trong thân thể. Sau khi kích hoạt, mỗi lượt nhận 1 tầng Nguyên chất, đồng thời cung cấp cường hóa kháng tính cơ bản. Khi học sẽ xác định loại sát thương nguyên chất, quyết định bản chất siêu năng lực. Kỹ năng này là động cơ của cả trận chiến.",
+            "特殊效果": {
+              "1": "Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất (Lửa, Băng, Sét, Axit, Trường Lực, Tâm Linh, Ám Thực, Quang Diệu); từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó. Sau khi kích hoạt, đầu mỗi lượt nhận 1 tầng Nguyên chất (tối đa 3); bạn nhận giảm sát thương, mỗi lần chịu sát thương phi vật lý giảm 1 điểm.",
+              "2": "Tối đa 3, giảm sát thương phi vật lý = 1 + số tầng Nguyên chất hiện tại. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "3": "Tối đa 4, giảm sát thương phi vật lý = số tầng Nguyên chất × 2. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "4": "Tối đa 4, giảm sát thương = số tầng Nguyên chất × 2; miễn nhiễm Cảm nhận của bạn nhận cộng thêm +1. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "5": "Tối đa 4, giảm sát thương = số tầng Nguyên chất × 2, miễn nhiễm Cảm nhận +1; nếu đã đầy tầng khi nhận Nguyên chất thì hồi 1d4 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "6": "Tối đa 5, giảm sát thương = số tầng Nguyên chất × 2, miễn nhiễm Cảm nhận +2; khi đầy tầng hồi 1d4 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "7": "Tối đa 5, giảm sát thương = số tầng Nguyên chất × 3, miễn nhiễm Cảm nhận +2; khi đầy tầng hồi 1d6 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "8": "Tối đa 5, giảm sát thương = số tầng Nguyên chất × 3, miễn nhiễm Cảm nhận +2, kiểm định tiên công +2; khi đầy tầng hồi 1d6 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "9": "Tối đa 5, giảm sát thương = số tầng Nguyên chất × 3, miễn nhiễm Cảm nhận +2, tiên công +2; khi đầy tầng hồi 1d6+2 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "10": "Tối đa 5, giảm sát thương = số tầng Nguyên chất × 3, miễn nhiễm Cảm nhận +3, tiên công +2; khi đầy tầng hồi 1d8 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "11": "Tối đa 5, giảm sát thương = số tầng Nguyên chất × 3, miễn nhiễm Cảm nhận +3, tiên công +3; khi đầy tầng hồi 1d8+2 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "12": "Tối đa 5, giảm sát thương = số tầng Nguyên chất × 4, miễn nhiễm Cảm nhận +3, tiên công +3; khi đầy tầng hồi 1d10 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "13": "Tối đa 5, giảm sát thương = số tầng Nguyên chất × 4, miễn nhiễm Cảm nhận +4, tiên công +3; khi đầy tầng hồi 1d10 sinh lực tạm thời, đồng thời bạn nhận thêm lợi thế cho một loại miễn nhiễm tự chọn (duy trì liên tục). Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "14": "Tối đa 5, giảm sát thương = số tầng Nguyên chất × 5, miễn nhiễm Cảm nhận +4, tiên công +4, lợi thế miễn nhiễm tự chọn; khi đầy tầng hồi 2d6 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.",
+              "15": "Tối đa 5, giảm sát thương = số tầng Nguyên chất × 5, miễn nhiễm Cảm nhận +4, tiên công +4, lợi thế miễn nhiễm tự chọn; khi đầy tầng hồi 2d6 sinh lực tạm thời, đồng thời cuối mỗi lượt nếu Nguyên chất chưa đầy có thể chủ động tiêu hao phản ứng để nhận thêm 1 tầng (mỗi nghỉ dài 1 lần). Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Vi Thao Ngưng Tố",
+            "类型": "主动",
+            "描述": "Dùng khả năng điều khiển nguyên chất tinh vi để biến đổi hình thái năng lực, đánh chuẩn xác vào một mục tiêu đơn lẻ và gắn [Dấu Ấn Dòng Năng Lượng] lên mục tiêu. [Dấu Ấn Dòng Năng Lượng] có thể bị các kỹ năng bậc cao về sau kích nổ hoặc tận dụng.",
+            "特殊效果": {
+              "1": "Sau khi trúng gắn 1 tầng [Dấu Ấn Dòng Năng Lượng] trong 3 lượt. Dấu ấn khiến đòn tấn công siêu năng lực tiếp theo mục tiêu phải chịu tăng +5% sát thương cuối. Dấu ấn tối đa 1 tầng.",
+              "2": "[Dấu Ấn Dòng Năng Lượng] sát thương cuối +5%, duy trì 3 lượt; kiểm định tấn công của mục tiêu -1.",
+              "3": "[Dấu Ấn Dòng Năng Lượng] sát thương cuối +5%, duy trì 3 lượt; kiểm định tấn công của mục tiêu -1, dấu ấn tối đa 2 tầng.",
+              "4": "Duy trì 3 lượt, kiểm định tấn công -1, tối đa 2 tầng; mỗi tầng dấu ấn khiến tốc độ di chuyển của mục tiêu -5 feet.",
+              "5": "Duy trì 4 lượt, kiểm định tấn công -1, tối đa 2 tầng, mỗi tầng di chuyển -5 feet.",
+              "6": "Duy trì 4 lượt, kiểm định tấn công -2, tối đa 2 tầng, mỗi tầng di chuyển -5 feet.",
+              "7": "Duy trì 4 lượt, kiểm định tấn công -2, tối đa 2 tầng; sát thương cuối do dấu ấn cung cấp tăng lên +10%.",
+              "8": "Duy trì 4 lượt, kiểm định tấn công -2, tối đa 2 tầng, sát thương cuối +10%, mỗi tầng di chuyển -5 feet.",
+              "9": "Duy trì 5 lượt, kiểm định tấn công -2, tối đa 2 tầng, sát thương cuối +10%, di chuyển -5 feet/tầng; miễn nhiễm Cảm nhận của mục tiêu -1.",
+              "10": "Duy trì 5 lượt, kiểm định tấn công -2, tối đa 3 tầng, sát thương cuối +10%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -1.",
+              "11": "Duy trì 5 lượt, kiểm định tấn công -2, tối đa 3 tầng, sát thương cuối +10%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -2.",
+              "12": "Duy trì 5 lượt, kiểm định tấn công -2, tối đa 3 tầng, sát thương cuối +15%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -2.",
+              "13": "Duy trì 6 lượt, kiểm định tấn công -2, tối đa 3 tầng, sát thương cuối +15%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -2.",
+              "14": "Duy trì 6 lượt, kiểm định tấn công -2, tối đa 3 tầng, sát thương cuối +15%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -2; khi dấu ấn bị kích nổ, kiểm định miễn nhiễm tiếp theo của mục tiêu chịu bất lợi.",
+              "15": "Duy trì 6 lượt, kiểm định tấn công -3, tối đa 3 tầng, sát thương cuối +15%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -2; khi dấu ấn bị kích nổ, kiểm định miễn nhiễm tiếp theo của mục tiêu chịu bất lợi và phạm vi nổ mở rộng thêm 5 yard."
+            },
+            "阶位": "基础"
+          }
+        ],
+        "转职": [
+          {
+            "名称": "Đặc Chất Cải Tính",
+            "类型": "主动",
+            "描述": "Truyền sự biến đổi tính chất đặc biệt vào đòn tấn công nguyên chất; trạng thái bất lợi kèm theo lần tấn công này do loại sát thương nguyên chất của bạn quyết định, sau khi trúng sẽ gây ra trạng thái [Dị Chất Xâm Nhiễm] tương ứng.",
+            "特殊效果": {
+              "1": "Sau khi trúng, mục tiêu nhận [Dị Chất Xâm Nhiễm] 1 lượt: kiểm định tấn công -1.",
+              "2": "[Dị Chất Xâm Nhiễm] 1 lượt: kiểm định tấn công -1, tốc độ di chuyển -10 feet.",
+              "3": "[Dị Chất Xâm Nhiễm] 2 lượt: kiểm định tấn công -1, tốc độ di chuyển -10 feet.",
+              "4": "[Dị Chất Xâm Nhiễm] 2 lượt: kiểm định tấn công -2, tốc độ di chuyển -10 feet.",
+              "5": "[Dị Chất Xâm Nhiễm] 2 lượt: kiểm định tấn công -2, tốc độ di chuyển -15 feet.",
+              "6": "[Dị Chất Xâm Nhiễm] 2 lượt: kiểm định tấn công -2, tốc độ di chuyển -15 feet, toàn bộ miễn nhiễm -1.",
+              "7": "[Dị Chất Xâm Nhiễm] 2 lượt: tấn công -2, tốc độ -15 feet, miễn nhiễm -1; đòn tấn công tiếp theo mục tiêu phải chịu tăng +5% sát thương cuối.",
+              "8": "[Dị Chất Xâm Nhiễm] 2 lượt: tấn công -2, tốc độ -15 feet, miễn nhiễm -1, dễ tổn thương +5%.",
+              "9": "[Dị Chất Xâm Nhiễm] 2 lượt: tấn công -2, tốc độ -20 feet, miễn nhiễm -1, dễ tổn thương +5%.",
+              "10": "[Dị Chất Xâm Nhiễm] 2 lượt: tấn công -3, tốc độ -20 feet, miễn nhiễm -1, dễ tổn thương +5%.",
+              "11": "[Dị Chất Xâm Nhiễm] 3 lượt: tấn công -3, tốc độ -20 feet, miễn nhiễm -2, dễ tổn thương +5%.",
+              "12": "[Dị Chất Xâm Nhiễm] 3 lượt: tấn công -3, tốc độ -20 feet, miễn nhiễm -2, dễ tổn thương +10%.",
+              "13": "[Dị Chất Xâm Nhiễm] 3 lượt: tấn công -3, tốc độ -25 feet, miễn nhiễm -2, dễ tổn thương +10%.",
+              "14": "[Dị Chất Xâm Nhiễm] 3 lượt: tấn công -3, tốc độ -25 feet, miễn nhiễm -2, dễ tổn thương +15%.",
+              "15": "[Dị Chất Xâm Nhiễm] 3 lượt: tấn công -4, tốc độ -25 feet, miễn nhiễm -2, dễ tổn thương +15%."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Tướng Tính Hộ Mạc",
+            "类型": "职业特殊",
+            "描述": "Biến năng lực của bản thân thành lớp màn chắn nguyên chất thường trực bao quanh cơ thể. Màn chắn có thể tự động đỡ hoặc làm chệch hướng một phần đòn tấn công, đồng thời gây uy áp phản chấn lên kẻ địch áp sát. Đây là cơ chế phòng ngự cốt lõi không thể gỡ bỏ của Siêu Năng Lực Giả.",
+            "特殊效果": {
+              "1": "Bạn nhận Màn Chắn Nguyên Chất, nhận cộng thêm +2 AC. Kẻ địch trong phạm vi 5 yard khi tấn công bạn phải thực hiện miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại sẽ chịu bất lợi ở kiểm định tấn công. Lần đầu tiên bạn chịu sát thương trong mỗi lượt, sát thương đó giảm một nửa (làm tròn xuống)."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Đa Trọng Song Hành",
+            "类型": "召唤",
+            "描述": "Phá vỡ giới hạn tác chiến đơn tuyến, triệu hồi một hoặc nhiều hóa thân song hành cấu thành từ nguyên chất. Hóa thân duy trì 1 phút, dùng điểm thành thạo + trị điều chỉnh Cảm nhận của bạn làm cộng thêm tấn công, AC bằng AC của bạn - 2. Hóa thân có thể thực hiện đòn đánh cơ bản độc lập hoặc phối hợp với bản thể để tạo áp lực đồng bộ.",
+            "召唤物名称": "Hóa Thân Song Hành",
+            "特殊效果": {
+              "1": "Triệu hồi 1 Hóa Thân Song Hành, duy trì 1 phút. Hóa thân có sinh lực bằng 30% giới hạn sinh lực của bạn, cộng thêm tấn công bằng thành thạo + Cảm nhận, AC bằng AC của bạn - 2. Mỗi lượt một lần, hóa thân có thể tấn công đồng bộ theo 'Phóng Thích Nguyên Chất' của bạn, khi đánh trúng sẽ gắn 1 tầng [Dấu Ấn Dòng Năng Lượng] lên mục tiêu.",
+              "2": "Triệu hồi 1 hóa thân, sinh lực giống cấp 1. Đòn tấn công đồng bộ gắn [Dấu Ấn Dòng Năng Lượng] và [Chậm Chạp] 1 lượt.",
+              "3": "Có thể triệu hồi tối đa 2 hóa thân, mỗi hóa thân có sinh lực bằng 30% giới hạn sinh lực của bạn. Mỗi lượt có thể chọn một hóa thân tấn công đồng bộ, hiệu ứng giống cấp 2.",
+              "4": "Tối đa 2 hóa thân, tỷ lệ sinh lực như trên. Đòn tấn công đồng bộ gắn [Dấu Ấn Dòng Năng Lượng], [Chậm Chạp] 1 lượt; AC hóa thân +1.",
+              "5": "Tối đa 2 hóa thân, mỗi lượt có thể khiến tất cả hóa thân cùng thực hiện một đòn tấn công đồng bộ, gắn [Dấu Ấn Dòng Năng Lượng], [Chậm Chạp] 1 lượt, AC +1.",
+              "6": "Tối đa 3 hóa thân, tất cả hóa thân có thể tấn công đồng bộ, gắn [Dấu Ấn Dòng Năng Lượng], [Chậm Chạp] 1 lượt, AC +2.",
+              "7": "Tối đa 3 hóa thân, tấn công đồng bộ gắn dấu ấn, chậm chạp 1 lượt, AC +2; khi hóa thân đánh trúng, bạn hồi 1 tầng Nguyên chất (tối đa 1 lần mỗi lượt).",
+              "8": "Tối đa 3 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +2, mỗi lượt hồi 1 tầng Nguyên chất; tốc độ di chuyển của hóa thân tăng thêm +10 feet.",
+              "9": "Tối đa 4 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +2, hồi Nguyên chất, di chuyển +10 feet.",
+              "10": "Tối đa 4 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +2, mỗi lượt hồi Nguyên chất tối đa hai lần, di chuyển +10 feet.",
+              "11": "Tối đa 4 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +3, hồi tối đa hai lần, di chuyển +10 feet; hóa thân có thể đỡ thay bạn một đòn tấn công (mỗi nghỉ ngắn 1 lần).",
+              "12": "Tối đa 5 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +3, hồi tối đa hai lần, di chuyển +10 feet, thế thân đỡ đòn.",
+              "13": "Tối đa 5 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +3, hồi tối đa hai lần, di chuyển +10 feet, thế thân đỡ đòn; đòn tấn công của hóa thân có thể tiêu hao Nguyên chất của bạn, mỗi tầng tiêu hao tăng +10% sát thương cuối.",
+              "14": "Tối đa 5 hóa thân, hiệu ứng giống cấp 13, tăng sát thương khi tiêu hao Nguyên chất nâng lên +15%.",
+              "15": "Tối đa 5 hóa thân, tấn công đồng bộ gắn dấu ấn, chậm chạp, AC +3, mỗi lượt hồi Nguyên chất tối đa ba lần, di chuyển +10 feet, thế thân đỡ đòn, tiêu hao Nguyên chất tăng sát thương +15%, phạm vi chí mạng của hóa thân mở rộng (19-20)."
+            },
+            "阶位": "转职"
+          }
+        ],
+        "进阶": [
+          {
+            "名称": "Vực Năng Cộng Hưởng",
+            "类型": "主动",
+            "描述": "Kích phát nguyên chất trong cơ thể bùng nổ ra xung quanh, tạo thành sóng xung kích bão hòa hoặc cơn bão nguyên tố hủy diệt. Nếu trong phạm vi có kẻ địch mang [Dấu Ấn Dòng Năng Lượng], năng lượng cộng hưởng sẽ lan truyền theo chuỗi dọc theo dấu ấn.",
+            "特殊效果": {
+              "1": "Tấn công phạm vi bán kính 10 yard lấy bản thân làm tâm. Với kẻ địch mang [Dấu Ấn Dòng Năng Lượng], sát thương cuối +10%, đồng thời mọi kẻ địch trong bán kính 5 yard quanh mục tiêu đó đều chịu hiệu ứng tăng sát thương tương đương.",
+              "2": "Phạm vi 15 yard, dấu ấn tăng sát thương +10%, phạm vi truyền dẫn 5 yard.",
+              "3": "Phạm vi 15 yard, dấu ấn tăng sát thương +15%, phạm vi truyền dẫn 5 yard.",
+              "4": "Phạm vi 15 yard, dấu ấn tăng sát thương +15%, phạm vi truyền dẫn 10 yard.",
+              "5": "Phạm vi 20 yard, dấu ấn tăng sát thương +15%, phạm vi truyền dẫn 10 yard.",
+              "6": "Phạm vi 20 yard, dấu ấn tăng sát thương +20%, phạm vi truyền dẫn 10 yard.",
+              "7": "Phạm vi 20 yard, dấu ấn tăng sát thương +20%, phạm vi truyền dẫn 10 yard; mục tiêu bị đánh dấu chịu thêm [Choáng] (không thể hành động) 1 lượt, miễn nhiễm Cảm nhận DC 13.",
+              "8": "Phạm vi 25 yard, dấu ấn tăng sát thương +20%, phạm vi truyền dẫn 10 yard, choáng DC 13.",
+              "9": "Phạm vi 25 yard, dấu ấn tăng sát thương +25%, phạm vi truyền dẫn 10 yard, choáng DC 14.",
+              "10": "Phạm vi 30 yard, dấu ấn tăng sát thương +25%, phạm vi truyền dẫn 15 yard, choáng DC 15; sau khi kích nổ dấu ấn, mỗi tầng cho bạn 5 điểm sinh lực tạm thời."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Cực Điểm Xuyên Thấu",
+            "类型": "主动",
+            "描述": "Nén lượng lớn nguyên chất về một điểm duy nhất, bắn ra chùm tia hoặc đòn đâm xuyên thấu cực hạn từ đầu ngón tay hoặc mũi vũ khí. Đòn tấn công này bỏ qua giáp cơ bản và kháng lực của mục tiêu, đồng thời giảm thêm DC miễn nhiễm đối với mục tiêu mang [Dấu Ấn Dòng Năng Lượng].",
+            "特殊效果": {
+              "1": "Đòn tấn công này bỏ qua phần AC cộng thêm từ giáp của mục tiêu. Với mục tiêu mang [Dấu Ấn Dòng Năng Lượng], kiểm định miễn nhiễm của chúng trước đòn tấn công này bị trừ 1d4.",
+              "2": "Bỏ qua AC từ giáp; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d6.",
+              "3": "Bỏ qua AC từ giáp và khiên; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d6, phạm vi chí mạng của đòn tấn công này trở thành 19-20.",
+              "4": "Bỏ qua AC từ giáp và khiên; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d6, chí mạng 19-20; sau khi trúng, miễn nhiễm Cảm nhận của mục tiêu -2 trong 1 lượt.",
+              "5": "Bỏ qua toàn bộ AC cộng thêm từ trang bị; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d8, chí mạng 19-20, miễn nhiễm Cảm nhận -2.",
+              "6": "Bỏ qua AC từ trang bị; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d8, chí mạng 18-20, miễn nhiễm Cảm nhận -2.",
+              "7": "Bỏ qua AC từ trang bị; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d10, chí mạng 18-20, miễn nhiễm Cảm nhận -3.",
+              "8": "Đòn tấn công được tính là tấn công tiếp xúc (bỏ qua AC trang bị và Nhanh nhẹn); miễn nhiễm của mục tiêu bị đánh dấu giảm 1d10, chí mạng 18-20, miễn nhiễm Cảm nhận -3, sau khi trúng tốc độ di chuyển của mục tiêu giảm một nửa trong 1 lượt.",
+              "9": "Tấn công tiếp xúc; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d12, chí mạng 17-20, miễn nhiễm Cảm nhận -3, tốc độ giảm một nửa.",
+              "10": "Tấn công tiếp xúc; kiểm định miễn nhiễm của mục tiêu bị đánh dấu chịu bất lợi (không còn dùng trừ xúc xắc), chí mạng 17-20, miễn nhiễm Cảm nhận -4, tốc độ giảm một nửa và không thể thực hiện phản ứng."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Đồng Hóa Môi Trường",
+            "类型": "主动",
+            "描述": "Liên tục rót nguyên chất vào môi trường xung quanh, cưỡng ép tái định hình địa hình để khu vực trở thành môi trường siêu năng tương ứng với loại sát thương nguyên chất của bạn, mỗi lượt gây sát thương cùng loại lên kẻ địch trong vùng. Kích hoạt cần tiêu hao Nguyên chất. Cùng lúc chỉ có thể duy trì một môi trường tạo bởi kỹ năng này.",
+            "特殊效果": {
+              "1": "Tiêu hao 2 tầng Nguyên chất để kích hoạt, cùng lúc chỉ có thể duy trì một môi trường siêu năng. Khu vực bán kính 10 yard lấy bản thân làm tâm hóa thành môi trường siêu năng, duy trì 1 phút, được tính là địa hình khó khăn. Kẻ địch kết thúc lượt trong khu vực phải thực hiện miễn nhiễm Nhanh nhẹn (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại chịu sát thương nguyên chất và nhận [Môi Trường Xâm Thực]: lần tiếp theo chịu sát thương nguyên chất tăng +5% sát thương cuối, duy trì 1 lượt.",
+              "2": "Tiêu hao 2 tầng Nguyên chất, phạm vi 15 yard, địa hình khó khăn; miễn nhiễm thất bại chịu sát thương + [Môi Trường Xâm Thực] sát thương cuối +5% (DC = 8 + thành thạo + Cảm nhận). Cùng lúc chỉ duy trì một môi trường.",
+              "3": "Tiêu hao 2 tầng Nguyên chất, phạm vi 15 yard, địa hình khó khăn; miễn nhiễm thất bại chịu sát thương + [Môi Trường Xâm Thực] sát thương cuối +10% (DC = 8 + thành thạo + Cảm nhận). Cùng lúc chỉ duy trì một môi trường.",
+              "4": "Tiêu hao 2 tầng Nguyên chất, phạm vi 20 yard, địa hình khó khăn; miễn nhiễm thất bại chịu sát thương + [Môi Trường Xâm Thực] +10% (DC = 8 + thành thạo + Cảm nhận), đồng thời sinh vật lần đầu bước vào khu vực lập tức kích hoạt miễn nhiễm. Cùng lúc chỉ duy trì một môi trường.",
+              "5": "Tiêu hao 2 tầng Nguyên chất, phạm vi 20 yard, địa hình khó khăn; miễn nhiễm thất bại chịu sát thương + [Môi Trường Xâm Thực] +15% (DC = 8 + thành thạo + Cảm nhận), bước vào lần đầu kích hoạt miễn nhiễm; tốc độ di chuyển của kẻ địch trong khu vực giảm một nửa. Cùng lúc chỉ duy trì một môi trường.",
+              "6": "Tiêu hao 2 tầng Nguyên chất, phạm vi 25 yard, địa hình khó khăn; [Môi Trường Xâm Thực] +15%, bước vào lần đầu kích hoạt miễn nhiễm, tốc độ giảm một nửa; kiểm định tấn công của kẻ địch trong khu vực -1. Cùng lúc chỉ duy trì một môi trường.",
+              "7": "Tiêu hao 2 tầng Nguyên chất, phạm vi 25 yard; miễn nhiễm thất bại chịu sát thương + [Môi Trường Xâm Thực] +20% (DC = 8 + thành thạo + Cảm nhận), tấn công -1, tốc độ giảm một nửa; bạn nhận kháng tính với loại sát thương nguyên chất của mình (giảm một nửa sát thương). Cùng lúc chỉ duy trì một môi trường.",
+              "8": "Tiêu hao 2 tầng Nguyên chất, phạm vi 30 yard; [Môi Trường Xâm Thực] +20%, tấn công -2, tốc độ giảm một nửa, nhận kháng tính với loại sát thương nguyên chất; mỗi lần khu vực gây sát thương sẽ hồi 1 tầng Nguyên chất (tối đa 1 lần mỗi lượt). Cùng lúc chỉ duy trì một môi trường.",
+              "9": "Tiêu hao 2 tầng Nguyên chất, phạm vi 30 yard; [Môi Trường Xâm Thực] +25%, tấn công -2, tốc độ giảm một nửa, nhận kháng tính, hồi Nguyên chất tối đa 1 lần mỗi lượt; khu vực có thể di chuyển theo bạn. Cùng lúc chỉ duy trì một môi trường.",
+              "10": "Tiêu hao 2 tầng Nguyên chất, phạm vi 40 yard; [Môi Trường Xâm Thực] +25%, tấn công -3, tốc độ giảm một nửa, nhận kháng tính, hồi Nguyên chất tối đa 2 lần mỗi lượt; khu vực di chuyển theo bạn. Cùng lúc chỉ duy trì một môi trường."
+            },
+            "阶位": "进阶"
+          }
+        ],
+        "必杀": [
+          {
+            "名称": "Gấp Khúc Pha Không Gian",
+            "类型": "主动",
+            "描述": "Bóp méo cấu trúc không gian cục bộ, gây sát thương ép nghiền lên vùng mục tiêu và dịch chuyển ngẫu nhiên kẻ địch một quãng ngắn. Bản thân cũng có thể mượn việc gấp khúc không gian để dịch chuyển vị trí tức thì, nhận một lần dịch chuyển chớp nhoáng.",
+            "特殊效果": {
+              "1": "Chọn một điểm trong 15 yard, gấp khúc không gian bán kính 5 yard; sinh vật trong phạm vi chịu sát thương và bị dịch chuyển ngẫu nhiên tối đa 10 yard, sau đó [Choáng Váng] 1 lượt (miễn nhiễm Nhanh nhẹn vô hiệu hóa dịch chuyển và choáng váng). Bạn nhận một lần dịch chuyển tức thời 30 yard.",
+              "2": "Phạm vi gấp khúc bán kính 10 yard, khoảng cách dịch chuyển tối đa 15 yard, choáng váng 1 lượt; bản thân dịch chuyển chớp nhoáng 30 yard.",
+              "3": "Phạm vi gấp khúc bán kính 10 yard, dịch chuyển tối đa 20 yard, choáng váng 1 lượt, đồng thời miễn nhiễm Cảm nhận của mục tiêu ở lượt sau chịu bất lợi; bản thân dịch chuyển chớp nhoáng 40 yard.",
+              "4": "Phạm vi gấp khúc bán kính 15 yard, dịch chuyển tối đa 20 yard, choáng váng + bất lợi miễn nhiễm Cảm nhận; bản thân dịch chuyển chớp nhoáng 40 yard, kẻ địch trong bán kính 5 yard quanh điểm đáp chịu sát thương nguyên chất phụ.",
+              "5": "Phạm vi gấp khúc bán kính 15 yard, dịch chuyển tối đa 25 yard, choáng váng + bất lợi Cảm nhận; bản thân dịch chuyển chớp nhoáng 50 yard, phạm vi sát thương phụ 10 yard.",
+              "6": "Phạm vi gấp khúc bán kính 20 yard, dịch chuyển tối đa 25 yard, choáng váng + bất lợi Cảm nhận + tốc độ di chuyển giảm một nửa 1 lượt; bản thân dịch chuyển chớp nhoáng 50 yard, phạm vi sát thương phụ 10 yard; bạn có thể chọn hướng dịch chuyển.",
+              "7": "Phạm vi gấp khúc bán kính 20 yard, dịch chuyển tối đa 30 yard, choáng váng + bất lợi Cảm nhận + tốc độ giảm một nửa; bản thân dịch chuyển chớp nhoáng 60 yard, phạm vi sát thương phụ 10 yard; kẻ địch tại điểm đáp phải thực hiện miễn nhiễm Thể chất, thất bại sẽ rơi vào [Khóa Pha] (không thể di chuyển và dịch chuyển) 1 lượt."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Định Cách Nhân Quả",
+            "类型": "主动",
+            "描述": "Can thiệp vào trình tự thời gian nhân quả của mục tiêu, có thể trì hoãn một lần sát thương sắp chịu sang lượt sau mới kết toán, hoặc cưỡng ép khóa hành động của một kẻ địch ở trạng thái lượt trước. Khi dùng lên bản thân có thể tạm giữ sát thương và chuyển hóa thành lợi ích cho đòn tấn công tiếp theo.",
+            "特殊效果": {
+              "1": "Chọn bản thân hoặc một kẻ địch. Bản thân: sát thương tiếp theo phải chịu trong lượt này bị trì hoãn đến đầu lượt sau mới kết toán, trong thời gian đó bạn nhận kháng tính với loại sát thương này. Kẻ địch: lần thử hành động tiếp theo của mục tiêu phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), nếu không sẽ mất hành động đó và rơi vào [Khóa Thời Gian] 1 lượt.",
+              "2": "Bản thân: trì hoãn sát thương và nhận sinh lực tạm thời bằng 20% lượng sát thương đó. Kẻ địch: miễn nhiễm Cảm nhận DC = 8 + thành thạo + Cảm nhận + 1, đồng thời trong thời gian [Khóa Thời Gian] AC của mục tiêu -2.",
+              "3": "Bản thân: trì hoãn sát thương + 30% sinh lực tạm thời, trong thời gian trì hoãn kiểm định tấn công bản thân +2. Kẻ địch: miễn nhiễm DC = 8 + thành thạo + Cảm nhận + 1, AC mục tiêu -2.",
+              "4": "Bản thân: 30% sinh lực tạm thời, tấn công +2, trong thời gian trì hoãn toàn bộ miễn nhiễm +2. Kẻ địch: miễn nhiễm DC = 8 + thành thạo + Cảm nhận + 2, AC mục tiêu -2 và tốc độ di chuyển giảm một nửa.",
+              "5": "Bản thân: 35% sinh lực tạm thời, tấn công +2, miễn nhiễm +2. Kẻ địch: miễn nhiễm DC = 8 + thành thạo + Cảm nhận + 2, AC mục tiêu -2, tốc độ giảm một nửa; khi [Khóa Thời Gian] kết thúc, mọi kiểm định tấn công của mục tiêu chịu bất lợi 1 lượt.",
+              "6": "Bản thân: 35% sinh lực tạm thời, tấn công +3, miễn nhiễm +2. Kẻ địch: miễn nhiễm DC = 8 + thành thạo + Cảm nhận + 3, AC mục tiêu -3, tốc độ giảm một nửa, bất lợi tấn công.",
+              "7": "Bản thân: 35% sinh lực tạm thời, tấn công +3, miễn nhiễm +3; khi kết toán trì hoãn gây [Loạng Choạng] 1 lượt lên kẻ địch trong 5 yard. Kẻ địch: miễn nhiễm DC = 8 + thành thạo + Cảm nhận + 3, [Khóa Thời Gian] duy trì 1 lượt, trong thời gian đó AC -3, tốc độ giảm một nửa, không thể thực hiện phản ứng, khi kết thúc chịu xung kích tâm linh, miễn nhiễm Trí lực thất bại sẽ chịu thêm [Choáng] 1 lượt."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Tâm Tượng Giới Vực",
+            "类型": "特殊",
+            "描述": "Lấy bản thân làm trung tâm triển khai một vùng lãnh địa tâm tượng do nguyên chất chi phối. Trong lãnh địa, phương thức tấn công của Siêu Năng Lực Giả biến đổi về chất, mọi sát thương đều kèm theo [Quá Tải Nguyên Chất], đồng thời có thể dùng quy tắc lãnh địa cưỡng ép áp chế loại sát thương nhất định. Kích hoạt cần tiêu hao Nguyên chất. Cùng lúc chỉ có thể duy trì một Tâm Tượng Giới Vực.",
+            "特殊效果": {
+              "1": "Tiêu hao 3 tầng Nguyên chất, triển khai Tâm Tượng Giới Vực bán kính 15 yard, duy trì 1 phút, cùng lúc chỉ có thể duy trì một lãnh địa này. Trong lãnh địa, mọi đòn tấn công của bạn đều được tính là đã tiêu hao 1 tầng Nguyên chất (không tiêu hao thật), và mỗi lần đánh trúng gắn [Quá Tải Nguyên Chất]: miễn nhiễm tiếp theo của mục tiêu chống lại kỹ năng của bạn -1 (tối đa -3). Bạn chọn một loại sát thương, loại sát thương đó trong lãnh địa sẽ bị giảm một nửa.",
+              "2": "Tiêu hao 3 tầng Nguyên chất, lãnh địa 20 yard, giới hạn quá tải -3, sát thương loại đã chọn giảm một nửa; trong lãnh địa AC của bạn +1. Cùng lúc chỉ duy trì một lãnh địa.",
+              "3": "Tiêu hao 3 tầng Nguyên chất, lãnh địa 20 yard, giới hạn quá tải -4, AC +1; bạn chọn một loại sát thương, trong lãnh địa bạn và đồng minh nhận kháng tính với loại đó. Nếu bạn đã có sẵn kháng tính loại đó, mỗi lượt một lần khi chịu sát thương loại này có thể tiêu hao phản ứng để giảm sát thương xuống 0. Cùng lúc chỉ duy trì một lãnh địa.",
+              "4": "Tiêu hao 3 tầng Nguyên chất, lãnh địa 25 yard, giới hạn quá tải -4, một loại sát thương nhận kháng tính (nếu đã có thì mỗi lượt 1 lần tiêu hao phản ứng giảm sát thương xuống 0), AC +2; kẻ địch trong lãnh địa tấn công bạn chịu bất lợi. Cùng lúc chỉ duy trì một lãnh địa.",
+              "5": "Tiêu hao 3 tầng Nguyên chất, lãnh địa 25 yard, giới hạn quá tải -5, một loại nhận kháng tính (nếu đã có thì mỗi lượt 1 lần phản ứng giảm sát thương xuống 0), AC +2, bất lợi tấn công; tiêu hao 1 tầng Nguyên chất có thể khiến mọi kẻ địch miễn nhiễm Cảm nhận (DC = 8 + thành thạo + Cảm nhận) thất bại bị [Lưu Đày] (rời khỏi chiến trường) 1 lượt. Cùng lúc chỉ duy trì một lãnh địa.",
+              "6": "Tiêu hao 3 tầng Nguyên chất, lãnh địa 30 yard, giới hạn quá tải -5, một loại nhận kháng tính (nếu đã có thì mỗi lượt 1 lần phản ứng giảm sát thương xuống 0) và loại thứ hai giảm một nửa sát thương, AC +2, bất lợi tấn công, dùng được [Lưu Đày]. Cùng lúc chỉ duy trì một lãnh địa.",
+              "7": "Tiêu hao 3 tầng Nguyên chất, lãnh địa 30 yard, giới hạn quá tải -6, hai loại nhận kháng tính (với bất kỳ loại nào đã có đều có thể mỗi lượt 1 lần phản ứng giảm sát thương xuống 0), AC +3, bất lợi tấn công, dùng được [Lưu Đày]; mọi sát thương bạn gây ra trong lãnh địa tăng +20% sát thương cuối. Cùng lúc chỉ duy trì một lãnh địa."
+            },
+            "阶位": "必杀"
+          }
+        ],
+        "奥义": [
+          {
+            "名称": "Trừu Tượng Phú Dữ",
+            "类型": "主动",
+            "描述": "Cưỡng ép gán một khái niệm trừu tượng lên mục tiêu hoặc khu vực; biểu hiện của khái niệm do loại sát thương nguyên chất của bạn quyết định. Khu vực hóa thành trường khái niệm, đơn thể chịu sụp đổ cấu trúc, còn bản thân hoàn thành siêu việt khái niệm. Trong thời gian duy trì hiệu ứng, mỗi hành vi liên quan đều kích hoạt phán định khái niệm.",
+            "特殊效果": {
+              "1": "Tiêu hao 2 tầng Nguyên chất, chọn gán một trong các mục sau:\n- Trường Khái Niệm Khu Vực: khối lập phương 5 yard, duy trì 1 phút, sinh vật bước vào hoặc bắt đầu lượt nếu miễn nhiễm Nhanh nhẹn thất bại sẽ chịu sát thương và bị làm chậm 1 lượt.\n- Sụp Đổ Đơn Thể: một sinh vật nếu miễn nhiễm Sức mạnh thất bại sẽ ngã xuống đất và bị phá giáp (AC -2) 1 lượt.\n- Tự Ngã Siêu Việt Khái Niệm: đòn tấn công tiếp theo của bản thân bỏ qua che chắn và AC cộng thêm, đồng thời chắc chắn đánh trúng.",
+              "2": "Trường Khái Niệm Khu Vực phạm vi khối lập phương 10 yard, miễn nhiễm thất bại chịu thêm +5% sát thương cuối. Sụp Đổ Đơn Thể ảnh hưởng bán kính 5 yard, AC -3 và tốc độ giảm một nửa. Tự Ngã Siêu Việt Khái Niệm mở rộng phạm vi chí mạng thành 19-20.",
+              "3": "Trường Khái Niệm Khu Vực phạm vi 10 yard, miễn nhiễm thất bại chịu thêm +10% sát thương cuối. Sụp Đổ Đơn Thể ảnh hưởng bán kính 10 yard, AC -3 và không thể di chuyển 1 lượt. Tự Ngã Siêu Việt Khái Niệm chí mạng 18-20, sau khi tấn công nhận 1 tầng Nguyên chất.",
+              "4": "Trường Khái Niệm Khu Vực phạm vi 15 yard, sát thương thêm +10%, làm chậm chuyển thành không thể thực hiện phản ứng. Sụp Đổ Đơn Thể ảnh hưởng 10 yard, AC -4 và không thể di chuyển. Tự Ngã Siêu Việt Khái Niệm chí mạng 17-20, nhận 2 tầng Nguyên chất.",
+              "5": "Trường Khái Niệm Khu Vực phạm vi 20 yard, sát thương thêm +15%, không thể thực hiện phản ứng. Sụp Đổ Đơn Thể ảnh hưởng 15 yard, AC -4 đồng thời bị đánh bay 10 yard và ngã xuống đất. Tự Ngã Siêu Việt Khái Niệm chí mạng 16-20, nhận 2 tầng Nguyên chất, sau khi đánh trúng hồi sinh lực tạm thời bằng 10% lượng sát thương."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Định Thức Xóa Sổ",
+            "类型": "特殊",
+            "描述": "Xóa bỏ một thuộc tính hoặc trạng thái nào đó của mục tiêu ở cấp độ khái niệm mà không gây sát thương trực tiếp. Có thể xóa bỏ kháng tính, năng lực di chuyển, thậm chí hiệu ứng duy trì của một kỹ năng của kẻ địch. Năng lực này không thể bị kháng lại bằng kháng tính thông thường.",
+            "特殊效果": {
+              "1": "Mỗi trận chiến chỉ có thể dùng một lần. Chọn một kẻ địch trong 60 yard, chỉ định một loại kháng tính sát thương hoặc một phương thức di chuyển (bay, bơi...) của nó, kháng tính hoặc phương thức di chuyển đó mất hiệu lực 1 lượt.",
+              "2": "Mỗi trận chiến chỉ có thể dùng một lần. Có thể đồng thời xóa bỏ một kháng tính và một phương thức di chuyển trong 1 lượt.",
+              "3": "Mỗi trận chiến chỉ có thể dùng một lần. Có thể xóa bỏ một kháng tính, một phương thức di chuyển và một hiệu ứng pháp thuật duy trì đang có hiệu lực trong 2 lượt.",
+              "4": "Mỗi trận chiến chỉ có thể dùng một lần. Hiệu ứng duy trì 2 lượt, đồng thời sinh vật bị xóa bất kỳ thuộc tính nào chịu -2 cho kiểm định tấn công và miễn nhiễm.",
+              "5": "Mỗi trận chiến chỉ có thể dùng một lần. Hiệu ứng duy trì 3 lượt, có thể xóa bỏ toàn bộ kháng tính sát thương, miễn dịch, phương thức di chuyển và một hiệu ứng duy trì bậc cao nhất của mục tiêu, AC mục tiêu -3."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Nghịch Lý Đảo Ngược",
+            "类型": "主动",
+            "描述": "Bóp méo nhân quả, đảo ngược trạng thái chịu đòn, bất lợi hoặc kết quả thất bại thành trạng thái có lợi. Kỹ năng này có thể chuyển hóa sát thương chịu gần nhất thành lượng hồi máu tương đương, hoặc cưỡng ép đảo ngược một hiệu ứng có lợi của mục tiêu thành bất lợi đối lập kèm xung kích tinh thần.",
+            "特殊效果": {
+              "1": "Chọn bản thân hoặc một kẻ địch. Bản thân: hồi 15% giới hạn sinh lực và lập tức kết thúc một trạng thái hoảng sợ hoặc mê hoặc. Kẻ địch: đảo ngược một hiệu ứng có lợi của mục tiêu thành bất lợi đối lập cơ bản trong 2 lượt (ví dụ tăng tốc thành làm chậm, khiên thành dễ tổn thương +10%), không có miễn nhiễm.",
+              "2": "Bản thân: hồi 20% giới hạn sinh lực, kết thúc một trạng thái bất lợi, AC +2 trong 1 lượt. Kẻ địch: đảo ngược lợi ích và khiến miễn nhiễm Cảm nhận của nó chịu bất lợi trong 1 lượt.",
+              "3": "Bản thân: hồi 25% giới hạn sinh lực, kết thúc một trạng thái bất lợi, AC +2, nhận sinh lực tạm thời bằng 10% giới hạn sinh lực. Kẻ địch: đảo ngược lợi ích và không thể nhận lợi ích mới trong 1 lượt.",
+              "4": "Bản thân: hồi 30% giới hạn sinh lực, kết thúc mọi trạng thái bất lợi, AC +3, nhận 15% sinh lực tạm thời. Kẻ địch: đảo ngược lợi ích, không thể nhận lợi ích mới trong 1 lượt, và mục tiêu chịu ảnh hưởng đảo ngược chịu thêm +15% sát thương cuối.",
+              "5": "Bản thân: hồi 40% giới hạn sinh lực, kết thúc mọi trạng thái bất lợi, AC +3, nhận 20% sinh lực tạm thời, phạm vi chí mạng đòn tấn công tiếp theo -4. Kẻ địch: đảo ngược lợi ích, không thể nhận lợi ích mới trong 1 lượt, sát thương cuối +25%, đồng thời chịu xung kích tinh thần rơi vào [Choáng] 1 lượt (miễn nhiễm Cảm nhận DC 15 vô hiệu hóa)."
+            },
+            "阶位": "奥义"
+          }
+        ],
+        "觉醒一": [
+          {
+            "名称": "Pháp Tắc Cụ Tượng · Tái Tạo Bản Chất",
+            "类型": "主动",
+            "阶位": "觉醒一",
+            "描述": "Siêu Năng Lực Giả hóa thành hiện thân cụ tượng của pháp tắc bản thân, ban bố một quy luật tự nhiên không thể làm trái trên chiến trường. Mọi hiện tượng trong lãnh địa đều vận hành theo pháp tắc này cho đến khi trận chiến kết thúc.",
+            "特殊效果": {
+              "1": "Tuyên ngôn một pháp tắc, duy trì đến khi trận chiến kết thúc. Chọn một trong các mục sau:\n- Cộng Hưởng Nguyên Chất: loại sát thương nguyên chất của bạn bỏ qua kháng tính và miễn dịch.\n- Sáng Tạo Sát Thương: mỗi lần chịu sát thương nhận 1 tầng Nạp Sáng Tạo (tối đa 2). Đòn tấn công tiếp theo của bạn tiêu hao toàn bộ tầng nạp, mỗi tầng tăng +10% sát thương cuối.\n- Định Nghĩa Tồn Tại: mọi vật triệu hồi của bạn nhận +2 AC, đồng thời đầu mỗi lượt nhận sinh lực tạm thời bằng trị điều chỉnh Mị lực của bạn × 5.",
+              "2": "Có thể tuyên ngôn tối đa hai pháp tắc. Cộng Hưởng Nguyên Chất khiến loại sát thương đó gắn thêm [Thiêu Đốt Nguyên Chất]: kiểm định tấn công ở lượt sau của mục tiêu bị ảnh hưởng -2. Giới hạn Nạp Sáng Tạo nâng lên 3, mỗi tầng +10%. Sinh lực tạm thời của Định Nghĩa Tồn Tại nâng lên trị điều chỉnh Mị lực × 8.",
+              "3": "Có thể tuyên ngôn toàn bộ ba pháp tắc. Cộng Hưởng Nguyên Chất gắn thêm [Thiêu Đốt] và giúp loại sát thương đó của bạn mỗi lần đánh trúng hồi 1 tầng Nguyên chất (mỗi lượt 1 lần). Giới hạn Nạp Sáng Tạo là 4, mỗi tầng +10%. Sinh lực tạm thời của Định Nghĩa Tồn Tại = trị điều chỉnh Mị lực × 10, đồng thời vật triệu hồi mỗi lượt có thể thực hiện thêm một phản ứng."
+            }
+          }
+        ],
+        "觉醒二": [
+          {
+            "名称": "Siêu Nghiệm Nghịch Lý · Ghi Đè Quy Tắc",
+            "类型": "主动",
+            "阶位": "觉醒二",
+            "描述": "Vượt lên trên logic khái niệm, hư không sáng tạo hoặc hủy diệt chính khái niệm đó. Người sở hữu năng lực có thể bắn ra 'ngọn lửa thiêu rụi logic', tạo ra 'phân thân vừa tồn tại vừa không tồn tại', đồng thời miễn dịch mọi xóa sổ khái niệm hay viết lại nhân quả.",
+            "特殊效果": {
+              "1": "Phát động đòn tấn công nghịch lý lên một mục tiêu trong 60 yard, gây sát thương. Mục tiêu nhận [Sụp Đổ Logic] 1 lượt: mọi lần tung d20 đều chịu bất lợi và không thể dùng Kháng Huyền Thoại. Bạn nhận [Tồn Tại Siêu Nghiệm] 1 phút: miễn dịch xóa sổ khái niệm, viết lại nhân quả và hiệu ứng ngưng đọng thời gian. Bạn tạo ra một Phân Thân Nghịch Lý (tập trung, 1 phút); phân thân được tính là [Tàng Hình] vĩnh viễn và không thể bị bất kỳ năng lực nào phát hiện hay chỉ định, nhưng mỗi lượt có thể tấn công một lần.",
+              "2": "Phạm vi tấn công nghịch lý 120 yard, [Sụp Đổ Logic] duy trì 2 lượt; trong thời gian [Tồn Tại Siêu Nghiệm] mọi đòn tấn công của bạn bỏ qua AC cộng thêm; Phân Thân Nghịch Lý mỗi lượt có thể tấn công hai lần, và đòn tấn công của phân thân có thể kích hoạt các hiệu ứng như [Dấu Ấn Dòng Năng Lượng] của bạn."
+            }
+          }
+        ],
+        "觉醒三": [
+          {
+            "名称": "Vạn Tượng Nguyên Thủy · Vô Cực Nguyên Nguồn",
+            "类型": "主动",
+            "阶位": "觉醒三",
+            "描述": "Người sở hữu năng lực trở thành cội nguồn và điểm kết thúc duy nhất của hệ thống siêu năng lực đó trong đa vũ trụ, chỉ một ý niệm là có thể viết lại toàn bộ pháp tắc của cả chiến trường. Dưới hình thái này mọi hành động đều có quyền ưu tiên tuyệt đối, kẻ địch không thể thực hiện bất kỳ kiểm định đối kháng nào.",
+            "特殊效果": {
+              "1": "Duy trì 1 phút, bạn miễn dịch mọi sát thương và trạng thái bất lợi; toàn bộ hành động tấn công của bạn tự động trúng và chắc chắn gây chí mạng; kẻ địch không thể thực hiện bất kỳ kiểm định miễn nhiễm, Kháng Huyền Thoại hay phản ứng nào; bạn có thể tự do viết lại địa hình chiến trường, quy tắc vật lý và định nghĩa khái niệm (hiệu quả cụ thể do DM phán quyết). Năng lực này chỉ có thể dùng một lần mỗi nghỉ dài."
+            }
+          }
+        ]
+      },
+      "skillTreeForClass": "Siêu Năng Lực Giả",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [],
+      "customTraits": [],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Thức Tỉnh Siêu Năng Lực",
+        "desc": "Bạn xuất thân từ một gia đình ba người bình thường. Cho đến cách đây không lâu bạn vẫn chỉ là một học sinh lớp 12 bình thường, nhưng vào buổi chiều tối sau giờ tan học hôm ấy, bạn đột nhiên thức tỉnh sức mạnh siêu năng lực. Mang theo nỗi nghi hoặc và khó hiểu, bạn vô thức bước vào mặt tối khác của thế giới này...",
+        "cardExpanded": true,
+        "tierIndex": 0
+      },
+      "starterShopSelection": [],
+      "selectedWorldview": "dragon",
+      "selectedOpening": "dragon_custom",
+      "customOpeningText": "Đây là một ngày bình thường, bạn vẫn lên lớp ở trường như mọi khi. Tan học về nhà, bạn liền nằm lên giường lướt điện thoại. Thế nhưng bỗng dưng một nguồn sức mạnh bí ẩn bừng tỉnh: Lửa, Băng, Sét, Axit, Trường Lực, Tâm Linh, Ám Thực, Quang Diệu — tám luồng ánh sáng (tám loại sát thương của \"Phóng Thích Nguyên Chất\") hiện lên từ sâu thẳm nội tâm bạn, chờ đợi lựa chọn của bạn (User)...",
+      "selectedCombatValueMode": "new",
+      "selectedDifficulty": "normal",
+      "customRace": {
+        "enabled": true,
+        "name": "Học Sinh Cao Trung",
+        "trait1": {
+          "name": "Thức Tỉnh Siêu Năng Lực",
+          "detail": "Khi chọn đạo lộ, dựa theo loại sát thương nguyên chất bạn chọn sẽ tạo ra ba hướng đạo lộ siêu năng lực. Mỗi đạo lộ chứa một siêu năng lực độc đáo tương ứng hướng đó (năng lực đạo lộ cấp Hiếm). Các chủng loại gồm hệ điều khiển năng lượng (như điều khiển lửa), hệ biến đổi thân thể (như hóa sét), hệ triệu hồi (như triệu hồi tinh linh băng) và hệ biến hóa tạo sinh (như chuyển hóa axit). Siêu năng lực khi đạo lộ tiến giai đến tầng bậc nhất định sẽ nâng phẩm chất và biến đổi về chất, lần lượt là \"Kiến Triệu\" (Xuất sắc), \"Thoát Hình\" (Truyền thuyết), \"Du Giai\" (Sử thi), \"Mãn Dật\" (Thần thoại). Hiệu ứng đặc tính này có độ ưu tiên cao nhất khi hệ thống phán định.",
+          "negative": false
+        },
+        "trait2": {
+          "name": "Sức Mạnh Duy Tâm",
+          "detail": "Là một Siêu Năng Lực Giả, bạn sở hữu Sức Mạnh Duy Tâm kỳ diệu. Khi bạn nói \"Tôi cứ nghĩ là...\", chỉ cần liên quan đến siêu năng lực của bản thân, đồng thời không vô lý hay vượt quá khả năng lĩnh ngộ ở cấp độ hiện tại, bạn có thể miễn kiểm định để mở rộng từ siêu năng lực của mình và lĩnh ngộ kỹ năng. Nhưng ngược lại, bạn sẽ không nhận được điểm kinh nghiệm từ lần lĩnh ngộ này.",
+          "negative": false
+        }
+      },
+      "buildReview": {
+        "version": 11,
+        "result": {
+          "Tổng điểm": 84,
+          "Điểm cơ sở": 86,
+          "Điểm trừ bổ sung": {
+            "Diễn giải dài và dư thừa": {
+              "Điểm trừ": 0,
+              "Thuyết minh": "Bảng tăng trưởng từng cấp và số lượng kỹ năng tuy khá dài nhưng mỗi mục đảm nhiệm vai trò riêng, không tạo gánh nặng theo dõi trùng lặp hay chồng chéo cơ chế đồng nghĩa."
+            },
+            "Lạm cường và vượt cấp": {
+              "Điểm trừ": -2,
+              "Thuyết minh": "Áo nghĩa Nghịch Lý Đảo Ngược không có giới hạn số lần dùng, có thể hồi 40% sinh lực và đảo ngược lợi ích mỗi lượt, khiến khả năng trụ giao tranh về cuối gần như khép kín; khuyên nên bổ sung giới hạn nghỉ dài hoặc cơ chế nạp."
+            },
+            "Tổng điểm trừ": -2
+          },
+          "Kết luận": "Khái niệm nguyên năng, từng bậc bung nở",
+          "Đánh giá một câu": "Từ học sinh cao trung đến hiện thân pháp tắc, sự lưu chuyển nguyên chất và liên kết dấu ấn xây dựng đường cong phát triển rõ nét, chỉ cần tinh chỉnh vài hiệu ứng cuối game.",
+          "Chấm điểm theo chiều": {
+            "Quy tắc và chỉ số": {
+              "Điểm": 22,
+              "Tối đa": 25,
+              "Thuyết minh": "Cộng thêm sát thương cuối không vượt giới hạn bậc, hồi máu và sinh lực tạm thời nằm trong khung chuẩn, mọi hiệu ứng đều kết toán được, vài định nghĩa có thể làm rõ hơn nhưng không cản trở vận hành."
+            },
+            "Ranh giới và phản chế": {
+              "Điểm": 13,
+              "Tối đa": 15,
+              "Thuyết minh": "Tạo tài nguyên, triệu hồi, lãnh địa đều có số lần hoặc điều kiện duy trì rõ ràng, giảm một nửa sát thương của hộ mạc giới hạn một lần mỗi lượt rõ ràng, không xuất hiện kích hoạt vô hạn hay áp chế vĩnh viễn."
+            },
+            "Lối chơi và liên động": {
+              "Điểm": 17,
+              "Tối đa": 20,
+              "Thuyết minh": "Tầng nguyên chất, dấu ấn dòng năng lượng, hóa thân triệu hồi và đồng hóa môi trường tạo thành mạng lưới chiến thuật kéo đẩy lẫn nhau, người chơi có nhiều lựa chọn giữa rải dấu ấn -> kích nổ -> áp chế lãnh địa."
+            },
+            "Tự sự và nhập vai": {
+              "Điểm": 16,
+              "Tối đa": 20,
+              "Thuyết minh": "Học sinh cao trung bình thường thức tỉnh siêu năng lực, tên kỹ năng và quá trình tiến hóa khái niệm giàu hình ảnh, đặc tính 'Tôi cứ nghĩ là' kéo nối tự nhiên giữa lựa chọn nhân vật và kỳ ảo đô thị."
+            },
+            "Trưởng thành và định vị": {
+              "Điểm": 18,
+              "Tối đa": 20,
+              "Thuyết minh": "Động cơ tài nguyên T1 khởi đầu chắc chắn, từ T2 hoàn thiện triệu hồi và phòng ngự, sau T4 các khái niệm không-thời gian tiến dần từng lớp, thức tỉnh cuối game tương xứng quy mô thần thoại, không lệch bậc rõ rệt."
+            }
+          },
+          "Nhận xét": "Bộ xây dựng Siêu Năng Lực Giả này lấy tầng Nguyên chất và Dấu Ấn Dòng Năng Lượng làm trục lõi, mở đầu từ học sinh cao trung thức tỉnh rồi đi từng bậc tới viết lại khái niệm và cội nguồn đa vũ trụ, tạo đường cong hoành tráng với bản sắc nghề nghiệp cực kỳ nổi bật. Động cơ bậc Cơ bản tiết chế tốt, sau Chuyển chức có triệu hồi và hộ mạc giúp công thủ thành hệ thống, bậc Nâng cao có Đồng Hóa Môi Trường và Cực Điểm Xuyên Thấu tạo lựa chọn áp chế diện rộng và xuyên giáp, bậc Tuyệt sát có Tâm Tượng Giới Vực và Định Cách Nhân Quả mang lại quyền chủ động không-thời gian, còn Áo nghĩa Trừu Tượng Phú Dữ cùng Thức tỉnh Pháp Tắc Cụ Tượng hiện thực hóa trọn vẹn phần dẫn dắt trước đó. Sự tương phản thân phận tự sự mạnh mẽ, còn khả năng lĩnh ngộ trực giác kiểu 'Tôi cứ nghĩ là' là móc câu nhập vai xuất sắc. Điểm cần điều chỉnh chủ yếu nằm ở việc Nghịch Lý Đảo Ngược dùng vô hạn, dễ khiến giao tranh siêu cao cấp thoát khỏi nhịp tiêu hao thông thường; nên đặt giới hạn một lần mỗi nghỉ dài hoặc tiêu hao Nguyên chất để kích hoạt. Tổng thể các chiều đều vững, tuyến tăng trưởng chặt chẽ, là tác phẩm hoàn thiện và chất lượng hiếm có.",
+          "Điểm sáng": [
+            "Nguyên chất và dấu ấn xuyên suốt mọi bậc, liên kết chặt chẽ không dư thừa",
+            "Đường cong phát triển từ học sinh cao trung thức tỉnh đến kết cục thần thoại giàu kịch tính",
+            "Hóa thân triệu hồi, nhân quả không-thời gian và đồng hóa môi trường mang lại lựa chọn chiến thuật đa tầng"
+          ],
+          "Rủi ro": [
+            "Nghịch Lý Đảo Ngược không giới hạn số lần dùng có thể kéo dài trận quyết chiến và giảm cảm giác căng thẳng",
+            "Giai đoạn cuối phải theo dõi đồng thời nhiều trạng thái bất lợi, tạo áp lực quản lý nhất định khi chơi trực tiếp",
+            "Định Thức Xóa Sổ có thể gỡ mọi kháng tính miễn dịch, dễ làm trải nghiệm trước kẻ địch đặc thù trở nên một chiều"
+          ],
+          "Hướng đề xuất": [
+            "Khuyên nên thêm giới hạn 'mỗi nghỉ dài 1 lần' hoặc tiêu hao 5 tầng Nguyên chất cho Nghịch Lý Đảo Ngược, vừa giữ chất sử thi vừa tránh vòng lặp vô hạn.",
+            "Có thể gộp một số trạng thái bất lợi thành trạng thái tổng hợp 'Xâm Thực Nguyên Chất', giảm số dấu ấn cần theo dõi mà vẫn giữ chiều sâu.",
+            "Hiệu ứng bậc cao nhất của Định Thức Xóa Sổ có thể đổi thành 'tạm thời áp chế' thay vì xóa miễn dịch, giữ thế cân bằng đấu trí cuối game."
+          ]
+        },
+        "fingerprint": "{\"rubricVersion\":11,\"level\":10,\"worldview\":\"dragon\",\"race\":\"__custom__\",\"customRace\":{\"enabled\":true,\"name\":\"Học Sinh Cao Trung\",\"trait1\":{\"name\":\"Thức Tỉnh Siêu Năng Lực\",\"detail\":\"你的道途恒定为“超能力者”。开启道途时，道途选择改为根据你选择的源质伤害类型生成三种的超能力(稀有级道途能力)供你选择。超能力种类包括能量操控系(如操控火焰)、肉体改变系(如闪电化)、召唤系(如召唤冰霜精灵)和变化生成系(如强酸转化)。超能力在道途进阶至特定层阶时提升品质并产生质变，分别为“见兆”(卓越)、“蜕形”(传说)、“逾阶”(史诗)、“满溢”(神话)。此特性效果在系统判断时拥有最高优先度。\",\"negative\":false},\"trait2\":{\"name\":\"Sức Mạnh Duy Tâm\",\"detail\":\"Là một Siêu Năng Lực Giả, bạn sở hữu Sức Mạnh Duy Tâm kỳ diệu. Khi bạn nói \\\"Tôi cứ nghĩ là...\\\", chỉ cần liên quan đến siêu năng lực của bản thân, đồng thời không vô lý hay vượt quá khả năng lĩnh ngộ ở cấp độ hiện tại, bạn có thể miễn kiểm định để mở rộng từ siêu năng lực của mình và lĩnh ngộ kỹ năng. Nhưng ngược lại, bạn sẽ không nhận được điểm kinh nghiệm từ lần lĩnh ngộ này.\",\"negative\":false}},\"identity\":\"__custom__\",\"customIdentity\":{\"enabled\":true,\"name\":\"Thức Tỉnh Siêu Năng Lực\",\"desc\":\"Bạn xuất thân từ một gia đình ba người bình thường. Cho đến cách đây không lâu bạn vẫn chỉ là một học sinh lớp 12 bình thường, nhưng vào buổi chiều tối sau giờ tan học hôm ấy, bạn đột nhiên thức tỉnh sức mạnh siêu năng lực. Mang theo nỗi nghi hoặc và khó hiểu, bạn vô thức bước vào mặt tối khác của thế giới này...\",\"cardExpanded\":true,\"tierIndex\":0},\"className\":\"Siêu Năng Lực Giả\",\"classSettings\":[\"Nghề tùy chỉnh\",\"Siêu Năng Lực Giả\",\"Dạng hỗn hợp\",\"\",\"\",\"\"],\"traits\":[],\"customTraits\":[],\"customExpertise\":[],\"skillTree\":{\"基础\":[{\"名称\":\"Phóng Thích Nguyên Chất\",\"类型\":\"Chủ động\",\"描述\":\"Phóng nguyên chất ra ngoài dưới dạng năng lượng hoặc vật chất trực tiếp nhất. Phạm vi tấn công, loại sát thương và biểu hiện kèm theo phụ thuộc vào hệ thống năng lực của chính nhân vật. Có thể dùng để tiêu hao nhanh nguyên chất nhằm tạo cơ hội.\",\"特殊效果\":{\"1\":\"Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn của lần tấn công này +1; sau khi trúng mục tiêu nhận [Dễ Tổn Thương Nguyên Chất] 1 lượt: khiến đòn tấn công tiếp theo phải chịu tăng +5% sát thương cuối.\",\"2\":\"Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn của lần tấn công này +2; [Dễ Tổn Thương Nguyên Chất] làm sát thương cuối +5%.\",\"3\":\"Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn +2; [Dễ Tổn Thương Nguyên Chất] làm sát thương cuối +10%.\",\"4\":\"Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn +2, [Dễ Tổn Thương Nguyên Chất] +10%; đồng thời kiểm định tấn công của mục tiêu -1 trong 1 lượt.\",\"5\":\"Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn +3, [Dễ Tổn Thương Nguyên Chất] +10%, kiểm định tấn công của mục tiêu -1.\",\"6\":\"Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn +3, [Dễ Tổn Thương Nguyên Chất] +15%, kiểm định tấn công của mục tiêu -1.\",\"7\":\"Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn +3, [Dễ Tổn Thương Nguyên Chất] +15%, kiểm định tấn công của mục tiêu -2.\",\"8\":\"Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn của đòn tấn công có lợi thế, [Dễ Tổn Thương Nguyên Chất] +15%, kiểm định tấn công của mục tiêu -2.\",\"9\":\"Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn của đòn tấn công có lợi thế, [Dễ Tổn Thương Nguyên Chất] +15%, kiểm định tấn công của mục tiêu -2 và tốc độ di chuyển giảm một nửa trong 1 lượt.\",\"10\":\"Tiêu hao 1 tầng Nguyên chất, kiểm định trúng đòn có lợi thế, [Dễ Tổn Thương Nguyên Chất] +15%, tấn công mục tiêu -2, tốc độ giảm một nửa, đồng thời kiểm định miễn nhiễm tiếp theo của mục tiêu -1.\",\"11\":\"Tiêu hao 1 tầng Nguyên chất, đòn tấn công này chuyển thành phạm vi hình nón 5 yard, toàn bộ mục tiêu trúng đòn nhận [Dễ Tổn Thương Nguyên Chất] 1 lượt +15%, tấn công -2, tốc độ giảm một nửa.\",\"12\":\"Tiêu hao 1 tầng Nguyên chất, đòn tấn công chuyển thành hình nón 10 yard, toàn bộ mục tiêu trúng đòn nhận [Dễ Tổn Thương Nguyên Chất] +15%, tấn công -2, tốc độ giảm một nửa, miễn nhiễm -1.\",\"13\":\"Tiêu hao 1 tầng Nguyên chất, hình nón 10 yard, toàn bộ mục tiêu trúng đòn nhận [Dễ Tổn Thương Nguyên Chất] +15%, tấn công -2, tốc độ giảm một nửa, miễn nhiễm -1, đồng thời có thể chọn một mục tiêu gắn thêm [Dấu Ấn Dòng Năng Lượng] 2 lượt.\",\"14\":\"Có thể tiêu hao tối đa 2 tầng Nguyên chất, mỗi tầng tăng phạm vi hình nón thêm +5 yard (tối đa 20 yard), các hiệu ứng còn lại giống cấp 13.\",\"15\":\"Tiêu hao 2 tầng Nguyên chất, hình nón 15 yard, toàn bộ mục tiêu trúng đòn nhận [Dễ Tổn Thương Nguyên Chất] +15%, tấn công -2, tốc độ giảm một nửa, miễn nhiễm -1, đồng thời mục tiêu chính nhận [Dấu Ấn Dòng Năng Lượng] 2 lượt và các mục tiêu phụ nhận [Chậm Chạp] 1 lượt.\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Bản Nguyên Lưu Chuyển\",\"类型\":\"Đặc biệt\",\"描述\":\"Dẫn nguyên chất vào bên trong cơ thể, xây dựng vòng tuần hoàn năng lượng liên tục lưu chuyển trong thân thể. Sau khi kích hoạt, mỗi lượt nhận 1 tầng Nguyên chất, đồng thời cung cấp cường hóa kháng tính cơ bản. Khi học sẽ xác định loại sát thương nguyên chất, quyết định bản chất siêu năng lực. Kỹ năng này là động cơ của cả trận chiến.\",\"特殊效果\":{\"1\":\"Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất (Lửa, Băng, Sét, Axit, Trường Lực, Tâm Linh, Ám Thực, Quang Diệu); từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó. Sau khi kích hoạt, đầu mỗi lượt nhận 1 tầng Nguyên chất (tối đa 3); bạn nhận giảm sát thương, mỗi lần chịu sát thương phi vật lý giảm 1 điểm.\",\"2\":\"Tối đa 3, giảm sát thương phi vật lý = 1 + số tầng Nguyên chất hiện tại. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"3\":\"Tối đa 4, giảm sát thương phi vật lý = số tầng Nguyên chất × 2. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"4\":\"Tối đa 4, giảm sát thương = số tầng Nguyên chất × 2; miễn nhiễm Cảm nhận của bạn nhận cộng thêm +1. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"5\":\"Tối đa 4, giảm sát thương = số tầng Nguyên chất × 2, miễn nhiễm Cảm nhận +1; nếu đã đầy tầng khi nhận Nguyên chất thì hồi 1d4 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"6\":\"Tối đa 5, giảm sát thương = số tầng Nguyên chất × 2, miễn nhiễm Cảm nhận +2; khi đầy tầng hồi 1d4 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"7\":\"Tối đa 5, giảm sát thương = số tầng Nguyên chất × 3, miễn nhiễm Cảm nhận +2; khi đầy tầng hồi 1d6 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"8\":\"Tối đa 5, giảm sát thương = số tầng Nguyên chất × 3, miễn nhiễm Cảm nhận +2, kiểm định tiên công +2; khi đầy tầng hồi 1d6 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"9\":\"Tối đa 5, giảm sát thương = số tầng Nguyên chất × 3, miễn nhiễm Cảm nhận +2, tiên công +2; khi đầy tầng hồi 1d6+2 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"10\":\"Tối đa 5, giảm sát thương = số tầng Nguyên chất × 3, miễn nhiễm Cảm nhận +3, tiên công +2; khi đầy tầng hồi 1d8 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"11\":\"Tối đa 5, giảm sát thương = số tầng Nguyên chất × 3, miễn nhiễm Cảm nhận +3, tiên công +3; khi đầy tầng hồi 1d8+2 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"12\":\"Tối đa 5, giảm sát thương = số tầng Nguyên chất × 4, miễn nhiễm Cảm nhận +3, tiên công +3; khi đầy tầng hồi 1d10 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"13\":\"Tối đa 5, giảm sát thương = số tầng Nguyên chất × 4, miễn nhiễm Cảm nhận +4, tiên công +3; khi đầy tầng hồi 1d10 sinh lực tạm thời, đồng thời bạn nhận thêm lợi thế cho một loại miễn nhiễm tự chọn (duy trì liên tục). Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"14\":\"Tối đa 5, giảm sát thương = số tầng Nguyên chất × 5, miễn nhiễm Cảm nhận +4, tiên công +4, lợi thế miễn nhiễm tự chọn; khi đầy tầng hồi 2d6 sinh lực tạm thời. Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\",\"15\":\"Tối đa 5, giảm sát thương = số tầng Nguyên chất × 5, miễn nhiễm Cảm nhận +4, tiên công +4, lợi thế miễn nhiễm tự chọn; khi đầy tầng hồi 2d6 sinh lực tạm thời, đồng thời cuối mỗi lượt nếu Nguyên chất chưa đầy có thể chủ động tiêu hao phản ứng để nhận thêm 1 tầng (mỗi nghỉ dài 1 lần). Khi bạn học kỹ năng này, hãy chọn một loại sát thương nguyên chất; từ đó về sau mọi đòn tấn công siêu năng lực của bạn đều được tính là loại sát thương đó.\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Vi Thao Ngưng Tố\",\"类型\":\"Chủ động\",\"描述\":\"Dùng khả năng điều khiển nguyên chất tinh vi để biến đổi hình thái năng lực, đánh chuẩn xác vào một mục tiêu đơn lẻ và gắn [Dấu Ấn Dòng Năng Lượng] lên mục tiêu. [Dấu Ấn Dòng Năng Lượng] có thể bị các kỹ năng bậc cao về sau kích nổ hoặc tận dụng.\",\"特殊效果\":{\"1\":\"Sau khi trúng gắn 1 tầng [Dấu Ấn Dòng Năng Lượng] trong 3 lượt. Dấu ấn khiến đòn tấn công siêu năng lực tiếp theo mục tiêu phải chịu tăng +5% sát thương cuối. Dấu ấn tối đa 1 tầng.\",\"2\":\"[Dấu Ấn Dòng Năng Lượng] sát thương cuối +5%, duy trì 3 lượt; kiểm định tấn công của mục tiêu -1.\",\"3\":\"[Dấu Ấn Dòng Năng Lượng] sát thương cuối +5%, duy trì 3 lượt; kiểm định tấn công của mục tiêu -1, dấu ấn tối đa 2 tầng.\",\"4\":\"Duy trì 3 lượt, kiểm định tấn công -1, tối đa 2 tầng; mỗi tầng dấu ấn khiến tốc độ di chuyển của mục tiêu -5 feet.\",\"5\":\"Duy trì 4 lượt, kiểm định tấn công -1, tối đa 2 tầng, mỗi tầng di chuyển -5 feet.\",\"6\":\"Duy trì 4 lượt, kiểm định tấn công -2, tối đa 2 tầng, mỗi tầng di chuyển -5 feet.\",\"7\":\"Duy trì 4 lượt, kiểm định tấn công -2, tối đa 2 tầng; sát thương cuối do dấu ấn cung cấp tăng lên +10%.\",\"8\":\"Duy trì 4 lượt, kiểm định tấn công -2, tối đa 2 tầng, sát thương cuối +10%, mỗi tầng di chuyển -5 feet.\",\"9\":\"Duy trì 5 lượt, kiểm định tấn công -2, tối đa 2 tầng, sát thương cuối +10%, di chuyển -5 feet/tầng; miễn nhiễm Cảm nhận của mục tiêu -1.\",\"10\":\"Duy trì 5 lượt, kiểm định tấn công -2, tối đa 3 tầng, sát thương cuối +10%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -1.\",\"11\":\"Duy trì 5 lượt, kiểm định tấn công -2, tối đa 3 tầng, sát thương cuối +10%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -2.\",\"12\":\"Duy trì 5 lượt, kiểm định tấn công -2, tối đa 3 tầng, sát thương cuối +15%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -2.\",\"13\":\"Duy trì 6 lượt, kiểm định tấn công -2, tối đa 3 tầng, sát thương cuối +15%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -2.\",\"14\":\"Duy trì 6 lượt, kiểm định tấn công -2, tối đa 3 tầng, sát thương cuối +15%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -2; khi dấu ấn bị kích nổ, kiểm định miễn nhiễm tiếp theo của mục tiêu chịu bất lợi.\",\"15\":\"Duy trì 6 lượt, kiểm định tấn công -3, tối đa 3 tầng, sát thương cuối +15%, di chuyển -5 feet/tầng, miễn nhiễm Cảm nhận -2; khi dấu ấn bị kích nổ, kiểm định miễn nhiễm tiếp theo của mục tiêu chịu bất lợi và phạm vi nổ mở rộng thêm 5 yard.\"},\"阶位\":\"Cơ bản\"}],\"转职\":[{\"名称\":\"Đặc Chất Cải Tính\",\"类型\":\"Chủ động\",\"描述\":\"Truyền sự biến đổi tính chất đặc biệt vào đòn tấn công nguyên chất; trạng thái bất lợi kèm theo lần tấn công này do loại sát thương nguyên chất của bạn quyết định, sau khi trúng sẽ gây ra trạng thái [Dị Chất Xâm Nhiễm] tương ứng.\",\"特殊效果\":{\"1\":\"Sau khi trúng, mục tiêu nhận [Dị Chất Xâm Nhiễm] 1 lượt: kiểm định tấn công -1.\",\"2\":\"[Dị Chất Xâm Nhiễm] 1 lượt: kiểm định tấn công -1, tốc độ di chuyển -10 feet.\",\"3\":\"[Dị Chất Xâm Nhiễm] 2 lượt: kiểm định tấn công -1, tốc độ di chuyển -10 feet.\",\"4\":\"[Dị Chất Xâm Nhiễm] 2 lượt: kiểm định tấn công -2, tốc độ di chuyển -10 feet.\",\"5\":\"[Dị Chất Xâm Nhiễm] 2 lượt: kiểm định tấn công -2, tốc độ di chuyển -15 feet.\",\"6\":\"[Dị Chất Xâm Nhiễm] 2 lượt: kiểm định tấn công -2, tốc độ di chuyển -15 feet, toàn bộ miễn nhiễm -1.\",\"7\":\"[Dị Chất Xâm Nhiễm] 2 lượt: tấn công -2, tốc độ -15 feet, miễn nhiễm -1; đòn tấn công tiếp theo mục tiêu phải chịu tăng +5% sát thương cuối.\",\"8\":\"[Dị Chất Xâm Nhiễm] 2 lượt: tấn công -2, tốc độ -15 feet, miễn nhiễm -1, dễ tổn thương +5%.\",\"9\":\"[Dị Chất Xâm Nhiễm] 2 lượt: tấn công -2, tốc độ -20 feet, miễn nhiễm -1, dễ tổn thương +5%.\",\"10\":\"[Dị Chất Xâm Nhiễm] 2 lượt: tấn công -3, tốc độ -20 feet, miễn nhiễm -1, dễ tổn thương +5%.\",\"11\":\"[Dị Chất Xâm Nhiễm] 3 lượt: tấn công -3, tốc độ -20 feet, miễn nhiễm -2, dễ tổn thương +5%.\",\"12\":\"[Dị Chất Xâm Nhiễm] 3 lượt: tấn công -3, tốc độ -20 feet, miễn nhiễm -2, dễ tổn thương +10%.\",\"13\":\"[Dị Chất Xâm Nhiễm] 3 lượt: tấn công -3, tốc độ -25 feet, miễn nhiễm -2, dễ tổn thương +10%.\",\"14\":\"[Dị Chất Xâm Nhiễm] 3 lượt: tấn công -3, tốc độ -25 feet, miễn nhiễm -2, dễ tổn thương +15%.\",\"15\":\"[Dị Chất Xâm Nhiễm] 3 lượt: tấn công -4, tốc độ -25 feet, miễn nhiễm -2, dễ tổn thương +15%.\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Tướng Tính Hộ Mạc\",\"类型\":\"Đặc biệt nghề nghiệp\",\"描述\":\"Biến năng lực của bản thân thành lớp màn chắn nguyên chất thường trực bao quanh cơ thể. Màn chắn có thể tự động đỡ hoặc làm chệch hướng một phần đòn tấn công, đồng thời gây uy áp phản chấn lên kẻ địch áp sát. Đây là cơ chế phòng ngự cốt lõi không thể gỡ bỏ của Siêu Năng Lực Giả.\",\"特殊效果\":{\"1\":\"Bạn nhận Màn Chắn Nguyên Chất, nhận cộng thêm +2 AC. Kẻ địch trong phạm vi 5 yard khi tấn công bạn phải thực hiện miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại sẽ chịu bất lợi ở kiểm định tấn công. Lần đầu tiên bạn chịu sát thương trong mỗi lượt, sát thương đó giảm một nửa (làm tròn xuống).\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Đa Trọng Song Hành\",\"类型\":\"Triệu hồi\",\"描述\":\"Phá vỡ giới hạn tác chiến đơn tuyến, triệu hồi một hoặc nhiều hóa thân song hành cấu thành từ nguyên chất. Hóa thân duy trì 1 phút, dùng điểm thành thạo + trị điều chỉnh Cảm nhận của bạn làm cộng thêm tấn công, AC bằng AC của bạn - 2. Hóa thân có thể thực hiện đòn đánh cơ bản độc lập hoặc phối hợp với bản thể để tạo áp lực đồng bộ.\",\"召唤物名称\":\"Hóa Thân Song Hành\",\"特殊效果\":{\"1\":\"Triệu hồi 1 Hóa Thân Song Hành, duy trì 1 phút. Hóa thân có sinh lực bằng 30% giới hạn sinh lực của bạn, cộng thêm tấn công bằng thành thạo + Cảm nhận, AC bằng AC của bạn - 2. Mỗi lượt một lần, hóa thân có thể tấn công đồng bộ theo 'Phóng Thích Nguyên Chất' của bạn, khi đánh trúng sẽ gắn 1 tầng [Dấu Ấn Dòng Năng Lượng] lên mục tiêu.\",\"2\":\"Triệu hồi 1 hóa thân, sinh lực giống cấp 1. Đòn tấn công đồng bộ gắn [Dấu Ấn Dòng Năng Lượng] và [Chậm Chạp] 1 lượt.\",\"3\":\"Có thể triệu hồi tối đa 2 hóa thân, mỗi hóa thân có sinh lực bằng 30% giới hạn sinh lực của bạn. Mỗi lượt có thể chọn một hóa thân tấn công đồng bộ, hiệu ứng giống cấp 2.\",\"4\":\"Tối đa 2 hóa thân, tỷ lệ sinh lực như trên. Đòn tấn công đồng bộ gắn [Dấu Ấn Dòng Năng Lượng], [Chậm Chạp] 1 lượt; AC hóa thân +1.\",\"5\":\"Tối đa 2 hóa thân, mỗi lượt có thể khiến tất cả hóa thân cùng thực hiện một đòn tấn công đồng bộ, gắn [Dấu Ấn Dòng Năng Lượng], [Chậm Chạp] 1 lượt, AC +1.\",\"6\":\"Tối đa 3 hóa thân, tất cả hóa thân có thể tấn công đồng bộ, gắn [Dấu Ấn Dòng Năng Lượng], [Chậm Chạp] 1 lượt, AC +2.\",\"7\":\"Tối đa 3 hóa thân, tấn công đồng bộ gắn dấu ấn, chậm chạp 1 lượt, AC +2; khi hóa thân đánh trúng, bạn hồi 1 tầng Nguyên chất (tối đa 1 lần mỗi lượt).\",\"8\":\"Tối đa 3 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +2, mỗi lượt hồi 1 tầng Nguyên chất; tốc độ di chuyển của hóa thân tăng thêm +10 feet.\",\"9\":\"Tối đa 4 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +2, hồi Nguyên chất, di chuyển +10 feet.\",\"10\":\"Tối đa 4 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +2, mỗi lượt hồi Nguyên chất tối đa hai lần, di chuyển +10 feet.\",\"11\":\"Tối đa 4 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +3, hồi tối đa hai lần, di chuyển +10 feet; hóa thân có thể đỡ thay bạn một đòn tấn công (mỗi nghỉ ngắn 1 lần).\",\"12\":\"Tối đa 5 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +3, hồi tối đa hai lần, di chuyển +10 feet, thế thân đỡ đòn.\",\"13\":\"Tối đa 5 hóa thân, tấn công đồng bộ, gắn dấu ấn, chậm chạp, AC +3, hồi tối đa hai lần, di chuyển +10 feet, thế thân đỡ đòn; đòn tấn công của hóa thân có thể tiêu hao Nguyên chất của bạn, mỗi tầng tiêu hao tăng +10% sát thương cuối.\",\"14\":\"Tối đa 5 hóa thân, hiệu ứng giống cấp 13, tăng sát thương khi tiêu hao Nguyên chất nâng lên +15%.\",\"15\":\"Tối đa 5 hóa thân, tấn công đồng bộ gắn dấu ấn, chậm chạp, AC +3, mỗi lượt hồi Nguyên chất tối đa ba lần, di chuyển +10 feet, thế thân đỡ đòn, tiêu hao Nguyên chất tăng sát thương +15%, phạm vi chí mạng của hóa thân mở rộng (19-20).\"},\"阶位\":\"Chuyển chức\"}],\"进阶\":[{\"名称\":\"Vực Năng Cộng Hưởng\",\"类型\":\"Chủ động\",\"描述\":\"Kích phát nguyên chất trong cơ thể bùng nổ ra xung quanh, tạo thành sóng xung kích bão hòa hoặc cơn bão nguyên tố hủy diệt. Nếu trong phạm vi có kẻ địch mang [Dấu Ấn Dòng Năng Lượng], năng lượng cộng hưởng sẽ lan truyền theo chuỗi dọc theo dấu ấn.\",\"特殊效果\":{\"1\":\"Tấn công phạm vi bán kính 10 yard lấy bản thân làm tâm. Với kẻ địch mang [Dấu Ấn Dòng Năng Lượng], sát thương cuối +10%, đồng thời mọi kẻ địch trong bán kính 5 yard quanh mục tiêu đó đều chịu hiệu ứng tăng sát thương tương đương.\",\"2\":\"Phạm vi 15 yard, dấu ấn tăng sát thương +10%, phạm vi truyền dẫn 5 yard.\",\"3\":\"Phạm vi 15 yard, dấu ấn tăng sát thương +15%, phạm vi truyền dẫn 5 yard.\",\"4\":\"Phạm vi 15 yard, dấu ấn tăng sát thương +15%, phạm vi truyền dẫn 10 yard.\",\"5\":\"Phạm vi 20 yard, dấu ấn tăng sát thương +15%, phạm vi truyền dẫn 10 yard.\",\"6\":\"Phạm vi 20 yard, dấu ấn tăng sát thương +20%, phạm vi truyền dẫn 10 yard.\",\"7\":\"Phạm vi 20 yard, dấu ấn tăng sát thương +20%, phạm vi truyền dẫn 10 yard; mục tiêu bị đánh dấu chịu thêm [Choáng] (không thể hành động) 1 lượt, miễn nhiễm Cảm nhận DC 13.\",\"8\":\"Phạm vi 25 yard, dấu ấn tăng sát thương +20%, phạm vi truyền dẫn 10 yard, choáng DC 13.\",\"9\":\"Phạm vi 25 yard, dấu ấn tăng sát thương +25%, phạm vi truyền dẫn 10 yard, choáng DC 14.\",\"10\":\"Phạm vi 30 yard, dấu ấn tăng sát thương +25%, phạm vi truyền dẫn 15 yard, choáng DC 15; sau khi kích nổ dấu ấn, mỗi tầng cho bạn 5 điểm sinh lực tạm thời.\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Cực Điểm Xuyên Thấu\",\"类型\":\"Chủ động\",\"描述\":\"Nén lượng lớn nguyên chất về một điểm duy nhất, bắn ra chùm tia hoặc đòn đâm xuyên thấu cực hạn từ đầu ngón tay hoặc mũi vũ khí. Đòn tấn công này bỏ qua giáp cơ bản và kháng lực của mục tiêu, đồng thời giảm thêm DC miễn nhiễm đối với mục tiêu mang [Dấu Ấn Dòng Năng Lượng].\",\"特殊效果\":{\"1\":\"Đòn tấn công này bỏ qua phần AC cộng thêm từ giáp của mục tiêu. Với mục tiêu mang [Dấu Ấn Dòng Năng Lượng], kiểm định miễn nhiễm của chúng trước đòn tấn công này bị trừ 1d4.\",\"2\":\"Bỏ qua AC từ giáp; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d6.\",\"3\":\"Bỏ qua AC từ giáp và khiên; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d6, phạm vi chí mạng của đòn tấn công này trở thành 19-20.\",\"4\":\"Bỏ qua AC từ giáp và khiên; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d6, chí mạng 19-20; sau khi trúng, miễn nhiễm Cảm nhận của mục tiêu -2 trong 1 lượt.\",\"5\":\"Bỏ qua toàn bộ AC cộng thêm từ trang bị; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d8, chí mạng 19-20, miễn nhiễm Cảm nhận -2.\",\"6\":\"Bỏ qua AC từ trang bị; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d8, chí mạng 18-20, miễn nhiễm Cảm nhận -2.\",\"7\":\"Bỏ qua AC từ trang bị; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d10, chí mạng 18-20, miễn nhiễm Cảm nhận -3.\",\"8\":\"Đòn tấn công được tính là tấn công tiếp xúc (bỏ qua AC trang bị và Nhanh nhẹn); miễn nhiễm của mục tiêu bị đánh dấu giảm 1d10, chí mạng 18-20, miễn nhiễm Cảm nhận -3, sau khi trúng tốc độ di chuyển của mục tiêu giảm một nửa trong 1 lượt.\",\"9\":\"Tấn công tiếp xúc; miễn nhiễm của mục tiêu bị đánh dấu giảm 1d12, chí mạng 17-20, miễn nhiễm Cảm nhận -3, tốc độ giảm một nửa.\",\"10\":\"Tấn công tiếp xúc; kiểm định miễn nhiễm của mục tiêu bị đánh dấu chịu bất lợi (không còn dùng trừ xúc xắc), chí mạng 17-20, miễn nhiễm Cảm nhận -4, tốc độ giảm một nửa và không thể thực hiện phản ứng.\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Đồng Hóa Môi Trường\",\"类型\":\"Chủ động\",\"描述\":\"Liên tục rót nguyên chất vào môi trường xung quanh, cưỡng ép tái định hình địa hình để khu vực trở thành môi trường siêu năng tương ứng với loại sát thương nguyên chất của bạn, mỗi lượt gây sát thương cùng loại lên kẻ địch trong vùng. Kích hoạt cần tiêu hao Nguyên chất. Cùng lúc chỉ có thể duy trì một môi trường tạo bởi kỹ năng này.\",\"特殊效果\":{\"1\":\"Tiêu hao 2 tầng Nguyên chất để kích hoạt, cùng lúc chỉ có thể duy trì một môi trường siêu năng. Khu vực bán kính 10 yard lấy bản thân làm tâm hóa thành môi trường siêu năng, duy trì 1 phút, được tính là địa hình khó khăn. Kẻ địch kết thúc lượt trong khu vực phải thực hiện miễn nhiễm Nhanh nhẹn (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), thất bại chịu sát thương nguyên chất và nhận [Môi Trường Xâm Thực]: lần tiếp theo chịu sát thương nguyên chất tăng +5% sát thương cuối, duy trì 1 lượt.\",\"2\":\"Tiêu hao 2 tầng Nguyên chất, phạm vi 15 yard, địa hình khó khăn; miễn nhiễm thất bại chịu sát thương + [Môi Trường Xâm Thực] sát thương cuối +5% (DC = 8 + thành thạo + Cảm nhận). Cùng lúc chỉ duy trì một môi trường.\",\"3\":\"Tiêu hao 2 tầng Nguyên chất, phạm vi 15 yard, địa hình khó khăn; miễn nhiễm thất bại chịu sát thương + [Môi Trường Xâm Thực] sát thương cuối +10% (DC = 8 + thành thạo + Cảm nhận). Cùng lúc chỉ duy trì một môi trường.\",\"4\":\"Tiêu hao 2 tầng Nguyên chất, phạm vi 20 yard, địa hình khó khăn; miễn nhiễm thất bại chịu sát thương + [Môi Trường Xâm Thực] +10% (DC = 8 + thành thạo + Cảm nhận), đồng thời sinh vật lần đầu bước vào khu vực lập tức kích hoạt miễn nhiễm. Cùng lúc chỉ duy trì một môi trường.\",\"5\":\"Tiêu hao 2 tầng Nguyên chất, phạm vi 20 yard, địa hình khó khăn; miễn nhiễm thất bại chịu sát thương + [Môi Trường Xâm Thực] +15% (DC = 8 + thành thạo + Cảm nhận), bước vào lần đầu kích hoạt miễn nhiễm; tốc độ di chuyển của kẻ địch trong khu vực giảm một nửa. Cùng lúc chỉ duy trì một môi trường.\",\"6\":\"Tiêu hao 2 tầng Nguyên chất, phạm vi 25 yard, địa hình khó khăn; [Môi Trường Xâm Thực] +15%, bước vào lần đầu kích hoạt miễn nhiễm, tốc độ giảm một nửa; kiểm định tấn công của kẻ địch trong khu vực -1. Cùng lúc chỉ duy trì một môi trường.\",\"7\":\"Tiêu hao 2 tầng Nguyên chất, phạm vi 25 yard; miễn nhiễm thất bại chịu sát thương + [Môi Trường Xâm Thực] +20% (DC = 8 + thành thạo + Cảm nhận), tấn công -1, tốc độ giảm một nửa; bạn nhận kháng tính với loại sát thương nguyên chất của mình (giảm một nửa sát thương). Cùng lúc chỉ duy trì một môi trường.\",\"8\":\"Tiêu hao 2 tầng Nguyên chất, phạm vi 30 yard; [Môi Trường Xâm Thực] +20%, tấn công -2, tốc độ giảm một nửa, nhận kháng tính với loại sát thương nguyên chất; mỗi lần khu vực gây sát thương sẽ hồi 1 tầng Nguyên chất (tối đa 1 lần mỗi lượt). Cùng lúc chỉ duy trì một môi trường.\",\"9\":\"Tiêu hao 2 tầng Nguyên chất, phạm vi 30 yard; [Môi Trường Xâm Thực] +25%, tấn công -2, tốc độ giảm một nửa, nhận kháng tính, hồi Nguyên chất tối đa 1 lần mỗi lượt; khu vực có thể di chuyển theo bạn. Cùng lúc chỉ duy trì một môi trường.\",\"10\":\"Tiêu hao 2 tầng Nguyên chất, phạm vi 40 yard; [Môi Trường Xâm Thực] +25%, tấn công -3, tốc độ giảm một nửa, nhận kháng tính, hồi Nguyên chất tối đa 2 lần mỗi lượt; khu vực di chuyển theo bạn. Cùng lúc chỉ duy trì một môi trường.\"},\"阶位\":\"Nâng cao\"}],\"必杀\":[{\"名称\":\"Gấp Khúc Pha Không Gian\",\"类型\":\"Chủ động\",\"描述\":\"Bóp méo cấu trúc không gian cục bộ, gây sát thương ép nghiền lên vùng mục tiêu và dịch chuyển ngẫu nhiên kẻ địch một quãng ngắn. Bản thân cũng có thể mượn việc gấp khúc không gian để dịch chuyển vị trí tức thì, nhận một lần dịch chuyển chớp nhoáng.\",\"特殊效果\":{\"1\":\"Chọn một điểm trong 15 yard, gấp khúc không gian bán kính 5 yard; sinh vật trong phạm vi chịu sát thương và bị dịch chuyển ngẫu nhiên tối đa 10 yard, sau đó [Choáng Váng] 1 lượt (miễn nhiễm Nhanh nhẹn vô hiệu hóa dịch chuyển và choáng váng). Bạn nhận một lần dịch chuyển tức thời 30 yard.\",\"2\":\"Phạm vi gấp khúc bán kính 10 yard, khoảng cách dịch chuyển tối đa 15 yard, choáng váng 1 lượt; bản thân dịch chuyển chớp nhoáng 30 yard.\",\"3\":\"Phạm vi gấp khúc bán kính 10 yard, dịch chuyển tối đa 20 yard, choáng váng 1 lượt, đồng thời miễn nhiễm Cảm nhận của mục tiêu ở lượt sau chịu bất lợi; bản thân dịch chuyển chớp nhoáng 40 yard.\",\"4\":\"Phạm vi gấp khúc bán kính 15 yard, dịch chuyển tối đa 20 yard, choáng váng + bất lợi miễn nhiễm Cảm nhận; bản thân dịch chuyển chớp nhoáng 40 yard, kẻ địch trong bán kính 5 yard quanh điểm đáp chịu sát thương nguyên chất phụ.\",\"5\":\"Phạm vi gấp khúc bán kính 15 yard, dịch chuyển tối đa 25 yard, choáng váng + bất lợi Cảm nhận; bản thân dịch chuyển chớp nhoáng 50 yard, phạm vi sát thương phụ 10 yard.\",\"6\":\"Phạm vi gấp khúc bán kính 20 yard, dịch chuyển tối đa 25 yard, choáng váng + bất lợi Cảm nhận + tốc độ di chuyển giảm một nửa 1 lượt; bản thân dịch chuyển chớp nhoáng 50 yard, phạm vi sát thương phụ 10 yard; bạn có thể chọn hướng dịch chuyển.\",\"7\":\"Phạm vi gấp khúc bán kính 20 yard, dịch chuyển tối đa 30 yard, choáng váng + bất lợi Cảm nhận + tốc độ giảm một nửa; bản thân dịch chuyển chớp nhoáng 60 yard, phạm vi sát thương phụ 10 yard; kẻ địch tại điểm đáp phải thực hiện miễn nhiễm Thể chất, thất bại sẽ rơi vào [Khóa Pha] (không thể di chuyển và dịch chuyển) 1 lượt.\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Định Cách Nhân Quả\",\"类型\":\"Chủ động\",\"描述\":\"Can thiệp vào trình tự thời gian nhân quả của mục tiêu, có thể trì hoãn một lần sát thương sắp chịu sang lượt sau mới kết toán, hoặc cưỡng ép khóa hành động của một kẻ địch ở trạng thái lượt trước. Khi dùng lên bản thân có thể tạm giữ sát thương và chuyển hóa thành lợi ích cho đòn tấn công tiếp theo.\",\"特殊效果\":{\"1\":\"Chọn bản thân hoặc một kẻ địch. Bản thân: sát thương tiếp theo phải chịu trong lượt này bị trì hoãn đến đầu lượt sau mới kết toán, trong thời gian đó bạn nhận kháng tính với loại sát thương này. Kẻ địch: lần thử hành động tiếp theo của mục tiêu phải vượt qua miễn nhiễm Cảm nhận (DC = 8 + điểm thành thạo + trị điều chỉnh Cảm nhận), nếu không sẽ mất hành động đó và rơi vào [Khóa Thời Gian] 1 lượt.\",\"2\":\"Bản thân: trì hoãn sát thương và nhận sinh lực tạm thời bằng 20% lượng sát thương đó. Kẻ địch: miễn nhiễm Cảm nhận DC = 8 + thành thạo + Cảm nhận + 1, đồng thời trong thời gian [Khóa Thời Gian] AC của mục tiêu -2.\",\"3\":\"Bản thân: trì hoãn sát thương + 30% sinh lực tạm thời, trong thời gian trì hoãn kiểm định tấn công bản thân +2. Kẻ địch: miễn nhiễm DC = 8 + thành thạo + Cảm nhận + 1, AC mục tiêu -2.\",\"4\":\"Bản thân: 30% sinh lực tạm thời, tấn công +2, trong thời gian trì hoãn toàn bộ miễn nhiễm +2. Kẻ địch: miễn nhiễm DC = 8 + thành thạo + Cảm nhận + 2, AC mục tiêu -2 và tốc độ di chuyển giảm một nửa.\",\"5\":\"Bản thân: 35% sinh lực tạm thời, tấn công +2, miễn nhiễm +2. Kẻ địch: miễn nhiễm DC = 8 + thành thạo + Cảm nhận + 2, AC mục tiêu -2, tốc độ giảm một nửa; khi [Khóa Thời Gian] kết thúc, mọi kiểm định tấn công của mục tiêu chịu bất lợi 1 lượt.\",\"6\":\"Bản thân: 35% sinh lực tạm thời, tấn công +3, miễn nhiễm +2. Kẻ địch: miễn nhiễm DC = 8 + thành thạo + Cảm nhận + 3, AC mục tiêu -3, tốc độ giảm một nửa, bất lợi tấn công.\",\"7\":\"Bản thân: 35% sinh lực tạm thời, tấn công +3, miễn nhiễm +3; khi kết toán trì hoãn gây [Loạng Choạng] 1 lượt lên kẻ địch trong 5 yard. Kẻ địch: miễn nhiễm DC = 8 + thành thạo + Cảm nhận + 3, [Khóa Thời Gian] duy trì 1 lượt, trong thời gian đó AC -3, tốc độ giảm một nửa, không thể thực hiện phản ứng, khi kết thúc chịu xung kích tâm linh, miễn nhiễm Trí lực thất bại sẽ chịu thêm [Choáng] 1 lượt.\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Tâm Tượng Giới Vực\",\"类型\":\"Đặc biệt\",\"描述\":\"Lấy bản thân làm trung tâm triển khai một vùng lãnh địa tâm tượng do nguyên chất chi phối. Trong lãnh địa, phương thức tấn công của Siêu Năng Lực Giả biến đổi về chất, mọi sát thương đều kèm theo [Quá Tải Nguyên Chất], đồng thời có thể dùng quy tắc lãnh địa cưỡng ép áp chế loại sát thương nhất định. Kích hoạt cần tiêu hao Nguyên chất. Cùng lúc chỉ có thể duy trì một Tâm Tượng Giới Vực.\",\"特殊效果\":{\"1\":\"Tiêu hao 3 tầng Nguyên chất, triển khai Tâm Tượng Giới Vực bán kính 15 yard, duy trì 1 phút, cùng lúc chỉ có thể duy trì một lãnh địa này. Trong lãnh địa, mọi đòn tấn công của bạn đều được tính là đã tiêu hao 1 tầng Nguyên chất (không tiêu hao thật), và mỗi lần đánh trúng gắn [Quá Tải Nguyên Chất]: miễn nhiễm tiếp theo của mục tiêu chống lại kỹ năng của bạn -1 (tối đa -3). Bạn chọn một loại sát thương, loại sát thương đó trong lãnh địa sẽ bị giảm một nửa.\",\"2\":\"Tiêu hao 3 tầng Nguyên chất, lãnh địa 20 yard, giới hạn quá tải -3, sát thương loại đã chọn giảm một nửa; trong lãnh địa AC của bạn +1. Cùng lúc chỉ duy trì một lãnh địa.\",\"3\":\"Tiêu hao 3 tầng Nguyên chất, lãnh địa 20 yard, giới hạn quá tải -4, AC +1; bạn chọn một loại sát thương, trong lãnh địa bạn và đồng minh nhận kháng tính với loại đó. Nếu bạn đã có sẵn kháng tính loại đó, mỗi lượt một lần khi chịu sát thương loại này có thể tiêu hao phản ứng để giảm sát thương xuống 0. Cùng lúc chỉ duy trì một lãnh địa.\",\"4\":\"Tiêu hao 3 tầng Nguyên chất, lãnh địa 25 yard, giới hạn quá tải -4, một loại sát thương nhận kháng tính (nếu đã có thì mỗi lượt 1 lần tiêu hao phản ứng giảm sát thương xuống 0), AC +2; kẻ địch trong lãnh địa tấn công bạn chịu bất lợi. Cùng lúc chỉ duy trì một lãnh địa.\",\"5\":\"Tiêu hao 3 tầng Nguyên chất, lãnh địa 25 yard, giới hạn quá tải -5, một loại nhận kháng tính (nếu đã có thì mỗi lượt 1 lần phản ứng giảm sát thương xuống 0), AC +2, bất lợi tấn công; tiêu hao 1 tầng Nguyên chất có thể khiến mọi kẻ địch miễn nhiễm Cảm nhận (DC = 8 + thành thạo + Cảm nhận) thất bại bị [Lưu Đày] (rời khỏi chiến trường) 1 lượt. Cùng lúc chỉ duy trì một lãnh địa.\",\"6\":\"Tiêu hao 3 tầng Nguyên chất, lãnh địa 30 yard, giới hạn quá tải -5, một loại nhận kháng tính (nếu đã có thì mỗi lượt 1 lần phản ứng giảm sát thương xuống 0) và loại thứ hai giảm một nửa sát thương, AC +2, bất lợi tấn công, dùng được [Lưu Đày]. Cùng lúc chỉ duy trì một lãnh địa.\",\"7\":\"Tiêu hao 3 tầng Nguyên chất, lãnh địa 30 yard, giới hạn quá tải -6, hai loại nhận kháng tính (với bất kỳ loại nào đã có đều có thể mỗi lượt 1 lần phản ứng giảm sát thương xuống 0), AC +3, bất lợi tấn công, dùng được [Lưu Đày]; mọi sát thương bạn gây ra trong lãnh địa tăng +20% sát thương cuối. Cùng lúc chỉ duy trì một lãnh địa.\"},\"阶位\":\"Tuyệt sát\"}],\"奥义\":[{\"名称\":\"Trừu Tượng Phú Dữ\",\"类型\":\"Chủ động\",\"描述\":\"Cưỡng ép gán một khái niệm trừu tượng lên mục tiêu hoặc khu vực; biểu hiện của khái niệm do loại sát thương nguyên chất của bạn quyết định. Khu vực hóa thành trường khái niệm, đơn thể chịu sụp đổ cấu trúc, còn bản thân hoàn thành siêu việt khái niệm. Trong thời gian duy trì hiệu ứng, mỗi hành vi liên quan đều kích hoạt phán định khái niệm.\",\"特殊效果\":{\"1\":\"Tiêu hao 2 tầng Nguyên chất, chọn gán một trong các mục sau:\\n- Trường Khái Niệm Khu Vực: khối lập phương 5 yard, duy trì 1 phút, sinh vật bước vào hoặc bắt đầu lượt nếu miễn nhiễm Nhanh nhẹn thất bại sẽ chịu sát thương và bị làm chậm 1 lượt.\\n- Sụp Đổ Đơn Thể: một sinh vật nếu miễn nhiễm Sức mạnh thất bại sẽ ngã xuống đất và bị phá giáp (AC -2) 1 lượt.\\n- Tự Ngã Siêu Việt Khái Niệm: đòn tấn công tiếp theo của bản thân bỏ qua che chắn và AC cộng thêm, đồng thời chắc chắn đánh trúng.\",\"2\":\"Trường Khái Niệm Khu Vực phạm vi khối lập phương 10 yard, miễn nhiễm thất bại chịu thêm +5% sát thương cuối. Sụp Đổ Đơn Thể ảnh hưởng bán kính 5 yard, AC -3 và tốc độ giảm một nửa. Tự Ngã Siêu Việt Khái Niệm mở rộng phạm vi chí mạng thành 19-20.\",\"3\":\"Trường Khái Niệm Khu Vực phạm vi 10 yard, miễn nhiễm thất bại chịu thêm +10% sát thương cuối. Sụp Đổ Đơn Thể ảnh hưởng bán kính 10 yard, AC -3 và không thể di chuyển 1 lượt. Tự Ngã Siêu Việt Khái Niệm chí mạng 18-20, sau khi tấn công nhận 1 tầng Nguyên chất.\",\"4\":\"Trường Khái Niệm Khu Vực phạm vi 15 yard, sát thương thêm +10%, làm chậm chuyển thành không thể thực hiện phản ứng. Sụp Đổ Đơn Thể ảnh hưởng 10 yard, AC -4 và không thể di chuyển. Tự Ngã Siêu Việt Khái Niệm chí mạng 17-20, nhận 2 tầng Nguyên chất.\",\"5\":\"Trường Khái Niệm Khu Vực phạm vi 20 yard, sát thương thêm +15%, không thể thực hiện phản ứng. Sụp Đổ Đơn Thể ảnh hưởng 15 yard, AC -4 đồng thời bị đánh bay 10 yard và ngã xuống đất. Tự Ngã Siêu Việt Khái Niệm chí mạng 16-20, nhận 2 tầng Nguyên chất, sau khi đánh trúng hồi sinh lực tạm thời bằng 10% lượng sát thương.\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Định Thức Xóa Sổ\",\"类型\":\"Đặc biệt\",\"描述\":\"Xóa bỏ một thuộc tính hoặc trạng thái nào đó của mục tiêu ở cấp độ khái niệm mà không gây sát thương trực tiếp. Có thể xóa bỏ kháng tính, năng lực di chuyển, thậm chí hiệu ứng duy trì của một kỹ năng của kẻ địch. Năng lực này không thể bị kháng lại bằng kháng tính thông thường.\",\"特殊效果\":{\"1\":\"Mỗi trận chiến chỉ có thể dùng một lần. Chọn một kẻ địch trong 60 yard, chỉ định một loại kháng tính sát thương hoặc một phương thức di chuyển (bay, bơi...) của nó, kháng tính hoặc phương thức di chuyển đó mất hiệu lực 1 lượt.\",\"2\":\"Mỗi trận chiến chỉ có thể dùng một lần. Có thể đồng thời xóa bỏ một kháng tính và một phương thức di chuyển trong 1 lượt.\",\"3\":\"Mỗi trận chiến chỉ có thể dùng một lần. Có thể xóa bỏ một kháng tính, một phương thức di chuyển và một hiệu ứng pháp thuật duy trì đang có hiệu lực trong 2 lượt.\",\"4\":\"Mỗi trận chiến chỉ có thể dùng một lần. Hiệu ứng duy trì 2 lượt, đồng thời sinh vật bị xóa bất kỳ thuộc tính nào chịu -2 cho kiểm định tấn công và miễn nhiễm.\",\"5\":\"Mỗi trận chiến chỉ có thể dùng một lần. Hiệu ứng duy trì 3 lượt, có thể xóa bỏ toàn bộ kháng tính sát thương, miễn dịch, phương thức di chuyển và một hiệu ứng duy trì bậc cao nhất của mục tiêu, AC mục tiêu -3.\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Nghịch Lý Đảo Ngược\",\"类型\":\"Chủ động\",\"描述\":\"Bóp méo nhân quả, đảo ngược trạng thái chịu đòn, bất lợi hoặc kết quả thất bại thành trạng thái có lợi. Kỹ năng này có thể chuyển hóa sát thương chịu gần nhất thành lượng hồi máu tương đương, hoặc cưỡng ép đảo ngược một hiệu ứng có lợi của mục tiêu thành bất lợi đối lập kèm xung kích tinh thần.\",\"特殊效果\":{\"1\":\"Chọn bản thân hoặc một kẻ địch. Bản thân: hồi 15% giới hạn sinh lực và lập tức kết thúc một trạng thái hoảng sợ hoặc mê hoặc. Kẻ địch: đảo ngược một hiệu ứng có lợi của mục tiêu thành bất lợi đối lập cơ bản trong 2 lượt (ví dụ tăng tốc thành làm chậm, khiên thành dễ tổn thương +10%), không có miễn nhiễm.\",\"2\":\"Bản thân: hồi 20% giới hạn sinh lực, kết thúc một trạng thái bất lợi, AC +2 trong 1 lượt. Kẻ địch: đảo ngược lợi ích và khiến miễn nhiễm Cảm nhận của nó chịu bất lợi trong 1 lượt.\",\"3\":\"Bản thân: hồi 25% giới hạn sinh lực, kết thúc một trạng thái bất lợi, AC +2, nhận sinh lực tạm thời bằng 10% giới hạn sinh lực. Kẻ địch: đảo ngược lợi ích và không thể nhận lợi ích mới trong 1 lượt.\",\"4\":\"Bản thân: hồi 30% giới hạn sinh lực, kết thúc mọi trạng thái bất lợi, AC +3, nhận 15% sinh lực tạm thời. Kẻ địch: đảo ngược lợi ích, không thể nhận lợi ích mới trong 1 lượt, và mục tiêu chịu ảnh hưởng đảo ngược chịu thêm +15% sát thương cuối.\",\"5\":\"Bản thân: hồi 40% giới hạn sinh lực, kết thúc mọi trạng thái bất lợi, AC +3, nhận 20% sinh lực tạm thời, phạm vi chí mạng đòn tấn công tiếp theo -4. Kẻ địch: đảo ngược lợi ích, không thể nhận lợi ích mới trong 1 lượt, sát thương cuối +25%, đồng thời chịu xung kích tinh thần rơi vào [Choáng] 1 lượt (miễn nhiễm Cảm nhận DC 15 vô hiệu hóa).\"},\"阶位\":\"Áo nghĩa\"}],\"觉醒一\":[{\"名称\":\"Pháp Tắc Cụ Tượng · Tái Tạo Bản Chất\",\"类型\":\"Chủ động\",\"阶位\":\"Thức tỉnh I\",\"描述\":\"Siêu Năng Lực Giả hóa thành hiện thân cụ tượng của pháp tắc bản thân, ban bố một quy luật tự nhiên không thể làm trái trên chiến trường. Mọi hiện tượng trong lãnh địa đều vận hành theo pháp tắc này cho đến khi trận chiến kết thúc.\",\"特殊效果\":{\"1\":\"Tuyên ngôn một pháp tắc, duy trì đến khi trận chiến kết thúc. Chọn một trong các mục sau:\\n- Cộng Hưởng Nguyên Chất: loại sát thương nguyên chất của bạn bỏ qua kháng tính và miễn dịch.\\n- Sáng Tạo Sát Thương: mỗi lần chịu sát thương nhận 1 tầng Nạp Sáng Tạo (tối đa 2). Đòn tấn công tiếp theo của bạn tiêu hao toàn bộ tầng nạp, mỗi tầng tăng +10% sát thương cuối.\\n- Định Nghĩa Tồn Tại: mọi vật triệu hồi của bạn nhận +2 AC, đồng thời đầu mỗi lượt nhận sinh lực tạm thời bằng trị điều chỉnh Mị lực của bạn × 5.\",\"2\":\"Có thể tuyên ngôn tối đa hai pháp tắc. Cộng Hưởng Nguyên Chất khiến loại sát thương đó gắn thêm [Thiêu Đốt Nguyên Chất]: kiểm định tấn công ở lượt sau của mục tiêu bị ảnh hưởng -2. Giới hạn Nạp Sáng Tạo nâng lên 3, mỗi tầng +10%. Sinh lực tạm thời của Định Nghĩa Tồn Tại nâng lên trị điều chỉnh Mị lực × 8.\",\"3\":\"Có thể tuyên ngôn toàn bộ ba pháp tắc. Cộng Hưởng Nguyên Chất gắn thêm [Thiêu Đốt] và giúp loại sát thương đó của bạn mỗi lần đánh trúng hồi 1 tầng Nguyên chất (mỗi lượt 1 lần). Giới hạn Nạp Sáng Tạo là 4, mỗi tầng +10%. Sinh lực tạm thời của Định Nghĩa Tồn Tại = trị điều chỉnh Mị lực × 10, đồng thời vật triệu hồi mỗi lượt có thể thực hiện thêm một phản ứng.\"}}],\"觉醒二\":[{\"名称\":\"Siêu Nghiệm Nghịch Lý · Ghi Đè Quy Tắc\",\"类型\":\"Chủ động\",\"阶位\":\"Thức tỉnh II\",\"描述\":\"Vượt lên trên logic khái niệm, hư không sáng tạo hoặc hủy diệt chính khái niệm đó. Người sở hữu năng lực có thể bắn ra 'ngọn lửa thiêu rụi logic', tạo ra 'phân thân vừa tồn tại vừa không tồn tại', đồng thời miễn dịch mọi xóa sổ khái niệm hay viết lại nhân quả.\",\"特殊效果\":{\"1\":\"Phát động đòn tấn công nghịch lý lên một mục tiêu trong 60 yard, gây sát thương. Mục tiêu nhận [Sụp Đổ Logic] 1 lượt: mọi lần tung d20 đều chịu bất lợi và không thể dùng Kháng Huyền Thoại. Bạn nhận [Tồn Tại Siêu Nghiệm] 1 phút: miễn dịch xóa sổ khái niệm, viết lại nhân quả và hiệu ứng ngưng đọng thời gian. Bạn tạo ra một Phân Thân Nghịch Lý (tập trung, 1 phút); phân thân được tính là [Tàng Hình] vĩnh viễn và không thể bị bất kỳ năng lực nào phát hiện hay chỉ định, nhưng mỗi lượt có thể tấn công một lần.\",\"2\":\"Phạm vi tấn công nghịch lý 120 yard, [Sụp Đổ Logic] duy trì 2 lượt; trong thời gian [Tồn Tại Siêu Nghiệm] mọi đòn tấn công của bạn bỏ qua AC cộng thêm; Phân Thân Nghịch Lý mỗi lượt có thể tấn công hai lần, và đòn tấn công của phân thân có thể kích hoạt các hiệu ứng như [Dấu Ấn Dòng Năng Lượng] của bạn.\"}}],\"觉醒三\":[{\"名称\":\"Vạn Tượng Nguyên Thủy · Vô Cực Nguyên Nguồn\",\"类型\":\"Chủ động\",\"阶位\":\"Thức tỉnh III\",\"描述\":\"Người sở hữu năng lực trở thành cội nguồn và điểm kết thúc duy nhất của hệ thống siêu năng lực đó trong đa vũ trụ, chỉ một ý niệm là có thể viết lại toàn bộ pháp tắc của cả chiến trường. Dưới hình thái này mọi hành động đều có quyền ưu tiên tuyệt đối, kẻ địch không thể thực hiện bất kỳ kiểm định đối kháng nào.\",\"特殊效果\":{\"1\":\"Duy trì 1 phút, bạn miễn dịch mọi sát thương và trạng thái bất lợi; toàn bộ hành động tấn công của bạn tự động trúng và chắc chắn gây chí mạng; kẻ địch không thể thực hiện bất kỳ kiểm định miễn nhiễm, Kháng Huyền Thoại hay phản ứng nào; bạn có thể tự do viết lại địa hình chiến trường, quy tắc vật lý và định nghĩa khái niệm (hiệu quả cụ thể do DM phán quyết). Năng lực này chỉ có thể dùng một lần mỗi nghỉ dài.\"}}]}}",
+        "bonusRP": 10,
+        "bonusAttributePoints": 2
+      }
+    }
+  }
+}

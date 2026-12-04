@@ -9,7 +9,7 @@
     "updatedAt": 1773976378909,
     "data": {
       "name": "Atum",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 3000,
       "race": "__custom__",
       "identity": "Danh môn vọng tộc",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo nổi trung tâm · hẻm sau thành bang Bạch Thạch",
       "class": "Duelist",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Duelist",
       "customClassStyle": "Tạo một cây kỹ năng chỉ giới hạn trong Yu-Gi-Oh! Duel Monsters.\nCố gắng tăng tối đa tính biến hóa, số lượng thẻ quái thú, thẻ ma pháp, thẻ bẫy, v.v.\nĐừng chỉ định thẻ cụ thể cho thẻ ma pháp / thẻ quái thú / thẻ bẫy; hãy ghi là rút ngẫu nhiên, mỗi lần đều không xác định.\nHiệu quả nhất định phải đa dạng hóa và có tính ngẫu nhiên cao!!\n**Hiệu quả đặc biệt càng cao cấp thì càng dài và có tính cộng dồn; hiệu quả cấp thấp không được biến mất ở cấp cao.**",
       "customClassWeapon": "Đĩa quyết đấu",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Ma pháp sân: Trận quyết đấu bắt đầu",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Triển khai kết giới quyết đấu. Thiết lập biến thẻ bài cốt lõi: khi chiến đấu bắt đầu nhận tay bài ban đầu, mỗi đầu vòng tự động rút bài; tay bài dùng để phát động các kỹ năng khác. Cho phép thực hiện 【hiến tế vật tế】 và 【dung hợp】 với quái thú cấp thấp.",
             "特殊效果": {
               "1": "Chủ động mở kết giới, kéo dài suốt trận chiến. Ban đầu nhận 6 lá trên tay, giới hạn tay bài 6 lá; mỗi đầu vòng rút 2 lá; vật triệu hồi của bạn nhận +1 lợi thế khi kiểm định tấn công.",
@@ -55,11 +55,11 @@
               "14": "Chủ động mở kết giới, kéo dài suốt trận chiến. Ban đầu nhận 6 lá trên tay, giới hạn tay bài 8 lá; mỗi đầu vòng rút 3 lá; công kích và DC miễn trừ sát thương của vật triệu hồi +2; khi hiến tế quái thú, hồi phục 10% giới hạn sinh mệnh; xác suất kích hoạt thẻ bẫy bạn đặt ra nhận lợi thế nếu cần kiểm định.",
               "15": "Chủ động mở kết giới, kéo dài suốt trận chiến. Ban đầu nhận 6 lá trên tay, giới hạn tay bài 8 lá; mỗi đầu vòng rút 3 lá; công kích và DC miễn trừ sát thương của vật triệu hồi +2; khi hiến tế quái thú, hồi phục 10% giới hạn sinh mệnh; xác suất kích hoạt thẻ bẫy bạn đặt ra nhận lợi thế nếu cần kiểm định."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Triệu hồi thường: quái thú cấp thấp",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Tiêu hao 1 lá trên tay để ngẫu nhiên triệu hồi 1 quái thú cấp thấp có đặc tính riêng. Bể đặc tính gồm: 1 lửa - công kích kèm bỏng; 2 nước - giảm Nhanh nhẹn mục tiêu; 3 gió - đánh lui 1 ô; 4 đất - bản thân AC+2; 5 ánh sáng - công kích gây mù; 6 bóng tối - công kích gây sợ hãi; 7 chiến sĩ - kiểm định trúng đích +2; 8 thú - di chuyển +2 ô; 9 máy móc - miễn dịch khống chế tâm trí; 10 ác ma - công kích hút máu; 11 thiên sứ - hồi sinh mệnh mỗi vòng; 12 rồng - chém lan cận chiến; 13 bất tử - hồi đầy máu 1 lần khi bị giết; 14 pháp sư - nhận lợi thế kháng pháp thuật; 15 thủy tộc - tạo địa hình bùn lầy quanh thân; 16 lôi tộc - công kích có xác suất tê liệt; 17 khủng long - miễn trừ Thể chất +2; 18 côn trùng - công kích kèm trúng độc; 19 thực vật - khi bị đánh trói buộc kẻ địch; 20 bò sát - công kích giảm kiểm định Sức mạnh của mục tiêu.",
             "召唤物名称": "Quái thú cấp thấp ngẫu nhiên",
             "特殊效果": {
@@ -79,11 +79,11 @@
               "14": "Tiêu hao 1 lá trên tay, ngẫu nhiên ban một trong các đặc tính nêu trên và khiến hiệu quả đặc tính đó nhân đôi. Vật triệu hồi kế thừa 30% giới hạn sinh mệnh và thuộc tính cơ bản của bạn, tồn tại 5 vòng; khi ra sân, uy hiếp kẻ địch trong phạm vi 2 ô quanh nó; nếu kẻ địch thất bại thì vòng này không thể áp sát quái thú đó.",
               "15": "Tiêu hao 1 lá trên tay, ngẫu nhiên ban một trong các đặc tính nêu trên và khiến hiệu quả đặc tính đó nhân đôi. Vật triệu hồi kế thừa 30% giới hạn sinh mệnh và thuộc tính cơ bản của bạn, tồn tại 5 vòng; khi ra sân, uy hiếp kẻ địch trong phạm vi 2 ô quanh nó; nếu kẻ địch thất bại thì vòng này không thể áp sát quái thú đó."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Úp bài: thẻ bẫy",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tiêu hao 1 lá trên tay, treo lên thanh trạng thái của bạn hoặc đồng minh một trạng thái ẩn kéo dài 5 vòng (bài úp). Khi kẻ địch tấn công mục tiêu hoặc di chuyển vào phạm vi 1 ô quanh mục tiêu, ngẫu nhiên kích hoạt 1 hiệu quả bẫy: 1 phản thần - phản toàn bộ sát thương; 2 kích lưu - đánh phạm vi hệ nước; 3 hố sụp - khiến ngã xuống; 4 hố không đáy - trục xuất 1 vòng; 5 quấy nhiễu - giảm nửa trúng đích; 6 ống ma pháp - vô hiệu công kích rồi chuyển sang kẻ địch khác; 7 vòng phá hoại - tự nổ trừ máu theo tỷ lệ; 8 hòa thuận - miễn sát thương vòng này; 9 đình chiến - cưỡng chế kết thúc lượt; 10 khiên hấp thu - chuyển sát thương thành trị liệu; 11 xác sống - kèm một lần giả chết; 12 uy hiếp - chấn nhiếp khiến địch không thể hành động; 13 phản kích - lần phản kích kế tiếp chắc chắn bạo kích; 14 gọt bài - ngẫu nhiên phong ấn 1 kỹ năng; 15 dây nổ - nổ phạm vi thập tự; 16 thích khách - sinh ảo ảnh sau lưng đâm lén; 17 lưới trọng lực - kẻ có Nhanh nhẹn trên 15 không thể di chuyển; 18 tĩnh điện - tê liệt; 19 địa lôi - nổ hủy 1 ô địa hình; 20 tuyên cáo thần thánh - tuyệt đối vô hiệu kỹ năng lần này.",
             "特殊效果": {
               "1": "Tiêu hao 1 lá trên tay, mục tiêu nhận trạng thái bài úp 5 vòng; khi kích hoạt, ngẫu nhiên sinh ra 1 hiệu quả bẫy.",
@@ -102,22 +102,22 @@
               "14": "Tiêu hao 1 lá trên tay, mục tiêu nhận trạng thái bài úp 5 vòng; khi kích hoạt, tự chọn 1 trong 2 bẫy ngẫu nhiên để phát động. Khi bẫy kích hoạt, sát thương cuối cùng của mục tiêu +25%, toàn bộ đồng minh nhận AC+2 trong một vòng, đồng thời rút 1 lá khi kích hoạt.",
               "15": "Tiêu hao 1 lá trên tay, mục tiêu nhận trạng thái bài úp 5 vòng; khi kích hoạt, tự chọn 1 trong 3 bẫy ngẫu nhiên để phát động. Khi bẫy kích hoạt, sát thương cuối cùng của mục tiêu +30%, đồng thời khiến mọi kiểm định thuộc tính của kẻ địch kích hoạt bẫy này -2 trong 1 vòng."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Thần chi rút bài",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Mỗi khi rơi vào tuyệt cảnh, đánh thức mối ràng buộc với bộ bài và tiến hành một lần rút bài không bị giới hạn bởi luật lệ. Không thể nâng cấp.",
             "特殊效果": {
               "1": "Mỗi trận chiến giới hạn 1 lần: lập tức bổ sung tay bài đến giới hạn, đồng thời kỹ năng tiêu hao tay bài tiếp theo trong vòng này không tiêu hao tay bài; mọi kiểm định trị số do kỹ năng đó áp đặt tự động xem như đại thành công."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Phát động: thẻ ma pháp",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tiêu hao 1 lá trên tay để lập tức phát động ma pháp, tạo ra một trong 20 hiệu quả ngẫu nhiên: 1 sét đánh - sét phạm vi lớn; 2 lốc xoáy - phá địa hình và trận địa địch; 3 khổng lồ hóa - Thể chất đồng minh +4; 4 suy yếu - toàn thuộc tính địch -2; 5 trị liệu - hồi máu nhóm; 6 hồi sinh - kéo người cận tử dậy; 7 tham lam - rút thêm 2 lá; 8 hồi sinh tử giả - hồi sinh quái thú vừa chết gần nhất; 9 hố đen - hút toàn sân về trung tâm; 10 phong ấn ánh sáng - cố định toàn bộ quân địch 1 vòng; 11 tẩy não - mê hoặc đơn thể; 12 dung hợp - lập tức nhận buff dung hợp; 13 nứt đất - giết ngay 1 mục tiêu thấp máu; 14 đột kích - toàn đội tốc độ di chuyển +2; 15 cố thủ - toàn đội AC+3; 16 độc dược - kịch độc đơn thể; 17 cầu lửa - sát thương nuke đơn thể; 18 đóng băng - giảm tốc phạm vi lớn; 19 cuồng bạo - sát thương đơn thể x2 nhưng sát thương nhận vào cũng x2; 20 nhảy thời-không - lập tức nhận 1 hành động bổ sung.",
             "特殊效果": {
               "1": "Tiêu hao 1 lá trên tay, ngẫu nhiên phát động 1 hiệu quả ma pháp.",
@@ -136,11 +136,11 @@
               "14": "Tiêu hao 1 lá trên tay, hiển thị 3 loại ma pháp ngẫu nhiên để tự chọn 1 loại phát động; DC miễn trừ ma pháp +4, sau khi phát động có 40% xác suất trả lại lá bài đã tiêu hao, thời lượng mọi tăng ích +1 vòng.",
               "15": "Tiêu hao 1 lá trên tay, hiển thị 3 loại ma pháp ngẫu nhiên để tự chọn 1 loại phát động; chắc chắn kèm thêm một lần [ràng buộc định mệnh]: nếu trong vòng này bạn còn phát động hiệu quả bẫy hoặc quái thú, toàn bộ đồng minh nhận sát thương cuối cùng +15% kéo dài 2 vòng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Triệu hồi thượng cấp: quái thú chủ bài",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Giải phóng hai quái thú cấp thấp trên sân làm vật tế, kêu gọi quái thú chủ bài vượt cấp giáng lâm. Ngẫu nhiên triệu hồi: 1 Dark Magician - ban lợi thế miễn trừ pháp thuật cho toàn bộ đồng minh; 2 Blue-Eyes White Dragon - khi ra sân chấn nhiếp toàn bộ kẻ địch và kèm luồng phun hủy diệt; 3 Red-Eyes Black Dragon - công kích kèm lửa lan phạm vi lớn. Chỉ số của quái thú cấp sao cao cực kỳ mạnh, là lõi để xây dựng ưu thế tuyệt đối.",
             "召唤物名称": "Quái thú chủ bài ngẫu nhiên",
             "特殊效果": {
@@ -160,13 +160,13 @@
               "14": "Chỉ định triệu hồi quái thú chủ bài. Quái thú kế thừa 70% giới hạn sinh mệnh, kéo dài 6 vòng, sát thương cuối cùng +35%, miễn dịch khống chế, công kích có lợi thế, khi ra sân nhận thêm di chuyển, cuối vòng hồi 10% sinh mệnh, đồng thời công kích thường kèm hiệu quả bỏ qua giáp.",
               "15": "Chỉ định triệu hồi quái thú chủ bài. Quái thú kế thừa 80% giới hạn sinh mệnh và chỉ biến mất khi trận chiến kết thúc; sát thương cuối cùng +40%, miễn dịch mọi trạng thái dị thường, kiểm định tấn công có lợi thế kép, tự mang hồi phục 10% sinh mệnh mỗi vòng và hiệu quả bỏ qua giáp, đồng thời khi bị phá hủy sẽ trả lại 1 lá trên tay và 1 quái thú cấp thấp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Triệu hồi dung hợp: quái thú Extra Deck",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Đánh ra thẻ ma pháp dung hợp, hiến tế hai quái thú trên sân để triệu hồi quái thú dung hợp tồn tại trong Extra Deck. Quái thú dung hợp có hai đặc tính và sức đánh hủy diệt.",
             "召唤物名称": "Quái thú dung hợp ngẫu nhiên",
             "特殊效果": {
@@ -181,11 +181,11 @@
               "9": "Triệu hồi quái thú dung hợp, tồn tại 5 vòng; khi gây sát thương lên kẻ địch có sinh mệnh dưới 50%, nhận lợi thế kiểm định.",
               "10": "Nếu có quái thú thượng cấp tham gia dung hợp, triệu hồi 【quái thú siêu dung hợp】, miễn dịch một đòn chí tử, sát thương cuối cùng +35%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Ma pháp tốc công: Berserker Soul",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phát động ma pháp tốc công liên kích cực kỳ cuồng bạo. Không ngừng rút bài từ bộ bài; chỉ cần rút trúng thẻ quái thú là thêm một lần công kích, nối tiếp khống chế từ thẻ ma pháp để đánh ra bộc phát kết liễu.",
             "特殊效果": {
               "1": "Tuyên bố phát động và tiêu hao 1 lá trên tay, gây 1 lần chém cơ bản lên mục tiêu; sau đó thực hiện 1 lần gieo xúc xắc với tỷ lệ thành công 50%, nếu thành công thì thêm 1 nhát chém có sát thương bằng 50%.",
@@ -199,11 +199,11 @@
               "9": "Sát thương cuối cùng của đòn đầu +25%; liên tục gieo xúc xắc phán định với tỷ lệ thành công 70%, tối đa thêm 4 nhát chém; mỗi nhát thêm có sát thương cuối cùng +15%.",
               "10": "Sát thương cuối cùng của đòn đầu +25%; liên tục gieo xúc xắc phán định với tỷ lệ thành công 75%. Chỉ cần gieo thành công thì tiếp tục thêm đòn, giới hạn cứng 5 lần; mỗi lần thêm đòn, bạn hồi phục 2% giới hạn sinh mệnh."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Triệu hồi nghi thức: hỗn mang giáng lâm",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Phát động ma pháp nghi thức, tiêu hao 2 lá trên tay và giải phóng một quái thú bất kỳ trên sân để triệu hồi quái thú nghi thức cai quản ánh sáng và bóng tối. Nó vừa có độ cơ động cao, vừa có năng lực phá bỏ mọi trạng thái mạnh.",
             "召唤物名称": "Quái thú nghi thức hỗn mang",
             "特殊效果": {
@@ -218,13 +218,13 @@
               "9": "Triệu hồi quái thú nghi thức, tồn tại 5 vòng; mỗi lần quái thú công kích tước đoạt 1 tăng ích, sát thương cuối cùng +30%.",
               "10": "Triệu hồi 【quái thú hỗn mang hoàn chỉnh】, tồn tại 5 vòng; khi ra sân không chỉ xua tan dị thường của đồng minh, mà còn chuyển mọi tăng ích của phe địch thành giảm ích, sát thương cuối cùng +35%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Triệu hồi Xyz: sức mạnh hy vọng",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "【Chồng】 hai quái thú cấp thấp cùng cấp để xây dựng mạng Xyz, triệu hồi quái thú Xyz sở hữu 【nguyên liệu Xyz】. Nguyên liệu có thể bị tháo bỏ để phát động phòng ngự tuyệt đối và quấy nhiễu mạnh.",
             "召唤物名称": "Quái thú Xyz · Utopia",
             "特殊效果": {
@@ -236,11 +236,11 @@
               "6": "Triệu hồi Utopia, tự mang 3 nguyên liệu Xyz, kéo dài 4 vòng. Sau khi tiêu hao nguyên liệu để vô hiệu công kích, lần công kích tiếp theo của Utopia chắc chắn trúng đích và sát thương cuối cùng +15%.",
               "7": "Triệu hồi Utopia, tự mang 3 nguyên liệu Xyz, kéo dài 5 vòng. Mỗi khi tiêu hao 1 nguyên liệu, có thể chuyển công kích bị vô hiệu thành hấp thu cùng lượng trị liệu."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Bẫy phát động: Phản lực gương thần thánh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Khi phe địch phát động công kích mạnh, cưỡng ép lật bài úp để phản kích. Vô hiệu và phản lại công kích lần này, đồng thời phóng thích sức phá hủy phạm vi hình thành từ phản xạ ánh sáng lên toàn bộ phe địch.",
             "特殊效果": {
               "1": "Tiêu hao 2 lá trên tay, phát động như một phản ứng. Triệt tiêu một lần công kích trong phạm vi, đồng thời gây một lần phản kích ma pháp thuộc tính ánh sáng lên người thi pháp và kẻ địch trong khu vực hình quạt phía trước.",
@@ -251,11 +251,11 @@
               "6": "Tiêu hao 2 lá trên tay, phát động như một phản ứng. Triệt tiêu công kích và phản kích; kẻ địch bị phản kích có kiểm định Nhanh nhẹn -2, sát thương cuối cùng của lần phản kích này +25%, đánh lui mọi mục tiêu trúng đòn 1 ô và khiến chúng rơi vào trạng thái [dễ tổn thương] 1 vòng.",
               "7": "Tiêu hao 2 lá trên tay, phát động như một phản ứng. Không chỉ triệt tiêu công kích và phản kích, còn cộng dồn 50% sát thương cơ bản của kỹ năng bị triệt tiêu vào lần phản kích hình quạt này; sát thương cuối cùng +30%, đồng thời cưỡng chế đánh ngã mọi mục tiêu lính thường trúng đòn."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Tấn công trực tiếp: Hắc Ma Đạo",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Điều động sức mạnh ma pháp cộng hưởng với vật triệu hồi trên sân, dồn làn sóng ma pháp hắc ám cực hạn oanh kích thẳng vào trận địa địch. Nếu trên sân có quái thú tộc pháp sư, uy lực sẽ biến chất.",
             "特殊效果": {
               "1": "Tiêu hao 2 lá trên tay, gây một lần sát thương bộc phát ma pháp hắc ám lên mọi kẻ địch trong khu vực chỉ định; nếu trên sân có quái thú tộc pháp sư của bạn, sát thương cuối cùng của lần này +15%.",
@@ -266,13 +266,13 @@
               "6": "Tiêu hao 2 lá trên tay, gây sát thương phạm vi; bất kể có quái thú tộc pháp sư hay không, sát thương cuối cùng cơ bản +20%; nếu có tộc pháp sư thì cộng thêm +20%, tổng cộng +40%, đồng thời miễn trừ Cảm nhận của phe địch -2, kèm [mù] và cấm phản ứng.",
               "7": "Tiêu hao 2 lá trên tay, phóng dòng lũ hắc ám xuyên thẳng toàn sân. Gây sát thương phạm vi với sát thương cuối cùng +50%, cưỡng chế khiến kẻ địch trong khu vực [đánh ngã], đồng thời cưỡng chế giải trừ mọi trạng thái ma pháp tăng ích; nếu Dark Magician của bạn đang ở trên sân, kỹ năng này không tiêu hao lượt hành động thường quy của bạn trong vòng này."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Thẻ ma pháp: Hồi sinh người chết",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Vượt qua ranh giới sinh tử, hồi sinh đơn vị mạnh nhất đã tử trận trong trận chiến này, bất kể địch hay ta, và cưỡng chế đơn vị đó chiến đấu cho bạn. Đây là ma thuật tối hậu thay đổi cục diện.",
             "特殊效果": {
               "1": "Tiêu hao 3 lá trên tay, chỉ định hồi sinh một đơn vị đã tử trận trong trận chiến này, giữ lại 50% giới hạn sinh mệnh, chiến đấu cho bạn 3 vòng.",
@@ -281,11 +281,11 @@
               "4": "Tiêu hao 3 lá trên tay, đơn vị hồi sinh giữ lại 80% giới hạn sinh mệnh, chiến đấu cho bạn 4 vòng; sát thương cuối cùng của đơn vị hồi sinh +20%, đồng thời ngay khoảnh khắc quay lại chiến trường lập tức nhận thêm một cơ hội hành động hoàn chỉnh.",
               "5": "Tiêu hao 3 lá trên tay, hồi sinh hoàn mỹ đơn vị đó với 100% sinh mệnh, và không tự động biến mất cho tới khi trận chiến này kết thúc. Sau khi hồi sinh, đơn vị đó nhận toàn thuộc tính kiểm định +2, đồng thời tuyệt đối miễn dịch mọi hiệu quả khống chế tâm trí và phản bội."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Ma pháp vĩnh tục: Kiếm phong ấn ánh sáng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Ba thanh kiếm ánh sáng khổng lồ rơi từ trời xuống, cưỡng chế phong tỏa hành động và công kích của kẻ địch. Đây là ma pháp khống chế toàn màn cấp cao nhất, giành khoảng trống tuyệt đối cho áo nghĩa và trải sân tiếp theo.",
             "特殊效果": {
               "1": "Tiêu hao 3 lá trên tay, triệu hồi ba thanh kiếm ánh sáng. Toàn bộ phe địch thực hiện miễn trừ kép Thể chất và Ý chí; nếu bất kỳ một mục nào thất bại thì rơi vào [bất động] kéo dài 1 vòng.",
@@ -294,11 +294,11 @@
               "4": "Tiêu hao 3 lá trên tay, triệu hồi ba thanh kiếm ánh sáng. Toàn bộ phe địch thực hiện miễn trừ với DC miễn trừ +2; nếu thất bại thì [bất động] kéo dài 2 vòng. Kẻ địch đang bất động chịu sát thương cuối cùng +20% khi bị vật triệu hồi phe ta công kích.",
               "5": "Tiêu hao 3 lá trên tay, triệu hồi ba thanh kiếm ánh sáng. Toàn bộ phe địch chịu DC miễn trừ +3; nếu thất bại thì [bất động] kéo dài tới 3 vòng. Trong thời gian Kiếm phong ấn ánh sáng tồn tại, mỗi lần rút bài bạn rút thêm 1 lá, đồng thời kẻ địch đang bất động khi chịu bất kỳ sát thương nào đều không thể kích hoạt kỹ năng phản ứng tự có hoặc nội tại phản thương."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Triệu hồi đồng bộ: Stardust Dragon",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Đưa hai quái thú trên sân vào mộ làm giá, kêu gọi quái thú đồng bộ hóa thành con đường ánh sao giáng lâm. Nó có kháng tính tuyệt đối bảo vệ toàn sân khỏi hiệu quả phá hủy và năng lực lóe sáng đảo ngược chiến cuộc.",
             "召唤物名称": "Quái thú đồng bộ · Stardust Dragon",
             "特殊效果": {
@@ -308,14 +308,14 @@
               "4": "Tiêu hao 2 lá trên tay và 2 quái thú, triệu hồi Stardust Dragon, kéo dài 5 vòng. Có thể chủ động giải phóng để vô hiệu hóa kỹ năng phá hủy rồi hồi sinh vào cuối vòng. Khi Stardust Dragon ở trên sân, toàn bộ phe ta nhận +2 lợi thế cho mọi phán định miễn trừ, đồng thời sát thương cuối cùng của công kích cơ bản từ Stardust Dragon +15%.",
               "5": "Tiêu hao 2 lá trên tay và 2 quái thú, triệu hồi Stardust Dragon, kéo dài đến khi trận chiến kết thúc. Có thể chủ động giải phóng để vô hiệu hóa bất kỳ kỹ năng phá hủy nào rồi hồi sinh vào cuối vòng. Khi Stardust Dragon ở trên sân, toàn bộ phe ta nhận phán định miễn trừ +3 và AC+1, công kích của Stardust Dragon có sát thương cuối cùng +30%, đồng thời mỗi lần hồi sinh sẽ phóng thích [âm tốc sao băng], gây sát thương truy kích pháp thuật cực tốc lên toàn bộ kẻ địch dựa theo thuộc tính công kích của Stardust Dragon."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Huyễn thần giáng lâm: Tam Huyễn Thần",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Phóng thích sức mạnh của thẻ thần, ngẫu nhiên triệu hồi một trong Tam Huyễn Thần: Slifer the Sky Dragon, Obelisk the Tormentor, hoặc The Winged Dragon of Ra. Huyễn thần sở hữu sức mạnh thần thoại có thể viết lại pháp tắc thế giới, miễn dịch mọi khống chế và sát thương không thuộc cấp thần thoại.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trận chiến này triệu hồi một trụ huyễn thần tồn tại vĩnh tục. 【Slifer the Sky Dragon】: mỗi khi bạn có 1 tầng tay bài, Slifer và toàn bộ đồng minh nhận sát thương cuối cùng +10% và toàn bộ kiểm định +1; công kích kèm [triệu lôi đạn], cưỡng chế giảm lực công kích của phe địch. 【Obelisk the Tormentor】: có thể hiến tế hai vật triệu hồi đồng minh để phát động [thần quyền nghiền nát], gây sát thương chuẩn hủy diệt bỏ qua phòng ngự và miễn trừ Thể chất lên toàn bộ phe địch, tuyệt đối đánh ngã và làm choáng 2 vòng. 【The Winged Dragon of Ra】: có thể trả sinh mệnh xuống còn 1 điểm để chuyển hóa lượng tương ứng thành sát thương chuẩn toàn màn; hoặc hiến tế vật triệu hồi khác để cộng dồn giới hạn và tiến vào [hình thái thần bất tử điểu], miễn dịch tất cả và ban hiệu quả thiêu đốt mặt trời không thể thanh tẩy.",
@@ -327,8 +327,8 @@
         "觉醒二": [
           {
             "名称": "Trò chơi bóng tối: chế tài của Bảo vật Ngàn Năm",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Kéo toàn bộ chiến trường vào trò chơi bóng tối do Bảo vật Ngàn Năm chi phối; kẻ thua sẽ chịu trừng phạt linh hồn. Kỹ năng này cưỡng chế thay đổi logic tầng đáy của chiến đấu, cung cấp chỗ dựa pháp tắc ở chiều cao nhất cho bộ bài của bạn.",
             "特殊效果": {
               "1": "Chủ động triển khai lĩnh vực pháp tắc bóng tối, bao phủ toàn sân. Khi mọi đơn vị phe địch chịu sát thương từ bất kỳ nguồn nào, chúng phải chịu thêm sát thương chuẩn linh hồn bằng giá trị tội lỗi của bản thân, dựa trên cấp độ/bậc vị. Trong lĩnh vực này, phe địch không thể dùng bất kỳ thủ đoạn hồi sinh, giả chết hoặc chuyển dịch không gian nào. Khi sinh mệnh của bạn thấp hơn 30%, “Thần chi rút bài” của bạn được đặt lại và chuyển thành có thể kích hoạt mỗi vòng; toàn bộ thẻ ma pháp và bẫy bạn phóng thích có “quyền phát động tuyệt đối”, không thể bị bất kỳ phản chế pháp thuật hoặc nội tại thần tính nào vô hiệu hóa.",
@@ -339,8 +339,8 @@
         "觉醒三": [
           {
             "名称": "Giải trừ phong ấn: Exodia",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "Tuyên cáo thắng lợi tuyệt đối vượt lên trên luật lệ. Khi bạn gom đủ năm bộ phận của Dark Magician tối thượng, mọi quy tắc chiến đấu và kháng cự đều mất ý nghĩa, cưỡng chế xóa bỏ sự tồn tại của kẻ địch.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trận chiến này tiến vào giai đoạn [rút bài định mệnh]. Mỗi lần bạn dùng bất kỳ kỹ năng nào hoặc khi bắt đầu vòng, hệ thống sẽ âm thầm rút một lần kiểm định “bộ phận”. Khi bạn hoàn thành thành công kiểm định thu thập 5 bộ phận khác nhau, dù phe địch đang ở hình thái nào, còn bao nhiêu sinh mệnh, có thần tính hay miễn dịch khái niệm hay không, lập tức kích hoạt hủy diệt cấp CG: triệu hồi hình thái hoàn chỉnh của Exodia và phát động 【Lửa Địa Ngục Thịnh Nộ】. Trận chiến này cưỡng chế phán định bạn chiến thắng, đồng thời mọi đơn vị phe địch tham chiến hóa thành tro bụi và không thể hồi sinh."

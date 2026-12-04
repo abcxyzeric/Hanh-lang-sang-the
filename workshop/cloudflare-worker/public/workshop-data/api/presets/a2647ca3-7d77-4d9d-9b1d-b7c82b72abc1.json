@@ -3,8 +3,8 @@
   "preset": {
     "id": "a2647ca3-7d77-4d9d-9b1d-b7c82b72abc1",
     "ownerId": "1397568338246373426",
-    "ownerName": "Haijiu「GlodRush」",
-    "author": "Haijiu「GlodRush」",
+    "ownerName": "灰鸠「GlodRush」",
+    "author": "灰鸠「GlodRush」",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1397568338246373426/93369d8dc535e0651a7e3dab1ef4e964.png?size=128",
     "name": "Magatsukami",
     "title": "Magatsukami",
@@ -16,13 +16,13 @@
       "Đồng nhân",
       "Noragami"
     ],
-    "likes": 8,
+    "likes": 15,
     "liked": false,
-    "downloads": 103,
+    "downloads": 241,
     "status": "published",
     "createdAt": "2026-03-17 06:00:13",
-    "updatedAt": "2026-05-20 18:27:02",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 23:44:41",
+    "lastLikedAt": "2026-10-23 03:36:35",
     "presetData": {
       "name": "Yato",
       "class": "Magatsukami",
@@ -33,6 +33,8 @@
       "backstory": "Vị thần vô danh trong thời Chiến Quốc loạn lạc, không có đền thờ, không có tín đồ, duy trì tồn tại bằng cách tiếp nhận nguyện vọng của con người. Cầm thần khí \"Hiiro\", chiến đấu bằng thao túng dòng nước và kiếm thuật tốc độ cao, sở hữu sức mạnh \"Cắt Duyên\" chém đứt nhân duyên. Nhưng thứ tới thế giới này chỉ là một lát cắt ngắn trong tháng năm dài đằng đẵng của hắn, một hình chiếu mảnh ký ức thời Chiến Quốc, còn xa mới là bản thân hắn. Vì vậy, khác với bản thể nhẹ dạ bông đùa, đoạn ký ức được thực thể hóa này trầm mặc ít lời, mặc trang phục lãng nhân thời cũ.",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/a2647ca3-7d77-4d9d-9b1d-b7c82b72abc1/file"
+    "downloadUrl": "/api/presets/a2647ca3-7d77-4d9d-9b1d-b7c82b72abc1/file",
+    "lastDownloadedAt": "2026-11-18 17:17:59",
+    "activityAt": "2026-11-18 17:17:59"
   }
 }

@@ -1,0 +1,730 @@
+{
+  "exportedAt": "2026-07-12T13:34:32.026Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1783863269983",
+    "name": "Uchiha",
+    "timestamp": 1783863269983,
+    "createdAt": 1783863269983,
+    "updatedAt": 1783863269983,
+    "data": {
+      "name": "Uchiha",
+      "gender": "男性",
+      "age": 18,
+      "race": "__custom__",
+      "identity": "__custom__",
+      "avatar": "",
+      "attributes": {
+        "strength": 10,
+        "dexterity": 13,
+        "constitution": 13,
+        "intelligence": 13,
+        "wisdom": 11,
+        "charisma": 15
+      },
+      "backstory": "",
+      "selectedLevelMode": "custom",
+      "selectedCustomLevel": 1,
+      "selectedSpawnPoint": "Tầng dưới chợ vách cảng Hoàn Uyên · bờ biển ngoại vi",
+      "selectedAmberSpawn": null,
+      "selectedJiuzhouSpawn": null,
+      "selectedDragonSpawn": null,
+      "selectedJiuzhouSect": "",
+      "class": "Ninja",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Ninja",
+      "customClassStyle": "Ninja gia tộc Uchiha tinh thông Hỏa Độn và tấn công ảo thuật, có thể vận dụng Sharingan",
+      "customClassWeapon": "Nhẫn Đao/Chakra",
+      "customClassCombatStyle": "Dạng hỗn hợp",
+      "skillTree": {
+        "基础": [
+          {
+            "名称": "Hỏa Độn · Hào Hỏa Cầu Chi Thuật",
+            "类型": "主动",
+            "描述": "Tụ lượng lớn Chakra nơi cổ họng rồi tức thời phun ra, tạo thành quả cầu lửa khổng lồ thiêu rụi kẻ địch ở khu vực phía trước.",
+            "特殊效果": {
+              "1": "Gây sát thương lửa lên kẻ địch trên đường thẳng 10 thước phía trước, sau khi trúng gắn trạng thái [Thiêu đốt] trong 1 lượt.",
+              "2": "Gây sát thương lửa lên kẻ địch trên đường thẳng 15 thước phía trước, sau khi trúng gắn trạng thái [Thiêu đốt] trong 1 lượt.",
+              "3": "Gây sát thương lửa lên kẻ địch trên đường thẳng 15 thước phía trước, gắn trạng thái [Thiêu đốt] trong 1 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +2%.",
+              "4": "Gây sát thương lửa lên kẻ địch trên đường thẳng 15 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +2%.",
+              "5": "Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +2%.",
+              "6": "Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +4%.",
+              "7": "Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt, kiểm định đánh trúng đối với mục tiêu đã có [Thiêu đốt] nhận lợi thế.",
+              "8": "Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, kiểm định đánh trúng đối với mục tiêu đã có [Thiêu đốt] nhận lợi thế và sát thương cuối cùng +4%.",
+              "9": "Gây sát thương lửa lên kẻ địch trên đường thẳng 25 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, kiểm định đánh trúng đối với mục tiêu đã có [Thiêu đốt] nhận lợi thế và sát thương cuối cùng +4%.",
+              "10": "Gây sát thương lửa lên kẻ địch trên đường thẳng 25 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +6%.",
+              "11": "Gây sát thương lửa lên kẻ địch trên đường thẳng 25 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +8%.",
+              "12": "Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +8%.",
+              "13": "Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +10%.",
+              "14": "Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 4 lượt, có lợi thế đánh trúng và sát thương cuối cùng +10%.",
+              "15": "Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 4 lượt, có lợi thế đánh trúng và sát thương cuối cùng +12%."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Ảo Thuật · Sharingan",
+            "类型": "主动",
+            "描述": "Phát động đòn tấn công ảo thuật ngay khoảnh khắc giao mắt với mục tiêu, gây tổn thương tinh thần và khiến nó rơi vào rối loạn giác quan ngắn ngủi.",
+            "特殊效果": {
+              "1": "Nhìn chăm chú toàn bộ trong 15 thước, mục tiêu phải thực hiện miễn nhiễm Cảm nhận, thất bại toàn bộ kiểm định -1 trong 1 lượt.",
+              "2": "Nhìn chăm chú toàn bộ trong 20 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -1 trong 1 lượt.",
+              "3": "Nhìn chăm chú toàn bộ trong 20 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -1 trong 2 lượt.",
+              "4": "Nhìn chăm chú toàn bộ trong 20 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 2 lượt.",
+              "5": "Nhìn chăm chú toàn bộ trong 25 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 2 lượt.",
+              "6": "Nhìn chăm chú toàn bộ trong 25 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 2 lượt, trong thời gian đó tốc độ di chuyển -5 thước.",
+              "7": "Nhìn chăm chú toàn bộ trong 25 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 3 lượt, trong thời gian đó tốc độ di chuyển -5 thước.",
+              "8": "Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 3 lượt, trong thời gian đó tốc độ di chuyển -5 thước.",
+              "9": "Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -3 trong 3 lượt, trong thời gian đó tốc độ di chuyển -5 thước.",
+              "10": "Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -3 trong 3 lượt, trong thời gian đó tốc độ di chuyển -10 thước.",
+              "11": "Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -3 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước.",
+              "12": "Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -4 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước.",
+              "13": "Nhìn chăm chú toàn bộ trong 35 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -4 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước.",
+              "14": "Nhìn chăm chú toàn bộ trong 35 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -4 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước và khiến nó không thể thực hiện hành động phản ứng.",
+              "15": "Nhìn chăm chú toàn bộ trong 35 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -5 trong 5 lượt, trong thời gian đó tốc độ di chuyển -10 thước và khiến nó không thể thực hiện hành động phản ứng."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Sharingan 1 Tomoe",
+            "类型": "特殊",
+            "描述": "Bước đầu thức tỉnh đồng lực Uchiha, nhận thị lực động siêu phàm, có thể bắt nhạy động tác khởi thủ trong quỹ đạo tấn công của địch.",
+            "特殊效果": {
+              "1": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 3 lượt; kiểm định Cảm nhận +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +5%.",
+              "2": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 3 lượt; kiểm định Cảm nhận +1, tiên công +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +5%.",
+              "3": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +1, tiên công +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +5%.",
+              "4": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +2, tiên công +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +8%.",
+              "5": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +2, tiên công +1, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +8%.",
+              "6": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +2, tiên công +2, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +8%.",
+              "7": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận +2, tiên công +2, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +10%.",
+              "8": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, tiên công +2, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +10%.",
+              "9": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, tiên công +2, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +10%.",
+              "10": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, tiên công +2, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +12%.",
+              "11": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, tiên công +2, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +12%.",
+              "12": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, tiên công +3, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +12%.",
+              "13": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, tiên công +3, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +15%.",
+              "14": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, tiên công +3, kiểm định đánh trúng +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +15%.",
+              "15": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, tiên công +4, kiểm định đánh trúng +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +15%, đồng thời miễn dịch bất lợi tấn công do che khuất tầm nhìn nhẹ."
+            },
+            "阶位": "基础"
+          }
+        ],
+        "转职": [
+          {
+            "名称": "Hỏa Độn · Phượng Tiên Hoa Trảo Hồng",
+            "类型": "主动",
+            "描述": "Liên tục phun ra từ miệng nhiều quả cầu lửa giấu Shuriken bên trong, gây sát thương vật lý hệ lửa, loạt đòn dày đặc đan xen sẽ xé nát phòng ngự của địch.",
+            "特殊效果": {
+              "1": "Phun 2 quả cầu lửa kèm Shuriken vào mục tiêu trong 20 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa thì sát thương cuối cùng của các quả cầu lửa tiếp theo trong kỹ năng này gây lên nó +5% (tối đa +10%).",
+              "2": "Phun 3 quả cầu lửa vào mục tiêu trong 20 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa thì sát thương cuối cùng của các quả cầu lửa tiếp theo trong kỹ năng này gây lên nó +5% (tối đa +15%).",
+              "3": "Phun 3 quả cầu lửa vào mục tiêu trong 20 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +15%), đồng thời khi trúng có xác suất gắn [Thiêu đốt] 1 lượt.",
+              "4": "Phun 4 quả cầu lửa vào mục tiêu trong 25 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +20%), đồng thời khi trúng chắc chắn gắn [Thiêu đốt] 1 lượt.",
+              "5": "Phun 4 quả cầu lửa vào mục tiêu trong 25 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +20%), khi trúng chắc chắn gắn [Thiêu đốt] kéo dài thành 2 lượt.",
+              "6": "Phun 5 quả cầu lửa vào mục tiêu trong 25 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +25%), khi trúng gắn [Thiêu đốt] 2 lượt.",
+              "7": "Phun 5 quả cầu lửa vào mục tiêu trong 30 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +25%), kiểm định đánh trúng đối với mục tiêu đã ở trạng thái [Thiêu đốt] nhận lợi thế.",
+              "8": "Phun 6 quả cầu lửa vào mục tiêu trong 30 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +30%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] nhận lợi thế.",
+              "9": "Phun 6 quả cầu lửa vào mục tiêu trong 30 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 10% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +30%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.",
+              "10": "Phun 7 quả cầu lửa vào mục tiêu trong 35 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 10% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +35%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.",
+              "11": "Phun 7 quả cầu lửa vào mục tiêu trong 35 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 15% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +35%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.",
+              "12": "Phun 8 quả cầu lửa vào mục tiêu trong 35 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 15% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.",
+              "13": "Phun 8 quả cầu lửa vào mục tiêu trong 40 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 20% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.",
+              "14": "Phun 9 quả cầu lửa vào mục tiêu trong 40 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 20% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế, đồng thời mục tiêu bị trúng giảm 5 thước tốc độ di chuyển trong 1 lượt.",
+              "15": "Phun 10 quả cầu lửa vào mục tiêu trong 40 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 25% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (trần cứng +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế, đồng thời mục tiêu bị trúng giảm 10 thước tốc độ di chuyển trong 1 lượt."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Huyết Mạch Uchiha",
+            "类型": "职业特殊",
+            "描述": "Kế thừa huyết mạch thuần chính của gia tộc Uchiha, thức tỉnh cơ chế luân chuyển Chakra độc quyền, gắn kết Hỏa Độn và ảo thuật thành chuỗi liên kết hai chiều chí mạng.",
+            "特殊效果": {
+              "1": "Khi kỹ năng Hỏa Độn đánh trúng, d20 ≥ 10 có thể gắn [Thiêu đốt] cho mục tiêu trong 3 lượt; khi thi triển ảo thuật và kỹ năng hệ Sharingan lên kẻ địch đang ở trạng thái [Thiêu đốt], DC miễn nhiễm liên quan của mục tiêu cưỡng chế +2 và sát thương cuối cùng +15%; khi tấn công mục tiêu đang chịu bất lợi ảo thuật (như giảm kiểm định, tê liệt…), sát thương cuối cùng kỹ năng Hỏa Độn bản thân cộng thêm +15%."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Sharingan 2 Tomoe",
+            "类型": "特殊",
+            "描述": "Sharingan tiến hóa thành 2 Tomoe, không chỉ nhìn thấu động tác chớp nhoáng mà còn giúp cơ thể né tránh tốt hơn các mối đe dọa sắp ập đến.",
+            "特殊效果": {
+              "1": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 3 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, kiểm định đánh trúng +2, AC +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +16%.",
+              "2": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 3 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, kiểm định đánh trúng +2, AC +1, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +16%.",
+              "3": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 4 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, kiểm định đánh trúng +2, AC +1, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +16%.",
+              "4": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 4 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +2, AC +1, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +18%.",
+              "5": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 4 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +2, AC +2, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +18%.",
+              "6": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +2, AC +2, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +18%.",
+              "7": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +3, AC +2, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +20%.",
+              "8": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +20%.",
+              "9": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +20%.",
+              "10": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +22%.",
+              "11": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +3, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +22%.",
+              "12": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +3, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +22%.",
+              "13": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +4, AC +3, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +24%.",
+              "14": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +4, AC +3, tiên công +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +24%.",
+              "15": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +5, kiểm định đánh trúng +4, AC +4, tiên công +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +25%, đồng thời khi đối kháng mọi ảo thuật thị giác miễn nhiễm Cảm nhận cưỡng chế nhận lợi thế."
+            },
+            "阶位": "转职"
+          }
+        ],
+        "进阶": [
+          {
+            "名称": "Ma Huyễn · Kính Thiên Địa Chuyển",
+            "类型": "主动",
+            "描述": "Nhìn thấu đòn tấn công và ảo thuật nhắm vào bản thân rồi cưỡng chế phản chế, hoàn trả nguyên vẹn sát ý và sức mạnh của địch lại cho đối phương.",
+            "特殊效果": {
+              "1": "Dùng hành động phản ứng, nhìn thấu phép thuật đơn thể của địch trong 20 thước lấy bạn làm mục tiêu, d20 ≥ 15 thì triệt tiêu hoàn toàn và bật ngược hiệu ứng đó lại cho người thi triển gốc.",
+              "2": "Phạm vi nhìn thấu tăng lên 25 thước, d20 ≥ 15 thì triệt tiêu hoàn toàn và bật ngược.",
+              "3": "Phạm vi nhìn thấu là 25 thước, d20 ≥ 13 thì triệt tiêu hoàn toàn và bật ngược.",
+              "4": "Phạm vi nhìn thấu tăng lên 30 thước, d20 ≥ 13 thì triệt tiêu hoàn toàn và bật ngược.",
+              "5": "Phạm vi nhìn thấu là 30 thước, d20 ≥ 11 thì triệt tiêu hoàn toàn và bật ngược.",
+              "6": "Phạm vi nhìn thấu tăng lên 35 thước, d20 ≥ 11 thì triệt tiêu hoàn toàn và bật ngược.",
+              "7": "Phạm vi nhìn thấu là 35 thước, d20 ≥ 9 thì triệt tiêu hoàn toàn và bật ngược.",
+              "8": "Phạm vi nhìn thấu tăng lên 40 thước, d20 ≥ 9 thì triệt tiêu hoàn toàn và bật ngược.",
+              "9": "Phạm vi nhìn thấu là 40 thước, d20 ≥ 7 thì triệt tiêu hoàn toàn và bật ngược.",
+              "10": "Phạm vi nhìn thấu là 40 thước, d20 ≥ 5 đã có thể triệt tiêu hoàn toàn và bật ngược, đồng thời DC miễn nhiễm và sát thương cuối cùng của hiệu ứng bật ngược tăng thêm 15%."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Kiếm Thuật Uchiha · Viêm Vũ",
+            "类型": "主动",
+            "描述": "Quấn Chakra Hỏa Độn lên Nhẫn Đao, luồn lách chém giết hoa lệ và chí mạng giữa trận địa địch như một vũ điệu.",
+            "特殊效果": {
+              "1": "Xung kích 15 thước về phía trước và chém mọi kẻ địch dọc đường; nếu bản thân đang ở bất kỳ tư thế [Sharingan] nào, lần này sát thương cuối cùng +10%.",
+              "2": "Xung kích 20 thước về phía trước chém dọc đường; nếu bản thân đang ở trong tư thế, sát thương cuối cùng +10%.",
+              "3": "Xung kích 20 thước về phía trước chém dọc đường; nếu bản thân đang ở trong tư thế, sát thương cuối cùng tăng lên +15%.",
+              "4": "Xung kích 25 thước về phía trước chém dọc đường; nếu bản thân đang ở trong tư thế, sát thương cuối cùng +15%.",
+              "5": "Xung kích 25 thước về phía trước chém dọc đường; nếu bản thân đang ở trong tư thế sát thương cuối cùng +15%, nếu mục tiêu dọc đường có [Thiêu đốt] thì kích hoạt thêm một vụ nổ lửa bán kính 5 thước gây sát thương bổ sung.",
+              "6": "Xung kích 30 thước về phía trước chém dọc đường; sát thương cuối cùng cộng thêm từ tư thế tăng lên +20%, khi mục tiêu có [Thiêu đốt] kích hoạt nổ lửa bán kính 5 thước.",
+              "7": "Xung kích 30 thước về phía trước chém dọc đường; sát thương cuối cùng cộng thêm từ tư thế +20%, khi mục tiêu có [Thiêu đốt] bán kính nổ lửa kích hoạt tăng lên 10 thước.",
+              "8": "Xung kích 35 thước về phía trước chém dọc đường; sát thương cuối cùng cộng thêm từ tư thế tăng lên +25%, khi mục tiêu có [Thiêu đốt] kích hoạt nổ phạm vi 10 thước.",
+              "9": "Xung kích 35 thước về phía trước chém dọc đường; sát thương cuối cùng cộng thêm từ tư thế +25%, mục tiêu có [Thiêu đốt] kích hoạt nổ 10 thước, đồng thời kiểm định đánh trúng đối với mục tiêu có [Thiêu đốt] nhận lợi thế.",
+              "10": "Xung kích 40 thước về phía trước và có thể tự do xuyên qua mục tiêu; sát thương cuối cùng cộng thêm từ tư thế tăng lên +30%, khi mục tiêu có [Thiêu đốt] kích hoạt nổ lửa phạm vi 10 thước và cưỡng chế hất văng nó, có lợi thế đánh trúng mục tiêu [Thiêu đốt]."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Sharingan 3 Tomoe",
+            "类型": "特殊",
+            "描述": "Giai đoạn cao nhất của Sharingan thường, vừa dự đoán hoàn hảo động tác vừa sở hữu sức nhìn thấu cấp vực sâu giúp sao chép tạm thời tuyệt học của địch.",
+            "特殊效果": {
+              "1": "Hành động phụ mở [3 Tomoe] trong 3 lượt; kiểm định và đánh trúng +3, AC +2, sát thương cuối cùng Hỏa Độn và ảo thuật +26%; khi tấn công chủ động đánh trúng, có thể tiêu hao phản ứng thực hiện đối kháng Cảm nhận, thành công thì trong 3 lượt có thể sao chép và bỏ qua tiền đề thi triển 1 lần kỹ năng của mục tiêu.",
+              "2": "Mở [3 Tomoe] trong 3 lượt; kiểm định và đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +26%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.",
+              "3": "Mở [3 Tomoe] trong 4 lượt; kiểm định và đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +26%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.",
+              "4": "Mở [3 Tomoe] trong 4 lượt; kiểm định và đánh trúng +4, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +29%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.",
+              "5": "Mở [3 Tomoe] trong 4 lượt; kiểm định và đánh trúng +4, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +29%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.",
+              "6": "Mở [3 Tomoe] trong 5 lượt; kiểm định và đánh trúng +4, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +29%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.",
+              "7": "Mở [3 Tomoe] trong 5 lượt; kiểm định và đánh trúng +4, AC +3, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật +32%; đối kháng thành công sao chép lưu giữ 3 lượt, kỹ năng sao chép đó khi quyết toán sát thương cuối cùng +5%.",
+              "8": "Mở [3 Tomoe] trong 5 lượt; kiểm định và đánh trúng +5, AC +3, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật +32%; đối kháng thành công sao chép lưu giữ 4 lượt, kỹ năng sao chép sát thương cuối cùng +5%.",
+              "9": "Mở [3 Tomoe] trong 6 lượt; kiểm định và đánh trúng +5, AC +4, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật +32%; đối kháng thành công sao chép lưu giữ 4 lượt, kỹ năng sao chép sát thương cuối cùng +10%.",
+              "10": "Mở [3 Tomoe] trong 6 lượt; kiểm định toàn thuộc tính +5, đánh trúng +5, AC +4, tiên công +4, sát thương cuối cùng Hỏa Độn và ảo thuật +35%; đối kháng thành công sao chép lưu giữ đến nghỉ dài, kỹ năng sao chép sát thương cuối cùng +15%, bất kể phép thuật hay thể thuật đều ghi lại được."
+            },
+            "阶位": "进阶"
+          }
+        ],
+        "必杀": [
+          {
+            "名称": "Hỏa Độn · Long Viêm Phóng Ca Chi Thuật",
+            "类型": "主动",
+            "描述": "Phun ra từ miệng nhiều con rồng lửa khổng lồ, truy đuổi và oanh tạc mục tiêu từ nhiều góc chết như đang phóng ca, gây ra vụ nổ và thiêu đốt hủy diệt.",
+            "特殊效果": {
+              "1": "Khóa tối đa 2 mục tiêu trong 30 thước, phun rồng lửa truy kích oanh tạc, để lại [Đất Cháy] kéo dài 2 lượt (đứng trong đó sẽ chịu sát thương lửa mỗi lượt).",
+              "2": "Khóa tối đa 2 mục tiêu trong 35 thước để oanh tạc, để lại [Đất Cháy] kéo dài 2 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +10%.",
+              "3": "Khóa tối đa 3 mục tiêu trong 35 thước để oanh tạc, để lại [Đất Cháy] kéo dài 2 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +15%.",
+              "4": "Khóa tối đa 3 mục tiêu trong 40 thước để oanh tạc, để lại [Đất Cháy] kéo dài 3 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +20%.",
+              "5": "Khóa tối đa 4 mục tiêu trong 40 thước để oanh tạc, để lại [Đất Cháy] kéo dài 3 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +25%.",
+              "6": "Khóa tối đa 4 mục tiêu trong 50 thước, rồng lửa truy kích khi trúng cưỡng chế đẩy lùi mục tiêu 10 thước và để lại [Đất Cháy] kéo dài 3 lượt; đánh trúng mục tiêu có [Thiêu đốt] sát thương cuối cùng +30%.",
+              "7": "Khóa tối đa 4 mục tiêu trong 50 thước và bắn rồng lửa cuồng bạo, khi trúng cưỡng chế đẩy lùi 10 thước và để lại [Đất Cháy] kéo dài 4 lượt; đánh trúng mục tiêu có [Thiêu đốt] sát thương cuối cùng +35%."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Susanoo",
+            "类型": "召唤",
+            "描述": "Thực thể hóa Chakra thành tượng khổng lồ tựa thần linh để công thủ, tiến hóa dần từ khung xương Chakra sơ cấp thành bán thân có huyết nhục và vũ trang.",
+            "召唤物名称": "Susanoo",
+            "特殊效果": {
+              "1": "Dùng hành động triệu hồi khung xương bao bọc bản thân trong 3 hiệp, bản thân nhận Sinh lực tạm thời bằng 50% giới hạn sinh lực, tầm với cận chiến tăng thêm 5 thước",
+              "2": "Dùng hành động triệu hồi khung xương bao bọc bản thân trong 3 hiệp, bản thân nhận Sinh lực tạm thời bằng 50% giới hạn sinh lực, tầm với cận chiến tăng thêm 5 thước.",
+              "3": "Dùng hành động triệu hồi khung xương bao bọc bản thân trong 4 hiệp, bản thân nhận Sinh lực tạm thời bằng 50% giới hạn sinh lực, tầm với cận chiến tăng thêm 5 thước.",
+              "4": "Tiến hóa thành Susanoo bán thân bao bọc trong 4 hiệp, bản thân nhận Sinh lực tạm thời bằng 75% giới hạn sinh lực, tầm với cận chiến tăng lên thêm 10 thước.",
+              "5": "Dùng hành động triệu hồi Susanoo bán thân bao bọc trong 4 hiệp, bản thân nhận Sinh lực tạm thời bằng 100% giới hạn sinh lực, tầm với cận chiến tăng 10 thước, đồng thời trong thời gian bao bọc sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +35%.",
+              "6": "Dùng hành động triệu hồi Susanoo bán thân bao bọc trong 5 hiệp, bản thân nhận Sinh lực tạm thời bằng 125% giới hạn sinh lực, tầm với cận chiến tăng 10 thước, trong thời gian bao bọc sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +40%.",
+              "7": "Dùng hành động triệu hồi Susanoo bán thân bao bọc trong 5 hiệp, bản thân nhận Sinh lực tạm thời bằng 150% giới hạn sinh lực, tầm với cận chiến tăng 10 thước, trong thời gian bao bọc sát thương cuối cùng Hỏa Độn và ảo thuật +45%, đồng thời miễn dịch hiệu ứng cưỡng chế dịch chuyển."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Mangekyo Sharingan",
+            "类型": "特殊",
+            "描述": "Bước biến chất của đồng lực, mang lại cường hóa thuộc tính vô song và khả năng khống chế liệt diễm, nhưng sức mạnh của thần cũng đi kèm phản phệ nặng nề lên đôi mắt.",
+            "特殊效果": {
+              "1": "Hành động phụ mở [Mangekyo] trong 3 lượt; toàn bộ kiểm định và đánh trúng +4, AC +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +40%; đổi lại, cuối mỗi lượt mất 2% giới hạn sinh lực bản thân.",
+              "2": "Mở [Mangekyo] trong 3 lượt; toàn bộ kiểm định và đánh trúng +4, AC +3, sát thương cuối cùng Hỏa Độn và ảo thuật +40%; đổi lại, cuối mỗi lượt mất 3% giới hạn sinh lực bản thân.",
+              "3": "Mở [Mangekyo] trong 4 lượt; toàn bộ kiểm định và đánh trúng +4, AC +3, sát thương cuối cùng Hỏa Độn và ảo thuật +50%; đổi lại, cuối mỗi lượt mất 4% giới hạn sinh lực bản thân.",
+              "4": "Mở [Mangekyo] trong 4 lượt; toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng Hỏa Độn và ảo thuật +50%; cuối mỗi lượt mất sát thương chuẩn bằng 6% giới hạn sinh lực bản thân.",
+              "5": "Mở [Mangekyo] trong 4 lượt; toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng Hỏa Độn và ảo thuật +60%; cuối mỗi lượt mất sát thương chuẩn bằng 8% giới hạn sinh lực bản thân.",
+              "6": "Mở [Mangekyo] trong 5 lượt; toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng Hỏa Độn và ảo thuật +60%; cuối mỗi lượt cưỡng chế trừ sát thương chuẩn bằng 10% giới hạn sinh lực bản thân.",
+              "7": "Mở [Mangekyo] trong 5 lượt; toàn bộ kiểm định và đánh trúng +6, AC +5, sát thương cuối cùng Hỏa Độn và ảo thuật +70%, đồng thời Hỏa Độn và ảo thuật bản thân thi triển không thể bị phép thuật từ vòng 4 trở xuống phản chế; đôi mắt thấu chi cực độ, cuối mỗi lượt bắt buộc trừ sát thương chuẩn bằng 12% giới hạn sinh lực."
+            },
+            "阶位": "必杀"
+          }
+        ],
+        "奥义": [
+          {
+            "名称": "Hỏa Độn · Hào Hỏa Diệt Khước",
+            "类型": "主动",
+            "描述": "Phun ra biển lửa tựa sóng thần, thiêu rụi mọi thứ trong hàng trăm thước phía trước bằng phạm vi và nhiệt lượng áp đảo.",
+            "特殊效果": {
+              "1": "Phun biển lửa hình quạt dài 50 thước, cưỡng chế mọi thứ trong vùng thực hiện miễn nhiễm Nhanh nhẹn, thất bại gây sát thương khổng lồ và gắn [Thiêu đốt cực nặng] kéo dài 3 lượt.",
+              "2": "Phạm vi biển lửa mở rộng thành hình quạt dài 60 thước, miễn nhiễm thất bại gây sát thương và [Thiêu đốt cực nặng] kéo dài 3 lượt, đồng thời trong vùng hình thành bẫy dung nham nóng bỏng gây tổn thương cho kẻ đi qua.",
+              "3": "Phạm vi biển lửa mở rộng thành hình quạt dài 70 thước, miễn nhiễm thất bại gắn [Thiêu đốt cực nặng] kéo dài thành 4 lượt, bẫy dung nham tiếp tục tồn tại.",
+              "4": "Phạm vi biển lửa mở rộng thành hình quạt dài 80 thước, [Thiêu đốt cực nặng] 4 lượt, bẫy dung nham khiến phe địch sa vào giảm nửa tốc độ di chuyển, đồng thời sát thương cuối cùng toàn bộ kỹ năng +50%.",
+              "5": "Biển lửa lan rộng như ngày tận thế thành hình quạt dài 100 thước, [Thiêu đốt cực nặng] 5 lượt, phe địch sa vào bẫy rơi vào [Định thân nặng], sát thương cuối cùng tối thượng toàn bộ kỹ năng +100%."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Susanoo Toàn Thân / Hoàn Thiện Thể",
+            "类型": "召唤",
+            "描述": "Từ tượng võ thần khổng lồ phủ giáp nặng được cụ thể hóa, tiến hóa đến Hoàn Thiện Thể sau lưng mọc đôi cánh đủ sức bay lượn chân trời, rút kiếm vung lên đủ chẻ đôi núi non.",
+            "召唤物名称": "Susanoo Toàn Thân / Susanoo Hoàn Thiện Thể",
+            "特殊效果": {
+              "1": "Triệu hồi Susanoo Toàn Thân giáng lâm bao phủ bản thân trong 3 hiệp, nhận Sinh lực tạm thời bằng 200% giới hạn sinh lực, bỏ qua giảm tốc địa hình phi ma pháp, đòn cận chiến cơ bản chuyển thành đòn quét cương phong rộng 20 thước.",
+              "2": "Triệu hồi Susanoo Toàn Thân giáng lâm trong 3 hiệp, nhận Sinh lực tạm thời bằng 200% giới hạn sinh lực, bỏ qua giảm tốc địa hình phi ma pháp, sát thương cuối cùng của quét cương phong +50%.",
+              "3": "Triệu hồi Susanoo Toàn Thân giáng lâm trong 4 hiệp, nhận Sinh lực tạm thời bằng 300% giới hạn sinh lực, bỏ qua giảm tốc địa hình phi ma pháp và tốc độ di chuyển cơ bản +10 thước, sát thương cuối cùng của quét cương phong +50%.",
+              "4": "Susanoo tiến hóa thành Susanoo Hoàn Thiện Thể mọc đôi cánh trong 4 hiệp, nhận Sinh lực tạm thời bằng 400% giới hạn sinh lực, nhận tốc độ bay 40 thước, bề rộng quét cương phong tăng lên 25 thước, sát thương cuối cùng +75%.",
+              "5": "Triệu hồi Susanoo Hoàn Thiện Thể trong 5 hiệp, nhận Sinh lực tạm thời bằng 400% giới hạn sinh lực, sở hữu tốc độ bay 50 thước, bề rộng quét cương phong 25 thước và khi trúng cưỡng chế đẩy lùi mục tiêu 10 thước, sát thương cuối cùng +100%."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Eternal Mangekyo Sharingan",
+            "类型": "特殊",
+            "描述": "Cấy ghép Mangekyo của huyết thân trực hệ qua đó xóa bỏ vĩnh viễn lời nguyền mù lòa. Có thể phát huy hoàn toàn sự gia trì tối thượng không chút gánh nặng.",
+            "特殊效果": {
+              "1": "Hành động phụ mở [Eternal Mangekyo] trong 3 lượt; miễn hoàn toàn phản phệ trừ máu của Mangekyo, toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng mọi kỹ năng bản thân gây ra +80%.",
+              "2": "Mở [Eternal Mangekyo] trong 4 lượt; miễn phản phệ trừ máu, toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng mọi kỹ năng bản thân gây ra +90%.",
+              "3": "Mở [Eternal Mangekyo] trong 4 lượt; miễn phản phệ trừ máu, toàn bộ kiểm định và đánh trúng +6, AC +5, sát thương cuối cùng mọi kỹ năng bản thân gây ra +100%.",
+              "4": "Mở [Eternal Mangekyo] trong 5 lượt; miễn phản phệ trừ máu, toàn bộ kiểm định và đánh trúng +6, AC +5, sát thương cuối cùng mọi kỹ năng bản thân gây ra +125%.",
+              "5": "Mở [Eternal Mangekyo] trong 5 lượt; miễn mọi phản phệ và ảnh hưởng bất lợi, toàn bộ kiểm định và đánh trúng +8, AC +6, sát thương cuối cùng mọi kỹ năng bản thân gây ra cưỡng chế cường hóa đến mức trần +150%, mọi sát thương thuộc tính kèm theo bỏ qua kháng tính thường, đôi mắt sở hữu thị giác chân thực nhìn thấu mọi tàng hình và ảo ảnh."
+            },
+            "阶位": "奥义"
+          }
+        ],
+        "觉醒一": [
+          {
+            "名称": "Cấm Thuật · Izanagi",
+            "类型": "主动",
+            "阶位": "觉醒一",
+            "描述": "Cấm thuật tối thượng hoán đổi thực tại và mộng cảnh. Có thể phát động khi chịu đòn chí tử, bỏ qua kết quả tử vong và bộc phát luồng xung kích Chakra bẻ cong thực tại ngay tại chỗ.",
+            "特殊效果": {
+              "1": "Khi chịu sát thương tức tử hoặc chí tử tiêu hao trạng thái này, miễn dịch phán định tử vong đó và tái tạo thân xác ở cách 10 thước, hồi 30% HP tối đa của bản thân.",
+              "2": "Miễn dịch phán định chí tử và tái tạo ở cách 15 thước, hồi 40% HP tối đa, đồng thời ngay sau khi tái tạo nhận trạng thái bất khả xâm phạm vật lý tuyệt đối trong 1 lượt.",
+              "3": "Miễn dịch phán định chí tử và tái tạo ở cách 20 thước, hồi 50% HP tối đa, nhận 1 lượt trạng thái bất khả xâm phạm vật lý tuyệt đối và cưỡng chế làm mới thời gian hồi chiêu mọi kỹ năng chủ động (không gồm kỹ năng Thức tỉnh)."
+            }
+          }
+        ],
+        "觉醒二": [
+          {
+            "名称": "Cấm Thuật · Izanami",
+            "类型": "主动",
+            "阶位": "觉醒二",
+            "描述": "Ảo thuật sánh đôi với Izanagi, ghi lại hành vi đối thủ qua tiếp xúc và đối kháng thể thuật, cưỡng chế kéo mục tiêu vào vòng lặp vô tận không thể thoát ra.",
+            "特殊效果": {
+              "1": "Chạm cận chiến đơn thể thực hiện đối kháng kiểm định Cảm nhận tuyệt đối, thành công kéo mục tiêu vào [Vòng Lặp Định Mệnh]: mục tiêu rơi vào [Tê liệt] hoàn toàn, đồng thời đầu mỗi lượt cưỡng chế chịu đòn đánh tinh thần bằng giá trị sát thương bản thân đã chịu ở lượt trước, kéo dài 3 lượt.",
+              "2": "Đối kháng thành công kéo mục tiêu vào [Vòng Lặp Định Mệnh] khiến nó [Tê liệt], đồng thời đưa toàn bộ kháng tính thuộc tính của nó về 0, mỗi lượt áp dụng đòn đánh tinh thần còn cắt giảm thêm 5% giới hạn sinh lực, kéo dài 4 lượt hoặc cho tới khi mục tiêu cấp thủ lĩnh hoàn toàn khuất phục phá phòng."
+            }
+          }
+        ],
+        "觉醒三": [
+          {
+            "名称": "Thần Khí · Kiếm Totsuka",
+            "类型": "主动",
+            "阶位": "觉醒三",
+            "描述": "Linh kiếm Susanoo mang theo, mọi thứ bị đâm trúng đều bị phong ấn vào thế giới ảo thuật tạo nên bởi giấc mộng say, vĩnh viễn không thể giãy thoát.",
+            "特殊效果": {
+              "1": "Bắt buộc dùng khi đang mở [Susanoo] hoặc [Susanoo Hoàn Thiện Thể], thực hiện đâm xuyên phong ấn tất trúng lên đơn thể trong 30 thước phía trước, gây sát thương hỗn hợp thần thánh và tinh thần mang tính hủy diệt; nếu sinh lực mục tiêu về 0 hoặc tỷ lệ sinh lực dưới 20% (không phải thủ lĩnh), lập tức tước linh hồn và [Phong ấn] vĩnh viễn, bỏ qua mọi cơ chế hồi sinh, nhát chém tuyệt sát này sát thương cuối cùng cưỡng chế +40%."
+            }
+          }
+        ]
+      },
+      "skillTreeForClass": "Ninja",
+      "lockedSkillMap": {
+        "Ninja": {
+          "奥义": {
+            "火遁·豪火灭却": {
+              "名称": "Hỏa Độn · Hào Hỏa Diệt Khước",
+              "类型": "Chủ động",
+              "描述": "Phun ra biển lửa tựa sóng thần, thiêu rụi mọi thứ trong hàng trăm thước phía trước bằng phạm vi và nhiệt lượng áp đảo.",
+              "特殊效果": {
+                "1": "Phun biển lửa hình quạt dài 50 thước, cưỡng chế mọi thứ trong vùng thực hiện miễn nhiễm Nhanh nhẹn, thất bại gây sát thương khổng lồ và gắn [Thiêu đốt cực nặng] kéo dài 3 lượt.",
+                "2": "Phạm vi biển lửa mở rộng thành hình quạt dài 60 thước, miễn nhiễm thất bại gây sát thương và [Thiêu đốt cực nặng] kéo dài 3 lượt, đồng thời trong vùng hình thành bẫy dung nham nóng bỏng gây tổn thương cho kẻ đi qua.",
+                "3": "Phạm vi biển lửa mở rộng thành hình quạt dài 70 thước, miễn nhiễm thất bại gắn [Thiêu đốt cực nặng] kéo dài thành 4 lượt, bẫy dung nham tiếp tục tồn tại.",
+                "4": "Phạm vi biển lửa mở rộng thành hình quạt dài 80 thước, [Thiêu đốt cực nặng] 4 lượt, bẫy dung nham khiến phe địch sa vào giảm nửa tốc độ di chuyển, đồng thời sát thương cuối cùng toàn bộ kỹ năng +50%.",
+                "5": "Biển lửa lan rộng như ngày tận thế thành hình quạt dài 100 thước, [Thiêu đốt cực nặng] 5 lượt, phe địch sa vào bẫy rơi vào [Định thân nặng], sát thương cuối cùng tối thượng toàn bộ kỹ năng +100%."
+              },
+              "阶位": "Áo nghĩa"
+            },
+            "永恒万花筒写轮眼": {
+              "名称": "Eternal Mangekyo Sharingan",
+              "类型": "Đặc biệt",
+              "描述": "Cấy ghép Mangekyo của huyết thân trực hệ qua đó xóa bỏ vĩnh viễn lời nguyền mù lòa. Có thể phát huy hoàn toàn sự gia trì tối thượng không chút gánh nặng.",
+              "特殊效果": {
+                "1": "Hành động phụ mở [Eternal Mangekyo] trong 3 lượt; miễn hoàn toàn phản phệ trừ máu của Mangekyo, toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng mọi kỹ năng bản thân gây ra +80%.",
+                "2": "Mở [Eternal Mangekyo] trong 4 lượt; miễn phản phệ trừ máu, toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng mọi kỹ năng bản thân gây ra +90%.",
+                "3": "Mở [Eternal Mangekyo] trong 4 lượt; miễn phản phệ trừ máu, toàn bộ kiểm định và đánh trúng +6, AC +5, sát thương cuối cùng mọi kỹ năng bản thân gây ra +100%.",
+                "4": "Mở [Eternal Mangekyo] trong 5 lượt; miễn phản phệ trừ máu, toàn bộ kiểm định và đánh trúng +6, AC +5, sát thương cuối cùng mọi kỹ năng bản thân gây ra +125%.",
+                "5": "Mở [Eternal Mangekyo] trong 5 lượt; miễn mọi phản phệ và ảnh hưởng bất lợi, toàn bộ kiểm định và đánh trúng +8, AC +6, sát thương cuối cùng mọi kỹ năng bản thân gây ra cưỡng chế cường hóa đến mức trần +150%, mọi sát thương thuộc tính kèm theo bỏ qua kháng tính thường, đôi mắt sở hữu thị giác chân thực nhìn thấu mọi tàng hình và ảo ảnh."
+              },
+              "阶位": "Áo nghĩa"
+            },
+            "全身/完成体须佐能乎": {
+              "名称": "Susanoo Toàn Thân / Hoàn Thiện Thể",
+              "类型": "Triệu hồi",
+              "描述": "Từ tượng võ thần khổng lồ phủ giáp nặng được cụ thể hóa, tiến hóa đến Hoàn Thiện Thể sau lưng mọc đôi cánh đủ sức bay lượn chân trời, rút kiếm vung lên đủ chẻ đôi núi non.",
+              "召唤物名称": "Susanoo Toàn Thân / Susanoo Hoàn Thiện Thể",
+              "特殊效果": {
+                "1": "Triệu hồi Susanoo Toàn Thân giáng lâm bao phủ bản thân trong 3 hiệp, nhận Sinh lực tạm thời bằng 200% giới hạn sinh lực, bỏ qua giảm tốc địa hình phi ma pháp, đòn cận chiến cơ bản chuyển thành đòn quét cương phong rộng 20 thước.",
+                "2": "Triệu hồi Susanoo Toàn Thân giáng lâm trong 3 hiệp, nhận Sinh lực tạm thời bằng 200% giới hạn sinh lực, bỏ qua giảm tốc địa hình phi ma pháp, sát thương cuối cùng của quét cương phong +50%.",
+                "3": "Triệu hồi Susanoo Toàn Thân giáng lâm trong 4 hiệp, nhận Sinh lực tạm thời bằng 300% giới hạn sinh lực, bỏ qua giảm tốc địa hình phi ma pháp và tốc độ di chuyển cơ bản +10 thước, sát thương cuối cùng của quét cương phong +50%.",
+                "4": "Susanoo tiến hóa thành Susanoo Hoàn Thiện Thể mọc đôi cánh trong 4 hiệp, nhận Sinh lực tạm thời bằng 400% giới hạn sinh lực, nhận tốc độ bay 40 thước, bề rộng quét cương phong tăng lên 25 thước, sát thương cuối cùng +75%.",
+                "5": "Triệu hồi Susanoo Hoàn Thiện Thể trong 5 hiệp, nhận Sinh lực tạm thời bằng 400% giới hạn sinh lực, sở hữu tốc độ bay 50 thước, bề rộng quét cương phong 25 thước và khi trúng cưỡng chế đẩy lùi mục tiêu 10 thước, sát thương cuối cùng +100%."
+              },
+              "阶位": "Áo nghĩa"
+            }
+          },
+          "必杀": {
+            "万花筒写轮眼": {
+              "名称": "Mangekyo Sharingan",
+              "类型": "Đặc biệt",
+              "描述": "Bước biến chất của đồng lực, mang lại cường hóa thuộc tính vô song và khả năng khống chế liệt diễm, nhưng sức mạnh của thần cũng đi kèm phản phệ nặng nề lên đôi mắt.",
+              "特殊效果": {
+                "1": "Hành động phụ mở [Mangekyo] trong 3 lượt; toàn bộ kiểm định và đánh trúng +4, AC +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +40%; đổi lại, cuối mỗi lượt mất 2% giới hạn sinh lực bản thân.",
+                "2": "Mở [Mangekyo] trong 3 lượt; toàn bộ kiểm định và đánh trúng +4, AC +3, sát thương cuối cùng Hỏa Độn và ảo thuật +40%; đổi lại, cuối mỗi lượt mất 3% giới hạn sinh lực bản thân.",
+                "3": "Mở [Mangekyo] trong 4 lượt; toàn bộ kiểm định và đánh trúng +4, AC +3, sát thương cuối cùng Hỏa Độn và ảo thuật +50%; đổi lại, cuối mỗi lượt mất 4% giới hạn sinh lực bản thân.",
+                "4": "Mở [Mangekyo] trong 4 lượt; toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng Hỏa Độn và ảo thuật +50%; cuối mỗi lượt mất sát thương chuẩn bằng 6% giới hạn sinh lực bản thân.",
+                "5": "Mở [Mangekyo] trong 4 lượt; toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng Hỏa Độn và ảo thuật +60%; cuối mỗi lượt mất sát thương chuẩn bằng 8% giới hạn sinh lực bản thân.",
+                "6": "Mở [Mangekyo] trong 5 lượt; toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng Hỏa Độn và ảo thuật +60%; cuối mỗi lượt cưỡng chế trừ sát thương chuẩn bằng 10% giới hạn sinh lực bản thân.",
+                "7": "Mở [Mangekyo] trong 5 lượt; toàn bộ kiểm định và đánh trúng +6, AC +5, sát thương cuối cùng Hỏa Độn và ảo thuật +70%, đồng thời Hỏa Độn và ảo thuật bản thân thi triển không thể bị phép thuật từ vòng 4 trở xuống phản chế; đôi mắt thấu chi cực độ, cuối mỗi lượt bắt buộc trừ sát thương chuẩn bằng 12% giới hạn sinh lực."
+              },
+              "阶位": "Tuyệt sát"
+            },
+            "须佐能乎": {
+              "名称": "Susanoo",
+              "类型": "Triệu hồi",
+              "描述": "Thực thể hóa Chakra thành tượng khổng lồ tựa thần linh để công thủ, tiến hóa dần từ khung xương Chakra sơ cấp thành bán thân có huyết nhục và vũ trang.",
+              "召唤物名称": "Susanoo",
+              "特殊效果": {
+                "1": "Dùng hành động triệu hồi khung xương bao bọc bản thân trong 3 hiệp, bản thân nhận Sinh lực tạm thời bằng 50% giới hạn sinh lực, tầm với cận chiến tăng thêm 5 thước",
+                "2": "Dùng hành động triệu hồi khung xương bao bọc bản thân trong 3 hiệp, bản thân nhận Sinh lực tạm thời bằng 50% giới hạn sinh lực, tầm với cận chiến tăng thêm 5 thước.",
+                "3": "Dùng hành động triệu hồi khung xương bao bọc bản thân trong 4 hiệp, bản thân nhận Sinh lực tạm thời bằng 50% giới hạn sinh lực, tầm với cận chiến tăng thêm 5 thước.",
+                "4": "Tiến hóa thành Susanoo bán thân bao bọc trong 4 hiệp, bản thân nhận Sinh lực tạm thời bằng 75% giới hạn sinh lực, tầm với cận chiến tăng lên thêm 10 thước.",
+                "5": "Dùng hành động triệu hồi Susanoo bán thân bao bọc trong 4 hiệp, bản thân nhận Sinh lực tạm thời bằng 100% giới hạn sinh lực, tầm với cận chiến tăng 10 thước, đồng thời trong thời gian bao bọc sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +35%.",
+                "6": "Dùng hành động triệu hồi Susanoo bán thân bao bọc trong 5 hiệp, bản thân nhận Sinh lực tạm thời bằng 125% giới hạn sinh lực, tầm với cận chiến tăng 10 thước, trong thời gian bao bọc sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +40%.",
+                "7": "Dùng hành động triệu hồi Susanoo bán thân bao bọc trong 5 hiệp, bản thân nhận Sinh lực tạm thời bằng 150% giới hạn sinh lực, tầm với cận chiến tăng 10 thước, trong thời gian bao bọc sát thương cuối cùng Hỏa Độn và ảo thuật +45%, đồng thời miễn dịch hiệu ứng cưỡng chế dịch chuyển."
+              },
+              "阶位": "Tuyệt sát"
+            },
+            "火遁·龙炎放歌之术": {
+              "名称": "Hỏa Độn · Long Viêm Phóng Ca Chi Thuật",
+              "类型": "Chủ động",
+              "描述": "Phun ra từ miệng nhiều con rồng lửa khổng lồ, truy đuổi và oanh tạc mục tiêu từ nhiều góc chết như đang phóng ca, gây ra vụ nổ và thiêu đốt hủy diệt.",
+              "特殊效果": {
+                "1": "Khóa tối đa 2 mục tiêu trong 30 thước, phun rồng lửa truy kích oanh tạc, để lại [Đất Cháy] kéo dài 2 lượt (đứng trong đó sẽ chịu sát thương lửa mỗi lượt).",
+                "2": "Khóa tối đa 2 mục tiêu trong 35 thước để oanh tạc, để lại [Đất Cháy] kéo dài 2 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +10%.",
+                "3": "Khóa tối đa 3 mục tiêu trong 35 thước để oanh tạc, để lại [Đất Cháy] kéo dài 2 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +15%.",
+                "4": "Khóa tối đa 3 mục tiêu trong 40 thước để oanh tạc, để lại [Đất Cháy] kéo dài 3 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +20%.",
+                "5": "Khóa tối đa 4 mục tiêu trong 40 thước để oanh tạc, để lại [Đất Cháy] kéo dài 3 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +25%.",
+                "6": "Khóa tối đa 4 mục tiêu trong 50 thước, rồng lửa truy kích khi trúng cưỡng chế đẩy lùi mục tiêu 10 thước và để lại [Đất Cháy] kéo dài 3 lượt; đánh trúng mục tiêu có [Thiêu đốt] sát thương cuối cùng +30%.",
+                "7": "Khóa tối đa 4 mục tiêu trong 50 thước và bắn rồng lửa cuồng bạo, khi trúng cưỡng chế đẩy lùi 10 thước và để lại [Đất Cháy] kéo dài 4 lượt; đánh trúng mục tiêu có [Thiêu đốt] sát thương cuối cùng +35%."
+              },
+              "阶位": "Tuyệt sát"
+            }
+          },
+          "基础": {
+            "幻术·写轮眼": {
+              "名称": "Ảo Thuật · Sharingan",
+              "类型": "Chủ động",
+              "描述": "Phát động đòn tấn công ảo thuật ngay khoảnh khắc giao mắt với mục tiêu, gây tổn thương tinh thần và khiến nó rơi vào rối loạn giác quan ngắn ngủi.",
+              "特殊效果": {
+                "1": "Nhìn chăm chú toàn bộ trong 15 thước, mục tiêu phải thực hiện miễn nhiễm Cảm nhận, thất bại toàn bộ kiểm định -1 trong 1 lượt.",
+                "2": "Nhìn chăm chú toàn bộ trong 20 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -1 trong 1 lượt.",
+                "3": "Nhìn chăm chú toàn bộ trong 20 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -1 trong 2 lượt.",
+                "4": "Nhìn chăm chú toàn bộ trong 20 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 2 lượt.",
+                "5": "Nhìn chăm chú toàn bộ trong 25 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 2 lượt.",
+                "6": "Nhìn chăm chú toàn bộ trong 25 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 2 lượt, trong thời gian đó tốc độ di chuyển -5 thước.",
+                "7": "Nhìn chăm chú toàn bộ trong 25 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 3 lượt, trong thời gian đó tốc độ di chuyển -5 thước.",
+                "8": "Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 3 lượt, trong thời gian đó tốc độ di chuyển -5 thước.",
+                "9": "Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -3 trong 3 lượt, trong thời gian đó tốc độ di chuyển -5 thước.",
+                "10": "Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -3 trong 3 lượt, trong thời gian đó tốc độ di chuyển -10 thước.",
+                "11": "Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -3 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước.",
+                "12": "Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -4 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước.",
+                "13": "Nhìn chăm chú toàn bộ trong 35 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -4 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước.",
+                "14": "Nhìn chăm chú toàn bộ trong 35 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -4 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước và khiến nó không thể thực hiện hành động phản ứng.",
+                "15": "Nhìn chăm chú toàn bộ trong 35 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -5 trong 5 lượt, trong thời gian đó tốc độ di chuyển -10 thước và khiến nó không thể thực hiện hành động phản ứng."
+              },
+              "阶位": "Cơ bản"
+            },
+            "一勾玉写轮眼": {
+              "名称": "Sharingan 1 Tomoe",
+              "类型": "Đặc biệt",
+              "描述": "Bước đầu thức tỉnh đồng lực Uchiha, nhận thị lực động siêu phàm, có thể bắt nhạy động tác khởi thủ trong quỹ đạo tấn công của địch.",
+              "特殊效果": {
+                "1": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 3 lượt; kiểm định Cảm nhận +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +5%.",
+                "2": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 3 lượt; kiểm định Cảm nhận +1, tiên công +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +5%.",
+                "3": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +1, tiên công +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +5%.",
+                "4": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +2, tiên công +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +8%.",
+                "5": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +2, tiên công +1, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +8%.",
+                "6": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +2, tiên công +2, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +8%.",
+                "7": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận +2, tiên công +2, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +10%.",
+                "8": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, tiên công +2, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +10%.",
+                "9": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, tiên công +2, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +10%.",
+                "10": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, tiên công +2, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +12%.",
+                "11": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, tiên công +2, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +12%.",
+                "12": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, tiên công +3, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +12%.",
+                "13": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, tiên công +3, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +15%.",
+                "14": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, tiên công +3, kiểm định đánh trúng +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +15%.",
+                "15": "Dùng hành động phụ mở tư thế [1 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, tiên công +4, kiểm định đánh trúng +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +15%, đồng thời miễn dịch bất lợi tấn công do che khuất tầm nhìn nhẹ."
+              },
+              "阶位": "Cơ bản"
+            },
+            "火遁·豪火球之术": {
+              "名称": "Hỏa Độn · Hào Hỏa Cầu Chi Thuật",
+              "类型": "Chủ động",
+              "描述": "Tụ lượng lớn Chakra nơi cổ họng rồi tức thời phun ra, tạo thành quả cầu lửa khổng lồ thiêu rụi kẻ địch ở khu vực phía trước.",
+              "特殊效果": {
+                "1": "Gây sát thương lửa lên kẻ địch trên đường thẳng 10 thước phía trước, sau khi trúng gắn trạng thái [Thiêu đốt] trong 1 lượt.",
+                "2": "Gây sát thương lửa lên kẻ địch trên đường thẳng 15 thước phía trước, sau khi trúng gắn trạng thái [Thiêu đốt] trong 1 lượt.",
+                "3": "Gây sát thương lửa lên kẻ địch trên đường thẳng 15 thước phía trước, gắn trạng thái [Thiêu đốt] trong 1 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +2%.",
+                "4": "Gây sát thương lửa lên kẻ địch trên đường thẳng 15 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +2%.",
+                "5": "Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +2%.",
+                "6": "Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +4%.",
+                "7": "Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt, kiểm định đánh trúng đối với mục tiêu đã có [Thiêu đốt] nhận lợi thế.",
+                "8": "Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, kiểm định đánh trúng đối với mục tiêu đã có [Thiêu đốt] nhận lợi thế và sát thương cuối cùng +4%.",
+                "9": "Gây sát thương lửa lên kẻ địch trên đường thẳng 25 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, kiểm định đánh trúng đối với mục tiêu đã có [Thiêu đốt] nhận lợi thế và sát thương cuối cùng +4%.",
+                "10": "Gây sát thương lửa lên kẻ địch trên đường thẳng 25 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +6%.",
+                "11": "Gây sát thương lửa lên kẻ địch trên đường thẳng 25 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +8%.",
+                "12": "Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +8%.",
+                "13": "Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +10%.",
+                "14": "Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 4 lượt, có lợi thế đánh trúng và sát thương cuối cùng +10%.",
+                "15": "Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 4 lượt, có lợi thế đánh trúng và sát thương cuối cùng +12%."
+              },
+              "阶位": "Cơ bản"
+            }
+          },
+          "觉醒一": {
+            "禁术·伊邪那岐": {
+              "名称": "Cấm Thuật · Izanagi",
+              "类型": "Chủ động",
+              "阶位": "Thức tỉnh I",
+              "描述": "Cấm thuật tối thượng hoán đổi thực tại và mộng cảnh. Có thể phát động khi chịu đòn chí tử, bỏ qua kết quả tử vong và bộc phát luồng xung kích Chakra bẻ cong thực tại ngay tại chỗ.",
+              "特殊效果": {
+                "1": "Khi chịu sát thương tức tử hoặc chí tử tiêu hao trạng thái này, miễn dịch phán định tử vong đó và tái tạo thân xác ở cách 10 thước, hồi 30% HP tối đa của bản thân.",
+                "2": "Miễn dịch phán định chí tử và tái tạo ở cách 15 thước, hồi 40% HP tối đa, đồng thời ngay sau khi tái tạo nhận trạng thái bất khả xâm phạm vật lý tuyệt đối trong 1 lượt.",
+                "3": "Miễn dịch phán định chí tử và tái tạo ở cách 20 thước, hồi 50% HP tối đa, nhận 1 lượt trạng thái bất khả xâm phạm vật lý tuyệt đối và cưỡng chế làm mới thời gian hồi chiêu mọi kỹ năng chủ động (không gồm kỹ năng Thức tỉnh)."
+              }
+            }
+          },
+          "觉醒二": {
+            "禁术·伊邪那美": {
+              "名称": "Cấm Thuật · Izanami",
+              "类型": "Chủ động",
+              "阶位": "Thức tỉnh II",
+              "描述": "Ảo thuật sánh đôi với Izanagi, ghi lại hành vi đối thủ qua tiếp xúc và đối kháng thể thuật, cưỡng chế kéo mục tiêu vào vòng lặp vô tận không thể thoát ra.",
+              "特殊效果": {
+                "1": "Chạm cận chiến đơn thể thực hiện đối kháng kiểm định Cảm nhận tuyệt đối, thành công kéo mục tiêu vào [Vòng Lặp Định Mệnh]: mục tiêu rơi vào [Tê liệt] hoàn toàn, đồng thời đầu mỗi lượt cưỡng chế chịu đòn đánh tinh thần bằng giá trị sát thương bản thân đã chịu ở lượt trước, kéo dài 3 lượt.",
+                "2": "Đối kháng thành công kéo mục tiêu vào [Vòng Lặp Định Mệnh] khiến nó [Tê liệt], đồng thời đưa toàn bộ kháng tính thuộc tính của nó về 0, mỗi lượt áp dụng đòn đánh tinh thần còn cắt giảm thêm 5% giới hạn sinh lực, kéo dài 4 lượt hoặc cho tới khi mục tiêu cấp thủ lĩnh hoàn toàn khuất phục phá phòng."
+              }
+            }
+          },
+          "转职": {
+            "二勾玉写轮眼": {
+              "名称": "Sharingan 2 Tomoe",
+              "类型": "Đặc biệt",
+              "描述": "Sharingan tiến hóa thành 2 Tomoe, không chỉ nhìn thấu động tác chớp nhoáng mà còn giúp cơ thể né tránh tốt hơn các mối đe dọa sắp ập đến.",
+              "特殊效果": {
+                "1": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 3 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, kiểm định đánh trúng +2, AC +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +16%.",
+                "2": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 3 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, kiểm định đánh trúng +2, AC +1, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +16%.",
+                "3": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 4 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, kiểm định đánh trúng +2, AC +1, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +16%.",
+                "4": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 4 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +2, AC +1, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +18%.",
+                "5": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 4 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +2, AC +2, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +18%.",
+                "6": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +2, AC +2, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +18%.",
+                "7": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +3, AC +2, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +20%.",
+                "8": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +20%.",
+                "9": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +20%.",
+                "10": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +22%.",
+                "11": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +3, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +22%.",
+                "12": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +3, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +22%.",
+                "13": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +4, AC +3, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +24%.",
+                "14": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +4, AC +3, tiên công +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +24%.",
+                "15": "Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +5, kiểm định đánh trúng +4, AC +4, tiên công +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +25%, đồng thời khi đối kháng mọi ảo thuật thị giác miễn nhiễm Cảm nhận cưỡng chế nhận lợi thế."
+              },
+              "阶位": "Chuyển chức"
+            },
+            "火遁·凤仙花爪红": {
+              "名称": "Hỏa Độn · Phượng Tiên Hoa Trảo Hồng",
+              "类型": "Chủ động",
+              "描述": "Liên tục phun ra từ miệng nhiều quả cầu lửa giấu Shuriken bên trong, gây sát thương vật lý hệ lửa, loạt đòn dày đặc đan xen sẽ xé nát phòng ngự của địch.",
+              "特殊效果": {
+                "1": "Phun 2 quả cầu lửa kèm Shuriken vào mục tiêu trong 20 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa thì sát thương cuối cùng của các quả cầu lửa tiếp theo trong kỹ năng này gây lên nó +5% (tối đa +10%).",
+                "2": "Phun 3 quả cầu lửa vào mục tiêu trong 20 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa thì sát thương cuối cùng của các quả cầu lửa tiếp theo trong kỹ năng này gây lên nó +5% (tối đa +15%).",
+                "3": "Phun 3 quả cầu lửa vào mục tiêu trong 20 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +15%), đồng thời khi trúng có xác suất gắn [Thiêu đốt] 1 lượt.",
+                "4": "Phun 4 quả cầu lửa vào mục tiêu trong 25 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +20%), đồng thời khi trúng chắc chắn gắn [Thiêu đốt] 1 lượt.",
+                "5": "Phun 4 quả cầu lửa vào mục tiêu trong 25 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +20%), khi trúng chắc chắn gắn [Thiêu đốt] kéo dài thành 2 lượt.",
+                "6": "Phun 5 quả cầu lửa vào mục tiêu trong 25 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +25%), khi trúng gắn [Thiêu đốt] 2 lượt.",
+                "7": "Phun 5 quả cầu lửa vào mục tiêu trong 30 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +25%), kiểm định đánh trúng đối với mục tiêu đã ở trạng thái [Thiêu đốt] nhận lợi thế.",
+                "8": "Phun 6 quả cầu lửa vào mục tiêu trong 30 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +30%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] nhận lợi thế.",
+                "9": "Phun 6 quả cầu lửa vào mục tiêu trong 30 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 10% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +30%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.",
+                "10": "Phun 7 quả cầu lửa vào mục tiêu trong 35 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 10% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +35%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.",
+                "11": "Phun 7 quả cầu lửa vào mục tiêu trong 35 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 15% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +35%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.",
+                "12": "Phun 8 quả cầu lửa vào mục tiêu trong 35 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 15% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.",
+                "13": "Phun 8 quả cầu lửa vào mục tiêu trong 40 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 20% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.",
+                "14": "Phun 9 quả cầu lửa vào mục tiêu trong 40 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 20% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế, đồng thời mục tiêu bị trúng giảm 5 thước tốc độ di chuyển trong 1 lượt.",
+                "15": "Phun 10 quả cầu lửa vào mục tiêu trong 40 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 25% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (trần cứng +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế, đồng thời mục tiêu bị trúng giảm 10 thước tốc độ di chuyển trong 1 lượt."
+              },
+              "阶位": "Chuyển chức"
+            }
+          },
+          "进阶": {
+            "三勾玉写轮眼": {
+              "名称": "Sharingan 3 Tomoe",
+              "类型": "Đặc biệt",
+              "描述": "Giai đoạn cao nhất của Sharingan thường, vừa dự đoán hoàn hảo động tác vừa sở hữu sức nhìn thấu cấp vực sâu giúp sao chép tạm thời tuyệt học của địch.",
+              "特殊效果": {
+                "1": "Hành động phụ mở [3 Tomoe] trong 3 lượt; kiểm định và đánh trúng +3, AC +2, sát thương cuối cùng Hỏa Độn và ảo thuật +26%; khi tấn công chủ động đánh trúng, có thể tiêu hao phản ứng thực hiện đối kháng Cảm nhận, thành công thì trong 3 lượt có thể sao chép và bỏ qua tiền đề thi triển 1 lần kỹ năng của mục tiêu.",
+                "2": "Mở [3 Tomoe] trong 3 lượt; kiểm định và đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +26%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.",
+                "3": "Mở [3 Tomoe] trong 4 lượt; kiểm định và đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +26%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.",
+                "4": "Mở [3 Tomoe] trong 4 lượt; kiểm định và đánh trúng +4, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +29%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.",
+                "5": "Mở [3 Tomoe] trong 4 lượt; kiểm định và đánh trúng +4, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +29%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.",
+                "6": "Mở [3 Tomoe] trong 5 lượt; kiểm định và đánh trúng +4, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +29%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.",
+                "7": "Mở [3 Tomoe] trong 5 lượt; kiểm định và đánh trúng +4, AC +3, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật +32%; đối kháng thành công sao chép lưu giữ 3 lượt, kỹ năng sao chép đó khi quyết toán sát thương cuối cùng +5%.",
+                "8": "Mở [3 Tomoe] trong 5 lượt; kiểm định và đánh trúng +5, AC +3, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật +32%; đối kháng thành công sao chép lưu giữ 4 lượt, kỹ năng sao chép sát thương cuối cùng +5%.",
+                "9": "Mở [3 Tomoe] trong 6 lượt; kiểm định và đánh trúng +5, AC +4, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật +32%; đối kháng thành công sao chép lưu giữ 4 lượt, kỹ năng sao chép sát thương cuối cùng +10%.",
+                "10": "Mở [3 Tomoe] trong 6 lượt; kiểm định toàn thuộc tính +5, đánh trúng +5, AC +4, tiên công +4, sát thương cuối cùng Hỏa Độn và ảo thuật +35%; đối kháng thành công sao chép lưu giữ đến nghỉ dài, kỹ năng sao chép sát thương cuối cùng +15%, bất kể phép thuật hay thể thuật đều ghi lại được."
+              },
+              "阶位": "Nâng cao"
+            },
+            "魔幻·镜天地转": {
+              "名称": "Ma Huyễn · Kính Thiên Địa Chuyển",
+              "类型": "Chủ động",
+              "描述": "Nhìn thấu đòn tấn công và ảo thuật nhắm vào bản thân rồi cưỡng chế phản chế, hoàn trả nguyên vẹn sát ý và sức mạnh của địch lại cho đối phương.",
+              "特殊效果": {
+                "1": "Dùng hành động phản ứng, nhìn thấu phép thuật đơn thể của địch trong 20 thước lấy bạn làm mục tiêu, d20 ≥ 15 thì triệt tiêu hoàn toàn và bật ngược hiệu ứng đó lại cho người thi triển gốc.",
+                "2": "Phạm vi nhìn thấu tăng lên 25 thước, d20 ≥ 15 thì triệt tiêu hoàn toàn và bật ngược.",
+                "3": "Phạm vi nhìn thấu là 25 thước, d20 ≥ 13 thì triệt tiêu hoàn toàn và bật ngược.",
+                "4": "Phạm vi nhìn thấu tăng lên 30 thước, d20 ≥ 13 thì triệt tiêu hoàn toàn và bật ngược.",
+                "5": "Phạm vi nhìn thấu là 30 thước, d20 ≥ 11 thì triệt tiêu hoàn toàn và bật ngược.",
+                "6": "Phạm vi nhìn thấu tăng lên 35 thước, d20 ≥ 11 thì triệt tiêu hoàn toàn và bật ngược.",
+                "7": "Phạm vi nhìn thấu là 35 thước, d20 ≥ 9 thì triệt tiêu hoàn toàn và bật ngược.",
+                "8": "Phạm vi nhìn thấu tăng lên 40 thước, d20 ≥ 9 thì triệt tiêu hoàn toàn và bật ngược.",
+                "9": "Phạm vi nhìn thấu là 40 thước, d20 ≥ 7 thì triệt tiêu hoàn toàn và bật ngược.",
+                "10": "Phạm vi nhìn thấu là 40 thước, d20 ≥ 5 đã có thể triệt tiêu hoàn toàn và bật ngược, đồng thời DC miễn nhiễm và sát thương cuối cùng của hiệu ứng bật ngược tăng thêm 15%."
+              },
+              "阶位": "Nâng cao"
+            }
+          }
+        }
+      },
+      "skillFlavorInput": "",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [
+        "Song Cực Vũ Trang",
+        "Lữ Khách Dị Giới"
+      ],
+      "customTraits": [],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Gia tộc Uchiha",
+        "desc": "Ninja gia tộc Uchiha (mang sẵn một chiếc Fuma Shuriken)",
+        "cardExpanded": true,
+        "tierIndex": 2
+      },
+      "starterShopSelection": [],
+      "selectedWorldview": "corridor",
+      "selectedOpening": "custom",
+      "customOpeningText": "Vừa xuyên không vào Naruto, mở mắt ra đã là Đêm Diệt Tộc",
+      "selectedCombatValueMode": "new",
+      "selectedDifficulty": "normal",
+      "customRace": {
+        "enabled": true,
+        "name": "Gia tộc Uchiha",
+        "trait1": {
+          "name": "Huyết Mạch Uchiha",
+          "detail": "Kỹ năng ảo thuật và sát thương hệ lửa tăng 100% sát thương và độ thuần thục",
+          "negative": false
+        },
+        "trait2": {
+          "name": "Bệnh Huyết Kế",
+          "detail": "Càng lạm dụng Sharingan quá mức, càng dễ mắc Bệnh Huyết Kế",
+          "negative": true
+        }
+      },
+      "buildReview": {
+        "version": 11,
+        "result": {
+          "Tổng điểm": 71,
+          "Điểm cơ sở": 73,
+          "Điểm trừ bổ sung": {
+            "Diễn giải dài và dư thừa": {
+              "Điểm trừ": 0,
+              "Thuyết minh": "Mô tả cơ chế rõ ràng trực diện, không tạo thêm gánh nặng theo dõi quyết toán."
+            },
+            "Lạm cường và vượt cấp": {
+              "Điểm trừ": -2,
+              "Thuyết minh": "Mức lạm phát chỉ số cực đoan ở giai đoạn cuối gây khó khăn nhất định cho việc tính toán lượng máu trong chạm trán cùng cấp bậc."
+            },
+            "Tổng điểm trừ": -2
+          },
+          "Kết luận": "Hoàn thiện, chơi tốt",
+          "Đánh giá một câu": "Màn tái hiện huyết thống nguyên tác giàu hình ảnh, chỉ tiếc chỉ số giai đoạn cuối quá cuồng bạo cần thu gọn lại.",
+          "Chấm điểm theo chiều": {
+            "Quy tắc và chỉ số": {
+              "Điểm": 9,
+              "Tối đa": 25,
+              "Thuyết minh": "Cộng thêm sát thương cao nhất đạt +150%, Sinh lực tạm thời chất lên tới 400%, vượt xa trần cứng tỷ lệ tầng dưới hệ thống khuyến nghị."
+            },
+            "Ranh giới và phản chế": {
+              "Điểm": 13,
+              "Tối đa": 15,
+              "Thuyết minh": "Nhãn hành động chặt chẽ, hiệu quả cưỡng chế và tuyệt đối bậc cao khớp với quy mô cấp độ tương ứng, không lạm dụng bất khả xâm phạm hay phản đòn vô hạn."
+            },
+            "Lối chơi và liên động": {
+              "Điểm": 16,
+              "Tối đa": 20,
+              "Thuyết minh": "Xoay quanh “Thiêu đốt” để mở đường bộc phát, bật tắt đồng thuật đan xen nhẫn thuật và kiếm thuật, lựa chọn chiến thuật trực quan và trải nghiệm chiến đấu rõ ràng."
+            },
+            "Tự sự và nhập vai": {
+              "Điểm": 17,
+              "Tối đa": 20,
+              "Thuyết minh": "Tái hiện hoàn hảo phong thái nguyên tác, cái giá phản phệ của Mangekyo và sự cứu rỗi của Eternal Mangekyo đẩy cảm giác định mệnh cùng kịch tính cốt truyện lên tối đa."
+            },
+            "Trưởng thành và định vị": {
+              "Điểm": 18,
+              "Tối đa": 20,
+              "Thuyết minh": "Từ 1 Tomoe đến Vĩnh Hằng, từ khung xương Chakra đến Susanoo Hoàn Thiện Thể, trải nghiệm trưởng thành mở khóa từng nấc mượt mà như sách giáo khoa."
+            }
+          },
+          "Nhận xét": "Bộ build này tái hiện cực kỳ thành công phong thái chiến đấu và quỹ đạo trưởng thành của gia tộc Uchiha trong nguyên tác. Sự tiến hóa từng bậc của Sharingan và quá trình hoàn thiện hình thái Susanoo không chỉ mang lại cảm giác hình ảnh mãnh liệt mà còn đưa vào cái giá phản phệ tự thương có chiều sâu ở giai đoạn giữa, tạo nên trải nghiệm tự sự giàu kịch tính. Liên kết chiến đấu xoay quanh trạng thái “Thiêu đốt” và buff đồng thuật, đơn giản trực tiếp mà chiến thuật rõ ràng. Tuy nhiên, bộ build đã hoàn toàn tuột xích trong cách thể hiện chỉ số ở giai đoạn cuối, đẩy cộng thêm sát thương cuối cùng lên tới +150% và chất chồng Sinh lực tạm thời lên mức khó tin 400%, phá vỡ nghiêm trọng khung tỷ lệ máu và sát thương tầng dưới của hệ thống. Sau khi chỉnh lại các con số cuồng bạo tràn khung này, đây chắc chắn là một bộ build chất lượng cao với cơ chế xuất sắc.",
+          "Điểm sáng": [
+            "Tái hiện nguyên bản phong thái chiến đấu của gia tộc Uchiha",
+            "Đà trưởng thành mượt mà theo từng nấc của Sharingan và Susanoo",
+            "Cơ chế liên kết thiêu đốt và thu hoạch trạng thái rõ ràng, đơn giản"
+          ],
+          "Rủi ro": [
+            "Cộng thêm sát thương độc lập tới 150% giai đoạn cuối sẽ phá vỡ bảng sát thương",
+            "Khiên tạm thời bằng 400% giới hạn sinh lực khiến quái cùng cấp không thể xử lý"
+          ],
+          "Hướng đề xuất": [
+            "Tuân thủ trần cứng quy tắc, nén cộng thêm sát thương độc lập giai đoạn cuối về trong phạm vi +40%, bậc cao có thể bù sức mạnh qua phán định nhiều đoạn hoặc đổi hình thái tấn công.",
+            "Đổi lượng Sinh lực tạm thời khổng lồ của Susanoo (400%) thành cung cấp khiên 25%-40% kèm giảm sát thương vật lý cao tương đương bậc để tránh thanh máu nhân vật tràn khỏi màn hình."
+          ]
+        },
+        "fingerprint": "{\"rubricVersion\":11,\"level\":1,\"worldview\":\"corridor\",\"race\":\"__custom__\",\"customRace\":{\"enabled\":true,\"name\":\"Gia tộc Uchiha\",\"trait1\":{\"name\":\"Huyết Mạch Uchiha\",\"detail\":\"Kỹ năng ảo thuật và sát thương hệ lửa tăng 100% sát thương và độ thuần thục\",\"negative\":false},\"trait2\":{\"name\":\"Bệnh Huyết Kế\",\"detail\":\"Càng lạm dụng Sharingan quá mức, càng dễ mắc Bệnh Huyết Kế\",\"negative\":true}},\"identity\":\"__custom__\",\"customIdentity\":{\"enabled\":true,\"name\":\"Gia tộc Uchiha\",\"desc\":\"Ninja gia tộc Uchiha (mang sẵn một chiếc Fuma Shuriken)\",\"cardExpanded\":true,\"tierIndex\":2},\"className\":\"Ninja\",\"classSettings\":[\"Nghề tùy chỉnh\",\"Ninja\",\"Dạng hỗn hợp\",\"Nhẫn Đao/Chakra\",\"Ninja gia tộc Uchiha tinh thông Hỏa Độn và tấn công ảo thuật, có thể vận dụng Sharingan\",\"把宇智波血脉根据其他技能修改，把宇智波剑术的数值提升一些\"],\"traits\":[{\"name\":\"Song Cực Vũ Trang\",\"cost\":50,\"category\":\"positive\",\"type\":\"combat\",\"icon\":\"ri-shield-keyhole-line\",\"desc\":\"你掌握了武装平衡的极致，非惯用手如今亦能稳举坚盾或挥洒杀机。\",\"effect\":\"获得一个副手栏，这个栏位允许装备盾牌(装备类型为盾牌)或第二把武器。如果是武器，其伤害骰-2档合并计入\",\"flavor\":\"「重盾如山渊，双锋如镜影。」\"},{\"name\":\"Lữ Khách Dị Giới\",\"cost\":10,\"category\":\"easter_egg\",\"type\":\"origin\",\"icon\":\"ri-global-line\",\"desc\":\"你来自另一个世界。\",\"effect\":\"对本世界常识检定劣势，但拥有[异界知识]：可尝试用智力检定解决本世界无解的问题。开局额外附赠一件异界遗物（详见开局初始化）。\",\"flavor\":\"「这个世界的规则...和我知道的不太一样。」\"}],\"customTraits\":[],\"customExpertise\":[],\"skillTree\":{\"基础\":[{\"名称\":\"Hỏa Độn · Hào Hỏa Cầu Chi Thuật\",\"类型\":\"Chủ động\",\"描述\":\"Tụ lượng lớn Chakra nơi cổ họng rồi tức thời phun ra, tạo thành quả cầu lửa khổng lồ thiêu rụi kẻ địch ở khu vực phía trước.\",\"特殊效果\":{\"1\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 10 thước phía trước, sau khi trúng gắn trạng thái [Thiêu đốt] trong 1 lượt.\",\"2\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 15 thước phía trước, sau khi trúng gắn trạng thái [Thiêu đốt] trong 1 lượt.\",\"3\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 15 thước phía trước, gắn trạng thái [Thiêu đốt] trong 1 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +2%.\",\"4\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 15 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +2%.\",\"5\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +2%.\",\"6\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt; với mục tiêu đã có [Thiêu đốt], lần này sát thương cuối cùng +4%.\",\"7\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 2 lượt, kiểm định đánh trúng đối với mục tiêu đã có [Thiêu đốt] nhận lợi thế.\",\"8\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 20 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, kiểm định đánh trúng đối với mục tiêu đã có [Thiêu đốt] nhận lợi thế và sát thương cuối cùng +4%.\",\"9\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 25 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, kiểm định đánh trúng đối với mục tiêu đã có [Thiêu đốt] nhận lợi thế và sát thương cuối cùng +4%.\",\"10\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 25 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +6%.\",\"11\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 25 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +8%.\",\"12\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +8%.\",\"13\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 3 lượt, có lợi thế đánh trúng và sát thương cuối cùng +10%.\",\"14\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 4 lượt, có lợi thế đánh trúng và sát thương cuối cùng +10%.\",\"15\":\"Gây sát thương lửa lên kẻ địch trên đường thẳng 30 thước phía trước, gắn trạng thái [Thiêu đốt] trong 4 lượt, có lợi thế đánh trúng và sát thương cuối cùng +12%.\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Ảo Thuật · Sharingan\",\"类型\":\"Chủ động\",\"描述\":\"Phát động đòn tấn công ảo thuật ngay khoảnh khắc giao mắt với mục tiêu, gây tổn thương tinh thần và khiến nó rơi vào rối loạn giác quan ngắn ngủi.\",\"特殊效果\":{\"1\":\"Nhìn chăm chú toàn bộ trong 15 thước, mục tiêu phải thực hiện miễn nhiễm Cảm nhận, thất bại toàn bộ kiểm định -1 trong 1 lượt.\",\"2\":\"Nhìn chăm chú toàn bộ trong 20 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -1 trong 1 lượt.\",\"3\":\"Nhìn chăm chú toàn bộ trong 20 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -1 trong 2 lượt.\",\"4\":\"Nhìn chăm chú toàn bộ trong 20 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 2 lượt.\",\"5\":\"Nhìn chăm chú toàn bộ trong 25 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 2 lượt.\",\"6\":\"Nhìn chăm chú toàn bộ trong 25 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 2 lượt, trong thời gian đó tốc độ di chuyển -5 thước.\",\"7\":\"Nhìn chăm chú toàn bộ trong 25 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 3 lượt, trong thời gian đó tốc độ di chuyển -5 thước.\",\"8\":\"Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -2 trong 3 lượt, trong thời gian đó tốc độ di chuyển -5 thước.\",\"9\":\"Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -3 trong 3 lượt, trong thời gian đó tốc độ di chuyển -5 thước.\",\"10\":\"Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -3 trong 3 lượt, trong thời gian đó tốc độ di chuyển -10 thước.\",\"11\":\"Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -3 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước.\",\"12\":\"Nhìn chăm chú toàn bộ trong 30 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -4 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước.\",\"13\":\"Nhìn chăm chú toàn bộ trong 35 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -4 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước.\",\"14\":\"Nhìn chăm chú toàn bộ trong 35 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -4 trong 4 lượt, trong thời gian đó tốc độ di chuyển -10 thước và khiến nó không thể thực hiện hành động phản ứng.\",\"15\":\"Nhìn chăm chú toàn bộ trong 35 thước, miễn nhiễm Cảm nhận thất bại toàn bộ kiểm định -5 trong 5 lượt, trong thời gian đó tốc độ di chuyển -10 thước và khiến nó không thể thực hiện hành động phản ứng.\"},\"阶位\":\"Cơ bản\"},{\"名称\":\"Sharingan 1 Tomoe\",\"类型\":\"Đặc biệt\",\"描述\":\"Bước đầu thức tỉnh đồng lực Uchiha, nhận thị lực động siêu phàm, có thể bắt nhạy động tác khởi thủ trong quỹ đạo tấn công của địch.\",\"特殊效果\":{\"1\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 3 lượt; kiểm định Cảm nhận +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +5%.\",\"2\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 3 lượt; kiểm định Cảm nhận +1, tiên công +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +5%.\",\"3\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +1, tiên công +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +5%.\",\"4\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +2, tiên công +1, kiểm định đánh trúng +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +8%.\",\"5\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +2, tiên công +1, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +8%.\",\"6\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 4 lượt; kiểm định Cảm nhận +2, tiên công +2, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +8%.\",\"7\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận +2, tiên công +2, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +10%.\",\"8\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, tiên công +2, kiểm định đánh trúng +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +10%.\",\"9\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, tiên công +2, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +10%.\",\"10\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, tiên công +2, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +12%.\",\"11\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, tiên công +2, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +12%.\",\"12\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, tiên công +3, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +12%.\",\"13\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, tiên công +3, kiểm định đánh trúng +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +15%.\",\"14\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, tiên công +3, kiểm định đánh trúng +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +15%.\",\"15\":\"Dùng hành động phụ mở tư thế [1 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, tiên công +4, kiểm định đánh trúng +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +15%, đồng thời miễn dịch bất lợi tấn công do che khuất tầm nhìn nhẹ.\"},\"阶位\":\"Cơ bản\"}],\"转职\":[{\"名称\":\"Hỏa Độn · Phượng Tiên Hoa Trảo Hồng\",\"类型\":\"Chủ động\",\"描述\":\"Liên tục phun ra từ miệng nhiều quả cầu lửa giấu Shuriken bên trong, gây sát thương vật lý hệ lửa, loạt đòn dày đặc đan xen sẽ xé nát phòng ngự của địch.\",\"特殊效果\":{\"1\":\"Phun 2 quả cầu lửa kèm Shuriken vào mục tiêu trong 20 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa thì sát thương cuối cùng của các quả cầu lửa tiếp theo trong kỹ năng này gây lên nó +5% (tối đa +10%).\",\"2\":\"Phun 3 quả cầu lửa vào mục tiêu trong 20 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa thì sát thương cuối cùng của các quả cầu lửa tiếp theo trong kỹ năng này gây lên nó +5% (tối đa +15%).\",\"3\":\"Phun 3 quả cầu lửa vào mục tiêu trong 20 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +15%), đồng thời khi trúng có xác suất gắn [Thiêu đốt] 1 lượt.\",\"4\":\"Phun 4 quả cầu lửa vào mục tiêu trong 25 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +20%), đồng thời khi trúng chắc chắn gắn [Thiêu đốt] 1 lượt.\",\"5\":\"Phun 4 quả cầu lửa vào mục tiêu trong 25 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +20%), khi trúng chắc chắn gắn [Thiêu đốt] kéo dài thành 2 lượt.\",\"6\":\"Phun 5 quả cầu lửa vào mục tiêu trong 25 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +25%), khi trúng gắn [Thiêu đốt] 2 lượt.\",\"7\":\"Phun 5 quả cầu lửa vào mục tiêu trong 30 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +25%), kiểm định đánh trúng đối với mục tiêu đã ở trạng thái [Thiêu đốt] nhận lợi thế.\",\"8\":\"Phun 6 quả cầu lửa vào mục tiêu trong 30 thước phía trước, gây sát thương vật lý hệ lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +30%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] nhận lợi thế.\",\"9\":\"Phun 6 quả cầu lửa vào mục tiêu trong 30 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 10% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +30%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.\",\"10\":\"Phun 7 quả cầu lửa vào mục tiêu trong 35 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 10% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +35%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.\",\"11\":\"Phun 7 quả cầu lửa vào mục tiêu trong 35 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 15% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +35%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.\",\"12\":\"Phun 8 quả cầu lửa vào mục tiêu trong 35 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 15% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.\",\"13\":\"Phun 8 quả cầu lửa vào mục tiêu trong 40 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 20% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế.\",\"14\":\"Phun 9 quả cầu lửa vào mục tiêu trong 40 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 20% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (tối đa +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế, đồng thời mục tiêu bị trúng giảm 5 thước tốc độ di chuyển trong 1 lượt.\",\"15\":\"Phun 10 quả cầu lửa vào mục tiêu trong 40 thước phía trước, gây sát thương vật lý hệ lửa và bỏ qua 25% kháng lửa; cùng một mục tiêu cứ trúng 1 quả cầu lửa sát thương cuối cùng tiếp theo +5% (trần cứng +40%), kiểm định đánh trúng đối với mục tiêu [Thiêu đốt] có lợi thế, đồng thời mục tiêu bị trúng giảm 10 thước tốc độ di chuyển trong 1 lượt.\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Huyết Mạch Uchiha\",\"类型\":\"Đặc biệt nghề nghiệp\",\"描述\":\"Kế thừa huyết mạch thuần chính của gia tộc Uchiha, thức tỉnh cơ chế luân chuyển Chakra độc quyền, gắn kết Hỏa Độn và ảo thuật thành chuỗi liên kết hai chiều chí mạng.\",\"特殊效果\":{\"1\":\"Khi kỹ năng Hỏa Độn đánh trúng, d20 ≥ 10 có thể gắn [Thiêu đốt] cho mục tiêu trong 3 lượt; khi thi triển ảo thuật và kỹ năng hệ Sharingan lên kẻ địch đang ở trạng thái [Thiêu đốt], DC miễn nhiễm liên quan của mục tiêu cưỡng chế +2 và sát thương cuối cùng +15%; khi tấn công mục tiêu đang chịu bất lợi ảo thuật (như giảm kiểm định, tê liệt…), sát thương cuối cùng kỹ năng Hỏa Độn bản thân cộng thêm +15%.\"},\"阶位\":\"Chuyển chức\"},{\"名称\":\"Sharingan 2 Tomoe\",\"类型\":\"Đặc biệt\",\"描述\":\"Sharingan tiến hóa thành 2 Tomoe, không chỉ nhìn thấu động tác chớp nhoáng mà còn giúp cơ thể né tránh tốt hơn các mối đe dọa sắp ập đến.\",\"特殊效果\":{\"1\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 3 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, kiểm định đánh trúng +2, AC +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +16%.\",\"2\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 3 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, kiểm định đánh trúng +2, AC +1, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +16%.\",\"3\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 4 lượt; kiểm định Cảm nhận và Nhanh nhẹn +2, kiểm định đánh trúng +2, AC +1, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +16%.\",\"4\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 4 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +2, AC +1, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +18%.\",\"5\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 4 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +2, AC +2, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +18%.\",\"6\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +2, AC +2, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +18%.\",\"7\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +3, AC +2, tiên công +1, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +20%.\",\"8\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 5 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +20%.\",\"9\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +3, kiểm định đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +20%.\",\"10\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +22%.\",\"11\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 6 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +3, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +22%.\",\"12\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +3, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +22%.\",\"13\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +4, AC +3, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +24%.\",\"14\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +4, kiểm định đánh trúng +4, AC +3, tiên công +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +24%.\",\"15\":\"Dùng hành động phụ mở tư thế [2 Tomoe] trong 7 lượt; kiểm định Cảm nhận và Nhanh nhẹn +5, kiểm định đánh trúng +4, AC +4, tiên công +4, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +25%, đồng thời khi đối kháng mọi ảo thuật thị giác miễn nhiễm Cảm nhận cưỡng chế nhận lợi thế.\"},\"阶位\":\"Chuyển chức\"}],\"进阶\":[{\"名称\":\"Ma Huyễn · Kính Thiên Địa Chuyển\",\"类型\":\"Chủ động\",\"描述\":\"Nhìn thấu đòn tấn công và ảo thuật nhắm vào bản thân rồi cưỡng chế phản chế, hoàn trả nguyên vẹn sát ý và sức mạnh của địch lại cho đối phương.\",\"特殊效果\":{\"1\":\"Dùng hành động phản ứng, nhìn thấu phép thuật đơn thể của địch trong 20 thước lấy bạn làm mục tiêu, d20 ≥ 15 thì triệt tiêu hoàn toàn và bật ngược hiệu ứng đó lại cho người thi triển gốc.\",\"2\":\"Phạm vi nhìn thấu tăng lên 25 thước, d20 ≥ 15 thì triệt tiêu hoàn toàn và bật ngược.\",\"3\":\"Phạm vi nhìn thấu là 25 thước, d20 ≥ 13 thì triệt tiêu hoàn toàn và bật ngược.\",\"4\":\"Phạm vi nhìn thấu tăng lên 30 thước, d20 ≥ 13 thì triệt tiêu hoàn toàn và bật ngược.\",\"5\":\"Phạm vi nhìn thấu là 30 thước, d20 ≥ 11 thì triệt tiêu hoàn toàn và bật ngược.\",\"6\":\"Phạm vi nhìn thấu tăng lên 35 thước, d20 ≥ 11 thì triệt tiêu hoàn toàn và bật ngược.\",\"7\":\"Phạm vi nhìn thấu là 35 thước, d20 ≥ 9 thì triệt tiêu hoàn toàn và bật ngược.\",\"8\":\"Phạm vi nhìn thấu tăng lên 40 thước, d20 ≥ 9 thì triệt tiêu hoàn toàn và bật ngược.\",\"9\":\"Phạm vi nhìn thấu là 40 thước, d20 ≥ 7 thì triệt tiêu hoàn toàn và bật ngược.\",\"10\":\"Phạm vi nhìn thấu là 40 thước, d20 ≥ 5 đã có thể triệt tiêu hoàn toàn và bật ngược, đồng thời DC miễn nhiễm và sát thương cuối cùng của hiệu ứng bật ngược tăng thêm 15%.\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Kiếm Thuật Uchiha · Viêm Vũ\",\"类型\":\"Chủ động\",\"描述\":\"Quấn Chakra Hỏa Độn lên Nhẫn Đao, luồn lách chém giết hoa lệ và chí mạng giữa trận địa địch như một vũ điệu.\",\"特殊效果\":{\"1\":\"Xung kích 15 thước về phía trước và chém mọi kẻ địch dọc đường; nếu bản thân đang ở bất kỳ tư thế [Sharingan] nào, lần này sát thương cuối cùng +10%.\",\"2\":\"Xung kích 20 thước về phía trước chém dọc đường; nếu bản thân đang ở trong tư thế, sát thương cuối cùng +10%.\",\"3\":\"Xung kích 20 thước về phía trước chém dọc đường; nếu bản thân đang ở trong tư thế, sát thương cuối cùng tăng lên +15%.\",\"4\":\"Xung kích 25 thước về phía trước chém dọc đường; nếu bản thân đang ở trong tư thế, sát thương cuối cùng +15%.\",\"5\":\"Xung kích 25 thước về phía trước chém dọc đường; nếu bản thân đang ở trong tư thế sát thương cuối cùng +15%, nếu mục tiêu dọc đường có [Thiêu đốt] thì kích hoạt thêm một vụ nổ lửa bán kính 5 thước gây sát thương bổ sung.\",\"6\":\"Xung kích 30 thước về phía trước chém dọc đường; sát thương cuối cùng cộng thêm từ tư thế tăng lên +20%, khi mục tiêu có [Thiêu đốt] kích hoạt nổ lửa bán kính 5 thước.\",\"7\":\"Xung kích 30 thước về phía trước chém dọc đường; sát thương cuối cùng cộng thêm từ tư thế +20%, khi mục tiêu có [Thiêu đốt] bán kính nổ lửa kích hoạt tăng lên 10 thước.\",\"8\":\"Xung kích 35 thước về phía trước chém dọc đường; sát thương cuối cùng cộng thêm từ tư thế tăng lên +25%, khi mục tiêu có [Thiêu đốt] kích hoạt nổ phạm vi 10 thước.\",\"9\":\"Xung kích 35 thước về phía trước chém dọc đường; sát thương cuối cùng cộng thêm từ tư thế +25%, mục tiêu có [Thiêu đốt] kích hoạt nổ 10 thước, đồng thời kiểm định đánh trúng đối với mục tiêu có [Thiêu đốt] nhận lợi thế.\",\"10\":\"Xung kích 40 thước về phía trước và có thể tự do xuyên qua mục tiêu; sát thương cuối cùng cộng thêm từ tư thế tăng lên +30%, khi mục tiêu có [Thiêu đốt] kích hoạt nổ lửa phạm vi 10 thước và cưỡng chế hất văng nó, có lợi thế đánh trúng mục tiêu [Thiêu đốt].\"},\"阶位\":\"Nâng cao\"},{\"名称\":\"Sharingan 3 Tomoe\",\"类型\":\"Đặc biệt\",\"描述\":\"Giai đoạn cao nhất của Sharingan thường, vừa dự đoán hoàn hảo động tác vừa sở hữu sức nhìn thấu cấp vực sâu giúp sao chép tạm thời tuyệt học của địch.\",\"特殊效果\":{\"1\":\"Hành động phụ mở [3 Tomoe] trong 3 lượt; kiểm định và đánh trúng +3, AC +2, sát thương cuối cùng Hỏa Độn và ảo thuật +26%; khi tấn công chủ động đánh trúng, có thể tiêu hao phản ứng thực hiện đối kháng Cảm nhận, thành công thì trong 3 lượt có thể sao chép và bỏ qua tiền đề thi triển 1 lần kỹ năng của mục tiêu.\",\"2\":\"Mở [3 Tomoe] trong 3 lượt; kiểm định và đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +26%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.\",\"3\":\"Mở [3 Tomoe] trong 4 lượt; kiểm định và đánh trúng +3, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +26%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.\",\"4\":\"Mở [3 Tomoe] trong 4 lượt; kiểm định và đánh trúng +4, AC +2, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +29%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.\",\"5\":\"Mở [3 Tomoe] trong 4 lượt; kiểm định và đánh trúng +4, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +29%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.\",\"6\":\"Mở [3 Tomoe] trong 5 lượt; kiểm định và đánh trúng +4, AC +3, tiên công +2, sát thương cuối cùng Hỏa Độn và ảo thuật +29%; đánh trúng đối kháng thành công có thể sao chép kỹ năng lưu giữ 3 lượt.\",\"7\":\"Mở [3 Tomoe] trong 5 lượt; kiểm định và đánh trúng +4, AC +3, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật +32%; đối kháng thành công sao chép lưu giữ 3 lượt, kỹ năng sao chép đó khi quyết toán sát thương cuối cùng +5%.\",\"8\":\"Mở [3 Tomoe] trong 5 lượt; kiểm định và đánh trúng +5, AC +3, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật +32%; đối kháng thành công sao chép lưu giữ 4 lượt, kỹ năng sao chép sát thương cuối cùng +5%.\",\"9\":\"Mở [3 Tomoe] trong 6 lượt; kiểm định và đánh trúng +5, AC +4, tiên công +3, sát thương cuối cùng Hỏa Độn và ảo thuật +32%; đối kháng thành công sao chép lưu giữ 4 lượt, kỹ năng sao chép sát thương cuối cùng +10%.\",\"10\":\"Mở [3 Tomoe] trong 6 lượt; kiểm định toàn thuộc tính +5, đánh trúng +5, AC +4, tiên công +4, sát thương cuối cùng Hỏa Độn và ảo thuật +35%; đối kháng thành công sao chép lưu giữ đến nghỉ dài, kỹ năng sao chép sát thương cuối cùng +15%, bất kể phép thuật hay thể thuật đều ghi lại được.\"},\"阶位\":\"Nâng cao\"}],\"必杀\":[{\"名称\":\"Hỏa Độn · Long Viêm Phóng Ca Chi Thuật\",\"类型\":\"Chủ động\",\"描述\":\"Phun ra từ miệng nhiều con rồng lửa khổng lồ, truy đuổi và oanh tạc mục tiêu từ nhiều góc chết như đang phóng ca, gây ra vụ nổ và thiêu đốt hủy diệt.\",\"特殊效果\":{\"1\":\"Khóa tối đa 2 mục tiêu trong 30 thước, phun rồng lửa truy kích oanh tạc, để lại [Đất Cháy] kéo dài 2 lượt (đứng trong đó sẽ chịu sát thương lửa mỗi lượt).\",\"2\":\"Khóa tối đa 2 mục tiêu trong 35 thước để oanh tạc, để lại [Đất Cháy] kéo dài 2 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +10%.\",\"3\":\"Khóa tối đa 3 mục tiêu trong 35 thước để oanh tạc, để lại [Đất Cháy] kéo dài 2 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +15%.\",\"4\":\"Khóa tối đa 3 mục tiêu trong 40 thước để oanh tạc, để lại [Đất Cháy] kéo dài 3 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +20%.\",\"5\":\"Khóa tối đa 4 mục tiêu trong 40 thước để oanh tạc, để lại [Đất Cháy] kéo dài 3 lượt; nếu mục tiêu có [Thiêu đốt], lần này sát thương cuối cùng +25%.\",\"6\":\"Khóa tối đa 4 mục tiêu trong 50 thước, rồng lửa truy kích khi trúng cưỡng chế đẩy lùi mục tiêu 10 thước và để lại [Đất Cháy] kéo dài 3 lượt; đánh trúng mục tiêu có [Thiêu đốt] sát thương cuối cùng +30%.\",\"7\":\"Khóa tối đa 4 mục tiêu trong 50 thước và bắn rồng lửa cuồng bạo, khi trúng cưỡng chế đẩy lùi 10 thước và để lại [Đất Cháy] kéo dài 4 lượt; đánh trúng mục tiêu có [Thiêu đốt] sát thương cuối cùng +35%.\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Susanoo\",\"类型\":\"Triệu hồi\",\"描述\":\"Thực thể hóa Chakra thành tượng khổng lồ tựa thần linh để công thủ, tiến hóa dần từ khung xương Chakra sơ cấp thành bán thân có huyết nhục và vũ trang.\",\"召唤物名称\":\"Susanoo\",\"特殊效果\":{\"1\":\"Dùng hành động triệu hồi khung xương bao bọc bản thân trong 3 hiệp, bản thân nhận Sinh lực tạm thời bằng 50% giới hạn sinh lực, tầm với cận chiến tăng thêm 5 thước\",\"2\":\"Dùng hành động triệu hồi khung xương bao bọc bản thân trong 3 hiệp, bản thân nhận Sinh lực tạm thời bằng 50% giới hạn sinh lực, tầm với cận chiến tăng thêm 5 thước.\",\"3\":\"Dùng hành động triệu hồi khung xương bao bọc bản thân trong 4 hiệp, bản thân nhận Sinh lực tạm thời bằng 50% giới hạn sinh lực, tầm với cận chiến tăng thêm 5 thước.\",\"4\":\"Tiến hóa thành Susanoo bán thân bao bọc trong 4 hiệp, bản thân nhận Sinh lực tạm thời bằng 75% giới hạn sinh lực, tầm với cận chiến tăng lên thêm 10 thước.\",\"5\":\"Dùng hành động triệu hồi Susanoo bán thân bao bọc trong 4 hiệp, bản thân nhận Sinh lực tạm thời bằng 100% giới hạn sinh lực, tầm với cận chiến tăng 10 thước, đồng thời trong thời gian bao bọc sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +35%.\",\"6\":\"Dùng hành động triệu hồi Susanoo bán thân bao bọc trong 5 hiệp, bản thân nhận Sinh lực tạm thời bằng 125% giới hạn sinh lực, tầm với cận chiến tăng 10 thước, trong thời gian bao bọc sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +40%.\",\"7\":\"Dùng hành động triệu hồi Susanoo bán thân bao bọc trong 5 hiệp, bản thân nhận Sinh lực tạm thời bằng 150% giới hạn sinh lực, tầm với cận chiến tăng 10 thước, trong thời gian bao bọc sát thương cuối cùng Hỏa Độn và ảo thuật +45%, đồng thời miễn dịch hiệu ứng cưỡng chế dịch chuyển.\"},\"阶位\":\"Tuyệt sát\"},{\"名称\":\"Mangekyo Sharingan\",\"类型\":\"Đặc biệt\",\"描述\":\"Bước biến chất của đồng lực, mang lại cường hóa thuộc tính vô song và khả năng khống chế liệt diễm, nhưng sức mạnh của thần cũng đi kèm phản phệ nặng nề lên đôi mắt.\",\"特殊效果\":{\"1\":\"Hành động phụ mở [Mangekyo] trong 3 lượt; toàn bộ kiểm định và đánh trúng +4, AC +3, sát thương cuối cùng Hỏa Độn và ảo thuật bản thân +40%; đổi lại, cuối mỗi lượt mất 2% giới hạn sinh lực bản thân.\",\"2\":\"Mở [Mangekyo] trong 3 lượt; toàn bộ kiểm định và đánh trúng +4, AC +3, sát thương cuối cùng Hỏa Độn và ảo thuật +40%; đổi lại, cuối mỗi lượt mất 3% giới hạn sinh lực bản thân.\",\"3\":\"Mở [Mangekyo] trong 4 lượt; toàn bộ kiểm định và đánh trúng +4, AC +3, sát thương cuối cùng Hỏa Độn và ảo thuật +50%; đổi lại, cuối mỗi lượt mất 4% giới hạn sinh lực bản thân.\",\"4\":\"Mở [Mangekyo] trong 4 lượt; toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng Hỏa Độn và ảo thuật +50%; cuối mỗi lượt mất sát thương chuẩn bằng 6% giới hạn sinh lực bản thân.\",\"5\":\"Mở [Mangekyo] trong 4 lượt; toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng Hỏa Độn và ảo thuật +60%; cuối mỗi lượt mất sát thương chuẩn bằng 8% giới hạn sinh lực bản thân.\",\"6\":\"Mở [Mangekyo] trong 5 lượt; toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng Hỏa Độn và ảo thuật +60%; cuối mỗi lượt cưỡng chế trừ sát thương chuẩn bằng 10% giới hạn sinh lực bản thân.\",\"7\":\"Mở [Mangekyo] trong 5 lượt; toàn bộ kiểm định và đánh trúng +6, AC +5, sát thương cuối cùng Hỏa Độn và ảo thuật +70%, đồng thời Hỏa Độn và ảo thuật bản thân thi triển không thể bị phép thuật từ vòng 4 trở xuống phản chế; đôi mắt thấu chi cực độ, cuối mỗi lượt bắt buộc trừ sát thương chuẩn bằng 12% giới hạn sinh lực.\"},\"阶位\":\"Tuyệt sát\"}],\"奥义\":[{\"名称\":\"Hỏa Độn · Hào Hỏa Diệt Khước\",\"类型\":\"Chủ động\",\"描述\":\"Phun ra biển lửa tựa sóng thần, thiêu rụi mọi thứ trong hàng trăm thước phía trước bằng phạm vi và nhiệt lượng áp đảo.\",\"特殊效果\":{\"1\":\"Phun biển lửa hình quạt dài 50 thước, cưỡng chế mọi thứ trong vùng thực hiện miễn nhiễm Nhanh nhẹn, thất bại gây sát thương khổng lồ và gắn [Thiêu đốt cực nặng] kéo dài 3 lượt.\",\"2\":\"Phạm vi biển lửa mở rộng thành hình quạt dài 60 thước, miễn nhiễm thất bại gây sát thương và [Thiêu đốt cực nặng] kéo dài 3 lượt, đồng thời trong vùng hình thành bẫy dung nham nóng bỏng gây tổn thương cho kẻ đi qua.\",\"3\":\"Phạm vi biển lửa mở rộng thành hình quạt dài 70 thước, miễn nhiễm thất bại gắn [Thiêu đốt cực nặng] kéo dài thành 4 lượt, bẫy dung nham tiếp tục tồn tại.\",\"4\":\"Phạm vi biển lửa mở rộng thành hình quạt dài 80 thước, [Thiêu đốt cực nặng] 4 lượt, bẫy dung nham khiến phe địch sa vào giảm nửa tốc độ di chuyển, đồng thời sát thương cuối cùng toàn bộ kỹ năng +50%.\",\"5\":\"Biển lửa lan rộng như ngày tận thế thành hình quạt dài 100 thước, [Thiêu đốt cực nặng] 5 lượt, phe địch sa vào bẫy rơi vào [Định thân nặng], sát thương cuối cùng tối thượng toàn bộ kỹ năng +100%.\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Susanoo Toàn Thân / Hoàn Thiện Thể\",\"类型\":\"Triệu hồi\",\"描述\":\"Từ tượng võ thần khổng lồ phủ giáp nặng được cụ thể hóa, tiến hóa đến Hoàn Thiện Thể sau lưng mọc đôi cánh đủ sức bay lượn chân trời, rút kiếm vung lên đủ chẻ đôi núi non.\",\"召唤物名称\":\"Susanoo Toàn Thân / Susanoo Hoàn Thiện Thể\",\"特殊效果\":{\"1\":\"Triệu hồi Susanoo Toàn Thân giáng lâm bao phủ bản thân trong 3 hiệp, nhận Sinh lực tạm thời bằng 200% giới hạn sinh lực, bỏ qua giảm tốc địa hình phi ma pháp, đòn cận chiến cơ bản chuyển thành đòn quét cương phong rộng 20 thước.\",\"2\":\"Triệu hồi Susanoo Toàn Thân giáng lâm trong 3 hiệp, nhận Sinh lực tạm thời bằng 200% giới hạn sinh lực, bỏ qua giảm tốc địa hình phi ma pháp, sát thương cuối cùng của quét cương phong +50%.\",\"3\":\"Triệu hồi Susanoo Toàn Thân giáng lâm trong 4 hiệp, nhận Sinh lực tạm thời bằng 300% giới hạn sinh lực, bỏ qua giảm tốc địa hình phi ma pháp và tốc độ di chuyển cơ bản +10 thước, sát thương cuối cùng của quét cương phong +50%.\",\"4\":\"Susanoo tiến hóa thành Susanoo Hoàn Thiện Thể mọc đôi cánh trong 4 hiệp, nhận Sinh lực tạm thời bằng 400% giới hạn sinh lực, nhận tốc độ bay 40 thước, bề rộng quét cương phong tăng lên 25 thước, sát thương cuối cùng +75%.\",\"5\":\"Triệu hồi Susanoo Hoàn Thiện Thể trong 5 hiệp, nhận Sinh lực tạm thời bằng 400% giới hạn sinh lực, sở hữu tốc độ bay 50 thước, bề rộng quét cương phong 25 thước và khi trúng cưỡng chế đẩy lùi mục tiêu 10 thước, sát thương cuối cùng +100%.\"},\"阶位\":\"Áo nghĩa\"},{\"名称\":\"Eternal Mangekyo Sharingan\",\"类型\":\"Đặc biệt\",\"描述\":\"Cấy ghép Mangekyo của huyết thân trực hệ qua đó xóa bỏ vĩnh viễn lời nguyền mù lòa. Có thể phát huy hoàn toàn sự gia trì tối thượng không chút gánh nặng.\",\"特殊效果\":{\"1\":\"Hành động phụ mở [Eternal Mangekyo] trong 3 lượt; miễn hoàn toàn phản phệ trừ máu của Mangekyo, toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng mọi kỹ năng bản thân gây ra +80%.\",\"2\":\"Mở [Eternal Mangekyo] trong 4 lượt; miễn phản phệ trừ máu, toàn bộ kiểm định và đánh trúng +5, AC +4, sát thương cuối cùng mọi kỹ năng bản thân gây ra +90%.\",\"3\":\"Mở [Eternal Mangekyo] trong 4 lượt; miễn phản phệ trừ máu, toàn bộ kiểm định và đánh trúng +6, AC +5, sát thương cuối cùng mọi kỹ năng bản thân gây ra +100%.\",\"4\":\"Mở [Eternal Mangekyo] trong 5 lượt; miễn phản phệ trừ máu, toàn bộ kiểm định và đánh trúng +6, AC +5, sát thương cuối cùng mọi kỹ năng bản thân gây ra +125%.\",\"5\":\"Mở [Eternal Mangekyo] trong 5 lượt; miễn mọi phản phệ và ảnh hưởng bất lợi, toàn bộ kiểm định và đánh trúng +8, AC +6, sát thương cuối cùng mọi kỹ năng bản thân gây ra cưỡng chế cường hóa đến mức trần +150%, mọi sát thương thuộc tính kèm theo bỏ qua kháng tính thường, đôi mắt sở hữu thị giác chân thực nhìn thấu mọi tàng hình và ảo ảnh.\"},\"阶位\":\"Áo nghĩa\"}],\"觉醒一\":[{\"名称\":\"Cấm Thuật · Izanagi\",\"类型\":\"Chủ động\",\"阶位\":\"Thức tỉnh I\",\"描述\":\"Cấm thuật tối thượng hoán đổi thực tại và mộng cảnh. Có thể phát động khi chịu đòn chí tử, bỏ qua kết quả tử vong và bộc phát luồng xung kích Chakra bẻ cong thực tại ngay tại chỗ.\",\"特殊效果\":{\"1\":\"Khi chịu sát thương tức tử hoặc chí tử tiêu hao trạng thái này, miễn dịch phán định tử vong đó và tái tạo thân xác ở cách 10 thước, hồi 30% HP tối đa của bản thân.\",\"2\":\"Miễn dịch phán định chí tử và tái tạo ở cách 15 thước, hồi 40% HP tối đa, đồng thời ngay sau khi tái tạo nhận trạng thái bất khả xâm phạm vật lý tuyệt đối trong 1 lượt.\",\"3\":\"Miễn dịch phán định chí tử và tái tạo ở cách 20 thước, hồi 50% HP tối đa, nhận 1 lượt trạng thái bất khả xâm phạm vật lý tuyệt đối và cưỡng chế làm mới thời gian hồi chiêu mọi kỹ năng chủ động (không gồm kỹ năng Thức tỉnh).\"}}],\"觉醒二\":[{\"名称\":\"Cấm Thuật · Izanami\",\"类型\":\"Chủ động\",\"阶位\":\"Thức tỉnh II\",\"描述\":\"Ảo thuật sánh đôi với Izanagi, ghi lại hành vi đối thủ qua tiếp xúc và đối kháng thể thuật, cưỡng chế kéo mục tiêu vào vòng lặp vô tận không thể thoát ra.\",\"特殊效果\":{\"1\":\"Chạm cận chiến đơn thể thực hiện đối kháng kiểm định Cảm nhận tuyệt đối, thành công kéo mục tiêu vào [Vòng Lặp Định Mệnh]: mục tiêu rơi vào [Tê liệt] hoàn toàn, đồng thời đầu mỗi lượt cưỡng chế chịu đòn đánh tinh thần bằng giá trị sát thương bản thân đã chịu ở lượt trước, kéo dài 3 lượt.\",\"2\":\"Đối kháng thành công kéo mục tiêu vào [Vòng Lặp Định Mệnh] khiến nó [Tê liệt], đồng thời đưa toàn bộ kháng tính thuộc tính của nó về 0, mỗi lượt áp dụng đòn đánh tinh thần còn cắt giảm thêm 5% giới hạn sinh lực, kéo dài 4 lượt hoặc cho tới khi mục tiêu cấp thủ lĩnh hoàn toàn khuất phục phá phòng.\"}}],\"觉醒三\":[{\"名称\":\"Thần Khí · Kiếm Totsuka\",\"类型\":\"Chủ động\",\"阶位\":\"Thức tỉnh III\",\"描述\":\"Linh kiếm Susanoo mang theo, mọi thứ bị đâm trúng đều bị phong ấn vào thế giới ảo thuật tạo nên bởi giấc mộng say, vĩnh viễn không thể giãy thoát.\",\"特殊效果\":{\"1\":\"Bắt buộc dùng khi đang mở [Susanoo] hoặc [Susanoo Hoàn Thiện Thể], thực hiện đâm xuyên phong ấn tất trúng lên đơn thể trong 30 thước phía trước, gây sát thương hỗn hợp thần thánh và tinh thần mang tính hủy diệt; nếu sinh lực mục tiêu về 0 hoặc tỷ lệ sinh lực dưới 20% (không phải thủ lĩnh), lập tức tước linh hồn và [Phong ấn] vĩnh viễn, bỏ qua mọi cơ chế hồi sinh, nhát chém tuyệt sát này sát thương cuối cùng cưỡng chế +40%.\"}}]}}",
+        "bonusRP": 10,
+        "bonusAttributePoints": 2
+      }
+    }
+  }
+}

@@ -3,9 +3,9 @@
   "preset": {
     "id": "6859e2cc-0f21-4fa4-87a2-bd180c990fd1",
     "ownerId": "820834422475456563",
-    "ownerName": "Quái Củ Cải Bốn Chân",
-    "author": "Quái Củ Cải Bốn Chân",
-    "authorAvatar": "https://cdn.discordapp.com/avatars/820834422475456563/ff667d3fc5b5b90845f58bd9eb960b14.png?size=128",
+    "ownerName": "AAA四脚萝卜怪",
+    "author": "AAA四脚萝卜怪",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/820834422475456563/822f53148cd617d3df11dc53e92e476d.png?size=128",
     "name": "La La La La La Rubick",
     "title": "La La La La La Rubick",
     "intro": "Hãy trở thành chính Rubick đã đến với Hành Lang Sáng Thế! Dùng cây trượng của bạn đập nổ đầu chó của lũ dị giới học nghệ chẳng ra đâu vào đâu đi!",
@@ -17,13 +17,13 @@
       "Rubick",
       "Chơi ý tưởng"
     ],
-    "likes": 0,
+    "likes": 2,
     "liked": false,
-    "downloads": 2,
+    "downloads": 7,
     "status": "published",
     "createdAt": "2026-04-29 13:00:25",
-    "updatedAt": "2026-05-08 08:51:54",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-01 15:34:17",
+    "lastLikedAt": "2026-06-30 12:05:42",
     "presetData": {
       "name": "Rubick~",
       "gender": "Nam",
@@ -874,6 +874,8 @@
         }
       }
     },
-    "downloadUrl": "/api/presets/6859e2cc-0f21-4fa4-87a2-bd180c990fd1/file"
+    "downloadUrl": "/api/presets/6859e2cc-0f21-4fa4-87a2-bd180c990fd1/file",
+    "lastDownloadedAt": "2026-07-01 17:20:29",
+    "activityAt": "2026-07-01 17:20:29"
   }
 }

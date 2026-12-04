@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "4e4647db-395a-4e5c-bc60-07200da58d0b",
+    "ownerId": "1428761449169158309",
+    "ownerName": "khan",
+    "author": "khan",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1428761449169158309/a467c649a9ca042bb12fd184024dcef2.png?size=128",
+    "name": "Hiệp Ẩn Hashirama",
+    "title": "Hiệp Ẩn Hashirama",
+    "intro": "Kết hợp một phần kỹ năng của Hashirama.\nĐặc tính và đặc chất mình không biết mô tả thế nào, mọi người có thể tự sửa theo ý thích.",
+    "coverUrl": "/api/presets/4e4647db-395a-4e5c-bc60-07200da58d0b/cover",
+    "className": "Phật Tổ Nhẫn Giới",
+    "race": "Nhẫn Giả Chi Thần",
+    "tags": [
+      "Chơi ý tưởng",
+      "Khống chế"
+    ],
+    "likes": 1,
+    "liked": false,
+    "downloads": 12,
+    "status": "published",
+    "createdAt": "2026-09-14 10:07:07",
+    "updatedAt": "2026-09-14 11:00:30",
+    "lastLikedAt": "2026-09-26 08:41:52",
+    "lastDownloadedAt": "2026-11-23 11:56:44",
+    "activityAt": "2026-11-23 11:56:44",
+    "presetData": {
+      "name": "Hashirama",
+      "class": "Phật Tổ Nhẫn Giới",
+      "customClassName": "Phật Tổ Nhẫn Giới",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Nhẫn Giả Chi Thần"
+      },
+      "customClassStyle": "Lấy chuông vàng hộ thể, lấy chuông gỗ khốn địch, lấy mộc long cắn xé, tất cả đều không phải để sát sinh mà để \"chế ngự\" — chế địch trong chuông, cảm hóa bằng âm, chung kết tại thụ.",
+      "backstory": "",
+      "selectedCustomLevel": 30
+    },
+    "downloadUrl": "/api/presets/4e4647db-395a-4e5c-bc60-07200da58d0b/file"
+  }
+}

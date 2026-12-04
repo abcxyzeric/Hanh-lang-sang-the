@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "feb1a6b3-f3f7-499d-ac4c-9e9fb5e16f38",
+    "ownerId": "1459382615323705444",
+    "ownerName": "轩",
+    "author": "轩",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1459382615323705444/d34e1dda8bbfd38fe95c59f2ebd964af.png?size=128",
+    "name": "Quy Tắc Quái Đàm Galgame",
+    "title": "Quy Tắc Quái Đàm Galgame",
+    "intro": "Meme quái đàm Galgame hướng tấu hài, phù hợp với người thích chơi preset hướng 18+ và hài bựa.",
+    "coverUrl": "/api/presets/feb1a6b3-f3f7-499d-ac4c-9e9fb5e16f38/cover",
+    "className": "Nguồn Lây Nhiễm Meme",
+    "race": "Dị Tướng Meme · Thể Quái Đàm GAL",
+    "tags": [
+      "Chơi ý tưởng",
+      "Galgame",
+      "Ô nhiễm meme",
+      "Quy tắc quái đàm",
+      "Sắc dục!"
+    ],
+    "likes": 5,
+    "liked": false,
+    "downloads": 60,
+    "status": "published",
+    "createdAt": "2026-09-24 05:08:34",
+    "updatedAt": "2026-09-24 05:08:34",
+    "lastLikedAt": "2026-11-12 03:45:37",
+    "lastDownloadedAt": "2026-12-02 15:38:11",
+    "activityAt": "2026-12-02 15:38:11",
+    "presetData": {
+      "name": "Hiên",
+      "class": "Nguồn Lây Nhiễm Meme",
+      "customClassName": "Nguồn Lây Nhiễm Meme",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Dị Tướng Meme · Thể Quái Đàm GAL"
+      },
+      "customClassStyle": "Biên dịch thực tại / Cưỡng chế lựa chọn / Phản phệ quy tắc",
+      "backstory": "Bề ngoài là một thanh niên ôn hòa sống bình lặng, giỏi nấu ăn và việc nhà. Thực chất bản chất tồn tại của anh đã bị sự bóp méo thực tại ở chiều không gian cao đồng hóa thành một thiết bị đầu cuối vận hành tầng lõi Galgame sống. Mọi quy luật thực tại phát sinh tương tác vật lý hay xã hội với anh đều sẽ bị cưỡng chế biên dịch thành logic rẽ nhánh của game hẹn hò mỹ thiếu nữ Nhật Bản và phản phệ quy tắc quái đàm. Anh là người quan sát và đầu mối nhân quả duy nhất còn giữ được lẽ thường tuyệt đối trong làn sóng meme đời thường hoang đường bao trùm toàn vùng này.",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/feb1a6b3-f3f7-499d-ac4c-9e9fb5e16f38/file"
+  }
+}

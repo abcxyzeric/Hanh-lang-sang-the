@@ -19,13 +19,13 @@
       "Lên cấp",
       "Nuôi dưỡng"
     ],
-    "likes": 1,
+    "likes": 3,
     "liked": false,
-    "downloads": 5,
+    "downloads": 44,
     "status": "published",
     "createdAt": "2026-05-05 11:17:14",
-    "updatedAt": "2026-05-22 06:48:22",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-06 15:21:19",
+    "lastLikedAt": "2026-11-09 02:11:41",
     "presetData": {
       "name": "J",
       "class": "Võ tu",
@@ -38,6 +38,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/a4fab1b0-21b4-45fe-b59b-45a09d34d928/file"
+    "downloadUrl": "/api/presets/a4fab1b0-21b4-45fe-b59b-45a09d34d928/file",
+    "lastDownloadedAt": "2026-11-09 02:17:02",
+    "activityAt": "2026-11-09 02:17:02"
   }
 }

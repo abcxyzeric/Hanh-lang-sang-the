@@ -13,13 +13,13 @@
     "className": "Công chúa Mặt Trăng / Người bảo hộ Pha lê Bạc",
     "race": "Dòng tộc Silver Millennium",
     "tags": [],
-    "likes": 1,
+    "likes": 3,
     "liked": false,
-    "downloads": 2,
+    "downloads": 6,
     "status": "published",
     "createdAt": "2026-06-07 10:36:12",
     "updatedAt": "2026-06-08 05:08:44",
-    "lastLikedAt": "",
+    "lastLikedAt": "2026-07-26 17:26:37",
     "presetData": {
       "name": "Serenity",
       "class": "Công chúa Mặt Trăng / Người bảo hộ Pha lê Bạc",
@@ -32,6 +32,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/323ae415-05a6-4660-a4a1-62786b03eca5/file"
+    "downloadUrl": "/api/presets/323ae415-05a6-4660-a4a1-62786b03eca5/file",
+    "lastDownloadedAt": "2026-10-18 13:27:45",
+    "activityAt": "2026-10-18 13:27:45"
   }
 }

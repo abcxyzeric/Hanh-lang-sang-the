@@ -3,8 +3,8 @@
   "preset": {
     "id": "9e30466b-8454-4626-ab70-c62bcf846dab",
     "ownerId": "1397568338246373426",
-    "ownerName": "Tro Cưu「GlodRush」",
-    "author": "Tro Cưu「GlodRush」",
+    "ownerName": "灰鸠「GlodRush」",
+    "author": "灰鸠「GlodRush」",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1397568338246373426/93369d8dc535e0651a7e3dab1ef4e964.png?size=128",
     "name": "Ảnh Hồn Tuyệt Nhận",
     "title": "Ảnh Hồn Tuyệt Nhận",
@@ -17,13 +17,13 @@
       "Sát thủ",
       "Đơn mục tiêu"
     ],
-    "likes": 1,
+    "likes": 2,
     "liked": false,
-    "downloads": 44,
+    "downloads": 71,
     "status": "published",
     "createdAt": "2026-04-11 18:13:32",
-    "updatedAt": "2026-05-24 12:55:25",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-02 15:57:57",
+    "lastLikedAt": "2026-05-27 16:39:35",
     "presetData": {
       "name": "User",
       "class": "Ảnh Hồn Tuyệt Nhận",
@@ -34,6 +34,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/9e30466b-8454-4626-ab70-c62bcf846dab/file"
+    "downloadUrl": "/api/presets/9e30466b-8454-4626-ab70-c62bcf846dab/file",
+    "lastDownloadedAt": "2026-11-30 13:18:12",
+    "activityAt": "2026-11-30 13:18:12"
   }
 }

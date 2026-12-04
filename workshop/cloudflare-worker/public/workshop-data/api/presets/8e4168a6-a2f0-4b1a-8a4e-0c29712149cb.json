@@ -18,13 +18,13 @@
       "Bộc phát",
       "Toàn năng"
     ],
-    "likes": 2,
+    "likes": 8,
     "liked": false,
-    "downloads": 11,
+    "downloads": 66,
     "status": "published",
     "createdAt": "2026-06-04 20:17:14",
-    "updatedAt": "2026-06-07 15:28:47",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-13 16:11:25",
+    "lastLikedAt": "2026-09-26 19:05:42",
     "presetData": {
       "name": "Nahobino",
       "class": "Nahobino",
@@ -37,6 +37,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/8e4168a6-a2f0-4b1a-8a4e-0c29712149cb/file"
+    "downloadUrl": "/api/presets/8e4168a6-a2f0-4b1a-8a4e-0c29712149cb/file",
+    "lastDownloadedAt": "2026-11-29 05:20:45",
+    "activityAt": "2026-11-29 05:20:45"
   }
 }

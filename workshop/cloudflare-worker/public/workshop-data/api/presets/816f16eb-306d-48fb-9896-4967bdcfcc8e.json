@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "816f16eb-306d-48fb-9896-4967bdcfcc8e",
+    "ownerId": "1513099572430376984",
+    "ownerName": "不是玻璃心",
+    "author": "不是玻璃心",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1513099572430376984/bc31742d9a274464b1c00730bde69592.png?size=128",
+    "name": "Obito Lãng Du",
+    "title": "Obito Lãng Du",
+    "intro": "Rất thích Obito Lãng Du trong Naruto Mobile nên mình mang sang đây, bản thân mình cũng có Obito Lãng Du rồi, không thích đừng ném đá nhé 😭 Vì không biết điền chỉ số nên nhờ AI điền hộ, thấy cây kỹ năng có quá nhiều chiêu nên tiện tay thêm luôn cả Bí Quyển và Thế Thân vào 😋 Ban đầu định thêm Susanoo ở phần chủng tộc nhưng nghĩ lại thấy hơi vô lý. Ai thấy Hai Cân Thịt Bò không cần thiết thì cứ xóa đi nhé (thật sự không lấy thịt bò sao 😭) Cái Ốc Đài Băng Hoại không hiểu sao sửa kiểu gì cũng không sửa được, đành bó tay. Thấy chỗ nào cần chỉnh thì cứ tự do sửa, mình cũng mới chơi chưa lâu đã đăng lên rồi 😭",
+    "coverUrl": "/api/presets/816f16eb-306d-48fb-9896-4967bdcfcc8e/cover",
+    "className": "Kiếm Khách Lãng Du",
+    "race": "Gia tộc Uchiha",
+    "tags": [
+      "Naruto Mobile",
+      "Obito",
+      "Bộc phát",
+      "Chơi ý tưởng"
+    ],
+    "likes": 5,
+    "liked": false,
+    "downloads": 34,
+    "status": "published",
+    "createdAt": "2026-08-12 16:08:32",
+    "updatedAt": "2026-08-12 16:10:34",
+    "lastLikedAt": "2026-11-24 01:28:30",
+    "lastDownloadedAt": "2026-11-27 03:25:38",
+    "activityAt": "2026-11-27 03:25:38",
+    "presetData": {
+      "name": "Obito",
+      "class": "Kiếm Khách Lãng Du",
+      "customClassName": "Kiếm Khách Lãng Du",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Gia tộc Uchiha"
+      },
+      "customClassStyle": "Mỗi đòn tấn công đều có thể xé rách không gian, khác biệt chỉ nằm ở mức độ xé rách",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/816f16eb-306d-48fb-9896-4967bdcfcc8e/file"
+  }
+}

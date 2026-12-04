@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "fc327487-7d99-4097-b7d6-8708770a334d",
+    "ownerId": "1466649975227154432",
+    "ownerName": "Lianka",
+    "author": "Lianka",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1466649975227154432/353c96e5e420daa07dff605dae22ad29.png?size=128",
+    "name": "Dị Nhân · Độ Khí Thủ",
+    "title": "Dị Nhân · Độ Khí Thủ",
+    "intro": "Quy trình lối chơi: Thu đồ đệ -> Sáng tạo công pháp cho đồ đệ -> Dẫn đồ đệ đi lịch luyện -> Ấn chứng công pháp thành công -> Bản thân lĩnh ngộ bản cường hóa\nCần kết hợp tiện ích mở rộng: [Hệ Thống Sư Đồ] để chơi",
+    "coverUrl": "/api/presets/fc327487-7d99-4097-b7d6-8708770a334d/cover",
+    "className": "Độ Khí Thủ",
+    "race": "Dị Nhân",
+    "tags": [
+      "Bồi dưỡng"
+    ],
+    "likes": 2,
+    "liked": false,
+    "downloads": 29,
+    "status": "published",
+    "createdAt": "2026-06-21 03:40:06",
+    "updatedAt": "2026-06-23 10:36:13",
+    "lastLikedAt": "2026-06-28 02:21:01",
+    "lastDownloadedAt": "2026-09-30 10:26:58",
+    "activityAt": "2026-09-30 10:26:58",
+    "presetData": {
+      "name": "Cain",
+      "class": "Độ Khí Thủ",
+      "customClassName": "Độ Khí Thủ",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Dị Nhân"
+      },
+      "customClassStyle": "",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/fc327487-7d99-4097-b7d6-8708770a334d/file"
+  }
+}

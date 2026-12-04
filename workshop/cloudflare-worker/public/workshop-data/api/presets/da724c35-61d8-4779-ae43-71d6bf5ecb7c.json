@@ -13,13 +13,13 @@
     "className": "Nữ tu phán tội",
     "race": "Nhân loại chủng",
     "tags": [],
-    "likes": 0,
+    "likes": 5,
     "liked": false,
-    "downloads": 11,
+    "downloads": 31,
     "status": "published",
     "createdAt": "2026-04-05 08:27:32",
-    "updatedAt": "2026-05-22 20:48:07",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-07 12:07:02",
+    "lastLikedAt": "2026-11-24 01:30:52",
     "presetData": {
       "name": "Lilia",
       "class": "Nữ tu phán tội",
@@ -30,6 +30,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/da724c35-61d8-4779-ae43-71d6bf5ecb7c/file"
+    "downloadUrl": "/api/presets/da724c35-61d8-4779-ae43-71d6bf5ecb7c/file",
+    "lastDownloadedAt": "2026-11-29 02:28:53",
+    "activityAt": "2026-11-29 02:28:53"
   }
 }

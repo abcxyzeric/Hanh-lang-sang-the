@@ -1,0 +1,401 @@
+{
+  "exportedAt": "2026-06-16T16:16:04.725Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1781626550183",
+    "name": "2223",
+    "timestamp": 1781626550183,
+    "createdAt": 1781626550183,
+    "updatedAt": 1781626550183,
+    "data": {
+      "name": "",
+      "gender": "Nữ Futa",
+      "age": 18,
+      "race": "人类种",
+      "identity": "Kẻ Bại Trận Vô Danh",
+      "avatar": "",
+      "attributes": {
+        "strength": 10,
+        "dexterity": 10,
+        "constitution": 10,
+        "intelligence": 10,
+        "wisdom": 10,
+        "charisma": 10
+      },
+      "backstory": "",
+      "selectedLevelMode": "native",
+      "selectedCustomLevel": 1,
+      "selectedSpawnPoint": "Tầng dưới chợ vách cảng Hoàn Uyên · bờ biển ngoại vi",
+      "selectedAmberSpawn": null,
+      "selectedJiuzhouSpawn": null,
+      "selectedJiuzhouSect": "",
+      "class": "Dâm Vu Nữ",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Dâm Vu Nữ",
+      "customClassStyle": "Dùng cơ thể/dâm dịch/tinh dịch/chất thải/ma lực để chiến đấu, định vị: Hỗ trợ / Sát thương, lấy gohei dẫn dắt dục vọng, dùng tiếng chuông định luật cầu nguyện; gohei thấm đẫm dâm thủy của bản thân lướt trên làn da, tiếng chuông hòa lẫn lời dâm dục và tiếng rên rỉ khó kìm nén. Cô dùng những lời cầu nguyện tục tĩu hạ lưu cùng cơ thể mình để đánh gục kẻ địch trong cơn cực khoái sụp đổ.",
+      "customClassWeapon": "Gohei/Chuông Kagura",
+      "customClassCombatStyle": "",
+      "skillTree": {
+        "基础": [
+          {
+            "名称": "Hồ Quang Dâm Thủy",
+            "类型": "主动",
+            "描述": "Chà xát gohei vào vùng kín ẩm ướt của bản thân cho thấm đẫm dâm dịch rồi vung ra hồ quang, vừa chém kẻ địch vừa dùng hơi thở dâm mỹ trị liệu phe ta. Tầm bắn 120 thước (hình cung bán kính 20 thước).",
+            "特殊效果": {
+              "1": "Khi trúng địch gây kiểm định toàn cứu vớt -1, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 10% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +10%.",
+              "2": "Khi trúng địch gây kiểm định toàn cứu vớt -1, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 15% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +15%.",
+              "3": "Khi trúng địch gây kiểm định toàn cứu vớt -1, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 20% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +20%.",
+              "4": "Khi trúng địch gây kiểm định toàn cứu vớt -2, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 25% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +25%.",
+              "5": "Khi trúng địch gây kiểm định toàn cứu vớt -2, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 30% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +30%.",
+              "6": "Khi trúng địch gây kiểm định toàn cứu vớt -2, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 35% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +35%.",
+              "7": "Khi trúng địch gây kiểm định toàn cứu vớt -3, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 40% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +40%.",
+              "8": "Khi trúng địch gây kiểm định toàn cứu vớt -3, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 45% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +45%.",
+              "9": "Khi trúng địch gây kiểm định toàn cứu vớt -3, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 50% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +50%.",
+              "10": "Khi trúng địch gây kiểm định toàn cứu vớt -4, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 50% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +55%.",
+              "11": "Khi trúng địch gây kiểm định toàn cứu vớt -4, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 50% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +60%.",
+              "12": "Khi trúng địch gây kiểm định toàn cứu vớt -4, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 50% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +65%.",
+              "13": "Khi trúng địch gây kiểm định toàn cứu vớt -5, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 50% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +70%.",
+              "14": "Khi trúng địch gây kiểm định toàn cứu vớt -5, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 50% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +75%.",
+              "15": "Khi trúng địch gây kiểm định toàn cứu vớt -5, và gắn cho địch 1 tầng trạng thái [Động Dục], mỗi tầng [Động Dục] khiến địch chịu thêm +5% sát thương cho đến hết trận; nếu xuyên qua phe ta thì ban cho sinh lực tạm thời bằng 50% giới hạn sinh lực bản thân và sát thương cuối đòn kế tiếp của họ +80%."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Chuông Reo Dẫn Tình",
+            "类型": "主动",
+            "描述": "Lắc vang chuông Kỳ Nguyệt, phát ra tiếng chuông dâm đãng kết hợp lời dâm dục hoặc tiếng rên rỉ để cưỡng ép khơi dậy dục vọng của kẻ địch. 120 thước (sóng xung kích hình cầu 30 thước).",
+            "特殊效果": {
+              "1": "Sau khi trúng địch gắn 1 tầng [Động Dục], gây thêm +5% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC10, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "2": "Sau khi trúng địch gắn 1 tầng [Động Dục], gây thêm +10% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC10, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "3": "Sau khi trúng địch gắn 1 tầng [Động Dục], gây thêm +15% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC10, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "4": "Sau khi trúng địch gắn 1 tầng [Động Dục], gây thêm +20% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC15, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "5": "Sau khi trúng địch gắn 1 tầng [Động Dục], gây thêm +25% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC15, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "6": "Sau khi trúng địch gắn 1 tầng [Động Dục], gây thêm +30% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC15, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "7": "Sau khi trúng địch gắn 1 tầng [Động Dục], gây thêm +35% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC20, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "8": "Sau khi trúng địch gắn 1 tầng [Động Dục], gây thêm +40% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC20, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "9": "Sau khi trúng địch gắn 1 tầng [Động Dục], gây thêm +45% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC20, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "10": "Sau khi trúng địch gắn 2 tầng [Động Dục], gây thêm +50% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC20, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "11": "Sau khi trúng địch gắn 2 tầng [Động Dục], gây thêm +55% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC20, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "12": "Sau khi trúng địch gắn 2 tầng [Động Dục], gây thêm +60% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC20, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "13": "Sau khi trúng địch gắn 3 tầng [Động Dục], gây thêm +65% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC20, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "14": "Sau khi trúng địch gắn 3 tầng [Động Dục], gây thêm +70% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC20, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực.",
+              "15": "Sau khi trúng địch gắn 3 tầng [Động Dục], gây thêm +80% sát thương cuối lên mục tiêu đang có [Động Dục]. Sau khi trúng địch phải thực hiện một lần phán định Thể chất DC20, thất bại sẽ bị cưỡng ép lên đỉnh một lần, trừ 10% giới hạn sinh lực."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Tanh Khai Bắn Tung",
+            "类型": "主动",
+            "描述": "Ép bàng quang, bắn vọt từ hạ thân ra một loạt giọt nước tiểu đục ngầu nồng nặc mùi khai làm ăn mòn giáp kẻ địch. Hình nón 30 thước.",
+            "特殊效果": {
+              "1": "Khi trúng mục tiêu khiến AC -1 và giảm tốc độ di chuyển 15 thước trong 3 lượt; trúng mục tiêu đang có [Động Dục] được +5% sát thương cuối.",
+              "2": "Khi trúng mục tiêu khiến AC -1 và giảm tốc độ di chuyển 15 thước trong 3 lượt; trúng mục tiêu đang có [Động Dục] được +10% sát thương cuối.",
+              "3": "Khi trúng mục tiêu khiến AC -1 và giảm tốc độ di chuyển 15 thước trong 3 lượt; trúng mục tiêu đang có [Động Dục] được +15% sát thương cuối.",
+              "4": "Khi trúng mục tiêu khiến AC -2 và giảm tốc độ di chuyển 20 thước trong 4 lượt; trúng mục tiêu đang có [Động Dục] được +20% sát thương cuối.",
+              "5": "Khi trúng mục tiêu khiến AC -2 và giảm tốc độ di chuyển 20 thước trong 4 lượt; trúng mục tiêu đang có [Động Dục] được +25% sát thương cuối.",
+              "6": "Khi trúng mục tiêu khiến AC -2 và giảm tốc độ di chuyển 20 thước trong 4 lượt; trúng mục tiêu đang có [Động Dục] được +30% sát thương cuối.",
+              "7": "Khi trúng mục tiêu khiến AC -3 và giảm tốc độ di chuyển 25 thước trong 5 lượt; trúng mục tiêu đang có [Động Dục] được +35% sát thương cuối.",
+              "8": "Khi trúng mục tiêu khiến AC -3 và giảm tốc độ di chuyển 25 thước trong 5 lượt; trúng mục tiêu đang có [Động Dục] được +40% sát thương cuối.",
+              "9": "Khi trúng mục tiêu khiến AC -3 và giảm tốc độ di chuyển 25 thước trong 5 lượt; trúng mục tiêu đang có [Động Dục] được +45% sát thương cuối.",
+              "10": "Khi trúng mục tiêu khiến AC -4 và giảm tốc độ di chuyển 30 thước trong 5 lượt; trúng mục tiêu đang có [Động Dục] được +50% sát thương cuối.",
+              "11": "Khi trúng mục tiêu khiến AC -4 và giảm tốc độ di chuyển 30 thước trong 5 lượt; trúng mục tiêu đang có [Động Dục] được +51% sát thương cuối.",
+              "12": "Khi trúng mục tiêu khiến AC -4 và giảm tốc độ di chuyển 30 thước trong 5 lượt; trúng mục tiêu đang có [Động Dục] được +52% sát thương cuối.",
+              "13": "Khi trúng mục tiêu khiến AC -5 và giảm tốc độ di chuyển 30 thước trong 5 lượt; trúng mục tiêu đang có [Động Dục] được +53% sát thương cuối.",
+              "14": "Khi trúng mục tiêu khiến AC -5 và giảm tốc độ di chuyển 30 thước trong 5 lượt; trúng mục tiêu đang có [Động Dục] được +54% sát thương cuối.",
+              "15": "Khi trúng mục tiêu khiến AC -5 và giảm tốc độ di chuyển 30 thước trong 5 lượt; trúng mục tiêu đang có [Động Dục] được +55% sát thương cuối."
+            },
+            "阶位": "基础"
+          }
+        ],
+        "转职": [
+          {
+            "名称": "Tinh Đặc Bắn Vọt",
+            "类型": "主动",
+            "描述": "Bắn ra luồng tinh dịch áp suất cao từ hạ thân, va đập và bám dính kẻ địch; đánh trúng phe ta thì cung cấp trị liệu. 60 thước.",
+            "特殊效果": {
+              "1": "Đánh trúng phe ta thì hồi 10% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x5.",
+              "2": "Đánh trúng phe ta thì hồi 10% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x6.",
+              "3": "Đánh trúng phe ta thì hồi 10% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x7.",
+              "4": "Đánh trúng phe ta thì hồi 20% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x8.",
+              "5": "Đánh trúng phe ta thì hồi 20% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x9.",
+              "6": "Đánh trúng phe ta thì hồi 20% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x10.",
+              "7": "Đánh trúng phe ta thì hồi 30% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x11.",
+              "8": "Đánh trúng phe ta thì hồi 30% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x12.",
+              "9": "Đánh trúng phe ta thì hồi 30% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x13.",
+              "10": "Đánh trúng phe ta thì hồi 30% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x14.",
+              "11": "Đánh trúng phe ta thì hồi 30% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x16.",
+              "12": "Đánh trúng phe ta thì hồi 30% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x17.",
+              "13": "Đánh trúng phe ta thì hồi 30% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x18.",
+              "14": "Đánh trúng phe ta thì hồi 30% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x19.",
+              "15": "Đánh trúng phe ta thì hồi 30% giới hạn sinh lực; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x20."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Vạn Lậu Chí Dâm Thể",
+            "类型": "职业特殊",
+            "描述": "Dâm Vu Nữ biến nhục thân mình thành suối nguồn cực lạc bài tiết dâm dịch vô tận, mỗi lần vận hành kỹ năng đều tích lũy tình dục. Tình dục càng dâng trào, bản thân càng mạnh mẽ.",
+            "特殊效果": {
+              "1": "Mỗi lần tung kỹ năng, bản thân nhận 1 tầng [Dục Niệm]; mỗi 3 tầng [Dục Niệm] giảm 10% sát thương, tối đa 15 tầng; khi đầy tầng có thể chủ động tiêu hao toàn bộ số tầng để sát thương cuối kỹ năng chủ động kế tiếp +100%."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Ấn Đâm Rút Âm Đạo",
+            "类型": "主动",
+            "描述": "Cắm mạnh gohei sâu vào âm đạo rồi giật mạnh ra, đánh về phía trước một luồng sóng xung kích dâm thủy trơn ướt xé toạc phòng ngự kẻ địch. 120 thước (hình cung bán kính 20 thước)",
+            "特殊效果": {
+              "1": "Khiến AC mục tiêu -2 trong 3 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC10, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +25%.",
+              "2": "Khiến AC mục tiêu -2 trong 3 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC10, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +30%.",
+              "3": "Khiến AC mục tiêu -2 trong 3 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC10, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +30%.",
+              "4": "Khiến AC mục tiêu -4 trong 4 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC15, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +35%.",
+              "5": "Khiến AC mục tiêu -4 trong 4 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC15, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +40%.",
+              "6": "Khiến AC mục tiêu -4 trong 4 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC15, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +45%.",
+              "7": "Khiến AC mục tiêu -6 trong 5 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC15, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +50%.",
+              "8": "Khiến AC mục tiêu -6 trong 5 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC15, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +55%.",
+              "9": "Khiến AC mục tiêu -6 trong 5 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC16, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +60%.",
+              "10": "Khiến AC mục tiêu -5 trong 3 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC15, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +65%.",
+              "11": "Khiến AC mục tiêu -6 trong 5 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC15, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +60%.",
+              "12": "Khiến AC mục tiêu -5 trong 3 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC15, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +70%.",
+              "13": "Khiến AC mục tiêu -5 trong 3 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC15, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +80%.",
+              "14": "Khiến AC mục tiêu -5 trong 5 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC16, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +90%.",
+              "15": "Khiến AC mục tiêu -5 trong 3 lượt; sau khi trúng địch phải thực hiện một lần phán định tinh thần DC17, thất bại sẽ bị choáng 1 lượt, đồng thời sát thương cuối lên mục tiêu bị choáng +100%."
+            },
+            "阶位": "转职"
+          }
+        ],
+        "进阶": [
+          {
+            "名称": "Cực Lạc Thụ Thai",
+            "类型": "主动",
+            "描述": "Vu nữ vung vẩy chiếc gohei bắn đầy tinh dịch, sau khi trúng địch sẽ gieo hạt giống ảo ảnh \"Cực Lạc Thụ Thai\", gây tàn phá tinh thần dữ dội. Hình nón 30 thước.",
+            "特殊效果": {
+              "1": "Đánh trúng mục tiêu địch gắn [Cực Lạc Thụ Thai] trong 4 lượt; trong thời gian đó mỗi lượt địch phải thực hiện một lần phán định Thể chất DC10, thất bại sẽ cộng dồn 1 tầng [Động Dục]; trong thời gian thụ thai sát thương địch phải chịu tăng 10%; nếu [Cực Lạc Thụ Thai] kết thúc tự nhiên sẽ kích phát một lần bùng nổ cao trào lên mục tiêu đó, khiến địch rơi vào 1 lượt [Cao Trào Sinh Nở], không thể thực hiện bất kỳ hành động nào mà chìm trong dư vị cực khoái.",
+              "2": "Đánh trúng mục tiêu địch gắn [Cực Lạc Thụ Thai] trong 4 lượt; trong thời gian đó mỗi lượt địch phải thực hiện một lần phán định Thể chất DC11, thất bại sẽ cộng dồn 1 tầng [Động Dục]; trong thời gian thụ thai sát thương địch phải chịu tăng 12%; nếu [Cực Lạc Thụ Thai] kết thúc tự nhiên sẽ kích phát một lần bùng nổ cao trào lên mục tiêu đó, khiến địch rơi vào 1 lượt [Cao Trào Sinh Nở], không thể thực hiện bất kỳ hành động nào mà chìm trong dư vị cực khoái.",
+              "3": "Đánh trúng mục tiêu địch gắn [Cực Lạc Thụ Thai] trong 4 lượt; trong thời gian đó mỗi lượt địch phải thực hiện một lần phán định Thể chất DC13, thất bại sẽ cộng dồn 1 tầng [Động Dục]; trong thời gian thụ thai sát thương địch phải chịu tăng 14%; nếu [Cực Lạc Thụ Thai] kết thúc tự nhiên sẽ kích phát một lần bùng nổ cao trào lên mục tiêu đó, khiến địch rơi vào 1 lượt [Cao Trào Sinh Nở], không thể thực hiện bất kỳ hành động nào mà chìm trong dư vị cực khoái.",
+              "4": "Đánh trúng mục tiêu địch gắn [Cực Lạc Thụ Thai] trong 4 lượt; trong thời gian đó mỗi lượt địch phải thực hiện một lần phán định Thể chất DC14, thất bại sẽ cộng dồn 1 tầng [Động Dục]; trong thời gian thụ thai sát thương địch phải chịu tăng 16%; nếu [Cực Lạc Thụ Thai] kết thúc tự nhiên sẽ kích phát một lần bùng nổ cao trào lên mục tiêu đó, khiến địch rơi vào 1 lượt [Cao Trào Sinh Nở], không thể thực hiện bất kỳ hành động nào mà chìm trong dư vị cực khoái.",
+              "5": "Đánh trúng mục tiêu địch gắn [Cực Lạc Thụ Thai] trong 4 lượt; trong thời gian đó mỗi lượt địch phải thực hiện một lần phán định Thể chất DC15, thất bại sẽ cộng dồn 1 tầng [Động Dục]; trong thời gian thụ thai sát thương địch phải chịu tăng 18%; nếu [Cực Lạc Thụ Thai] kết thúc tự nhiên sẽ kích phát một lần bùng nổ cao trào lên mục tiêu đó, khiến địch rơi vào 1 lượt [Cao Trào Sinh Nở], không thể thực hiện bất kỳ hành động nào mà chìm trong dư vị cực khoái.",
+              "6": "Đánh trúng mục tiêu địch gắn [Cực Lạc Thụ Thai] trong 4 lượt; trong thời gian đó mỗi lượt địch phải thực hiện một lần phán định Thể chất DC16, thất bại sẽ cộng dồn 1 tầng [Động Dục]; trong thời gian thụ thai sát thương địch phải chịu tăng 20%; nếu [Cực Lạc Thụ Thai] kết thúc tự nhiên sẽ kích phát một lần bùng nổ cao trào lên mục tiêu đó, khiến địch rơi vào 1 lượt [Cao Trào Sinh Nở], không thể thực hiện bất kỳ hành động nào mà chìm trong dư vị cực khoái.",
+              "7": "Đánh trúng mục tiêu địch gắn [Cực Lạc Thụ Thai] trong 4 lượt; trong thời gian đó mỗi lượt địch phải thực hiện một lần phán định Thể chất DC16, thất bại sẽ cộng dồn 1 tầng [Động Dục]; trong thời gian thụ thai sát thương địch phải chịu tăng 22%; nếu [Cực Lạc Thụ Thai] kết thúc tự nhiên sẽ kích phát một lần bùng nổ cao trào lên mục tiêu đó, khiến địch rơi vào 1 lượt [Cao Trào Sinh Nở], không thể thực hiện bất kỳ hành động nào mà chìm trong dư vị cực khoái.",
+              "8": "Đánh trúng mục tiêu địch gắn [Cực Lạc Thụ Thai] trong 4 lượt; trong thời gian đó mỗi lượt địch phải thực hiện một lần phán định Thể chất DC16, thất bại sẽ cộng dồn 1 tầng [Động Dục]; trong thời gian thụ thai sát thương địch phải chịu tăng 24%; nếu [Cực Lạc Thụ Thai] kết thúc tự nhiên sẽ kích phát một lần bùng nổ cao trào lên mục tiêu đó, khiến địch rơi vào 1 lượt [Cao Trào Sinh Nở], không thể thực hiện bất kỳ hành động nào mà chìm trong dư vị cực khoái.",
+              "9": "Đánh trúng mục tiêu địch gắn [Cực Lạc Thụ Thai] trong 4 lượt; trong thời gian đó mỗi lượt địch phải thực hiện một lần phán định Thể chất DC17, thất bại sẽ cộng dồn 1 tầng [Động Dục]; trong thời gian thụ thai sát thương địch phải chịu tăng 26%; nếu [Cực Lạc Thụ Thai] kết thúc tự nhiên sẽ kích phát một lần bùng nổ cao trào lên mục tiêu đó, khiến địch rơi vào 1 lượt [Cao Trào Sinh Nở], không thể thực hiện bất kỳ hành động nào mà chìm trong dư vị cực khoái.",
+              "10": "Đánh trúng mục tiêu địch gắn [Cực Lạc Thụ Thai] trong 4 lượt; trong thời gian đó mỗi lượt địch phải thực hiện một lần phán định Thể chất DC20, thất bại sẽ cộng dồn 1 tầng [Động Dục]; trong thời gian thụ thai sát thương địch phải chịu tăng 30%; nếu [Cực Lạc Thụ Thai] kết thúc tự nhiên sẽ kích phát một lần bùng nổ cao trào lên mục tiêu đó, khiến địch rơi vào 1 lượt [Cao Trào Sinh Nở], không thể thực hiện bất kỳ hành động nào mà chìm trong dư vị cực khoái."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Trận Đầm Lầy Bài Tiết",
+            "类型": "召唤",
+            "描述": "Vu nữ uốn éo mông dồn lực ép ra lượng lớn phân uế dâm tục từ hậu đình, tạo nên bãi bùn chất thải sắc dục vừa ghê tởm vừa mê hoặc tại khu vực chỉ định (với phe ta lại mang một dư vị khác lạ). 60 thước (khu vực mặt đất hình tròn bán kính 30 thước)",
+            "召唤物名称": "Khối Bùn Phân Nước Tiểu",
+            "特殊效果": {
+              "1": "Tồn tại 2 lượt; khi địch lần đầu bước vào khu vực hoặc bắt đầu lượt trong khu vực sẽ cộng dồn 1 tầng [Động Dục], đồng thời phải thực hiện một lần cứu vớt Thể chất DC10, thất bại sẽ bị phân dâm quấn thân, tốc độ giảm về 0 cho đến đầu lượt kế; phe ta ăn phân dâm sẽ được trị liệu 10% giới hạn sinh lực. Sau khi phép thuật kết thúc phân lập tức tan biến.",
+              "2": "Tồn tại 2 lượt; khi địch lần đầu bước vào khu vực hoặc bắt đầu lượt trong khu vực sẽ cộng dồn 1 tầng [Động Dục], đồng thời phải thực hiện một lần cứu vớt Thể chất DC11, thất bại sẽ bị phân dâm quấn thân, tốc độ giảm về 0 cho đến đầu lượt kế; phe ta ăn phân dâm sẽ được trị liệu 10% giới hạn sinh lực. Sau khi phép thuật kết thúc phân lập tức tan biến.",
+              "3": "Tồn tại 2 lượt; khi địch lần đầu bước vào khu vực hoặc bắt đầu lượt trong khu vực sẽ cộng dồn 1 tầng [Động Dục], đồng thời phải thực hiện một lần cứu vớt Thể chất DC12, thất bại sẽ bị phân dâm quấn thân, tốc độ giảm về 0 cho đến đầu lượt kế; phe ta ăn phân dâm sẽ được trị liệu 10% giới hạn sinh lực. Sau khi phép thuật kết thúc phân lập tức tan biến.",
+              "4": "Tồn tại 3 lượt; khi địch lần đầu bước vào khu vực hoặc bắt đầu lượt trong khu vực sẽ cộng dồn 1 tầng [Động Dục], đồng thời phải thực hiện một lần cứu vớt Thể chất DC13, thất bại sẽ bị phân dâm quấn thân, tốc độ giảm về 0 cho đến đầu lượt kế; phe ta ăn phân dâm sẽ được trị liệu 10% giới hạn sinh lực. Sau khi phép thuật kết thúc phân lập tức tan biến.",
+              "5": "Tồn tại 3 lượt; khi địch lần đầu bước vào khu vực hoặc bắt đầu lượt trong khu vực sẽ cộng dồn 1 tầng [Động Dục], đồng thời phải thực hiện một lần cứu vớt Thể chất DC14, thất bại sẽ bị phân dâm quấn thân, tốc độ giảm về 0 cho đến đầu lượt kế; phe ta ăn phân dâm sẽ được trị liệu 10% giới hạn sinh lực. Sau khi phép thuật kết thúc phân lập tức tan biến.",
+              "6": "Tồn tại 3 lượt; khi địch lần đầu bước vào khu vực hoặc bắt đầu lượt trong khu vực sẽ cộng dồn 1 tầng [Động Dục], đồng thời phải thực hiện một lần cứu vớt Thể chất DC15, thất bại sẽ bị phân dâm quấn thân, tốc độ giảm về 0 cho đến đầu lượt kế; phe ta ăn phân dâm sẽ được trị liệu 10% giới hạn sinh lực. Sau khi phép thuật kết thúc phân lập tức tan biến.",
+              "7": "Tồn tại 4 lượt; khi địch lần đầu bước vào khu vực hoặc bắt đầu lượt trong khu vực sẽ cộng dồn 1 tầng [Động Dục], đồng thời phải thực hiện một lần cứu vớt Thể chất DC15, thất bại sẽ bị phân dâm quấn thân, tốc độ giảm về 0 cho đến đầu lượt kế; phe ta ăn phân dâm sẽ được trị liệu 10% giới hạn sinh lực. Sau khi phép thuật kết thúc phân lập tức tan biến.",
+              "8": "Tồn tại 4 lượt; khi địch lần đầu bước vào khu vực hoặc bắt đầu lượt trong khu vực sẽ cộng dồn 1 tầng [Động Dục], đồng thời phải thực hiện một lần cứu vớt Thể chất DC15, thất bại sẽ bị phân dâm quấn thân, tốc độ giảm về 0 cho đến đầu lượt kế; phe ta ăn phân dâm sẽ được trị liệu 15% giới hạn sinh lực. Sau khi phép thuật kết thúc phân lập tức tan biến.",
+              "9": "Tồn tại 4 lượt; khi địch lần đầu bước vào khu vực hoặc bắt đầu lượt trong khu vực sẽ cộng dồn 1 tầng [Động Dục], đồng thời phải thực hiện một lần cứu vớt Thể chất DC15, thất bại sẽ bị phân dâm quấn thân, tốc độ giảm về 0 cho đến đầu lượt kế; phe ta ăn phân dâm sẽ được trị liệu 20% giới hạn sinh lực. Sau khi phép thuật kết thúc phân lập tức tan biến.",
+              "10": "Tồn tại 5 lượt; khi địch lần đầu bước vào khu vực hoặc bắt đầu lượt trong khu vực sẽ cộng dồn 1 tầng [Động Dục], đồng thời phải thực hiện một lần cứu vớt Thể chất DC15, thất bại sẽ bị phân dâm quấn thân, tốc độ giảm về 0 cho đến đầu lượt kế; phe ta ăn phân dâm sẽ được trị liệu 20% giới hạn sinh lực. Sau khi phép thuật kết thúc phân lập tức tan biến."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Trận Chuông Dâm Mỹ",
+            "类型": "特殊",
+            "描述": "Vu nữ giơ cao chuông Kỳ Nguyệt nhắm mắt lắc vang, luật cầu nguyện dâm tiện hạ lưu lan tỏa khắp nơi, biến chiến trường thành pháp trận mê hoặc và khoái cảm. Trận pháp bán kính 40 thước quanh bản thân.",
+            "特殊效果": {
+              "1": "Kéo dài 3 lượt; kẻ địch có [Động Dục] trong trận chịu -2 mọi kiểm định thuộc tính; phe ta khi tấn công trong phạm vi mỗi lần được cộng thêm +10% sát thương cuối.",
+              "2": "Kéo dài 3 lượt; kẻ địch có [Động Dục] trong trận chịu -2 mọi kiểm định thuộc tính; phe ta khi tấn công trong phạm vi mỗi lần được cộng thêm +15% sát thương cuối.",
+              "3": "Kéo dài 3 lượt; kẻ địch có [Động Dục] trong trận chịu -2 mọi kiểm định thuộc tính; phe ta khi tấn công trong phạm vi mỗi lần được cộng thêm +20% sát thương cuối.",
+              "4": "Kéo dài 4 lượt; kẻ địch có [Động Dục] trong trận chịu -2 mọi kiểm định thuộc tính; phe ta khi tấn công trong phạm vi mỗi lần được cộng thêm +20% sát thương cuối.",
+              "5": "Kéo dài 4 lượt; kẻ địch có [Động Dục] trong trận chịu -2 mọi kiểm định thuộc tính; phe ta khi tấn công trong phạm vi mỗi lần được cộng thêm +25% sát thương cuối.",
+              "6": "Kéo dài 4 lượt; kẻ địch có [Động Dục] trong trận chịu -2 mọi kiểm định thuộc tính; phe ta khi tấn công trong phạm vi mỗi lần được cộng thêm +30% sát thương cuối.",
+              "7": "Kéo dài 5 lượt; kẻ địch có [Động Dục] trong trận chịu -3 mọi kiểm định thuộc tính; phe ta khi tấn công trong phạm vi mỗi lần được cộng thêm +30% sát thương cuối.",
+              "8": "Kéo dài 5 lượt; kẻ địch có [Động Dục] trong trận chịu -3 mọi kiểm định thuộc tính; phe ta khi tấn công trong phạm vi mỗi lần được cộng thêm +35% sát thương cuối.",
+              "9": "Kéo dài 5 lượt; kẻ địch có [Động Dục] trong trận chịu -3 mọi kiểm định thuộc tính; phe ta khi tấn công trong phạm vi mỗi lần được cộng thêm +40% sát thương cuối.",
+              "10": "Kéo dài 5 lượt; kẻ địch có [Động Dục] trong trận chịu -3 mọi kiểm định thuộc tính; phe ta khi tấn công trong phạm vi mỗi lần được cộng thêm +50% sát thương cuối, đồng thời khiến kiểm định cứu vớt của bản thân vu nữ nhận toàn diện lợi thế."
+            },
+            "阶位": "进阶"
+          }
+        ],
+        "必杀": [
+          {
+            "名称": "Tứ Huyệt Cộng Hưởng Phun Trào",
+            "类型": "主动",
+            "描述": "Vu nữ gồng chặt cơ thể, cộng hưởng ma lực tinh dịch từ dương vật, dâm dịch trong âm đạo, nước tiểu khai từ niệu đạo và phân uế từ hậu đình, đồng thời phun trào bốn dòng lũ hòa trộn gây đòn hủy diệt. Hình nón 60 thước.",
+            "特殊效果": {
+              "1": "Gây sát thương phép hỗn hợp cấp cao trào; mục tiêu trúng đòn chịu -3 cứu vớt Thể chất, lập tức cộng dồn 3 tầng [Động Dục], giảm 3 điểm AC, gắn trạng thái tê liệt cao trào 1 lượt, và gây thêm +20% sát thương cuối lên mục tiêu đã ở trạng thái [Cực Lạc Thụ Thai].",
+              "2": "Gây sát thương phép hỗn hợp cấp cao trào; mục tiêu trúng đòn chịu -3 cứu vớt Thể chất, lập tức cộng dồn 3 tầng [Động Dục], giảm 3 điểm AC, gắn trạng thái tê liệt cao trào 1 lượt, và gây thêm +25% sát thương cuối lên mục tiêu đã ở trạng thái [Cực Lạc Thụ Thai].",
+              "3": "Gây sát thương phép hỗn hợp cấp cao trào; mục tiêu trúng đòn chịu -4 cứu vớt Thể chất, lập tức cộng dồn 3 tầng [Động Dục], giảm 3 điểm AC, gắn trạng thái tê liệt cao trào 1 lượt, và gây thêm +25% sát thương cuối lên mục tiêu đã ở trạng thái [Cực Lạc Thụ Thai].",
+              "4": "Gây sát thương phép hỗn hợp cấp cao trào; mục tiêu trúng đòn chịu -5 cứu vớt Thể chất, lập tức cộng dồn 3 tầng [Động Dục], giảm 3 điểm AC, gắn trạng thái tê liệt cao trào 1 lượt, và gây thêm +25% sát thương cuối lên mục tiêu đã ở trạng thái [Cực Lạc Thụ Thai].",
+              "5": "Gây sát thương phép hỗn hợp cấp cao trào; mục tiêu trúng đòn chịu -5 cứu vớt Thể chất, lập tức cộng dồn 3 tầng [Động Dục], giảm 3 điểm AC, gắn trạng thái tê liệt cao trào 1 lượt, và gây thêm +30% sát thương cuối lên mục tiêu đã ở trạng thái [Cực Lạc Thụ Thai].",
+              "6": "Gây sát thương phép hỗn hợp cấp cao trào; mục tiêu trúng đòn chịu -5 cứu vớt Thể chất, lập tức cộng dồn 4 tầng [Động Dục], giảm 4 điểm AC, gắn trạng thái tê liệt cao trào 1 lượt, và gây thêm +30% sát thương cuối lên mục tiêu đã ở trạng thái [Cực Lạc Thụ Thai].",
+              "7": "Gây sát thương phép hỗn hợp cấp cao trào; mục tiêu trúng đòn chịu -5 cứu vớt Thể chất, lập tức cộng dồn 5 tầng [Động Dục], giảm 5 điểm AC, gắn trạng thái tê liệt cao trào 1 lượt, và gây thêm +30% sát thương cuối lên mục tiêu đã ở trạng thái [Cực Lạc Thụ Thai]."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Ngục Thịt Vắt Tinh",
+            "类型": "召唤",
+            "描述": "Vu nữ bắn ra tinh dịch ma lực, triệu hồi vô số xúc tu ma giới dưới chân mục tiêu, xúc tu chui vào từng lỗ thịt của kẻ địch và vắt kiệt không thương tiếc từ bên trong.",
+            "召唤物名称": "Xúc Tu Dâm Dịch",
+            "特殊效果": {
+              "1": "Triệu hồi tổ thịt trói buộc ngẫu nhiên 1 mục tiêu địch, mục tiêu thất bại kiểm định Sức mạnh sẽ bị định thân 1 lượt.",
+              "2": "Triệu hồi tổ thịt trói buộc tối đa 3 mục tiêu địch, khóa chặt khiến kiểm định Sức mạnh của chúng chắc chắn chịu bất lợi; đầu mỗi lượt địch phải thực hiện một lần cứu vớt Sức mạnh DC12, thất bại lập tức bị định thân trong 3 lượt; trong thời gian đó sát thương cuối phải chịu +30%.",
+              "3": "Triệu hồi tổ thịt trói buộc tối đa 3 mục tiêu địch, khóa chặt khiến kiểm định Sức mạnh của chúng chắc chắn chịu bất lợi; đầu mỗi lượt địch phải thực hiện một lần cứu vớt Sức mạnh DC12, thất bại lập tức bị định thân trong 3 lượt; trong thời gian đó sát thương cuối phải chịu +40%.",
+              "4": "Triệu hồi tổ thịt trói buộc tối đa 3 mục tiêu địch, khóa chặt khiến kiểm định Sức mạnh của chúng chắc chắn chịu bất lợi; đầu mỗi lượt địch phải thực hiện một lần cứu vớt Sức mạnh DC12, thất bại lập tức bị định thân trong 3 lượt; trong thời gian đó sát thương cuối phải chịu +50%.",
+              "5": "Triệu hồi tổ thịt trói buộc tối đa 4 mục tiêu địch, khóa chặt khiến kiểm định Sức mạnh của chúng chắc chắn chịu bất lợi; đầu mỗi lượt địch phải thực hiện một lần cứu vớt Sức mạnh DC13, thất bại lập tức bị định thân trong 3 lượt; trong thời gian đó sát thương cuối phải chịu +50%.",
+              "6": "Triệu hồi tổ thịt trói buộc tối đa 5 mục tiêu địch, khóa chặt khiến kiểm định Sức mạnh của chúng chắc chắn chịu bất lợi; đầu mỗi lượt địch phải thực hiện một lần cứu vớt Sức mạnh DC14, thất bại lập tức bị định thân trong 3 lượt; trong thời gian đó sát thương cuối phải chịu +50%.",
+              "7": "Triệu hồi tổ thịt trói buộc tối đa 6 mục tiêu địch, khóa chặt khiến kiểm định Sức mạnh của chúng chắc chắn chịu bất lợi; đầu mỗi lượt địch phải thực hiện một lần cứu vớt Sức mạnh DC15, thất bại lập tức bị định thân trong 3 lượt; trong thời gian đó sát thương cuối phải chịu +50%."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Ma Chúc Cuồng Dâm",
+            "类型": "主动",
+            "描述": "Vu nữ dùng một loại dịch cơ thể tràn trề của mình (dâm dịch/tinh dịch/nước tiểu/phân) bôi khắp toàn thân, cất tiếng ngâm vang lời chúc dâm loạn hạ lưu nhất; âm thanh khiến não kẻ địch sôi sục và ban cho phe ta xung động cực kỳ cuồng nhiệt. Hình cầu bán kính 60 thước",
+            "特殊效果": {
+              "1": "Bùng nổ sóng xung kích 30 thước lấy bản thân làm tâm, chấn nhiếp kẻ địch đang có [Động Dục] trong 1 lượt.",
+              "2": "Chấn nhiếp kẻ địch có [Động Dục] trong 2 lượt; phe ta nhận lợi thế mọi kiểm định tấn công, sát thương cuối đòn đơn +20% trong 3 lượt và không chịu ảnh hưởng của phép thuật khống chế tâm trí.",
+              "3": "Chấn nhiếp kẻ địch có [Động Dục] trong 2 lượt; phe ta nhận lợi thế mọi kiểm định tấn công, sát thương cuối đòn đơn +22% trong 3 lượt và không chịu ảnh hưởng của phép thuật khống chế tâm trí.",
+              "4": "Chấn nhiếp kẻ địch có [Động Dục] trong 2 lượt; phe ta nhận lợi thế mọi kiểm định tấn công, sát thương cuối đòn đơn +24% trong 3 lượt và không chịu ảnh hưởng của phép thuật khống chế tâm trí.",
+              "5": "Chấn nhiếp kẻ địch có [Động Dục] trong 2 lượt; phe ta nhận lợi thế mọi kiểm định tấn công, sát thương cuối đòn đơn +26% trong 3 lượt và không chịu ảnh hưởng của phép thuật khống chế tâm trí.",
+              "6": "Chấn nhiếp kẻ địch có [Động Dục] trong 2 lượt; phe ta nhận lợi thế mọi kiểm định tấn công, sát thương cuối đòn đơn +28% trong 3 lượt và không chịu ảnh hưởng của phép thuật khống chế tâm trí.",
+              "7": "Chấn nhiếp kẻ địch có [Động Dục] trong 2 lượt; phe ta nhận lợi thế mọi kiểm định tấn công, sát thương cuối đòn đơn +30% trong 3 lượt và không chịu ảnh hưởng của phép thuật khống chế tâm trí."
+            },
+            "阶位": "必杀"
+          }
+        ],
+        "奥义": [
+          {
+            "名称": "Chế Độ Dẫn Dắt Đâm Rút Cực Lạc",
+            "类型": "主动",
+            "描述": "Vu nữ điên cuồng nhét ngập gohei/cán chuông Kagura/ngón tay vào từng huyệt thịt trên cơ thể mình, hoàn toàn từ bỏ di chuyển mà liên tục thọc rút điên đảo; mỗi đợt sóng cực khoái đều hóa thành dao động tinh thần dữ dội cắt xé toàn trường. Sóng xung kích hình cầu bán kính 60 thước.",
+            "特殊效果": {
+              "1": "Vào tư thế dẫn dắt tối đa 3 lượt, mỗi lượt cộng dồn 2 tầng [Động Dục] lên địch; mỗi lượt phóng ra 1 lần sóng xung kích hình cầu, gây +30% sát thương cuối lên địch mang trạng thái bất thường; không thể di chuyển khi đang dẫn dắt.",
+              "2": "Vào tư thế dẫn dắt tối đa 3 lượt, mỗi lượt cộng dồn 2 tầng [Động Dục] lên địch; mỗi lượt phóng ra 1 lần sóng xung kích hình cầu, gây +40% sát thương cuối lên địch mang trạng thái bất thường; không thể di chuyển khi đang dẫn dắt.",
+              "3": "Vào tư thế dẫn dắt tối đa 4 lượt, mỗi lượt cộng dồn 2 tầng [Động Dục] lên địch; mỗi lượt phóng ra 1 lần sóng xung kích hình cầu, gây +50% sát thương cuối lên địch mang trạng thái bất thường; không thể di chuyển khi đang dẫn dắt; phạm vi chí mạng của bản thân và phe ta trong tầm đánh địch tăng lên (18-20).",
+              "4": "Vào tư thế dẫn dắt tối đa 4 lượt, mỗi lượt cộng dồn 2 tầng [Động Dục] lên địch; mỗi lượt phóng ra 1 lần sóng xung kích hình cầu, gây +50% sát thương cuối lên địch mang trạng thái bất thường; không thể di chuyển khi đang dẫn dắt; phạm vi chí mạng của bản thân và phe ta trong tầm đánh địch tăng lên (17-20); trong lúc dẫn dắt AC bản thân tăng 3 điểm.",
+              "5": "Vào tư thế dẫn dắt tối đa 5 lượt, mỗi lượt cộng dồn 2 tầng [Động Dục] lên địch; mỗi lượt phóng ra 1 lần sóng xung kích hình cầu, gây +50% sát thương cuối lên địch mang trạng thái bất thường; không thể di chuyển khi đang dẫn dắt; phạm vi chí mạng của bản thân và phe ta trong tầm đánh địch tăng lên (15-20); trong lúc dẫn dắt AC bản thân tăng 3 điểm; tự dẫn dắt không thể bị cắt ngang."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Hải Lưu Triều Xuy Ngập Trời",
+            "类型": "主动",
+            "描述": "Vu nữ bày tư thế dâm tiện, trong khoảnh khắc hóa toàn bộ dục niệm tích tụ khắp thân thành dòng nước triều xuy/nước tiểu/nước phân khổng lồ vọt lên tận trời (tùy huyệt vị phun trào), quét khắp chiến trường tẩy sạch bất lợi cho phe ta và đánh tan đội hình địch. Hình nón 90 thước.",
+            "特殊效果": {
+              "1": "Xua tan toàn bộ trạng thái bất lợi phi địa hình cho phe ta trong khu vực và ban sinh lực tạm thời bằng 30% giới hạn sinh lực; AC +2 trong 2 lượt; gây hiệu ứng đánh tan không thể chống đỡ lên địch, phá hủy trực tiếp mọi vật che chắn địa hình của chúng trong lượt đó, cộng thêm +20% sát thương cuối.",
+              "2": "Xua tan toàn bộ trạng thái bất lợi phi địa hình cho phe ta trong khu vực và ban sinh lực tạm thời bằng 30% giới hạn sinh lực; AC +2 trong 3 lượt; gây hiệu ứng đánh tan không thể chống đỡ lên địch, phá hủy trực tiếp mọi vật che chắn địa hình của chúng trong lượt đó, cộng thêm +20% sát thương cuối.",
+              "3": "Xua tan toàn bộ trạng thái bất lợi phi địa hình cho phe ta trong khu vực và ban sinh lực tạm thời bằng 20% giới hạn sinh lực; AC +2 trong 3 lượt; gây hiệu ứng đánh tan không thể chống đỡ lên địch, phá hủy trực tiếp mọi vật che chắn địa hình của chúng trong lượt đó, cộng thêm +30% sát thương cuối.",
+              "4": "Xua tan toàn bộ trạng thái bất lợi phi địa hình cho phe ta trong khu vực và ban sinh lực tạm thời bằng 20% giới hạn sinh lực; AC +2 trong 3 lượt; gây hiệu ứng đánh tan không thể chống đỡ lên địch, phá hủy trực tiếp mọi vật che chắn địa hình của chúng trong lượt đó, cộng thêm +40% sát thương cuối.",
+              "5": "Xua tan toàn bộ trạng thái bất lợi phi địa hình cho phe ta trong khu vực và ban sinh lực tạm thời bằng 30% giới hạn sinh lực; AC +2 trong 3 lượt; gây hiệu ứng đánh tan không thể chống đỡ lên địch, phá hủy trực tiếp mọi vật che chắn địa hình của chúng trong lượt đó, cộng thêm +50% sát thương cuối."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Lãnh Vực Thôn Phệ Nhục Dục Cực Hạn",
+            "类型": "特殊",
+            "描述": "Vu nữ khuếch tán cơn cực khoái tột đỉnh của bản thân ra không gian thực, mở ra lãnh vực tư thế động dục cực hạn; lý trí của mọi tồn tại trong lãnh vực đều bị cưỡng ép tước bỏ. Hình cầu bán kính 100 thước.",
+            "特殊效果": {
+              "1": "Lãnh vực tuyệt đối kéo dài 3 lượt; lập tức nhân đôi số tầng [Động Dục] của mọi kẻ địch trong phạm vi; đầu mỗi lượt địch phải thực hiện một lần cứu vớt Cảm nhận DC13, thất bại lập tức bị phán định rơi vào 1 lượt [Choáng Cao Trào] và kích phát một lần lên đỉnh, trừ 10% giới hạn sinh lực; vu nữ miễn nhiễm bất thường tinh thần trong lãnh vực.",
+              "2": "Lãnh vực tuyệt đối kéo dài 4 lượt; lập tức nhân đôi số tầng [Động Dục] của mọi kẻ địch trong phạm vi; đầu mỗi lượt địch phải thực hiện một lần cứu vớt Cảm nhận DC13, thất bại lập tức bị phán định rơi vào 1 lượt [Choáng Cao Trào] và kích phát một lần lên đỉnh, trừ 10% giới hạn sinh lực; vu nữ miễn nhiễm bất thường tinh thần trong lãnh vực.",
+              "3": "Lãnh vực tuyệt đối kéo dài 4 lượt; lập tức nhân đôi số tầng [Động Dục] của mọi kẻ địch trong phạm vi; đầu mỗi lượt địch phải thực hiện một lần cứu vớt Cảm nhận DC14, thất bại lập tức bị phán định rơi vào 1 lượt [Choáng Cao Trào] và kích phát một lần lên đỉnh, trừ 10% giới hạn sinh lực; vu nữ miễn nhiễm bất thường tinh thần trong lãnh vực.",
+              "4": "Lãnh vực tuyệt đối kéo dài 4 lượt; lập tức nhân đôi số tầng [Động Dục] của mọi kẻ địch trong phạm vi; đầu mỗi lượt địch phải thực hiện một lần cứu vớt Cảm nhận DC15, thất bại lập tức bị phán định rơi vào 1 lượt [Choáng Cao Trào] và kích phát một lần lên đỉnh, trừ 10% giới hạn sinh lực; vu nữ miễn nhiễm bất thường tinh thần trong lãnh vực.",
+              "5": "Lãnh vực tuyệt đối kéo dài 5 lượt; lập tức nhân đôi số tầng [Động Dục] của mọi kẻ địch trong phạm vi; đầu mỗi lượt địch phải thực hiện một lần cứu vớt Cảm nhận DC15, thất bại lập tức bị phán định rơi vào 1 lượt [Choáng Cao Trào] và kích phát một lần lên đỉnh, trừ 10% giới hạn sinh lực; vu nữ miễn nhiễm bất thường tinh thần trong lãnh vực."
+            },
+            "阶位": "奥义"
+          }
+        ],
+        "觉醒一": [
+          {
+            "名称": "Dục Giới · Đại Cuồng Yến Cực Lạc",
+            "类型": "主动",
+            "阶位": "觉醒一",
+            "描述": "Là kỹ năng Thức tỉnh I, Dâm Vu Nữ giải phóng triệt để tiềm năng hoang dâm ngủ say trong cơ thể, cưỡng ép kích nổ toàn bộ hạt giống [Động Dục] và [Cực Lạc Thụ Thai] trên mọi quân địch toàn trường, một mình tạo nên vụ đại nổ cực lạc toàn màn hình, kéo tất cả kẻ địch vào trạng thái lên đỉnh khiến chúng mất kiểm soát bài tiết trong cơn cực khoái.",
+            "特殊效果": {
+              "1": "Lấy toàn trường làm phạm vi phán định, cưỡng ép kết toán số tầng của mọi mục tiêu có [Động Dục]; mỗi 1 tầng tiêu hao cộng thêm +20% sát thương cuối; gắn cưỡng ép cao trào mất kiểm soát bài tiết, tước đoạt 1 lượt hành động; nếu mục tiêu có [Cực Lạc Thụ Thai], gây gấp ba lần sát thương chuẩn kích nổ cực lạc, gắn phá hỏng AC -1 vĩnh viễn, dư chấn kích nổ giúp phe ta nhận một lớp khiên lợi thế kiểm định cứu vớt miễn tử.",
+              "2": "Lấy toàn trường làm phạm vi phán định, cưỡng ép kết toán số tầng của mọi mục tiêu có [Động Dục]; mỗi 1 tầng tiêu hao cộng thêm +20% sát thương cuối; gắn cưỡng ép cao trào mất kiểm soát bài tiết, tước đoạt 1 lượt hành động; nếu mục tiêu có [Cực Lạc Thụ Thai], gây gấp ba lần sát thương chuẩn kích nổ cực lạc, gắn phá hỏng AC -2 vĩnh viễn, dư chấn kích nổ giúp phe ta nhận một lớp khiên lợi thế kiểm định cứu vớt miễn tử.",
+              "3": "Lấy toàn trường làm phạm vi phán định, cưỡng ép kết toán số tầng của mọi mục tiêu có [Động Dục]; mỗi 1 tầng tiêu hao cộng thêm +20% sát thương cuối; gắn cưỡng ép cao trào mất kiểm soát bài tiết, tước đoạt 1 lượt hành động; nếu mục tiêu có [Cực Lạc Thụ Thai], gây gấp ba lần sát thương chuẩn kích nổ cực lạc, gắn phá hỏng AC -3 vĩnh viễn, dư chấn kích nổ giúp phe ta nhận một lớp khiên lợi thế kiểm định cứu vớt miễn tử."
+            }
+          }
+        ],
+        "觉醒二": [
+          {
+            "名称": "Tế Lễ Mẫu Thần Thụ Thai · Địa Ngục Bài Tiết Vô Cùng",
+            "类型": "主动",
+            "阶位": "觉醒二",
+            "描述": "Là kỹ năng Thức tỉnh II, vu nữ mở ra tư thế báng bổ giữa không trung, mặc cho Hư Không rót tràn vào thân khiến cơ thể hóa thành bình thịt không thể khép lại, biến tinh dịch, dâm thủy và phân nước tiểu thành cơn sóng thần ngập trời nhấn chìm cả màn chơi.",
+            "特殊效果": {
+              "1": "Thay đổi toàn bộ địa hình suốt 5 lượt. Kẻ địch toàn màn hình bị cưỡng ép rơi vào trạng thái đan xen [Mù Lòa] và [Trì Hoãn] giữa biển dịch cơ thể, đầu mỗi lượt địch phải thực hiện một lần cứu vớt Cảm nhận DC15, thất bại lập tức bị phán định rơi vào 1 lượt [Choáng Cao Trào] và kích phát một lần lên đỉnh, trừ 10% giới hạn sinh lực, đồng thời không thể thực hiện bất kỳ động tác di chuyển hay khởi chiêu nào; liên tục chịu ăn mòn axit áp suất cao và dâm độc thôn phệ +30% sát thương cuối.",
+              "2": "Thay đổi toàn bộ địa hình suốt 7 lượt. Kẻ địch toàn màn hình bị cưỡng ép rơi vào trạng thái đan xen [Mù Lòa] và [Trì Hoãn] giữa biển dịch cơ thể, đầu mỗi lượt địch phải thực hiện một lần cứu vớt Cảm nhận DC15, thất bại lập tức bị phán định rơi vào 1 lượt [Choáng Cao Trào] và kích phát một lần lên đỉnh, trừ 10% giới hạn sinh lực, đồng thời không thể thực hiện bất kỳ động tác di chuyển hay khởi chiêu nào; liên tục chịu ăn mòn axit áp suất cao và dâm độc thôn phệ +60% sát thương cuối."
+            }
+          }
+        ],
+        "觉醒三": [
+          {
+            "名称": "Vạn Tượng Cao Trào · Cực Lạc Thăng Thiên",
+            "类型": "主动",
+            "阶位": "觉醒三",
+            "描述": "Là kỹ năng Thức tỉnh III và cũng là nghi thức hạ lưu chung cuộc. Vu nữ lấy cơn cực khoái và sụp đổ tột đỉnh ở toàn bộ huyệt thịt của bản thân làm vật hiến tế, dẫn thánh quang xuyên thẳng tinh thể, dùng khoái cảm vượt ngưỡng chịu đựng của giác quan vạn lần nghiền nát hoàn toàn lý trí và phòng ngự nhục thể của mọi kẻ địch.",
+            "特殊效果": {
+              "1": "Khóa và kết liễu mọi mục tiêu trong tầm nhìn. Bỏ qua mọi quy tắc kháng cự và giảm sát thương khiên của mục tiêu, cưỡng ép hủy diệt tinh thần đối phương; đơn vị địch phải thực hiện một lần kiểm định cứu vớt Cảm nhận DC25; cứu vớt thành công lập tức bị gắn lời nguyền không thể thanh tẩy [Động Dục Cao Trào Mất Kiểm Soát Nặng], đầu mỗi lượt phải thực hiện một lần cứu vớt Cảm nhận DC15, thất bại lập tức bị phán định rơi vào 1 lượt [Choáng Cao Trào] và kích phát một lần lên đỉnh, trừ 10% giới hạn sinh lực; đồng thời xóa chỉ số giáp AC và mọi tăng ích đến hết trận; thất bại sẽ chịu phán định hành quyết sụp đổ tinh thần cấp tức tử, kẻ chưa chết rơi vào trạng thái động dục cuồng loạn vĩnh viễn và mất sạch sức mạnh; khi tổng kết vu nữ bước vào giai đoạn ngắn kiệt sức cao trào thần giáng không thể bị chọn làm mục tiêu."
+            }
+          }
+        ]
+      },
+      "skillTreeForClass": "Dâm Vu Nữ",
+      "lockedSkillMap": {
+        "Dâm Vu Nữ": {
+          "转职": {
+            "浓精飞射": {
+              "名称": "Tinh Đặc Bắn Vọt",
+              "类型": "Chủ động",
+              "描述": "Bắn ra luồng tinh dịch áp suất cao từ hạ thân, va đập và bám dính kẻ địch.",
+              "特殊效果": {
+                "1": "Gây sát thương lên mục tiêu trên đường thẳng 15 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -1 trong 1 lượt.",
+                "2": "Gây sát thương lên mục tiêu trên đường thẳng 15 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -1 trong 2 lượt.",
+                "3": "Gây sát thương lên mục tiêu trên đường thẳng 15 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -2 trong 2 lượt.",
+                "4": "Gây sát thương lên mục tiêu trên đường thẳng 15 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -2 và giảm tốc độ di chuyển 5 thước trong 2 lượt.",
+                "5": "Gây sát thương lên mục tiêu trên đường thẳng 15 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -3 và giảm tốc độ di chuyển 5 thước trong 2 lượt.",
+                "6": "Gây sát thương lên mục tiêu trên đường thẳng 20 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -3 và giảm tốc độ di chuyển 5 thước trong 2 lượt.",
+                "7": "Gây sát thương lên mục tiêu trên đường thẳng 20 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -3 và giảm tốc độ di chuyển 10 thước trong 2 lượt.",
+                "8": "Gây sát thương lên mục tiêu trên đường thẳng 20 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -4 và giảm tốc độ di chuyển 10 thước trong 2 lượt.",
+                "9": "Gây sát thương lên mục tiêu trên đường thẳng 20 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -4 và giảm tốc độ di chuyển 10 thước trong 3 lượt.",
+                "10": "Gây sát thương lên mục tiêu trên đường thẳng 20 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -4 và giảm tốc độ di chuyển 10 thước trong 3 lượt; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x2.",
+                "11": "Gây sát thương lên mục tiêu trên đường thẳng 20 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -5 và giảm tốc độ di chuyển 10 thước trong 3 lượt; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x2.",
+                "12": "Gây sát thương lên mục tiêu trên đường thẳng 25 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -5 và giảm tốc độ di chuyển 10 thước trong 3 lượt; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x2.",
+                "13": "Gây sát thương lên mục tiêu trên đường thẳng 25 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -5 và giảm tốc độ di chuyển 15 thước trong 3 lượt; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x2.",
+                "14": "Gây sát thương lên mục tiêu trên đường thẳng 25 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -5 và giảm tốc độ di chuyển 15 thước trong 3 lượt; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x3.",
+                "15": "Gây sát thương lên mục tiêu trên đường thẳng 30 thước, sau khi trúng khiến kiểm định cứu vớt Nhanh nhẹn -6 và giảm tốc độ di chuyển 15 thước trong 3 lượt; nếu mục tiêu có [Động Dục], gây thêm sát thương độc phụ bằng số tầng x4."
+              },
+              "阶位": "Chuyển chức"
+            }
+          }
+        }
+      },
+      "skillFlavorInput": "",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [],
+      "customTraits": [],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Xuất thân tùy chỉnh",
+        "desc": "",
+        "cardExpanded": false,
+        "tierIndex": 0
+      },
+      "starterShopSelection": [],
+      "selectedWorldview": "corridor",
+      "selectedOpening": "traverse",
+      "customOpeningText": "",
+      "selectedDifficulty": "easy",
+      "customRace": null
+    }
+  }
+}

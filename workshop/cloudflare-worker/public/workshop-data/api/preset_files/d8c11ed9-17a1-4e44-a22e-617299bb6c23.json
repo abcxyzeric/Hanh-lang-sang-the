@@ -1,15 +1,15 @@
 {
-  "exportedAt": "2026-05-22T14:02:56.070Z",
+  "exportedAt": "2026-09-25T06:06:03.205Z",
   "version": "1.0",
   "preset": {
-    "id": "1779364781084",
+    "id": "1790316360862",
     "name": "Chủng Thực Dục",
-    "timestamp": 1779364781084,
-    "createdAt": 1779364781084,
-    "updatedAt": 1779364781084,
+    "timestamp": 1790316360862,
+    "createdAt": 1790316360862,
+    "updatedAt": 1790316360862,
     "data": {
       "name": "Fania",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -28,25 +28,28 @@
       "selectedSpawnPoint": "Rừng Gai",
       "selectedAmberSpawn": {
         "名称": "Rừng Gai",
-        "大陆": "đại lục Vaunte",
+        "大陆": "Đại lục Vaunte",
         "区域": "Rừng Gai",
         "场所": "Rừng Gai",
-        "层级": "Eruin - phía nam",
+        "层级": "Eruin - Phía Nam",
         "地区等级": "★★☆☆☆",
         "危险等级": "★★☆☆☆",
-        "地貌特征": "Rừng bụi lấy gai góc làm chủ, địa thế trũng thấp nhiều đầm lầy; bên trong mạng nước dày đặc, có nhiều hang động đá vôi ngầm và sông ngầm.",
-        "聚落描述": "Dải bụi rậm trũng thấp và đầm lầy ở phía nam Pháo Đài Lãnh Sam, nơi tháp canh, phòng tuyến, hang động sông ngầm đan xen. Đây là vùng ngăn chặn tự nhiên ở rìa ngoài pháo đài; thực vật ma hóa, xà yêu, người hang và cướp buôn lậu thường xuất hiện nhất.",
-        "周边威胁": "Toàn khu: thực vật ma hóa, ma vật cấp thấp, xà yêu đầm lầy; khu hang động: ma vật dưới đất, người hang; vùng rìa: cướp, dân buôn lậu.",
+        "地貌特征": "Rừng bụi lấy gai góc làm chủ, địa thế trũng thấp nhiều đầm lầy, bên trong mạng lưới sông nước dày đặc, nhiều hang động đá vôi ngầm và sông ngầm.",
+        "聚落描述": "Dải bụi rậm trũng thấp và đầm lầy ở phía nam Pháo Đài Lãnh Sam, nơi tháp canh, phòng tuyến và hang động sông ngầm đan xen, là vùng ngăn chặn tự nhiên ở rìa ngoài pháo đài; thực vật ma hóa, xà yêu, người hang và cướp buôn lậu thường xuyên xuất hiện nhất.",
+        "周边威胁": "Toàn khu: thực vật ma hóa, ma vật cấp thấp, xà yêu đầm lầy; khu hang động: ma vật dưới lòng đất, người hang; vùng rìa: đạo tặc, kẻ buôn lậu",
         "地点类型": "Rừng",
         "节点ID": "forest_jingji",
         "地图层级": 0
       },
+      "selectedJiuzhouSpawn": null,
+      "selectedDragonSpawn": null,
+      "selectedJiuzhouSect": "",
       "class": "Ma Nữ Dệt Dục",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Ma Nữ Dệt Dục",
       "customClassStyle": "",
       "customClassWeapon": "Không",
-      "customClassCombatStyle": "Triệu hồi/hỗ trợ",
+      "customClassCombatStyle": "Triệu hồi/Hỗ trợ",
       "skillTree": {},
       "skillTreeForClass": "Ma Nữ Dệt Dục",
       "lockedSkillMap": {},
@@ -64,26 +67,28 @@
         "tierIndex": 0
       },
       "starterShopSelection": [
-        "Vũ_khí_Tay_chính_63"
+        "武器_主手_63"
       ],
       "selectedWorldview": "amber",
       "selectedOpening": "amber_native_story",
-      "customOpeningText": "Thiết kế 1 trận tao ngộ quái vật cấp tinh nhuệ dựa theo địa điểm mở đầu.",
-      "selectedDifficulty": "easy",
+      "customOpeningText": "Thiết kế 1 trận chạm trán quái vật cấp Tinh nhuệ dựa theo địa điểm mở đầu",
+      "selectedCombatValueMode": "new",
+      "selectedDifficulty": "normal",
       "customRace": {
         "enabled": true,
         "name": "Chủng Thực Dục",
         "trait1": {
           "name": "Luân Dục Giới",
-          "detail": "Thân thể của Chủng Thực Dục ẩn chứa sức mạnh giao hoan vô tận. Bạn có thể triển khai kết giới tại chỗ, cưỡng chế cuốn tối đa 3 mục tiêu trong tầm nhìn vào trong đó; đồng thời mượn pháp tắc thân thể để hồi HP của bạn về giới hạn trên. Kết giới tuyệt đối công bằng và trung lập, sẽ tạm thời cải tạo cơ thể sinh vật để thích ứng với sex battle, đồng thời tự động thay nhận thức chiến đấu sang hướng sex battle. Mục tiêu giữ nguyên đầy đủ tự ý thức và lý trí, đồng thời bị kích phát ham muốn tình dục mãnh liệt. Kết giới không thể bị phá vỡ, chỉ khi một bên bại trận mới có thể giải trừ.",
+          "detail": "Bạn có thể triển khai kết giới tại chỗ, cưỡng chế cuốn tối đa 3 mục tiêu trong tầm nhìn vào trong đó, đồng thời mượn pháp tắc nhục thể để hồi HP của bạn về giới hạn trên. Kết giới tuyệt đối công bằng và trung lập, sẽ tạm thời cải tạo cơ thể sinh vật để thích ứng với tính đấu, đồng thời tự động thay đổi nhận thức chiến đấu sang hướng tính đấu. Mục tiêu giữ nguyên đầy đủ tự ý thức và lý trí, đồng thời bị kích phát ham muốn tình dục mãnh liệt. Kết giới không thể bị phá vỡ, chỉ khi một bên thất bại mới có thể giải trừ.",
           "negative": false
         },
         "trait2": {
           "name": "Chú Thể Thực Uế",
-          "detail": "Cơ thể bạn có thể ăn mòn mọi thứ nhơ bẩn, duy trì bản thân sạch sẽ không mùi lạ; nhưng đây không phải sức mạnh thanh tẩy, mà là trò lừa của thân thể này để lúc nào cũng dụ dỗ con mồi. Nó cũng ban cho bạn năng lực gia công trang bị/đạo cụ/vật liệu bằng tay không, khiến chúng được nâng cấp rõ rệt (không cần kiểm định), nhưng thành phẩm chắc chắn sẽ biến thành phong vị gợi dục.",
+          "detail": "Cơ thể bạn có thể ăn mòn mọi thứ nhơ bẩn, duy trì bản thân sạch sẽ không mùi lạ, đồng thời ban cho bạn năng lực gia công trang bị/vật phẩm/nguyên liệu bằng tay không, giúp chúng được nâng cấp rõ rệt (không cần kiểm định), nhưng thành phẩm chắc chắn sẽ biến thành phong vị gợi dục.",
           "negative": false
         }
-      }
+      },
+      "buildReview": null
     }
   }
 }

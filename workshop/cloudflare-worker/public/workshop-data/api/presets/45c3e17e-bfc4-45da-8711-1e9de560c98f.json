@@ -3,9 +3,9 @@
   "preset": {
     "id": "45c3e17e-bfc4-45da-8711-1e9de560c98f",
     "ownerId": "820834422475456563",
-    "ownerName": "Quái Củ Cải Bốn Chân",
-    "author": "Quái Củ Cải Bốn Chân",
-    "authorAvatar": "https://cdn.discordapp.com/avatars/820834422475456563/ff667d3fc5b5b90845f58bd9eb960b14.png?size=128",
+    "ownerName": "AAA四脚萝卜怪",
+    "author": "AAA四脚萝卜怪",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/820834422475456563/822f53148cd617d3df11dc53e92e476d.png?size=128",
     "name": "Nho Sinh",
     "title": "Nho Sinh",
     "intro": "Nho sinh lấy nhân và nghĩa làm vũ khí. Hãy dùng sức mạnh của bạn để khôi phục trật tự cho thế giới lễ băng nhạc hoại này.",
@@ -15,13 +15,13 @@
     "tags": [
       "Bộc phát"
     ],
-    "likes": 4,
+    "likes": 11,
     "liked": false,
-    "downloads": 21,
+    "downloads": 71,
     "status": "published",
     "createdAt": "2026-04-04 15:59:33",
-    "updatedAt": "2026-05-24 10:33:35",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 08:08:49",
+    "lastLikedAt": "2026-09-01 13:04:31",
     "presetData": {
       "name": "Nho Sinh",
       "class": "Nho Sinh",
@@ -32,6 +32,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/45c3e17e-bfc4-45da-8711-1e9de560c98f/file"
+    "downloadUrl": "/api/presets/45c3e17e-bfc4-45da-8711-1e9de560c98f/file",
+    "lastDownloadedAt": "2026-11-17 05:34:19",
+    "activityAt": "2026-11-17 05:34:19"
   }
 }

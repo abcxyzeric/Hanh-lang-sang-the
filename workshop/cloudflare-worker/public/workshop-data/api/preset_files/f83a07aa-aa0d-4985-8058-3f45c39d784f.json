@@ -9,7 +9,7 @@
     "updatedAt": 1776145592795,
     "data": {
       "name": "",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": 1,
       "selectedSpawnPoint": "Tầng dưới chợ vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Kỵ Sĩ Lang Thang",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Kỵ Sĩ Lang Thang",
       "customClassStyle": "Vốn là quý tộc ở một vùng đất nào đó hoặc một kỵ sĩ chính quy từng trung thành với một thế lực, nhưng vì nguyên nhân chưa rõ đã bị lưu đày khỏi quê hương và từ đó bước lên con đường phiêu bạt. Dù mất đi mái nhà, vẫn giữ phẩm giá và tố dưỡng chiến đấu của kỵ sĩ; là pháp sư cận chiến ưu tú cân bằng giữa công và thủ. Giỏi dùng chiến kỹ vũ khí và pháp thuật cầu nguyện để chiến đấu.",
       "customClassWeapon": "Trường kiếm, khiên, ấn ký",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Tư thế chuẩn bị",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giơ trường kiếm và khiên để vào thế kỵ sĩ tiêu chuẩn, sau đó bước mạnh về trước chém hất với lực nặng nề. Đây là chiến kỹ phá phòng cơ bản nhất của Kỵ Sĩ Lang Thang.",
             "特殊效果": {
               "1": "Khi đánh trúng kẻ địch cầm khiên hoặc đang ở trạng thái phòng thủ, kiểm định trúng đòn có lợi thế, sát thương cuối cùng +5%.",
@@ -55,11 +55,11 @@
               "14": "Cưỡng chế giải trừ tư thái phòng thủ, miễn trừ Nhanh nhẹn -4 kéo dài 4 hiệp; sau khi trúng không chỉ nhận lợi thế đánh mượn cơ hội, mà còn khiến ngưỡng bạo kích giảm thêm 1, sát thương cuối cùng +36%.",
               "15": "Cưỡng chế giải trừ mọi cơ chế phòng thủ vật lý và đỡ gạt; khiến miễn trừ Nhanh nhẹn của mục tiêu -5, kéo dài 4 hiệp. Trong thời gian này, mọi đòn cận chiến của bản thân lên mục tiêu đó có ngưỡng bạo kích giảm 2, sát thương cuối cùng +40%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Bốc lửa",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lời cầu nguyện tín ngưỡng cơ bản nhất. Tạo ngọn lửa tức phát ở đầu ngón tay, gây đòn đánh lửa nhanh lên kẻ địch cự ly gần.",
             "特殊效果": {
               "1": "Sau khi trúng, kèm trạng thái [thiêu đốt] kéo dài 1 hiệp; sát thương cuối cùng lên mục tiêu đã [thiêu đốt] +3%.",
@@ -78,11 +78,11 @@
               "14": "Sau khi trúng, kèm trạng thái [thiêu đốt nghiêm trọng] kéo dài 5 hiệp; cưỡng chế xóa miễn dịch lửa của mục tiêu, kiểm định miễn trừ Cảm nhận -3, sát thương cuối cùng +42%.",
               "15": "Sau khi trúng, kèm trạng thái [thiêu đốt định mệnh] không thể xóa, kéo dài 5 hiệp; ngay khoảnh khắc thi pháp, bản thân nhận 1 cơ hội tránh bị đánh mượn cơ hội. Mọi pháp thuật tín ngưỡng lên mục tiêu đó có sát thương cuối cùng +45%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Lưỡi bão",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Quấn sức mạnh bão tố quanh thân kiếm, sau đó vung ra một lưỡi khí thẳng về phía trước, dùng để kiềm chế kẻ địch ở cự ly trung xa.",
             "特殊效果": {
               "1": "Phóng lưỡi gió ở cự ly 10 mét. Khi trúng, mục tiêu cần tiến hành miễn trừ Sức mạnh; thất bại thì bị đẩy lùi 1 mét, sát thương cuối cùng +5%.",
@@ -101,11 +101,11 @@
               "14": "Liên tục vung ra ba lưỡi gió 25 mét, hoàn toàn tước động tác phản ứng của mục tiêu bị trúng, sát thương cuối cùng +70%.",
               "15": "Lưỡi gió hóa thành lốc xoáy cuồng nộ, đạt cự ly 30 mét và xuyên qua mọi kẻ địch trên đường đi. Kẻ bị cuốn vào chịu bất lợi kép khi miễn trừ Sức mạnh và Nhanh nhẹn, đồng thời bị cưỡng chế gom lại ở vị trí cuối, sát thương cuối cùng +80%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Bình Thánh Bôi Ân Phúc",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Uống bình thánh bôi chứa giọt sương ân phúc của Cây Vàng để hồi phục sinh lực và ý chí. Có thể dùng trong và ngoài chiến đấu; sau nghỉ dài sẽ tự động bổ đầy số lần sử dụng.",
             "特殊效果": {
               "1": "Nghỉ dài có thể bổ sung 3 lần sử dụng. Uống vào hồi 10% sinh mệnh tối đa, đồng thời nhận sinh mệnh tạm thời tương đương trị số kiểm định Thể chất.",
@@ -124,13 +124,13 @@
               "14": "Nghỉ dài có thể bổ sung 8 lần sử dụng. Uống vào hồi 40% sinh mệnh tối đa, nhận sinh mệnh tạm thời bằng trị số kiểm định Thể chất +25, giải trừ mọi trạng thái dị thường; trong hiệp uống, tốc độ di chuyển tăng 3 yard và miễn dịch bị đánh ngắt.",
               "15": "Nghỉ dài có thể bổ sung 8 lần sử dụng. Uống vào hồi 50% sinh mệnh tối đa, nhận sinh mệnh tạm thời bằng trị số kiểm định Thể chất +30, giải trừ mọi trạng thái dị thường, tăng 5 yard tốc độ di chuyển và miễn dịch ngắt đòn; trong 2 hiệp tiếp theo nhận cơ chế [tái sinh] (mỗi hiệp hồi thêm 5% sinh mệnh tối đa của bản thân)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Tro cốt sói hoang lạc đàn",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Rung chuông gọi hồn cấp thấp, triệu hồi những con sói hoang linh thể linh hoạt nhanh nhẹn, dùng ưu thế số lượng để phân tán chú ý của kẻ địch và cắn xé liên tục.",
             "召唤物名称": "Sói hoang linh thể",
             "特殊效果": {
@@ -150,20 +150,20 @@
               "14": "Triệu hồi 3 con sói hoang kéo dài 9 hiệp; mỗi lần cắn trúng sẽ cắt giảm 2 điểm AC của mục tiêu, đòn tấn công của sói hoang có thể ngắt thi pháp cấp thấp.",
               "15": "Triệu hồi 3 con sói hoang cuồng bạo mang template thủ lĩnh kéo dài 10 hiệp; đòn tấn công của sói hoang kế thừa toàn bộ tỷ lệ bạo kích của kỵ sĩ. Mỗi lần trúng không chỉ khiến AC mục tiêu giảm 2 điểm, mà còn khiến chiến kỹ cận chiến tiếp theo của Kỵ Sĩ Lang Thang lên mục tiêu đó có sát thương cuối cùng +30%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Dẫn đường ân phúc",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Sự kết hợp giữa trực giác chiến đấu độc hữu của Kỵ Sĩ Lang Thang và sức mạnh tín ngưỡng. Dù bị lưu đày, anh vẫn có thể nhìn thấy ánh sáng ân phúc, hòa hợp hoàn mỹ võ kỹ cận chiến với cầu nguyện tín ngưỡng.",
             "特殊效果": {
               "1": "Mỗi khi kỹ năng cận chiến 【chủ động】 của kỵ sĩ đánh trúng kẻ địch, bản thân nhận 1 tầng dấu ấn [ân phúc], tối đa cộng dồn 3 tầng; khi thi triển cầu nguyện tín ngưỡng 【chủ động】, có thể tiêu hao toàn bộ dấu ấn [ân phúc]. Mỗi tầng tiêu hao khiến DC miễn trừ của lần cầu nguyện đó +1, đồng thời ngưỡng bạo kích giảm thêm 1. Đây là cơ chế lõi nghề nghiệp, vĩnh viễn có hiệu lực."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Phòng thủ khiên sắt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tập trung sức mạnh trong cơ thể vào chiếc khiên tay trái, thực hiện cú húc khiên thô bạo và nặng nề về phía trước, sau đó bản thân bước vào tư thái tường sắt không thể phá.",
             "特殊效果": {
               "1": "Giơ khiên húc mạnh kẻ địch trong phạm vi 1 mét; sau khi trúng, bản thân AC+1 kéo dài 1 hiệp, sát thương cuối cùng +5%.",
@@ -182,13 +182,13 @@
               "14": "Giơ khiên húc mạnh kẻ địch trong phạm vi 3 mét; khi trúng gây [ngã xuống], bản thân AC+5 và nhận toàn kháng vật lý cùng xác suất phản xạ ma pháp, miễn dịch đẩy lùi 3 hiệp, sát thương cuối cùng +40%.",
               "15": "Hóa thành thành lũy vô địch xung kích 3 mét về phía trước; khi trúng, cưỡng chế phá hỏng vũ khí hoặc khiên của kẻ địch, dẫn tới [tước vũ khí] và [ngã xuống]. Bản thân AC+6 và hấp thu toàn bộ sát thương phải chịu lần kế tiếp; phản kích phòng thủ tiếp theo chắc chắn bạo kích, sát thương cuối cùng +50%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Lời thề Cây Vàng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Vẽ huy hiệu Cây Vàng và cầu nguyện lên trời. Ánh sáng ân phúc giáng xuống, tăng mạnh ý chí chiến đấu của bản thân và đồng minh xung quanh.",
             "特殊效果": {
               "1": "Phóng hào quang để gắn trạng thái [lời thề] kéo dài 2 hiệp cho mọi đơn vị phe ta trong phạm vi 10 mét xung quanh. Trong thời gian này, mọi kiểm định trúng đòn tấn công +1, sát thương cuối cùng +10%.",
@@ -202,11 +202,11 @@
               "9": "Phóng hào quang để gắn trạng thái [lời thề] kéo dài 5 hiệp cho mọi đơn vị phe ta trong phạm vi 26 mét xung quanh. Trong thời gian này, mọi kiểm định trúng đòn tấn công +5, sát thương cuối cùng +50%.",
               "10": "Phóng hào quang để gắn trạng thái [lời thề hoàng kim] kéo dài 5 hiệp cho mọi đơn vị phe ta trong phạm vi 30 mét xung quanh. Trong thời gian này, mọi kiểm định và miễn trừ toàn thuộc tính đều nhận lợi thế, kiểm định trúng đòn tấn công +6, đồng thời mọi sát thương cuối cùng bắt nguồn từ pháp thuật và chiến kỹ +60%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Thương sét",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Một loại cầu nguyện tín ngưỡng. Ngưng tụ thương dài sấm sét vàng trong tay, rồi dốc toàn lực ném về phía trước để xuyên thủng phòng tuyến kẻ địch.",
             "特殊效果": {
               "1": "Ném thương sét vào mục tiêu xa nhất 15 mét; khi trúng kèm dấu ấn [nhiễm điện] 1 hiệp, sát thương cuối cùng +10%.",
@@ -220,11 +220,11 @@
               "9": "Ném thương sét xuyên thấu 35 mét; mọi đơn vị trúng có miễn trừ Nhanh nhẹn -3 và bị ngắt trạng thái thi pháp tập trung hiện tại, sát thương cuối cùng +50%.",
               "10": "Triệu hồi thiên lôi cộng hưởng với thương sét trong tay rồi ném tới nơi xa nhất 40 mét; khi trúng gây nổ lôi bạo phạm vi 5 mét. Cưỡng chế làm tê liệt mọi mục tiêu có dấu ấn [nhiễm điện] trong khu vực 1 hiệp; trong thời gian này, kháng sét được xem là vô hiệu, sát thương cuối cùng bộc phát đơn lần +60%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Kiếm vũ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kiếm kỹ nhẹ nhàng linh hoạt nhưng chí mạng. Cầm kiếm nhanh chóng áp sát kẻ địch, triển khai hai đoạn chém xoay hất lên liên tiếp như một điệu múa.",
             "特殊效果": {
               "1": "Đột tiến 3 mét về phía trước để thực hiện hai đoạn chém; kiểm định trúng đòn lên mục tiêu có dấu ấn [sơ hở] +1, sát thương cuối cùng +10%.",
@@ -238,13 +238,13 @@
               "9": "Đột tiến 7 mét và chém ba đoạn; phán định đánh bay bỏ qua hạn chế kích cỡ, kẻ địch đang ở trên không không thể né tránh mọi đòn tấn công tiếp sau, sát thương cuối cùng +50%.",
               "10": "Hóa thành bão lưỡi kiếm cuồng bạo, đột tiến 8 mét để thực hiện bốn đoạn chém liên hoàn không góc chết; không chỉ chắc chắn đánh bay mọi kẻ địch trong phạm vi, mà còn hoàn toàn kích nổ mọi trạng thái dị thường và dấu ấn trên người mục tiêu để gây sát thương dây chuyền cao. Trong thời gian chém, mọi miễn trừ khi bị đánh đều đại thành công, sát thương cuối cùng +65%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Tro cốt Kỵ Sĩ Lưu Vong Oleg",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Rung chuông gọi hồn cấp cao, triệu hồi kỵ sĩ lưu vong song kiếm từng trung thành với vương thất, phối hợp đột kích như mưa giông gió giật.",
             "召唤物名称": "Kỵ Sĩ Lưu Vong Oleg",
             "特殊效果": {
@@ -256,11 +256,11 @@
               "6": "Triệu hồi Oleg kéo dài 7 hiệp; Oleg mang hào quang [bão tố], khiến mọi kiểm định trúng đòn tầm xa của kẻ địch trong phạm vi 2 yard xung quanh chịu bất lợi, đồng thời hiệu quả giảm giáp khi trúng tăng lên 3 điểm.",
               "7": "Triệu hồi Oleg kéo dài 8 hiệp; mỗi lần Oleg tấn công còn kích nổ thêm trạng thái [thiêu đốt] hoặc [phát cuồng] trên người mục tiêu để gây lượng lớn sát thương thần thánh bổ sung. Kiểm định trúng đòn và sát thương của Oleg trực tiếp kế thừa cộng thêm cao nhất hiện tại của Kỵ Sĩ Lang Thang, hiệu quả giảm giáp tăng lên 4 điểm."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Sư tử trảm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Mô phỏng chiến kỹ dũng mãnh của quân đoàn Sư Tử Đỏ. Toàn thân bọc trong đấu khí, lộn người về phía trước rồi dùng đại kiếm nện mạnh xuống đất, tạo thế áp đỉnh Thái Sơn lên mục tiêu.",
             "特殊效果": {
               "1": "Lộn người vượt qua cự ly tối đa 5 mét; trong lúc hành động, năng lực chống ngắt tăng lên. Sau khi trúng, mục tiêu thất bại miễn trừ Thể chất sẽ bị [ngã xuống] 1 hiệp, sát thương cuối cùng +30%.",
@@ -271,11 +271,11 @@
               "6": "Lộn người vượt qua cự ly tối đa 10 mét; ngay khoảnh khắc bật nhảy, giải trừ trạng thái trói buộc của bản thân. Sau khi trúng, phá hủy khiên vật lý và cơ chế đỡ gạt trên người mục tiêu, sát thương cuối cùng +85%.",
               "7": "Tiến vào trạng thái bá thể vô ngã, lộn người nhảy tới mục tiêu cách tối đa 12 mét; trong lúc bay lên miễn dịch mọi khống chế pháp thuật và vật lý. Một đòn khi đáp đất sẽ nghiền nát mặt đất 4 mét xung quanh, cưỡng chế xóa thanh hành động của mục tiêu bị trúng trực tiếp và kèm [ngã xuống] sâu kéo dài tới 3 hiệp; nếu xung quanh có Oleg hoặc sói hoang, chúng sẽ lập tức truy kích một đòn tự do lên mục tiêu ngã xuống. Bản thân Sư tử trảm có sát thương cuối cùng +100%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Đỡ đòn hoàng kim",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vung khiên phóng ra ánh sáng hình cung của Cây Vàng, bật văng đòn tấn công của kẻ địch rồi lập tức thuận thế phản kích xử quyết chí mạng.",
             "特殊效果": {
               "1": "Phóng như một động tác phản ứng, bật lại đòn cận chiến vật lý trong phạm vi 3 mét phía trước. Sau khi thành công, đòn xử quyết kế tiếp có lợi thế khi trúng, sát thương cuối cùng +20%.",
@@ -286,13 +286,13 @@
               "6": "Bật lại tuyệt đại đa số kỹ năng phi phạm vi trong 5 mét. Bật lại thành công kèm một vụ nổ hoàng kim, khiến đơn vị địch trong phạm vi 2 mét xung quanh rơi vào mù lòa; sát thương cuối cùng của xử quyết lên mục tiêu chính +80%.",
               "7": "Nở rộ ánh cung hoàng kim phòng ngự tuyệt đối; không chỉ có thể bật lại mọi đòn phi tất sát cấp trong phạm vi 7 mét phía trước, mà còn chuyển hóa hoàn toàn động năng thành sức mạnh. Bật đỡ thành công chắc chắn gây trọng kích xử quyết và hoàn toàn bỏ qua mọi kháng vật lý cùng khiên của mục tiêu; đồng thời làm mới thời gian kéo dài của mọi trạng thái [lời thề] trên bản thân, sát thương cuối cùng của lần xử quyết này +100%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Thủy điểu loạn vũ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lưu phái kiếm kỹ trong truyền thuyết, cực kỳ cần Nhanh nhẹn và kỹ xảo. Kỵ sĩ vọt lên không, liên tục giáng xuống ba đoạn chém toàn phương vị phạm vi lớn dày đặc như thủy điểu vỗ cánh, cắt nát mọi sinh cơ trong tầm nhìn.",
             "特殊效果": {
               "1": "Sau khi nhảy lên, thực hiện ba đoạn chém, bao phủ 5 mét xung quanh. Khi trúng kẻ địch, kèm 1 tầng dấu ấn [xuất huyết]; mỗi tầng xuất huyết khiến kiểm định Thể chất của kẻ địch -1, sát thương cuối cùng +30%.",
@@ -301,11 +301,11 @@
               "4": "Kiếm vũ tuôn xuống như mưa bão, phạm vi chém 10 mét. Kẻ địch mang dấu ấn [xuất huyết] không thể nhận bất kỳ trị liệu nào trong thời gian Thủy điểu loạn vũ; mỗi lần Kỵ Sĩ Lang Thang đánh trúng sẽ hồi sinh mệnh tạm thời cho bản thân bằng 20% sát thương, sát thương cuối cùng +80%.",
               "5": "Lưỡi kiếm hóa thành đôi cánh tử thần vô hình, bao phủ tử vực 15 mét toàn trường. Trong 3 hiệp phóng loạn vũ, người chơi lơ lửng như thủy điểu, miễn dịch phán định mặt đất và tấn công cận chiến. Mỗi đoạn chém không chỉ phát tán diện rộng [đại xuất huyết] ác tính, mà còn kèm hiệu quả chém chết chuẩn dựa trên phần trăm máu hiện đã mất của mục tiêu (máu càng thấp, tỷ lệ bạo kích của nhát chém càng cao, tối đa nhận thêm 50% giảm ngưỡng bạo kích). Khi thu kiếm hoa lệ, tàn ảnh cuối cùng xẻ rách không gian, tổng sát thương cuối cùng +100%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Thánh kiếm báng bổ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lấy cảm hứng chiến kỹ từ một thanh đại kiếm đầy tham lam và tội nghiệp. Giơ trường kiếm quá đầu, đốt lên ngọn lửa tội lỗi, sau đó bổ mạnh xuống để phóng một làn sóng dung nham nuốt chửng sinh mệnh về phía mặt đất trước mặt.",
             "特殊效果": {
               "1": "Bổ ra sóng dung nham rộng 2 mét, dài 15 mét. Khi trúng kẻ địch khiến mục tiêu [thiêu đốt], đồng thời Kỵ Sĩ Lang Thang nhận lượng sinh mệnh tạm thời tương đương sát thương của một đòn cận chiến thường, sát thương cuối cùng +30%.",
@@ -314,11 +314,11 @@
               "4": "Khi giơ đại kiếm lên cao sẽ tạo chấn nhiếp, khiến kẻ địch yếu sức trong tầm nhìn phía trước sinh [co rúm]. Sóng dung nham bổ ra xé rách giáp (cưỡng chế giảm phòng 2 điểm). Với bất kỳ kẻ địch nào đang đầy máu, xung kích dung nham đoạn đầu có sát thương cuối cùng +90%.",
               "5": "Lửa tham lam nuốt trời ăn đất. Bổ ra dung nham luyện ngục vô tận rộng 6 mét, thẳng tới 40 mét. Nơi dung nham đi qua cưỡng chế làm tan chảy mọi tường đá và tường phép; linh hồn kẻ địch bị trúng bị báng bổ (ngăn hồi sinh và tự hồi phục trong suốt 5 hiệp). Tại khoảnh khắc này, kỵ sĩ càng có nhiều sinh mệnh tạm thời, sức áp chế của kỹ năng càng mạnh; vừa gây đánh ngã và thiêu đốt phạm vi lớn, vừa phản hồi lượng sinh lực khổng lồ, khiến bản thân cùng vật triệu hồi gần như rơi vào trạng thái bất tử. Lần thẩm phán này có sát thương cuối cùng +110%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Cổ Long Lôi Kích",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Một trong những đỉnh cao của cầu nguyện tín ngưỡng, triệu hồi sét đỏ của cổ long. Giơ hai tay lên cao, giáng nhiều luồng sét đỏ cuồng bạo lan ra xung quanh, hủy diệt kẻ địch phạm vi lớn.",
             "特殊效果": {
               "1": "Triệu hồi 3 tia sét đỏ ngẫu nhiên oanh kích kẻ địch trong phạm vi 8 mét xung quanh. Khi trúng cần tiến hành miễn trừ Thể chất, thất bại bị đẩy lùi 2 mét, sát thương cuối cùng +30%.",
@@ -327,14 +327,14 @@
               "4": "Triệu hồi 6 tia sấm oanh kích trong phạm vi 15 mét xung quanh; với mục tiêu đang ở trạng thái [nhiễm điện] hoặc trong [trường sét], ngưỡng bạo kích giảm thêm 2. Nếu mục tiêu thất bại miễn trừ Thể chất thì trực tiếp rơi vào [tê liệt] 1 hiệp, sát thương cuối cùng +80%.",
               "5": "Đánh thức cơn giận của Long Vương cổ đại, giáng xuống lưới lôi bạo đỏ hủy diệt bao phủ 25 mét toàn trường. Mọi tia sét rơi có cơ chế tự thích ứng truy đuổi, hoàn toàn bỏ qua vật che chắn và kháng sét của phe địch. Sau khi trúng không chỉ xóa sạch phòng ngự giáp của mục tiêu, mà còn cưỡng chế kéo mục tiêu bị tê liệt tới điểm trung tâm để lôi bạo tuẫn nổ; đồng thời người thi pháp tắm trong long lôi, nhận [cổ long che chở] trong 3 hiệp và miễn trừ mọi thương chí mạng, tổng sát thương cuối cùng +100%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Vương thổ của Godfrey",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Chiến kỹ kế thừa từ Godfrey, Elden Lord đời đầu. Cắm vũ khí xuống đất và phát ra tiếng gầm vương giả nghiền nát chiến trường, sau đó hoàn toàn giải phóng hạn chế, bước vào tư thái vương giả cuồng bạo.",
             "特殊效果": {
               "1": "Giẫm nát mặt đất, phóng tiếng gầm vương giả 20 mét toàn trường. Kẻ địch trong phạm vi cần tiến hành miễn trừ Sức mạnh, thất bại bị ép [quỳ xuống] (xem như choáng mạnh và giảm AC) kéo dài 1 hiệp; sau đó bản thân tiến vào [tư thái vương giả] kéo dài 2 hiệp. Trong thời gian này, phạm vi sát thương của mọi kỹ năng chủ động tăng 50%, đồng thời ngưỡng bạo kích giảm thêm 2.",
@@ -346,8 +346,8 @@
         "觉醒二": [
           {
             "名称": "Hắc Kiếm của Maliketh",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Giải phóng sức mạnh ký túc trong Cái Chết Định Mệnh, phóng ra hàng trăm luồng kiếm khí đỏ sẫm xé rách không gian, trực tiếp cắt giảm giới hạn sinh mệnh của kẻ địch và mang tới kết thúc tuyệt đối.",
             "特殊效果": {
               "1": "Phóng chuỗi chém hắc kiếm bao phủ hình cầu 30 mét phía trước. Mọi mục tiêu trong phạm vi cần tiến hành miễn trừ Thể chất; thất bại thì bị kèm trạng thái [Cái Chết Định Mệnh], tạm thời trừ giới hạn sinh mệnh tương đương trị số kiểm định Sức mạnh của Kỵ Sĩ Lang Thang (kết toán bằng cách trừ sinh mệnh tạm thời hoặc tăng nợ giới hạn), đồng thời chảy máu liên tục 2 hiệp; sát thương cuối cùng +50%.",
@@ -358,8 +358,8 @@
         "觉醒三": [
           {
             "名称": "Hoàng Kim Luật Pháp Toái Kích",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Nhớ lại vinh quang từng ở trung tâm luật pháp của Cây Vàng, hóa thành tư thái thần linh Radagon, chứa thánh luật chí cao vô thượng trong chiến chùy và đại kiếm, rồi nhảy lên trời cao để giáng ba lần nện không thể trái nghịch vào không gian hiện thực.",
             "特殊效果": {
               "1": "Phóng thần phạt chi kích bỏ qua mọi kiểm định miễn trừ. Kỵ Sĩ Lang Thang bay lên không và thăng hoa thành quang ảnh thần linh, nện xuống ba đoạn chấn kích luật pháp phủ khắp toàn trường. Đòn thứ nhất cưỡng chế giải trừ mọi buff, bá thể và trạng thái ẩn thân của phe địch, đồng thời xóa sạch ảo ảnh đảo phe toàn trường; đòn thứ hai đóng băng trục thời gian toàn trường, khiến mọi mục tiêu địch AC cưỡng chế về 0 và rơi vào [đình trệ lơ lửng]; đòn thứ ba bộc phát vụ nổ vòng Hoàng Kim Luật Pháp rực rỡ, kích nổ mọi dấu ấn [quang huy], [thiêu đốt] và [chảy máu] còn sót lại trên sân để cộng dồn nhân hệ số. Sau vụ nổ, toàn bộ chiến trường được tái tạo thành [lãnh vực Hoàng Kim Luật Pháp] trong 5 hiệp; trong thời gian này, kỵ sĩ và mọi vật triệu hồi của anh bỏ qua mọi kháng thuộc tính, đánh thường cũng có thể gây nổ thần thánh phạm vi nhỏ. Sát thương thẩm phán cuối cùng +200%, hoàn toàn định đoạt thắng cục."
@@ -709,8 +709,8 @@
       "teammates": [],
       "customTeammate": null,
       "selectedTraits": [
-        "Khách dị giới",
-        "Quý duệ bẩm sinh",
+        "Lữ Khách Dị Giới",
+        "Quý Tộc Bẩm Sinh",
         "Ác mộng của lão binh",
         "Cảm ứng kho báu"
       ],

@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "c87a9f70-3b1b-47a2-944b-6ceac134cdfc",
+    "ownerId": "1349069598590500886",
+    "ownerName": "小鼻子猫",
+    "author": "小鼻子猫",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1349069598590500886/24b46b775722f72aa742674e83571224.png?size=128",
+    "name": "Chiến Binh Luân Hồi",
+    "title": "Chiến Binh Luân Hồi",
+    "intro": "Một hệ thống tự mày mò lấy kỹ năng bị động Khúc Xạ của Spectre trong DOTA làm cốt lõi.\nTư duy tổng thể là chồng giáp dày nhất, ăn đòn đau nhất, sát thương toàn dựa vào chịu đòn; đừng có gào ầm lên với tôi, tôi bảo Chiến Binh là nghề mạnh nhất Hearthstone tai ông bị điếc à!\nĐể cường hóa cơ chế phản sát thương này, tôi dựng rất nhiều kỹ năng chủ động đốt máu để tăng trạng thái, lượng HP tự đốt cũng phản sang kẻ địch được. Mẹ nó tôi bật Shunko, gồng Super Saiyan, mở Kaioken, khởi động Bát Môn Độn Giáp, tung một cước Yagai lao ra, đi nửa đường mới phát hiện xung quanh chẳng còn ai sống nữa.",
+    "coverUrl": "/api/presets/c87a9f70-3b1b-47a2-944b-6ceac134cdfc/cover",
+    "className": "Chiến Binh Luân Hồi",
+    "race": "Nhân Loại Chủng",
+    "tags": [
+      "Sinh tồn",
+      "Phản sát thương",
+      "Trâu máu"
+    ],
+    "likes": 0,
+    "liked": false,
+    "downloads": 13,
+    "status": "published",
+    "createdAt": "2026-07-23 01:01:00",
+    "updatedAt": "2026-07-23 01:01:00",
+    "lastLikedAt": "",
+    "lastDownloadedAt": "2026-10-23 13:55:21",
+    "activityAt": "2026-10-23 13:55:21",
+    "presetData": {
+      "name": "Lý Soái Tây",
+      "class": "Chiến Binh Luân Hồi",
+      "customClassName": "Chiến Binh Luân Hồi",
+      "race": "Nhân Loại Chủng",
+      "customRace": null,
+      "customClassStyle": "Nghề này sở hữu kỹ năng bị động đặc biệt \"Khúc Xạ\". Giảm 20% sát thương từ mọi nguồn, đồng thời bỏ qua phòng ngự phản lại dưới dạng sát thương chuẩn lên kẻ địch ngẫu nhiên trong bán kính 20 mét; lượng máu bản thân chủ động tự trừ cũng được Khúc Xạ giảm bớt và phản lại. Toàn bộ cây kỹ năng nghề xây dựng xoay quanh Khúc Xạ, đa số là kỹ năng trạng thái cường hóa bản thân, thông qua phòng thủ phản kích và các chiêu tự trừ máu kiểu Thất Thương Quyền để gây sát thương nhờ cơ chế Khúc Xạ.",
+      "backstory": "",
+      "selectedCustomLevel": null
+    },
+    "downloadUrl": "/api/presets/c87a9f70-3b1b-47a2-944b-6ceac134cdfc/file"
+  }
+}

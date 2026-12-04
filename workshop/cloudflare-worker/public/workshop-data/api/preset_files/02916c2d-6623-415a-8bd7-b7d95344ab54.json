@@ -9,7 +9,7 @@
     "updatedAt": 1774515180727,
     "data": {
       "name": "Alicia V. Rosette",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 954,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo Nổi Trung Tâm · hẻm sau Thành Bang Đá Trắng",
       "class": "“Tạp Ngư Phấn Toái Cơ”",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "“Tạp Ngư Phấn Toái Cơ”",
       "customClassStyle": "",
       "customClassWeapon": "Ô",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Quyền Bính Xa Hoa: Cống Lễ Vạn Kim",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "“Chi phí sinh hoạt hằng ngày của Chân Tổ đáng kinh ngạc lắm đấy~! Thay vì để mấy món lấp lánh đó mốc meo trong tay đám bình dân như các ngươi, chi bằng ngoan ngoãn dâng lên cho bản tiểu thư, đổi lấy một cơ hội chiêm ngưỡng mỹ mạo của bản tiểu thư ở cự ly gần, được chứ?♡” - Dù xem tiền như cỏ rác, để duy trì cuộc sống tao nhã và mua váy nhỏ, cô có sự chấp niệm gom tiền dày mặt tới cực điểm.",
             "特殊效果": {
               "1": "【Tài lực nghiền ép】: Có hiệu lực thường hằng. Sức mạnh của bạn trực tiếp được quy mô tài sản gia trì. Với mỗi 50.000 G đang có trong ba lô, 【sát thương cuối cùng】 của bạn tăng thêm 1%. Cộng thêm này dao động tức thời theo lượng tiền thông dụng và không có giới hạn trên. 【Khế ước nô cống】: Lượng tiền nhận được tăng thêm 100%, kiểm định vật rơi khi đánh giết +20. 【Vung tiền như rác】: Khi chủ động phóng thích, có thể lập tức tiêu hao 50.000 G, khiến mọi đòn tấn công trong 1 vòng chắc chắn kích hoạt 【bạo kích】, đồng thời loại sát thương chuyển thành 【sát thương chuẩn】 bỏ qua phòng ngự."
@@ -44,7 +44,7 @@
           },
           {
             "名称": "Bão Ảo Ảnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Ôi chao ôi chao, nỗ lực tới mức này đúng là cảm động đến mức khiến người ta muốn ngáp nhỉ~ Nếu đã thích nhảy nhót như thế, vậy thì lên trời xoay thêm vài vòng, cho cái đầu úng nước đó tỉnh táo lại đi~ tạp·ngư!♡” - Xoay nhẹ chiếc ô Tây trong tay, nhấc lên cơn lốc tím lẫn lưỡi bóng tối chậm rãi di chuyển về phía trước, kéo toàn bộ kẻ địch trên đường đi vào trong không thương tiếc. Kẻ địch chịu sát thương sẽ bị hất mạnh lên không; kẻ địch trong trạng thái 【Lơ lửng】 không thể làm bất kỳ hành động nào, chỉ có thể mặc người xẻ thịt.",
             "特殊效果": {
               "1": "[200%+cấp nhân vật*30%] hệ số kỹ năng, gây sát thương phạm vi thuộc tính tối. Mục tiêu cần thực hiện 【kiểm định miễn trừ Sức mạnh】 (DC 12); nếu thất bại thì bị 【Lơ lửng】, kéo dài 1 vòng.",
@@ -71,7 +71,7 @@
           },
           {
             "名称": "Ma Đạn Bí Ngô",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "“Trốn gì mà trốn? Dù sao cũng sẽ biến thành tro, ngoan ngoãn làm pháo hoa của bản tiểu thư không được à, tạp·ngư~” - Dùng mũi ô ngưng tụ và bắn ra ma đạn nổ dẫn đường màu tím sẫm 【chắc chắn trúng】. Vì mang đặc tính truy tung nguyền rủa của Chân Tổ, nó sẽ gây phá hoại chí mạng xé rách với kẻ địch đang bị khống chế hoặc trong trạng thái dị thường.",
             "特殊效果": {
               "1": "Nhận thêm [cấp nhân vật*20%] hệ số kỹ năng. Tạo 1 ma đạn, gây sát thương phạm vi song hệ hỏa/tối; với mục tiêu đang bị khống chế, đánh dấu hoặc trong trạng thái dị thường, sát thương tăng 50%.",
@@ -98,7 +98,7 @@
           },
           {
             "名称": "Ân Tứ Đỏ Thẫm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Đừng bày vẻ mặt đáng sợ thế chứ, chỉ là mượn máu của ngươi để bảo dưỡng làn da hoàn mỹ của bản tiểu thư thôi~ Yên tâm, nếu là ngươi thì ta sẽ cố gắng làm nhẹ tay một chút, ngài gia súc.♡” - Đánh thức huyết mạch Chân Tổ đặc dị, miễn nhiễm 【cấm trị liệu】, cưỡng ép bóc tách máu của kẻ địch và biến nó thành khiên cùng sức mạnh của bản thân. Đây là bị động thường trú, không cần tiêu hao hành động.",
             "特殊效果": {
               "1": "【Huyết giới】: Khi gây sát thương, hồi sinh mệnh hiện tại bằng [giá trị sát thương cuối cùng*22%]. Toàn bộ lượng trị liệu tràn ra chuyển thành 【sinh mệnh tạm thời】, có thể cộng dồn vô hạn. Nhận thêm [điều chỉnh Sức hấp dẫn] vào [điểm cộng kiểm định trúng đòn], [tấn công cơ bản quyết toán] tăng 60%, làm tròn lên.",
@@ -125,7 +125,7 @@
           },
           {
             "名称": "Đặc Quyền · Cống Nạp Của Tạp Ngư",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "“Hả? Lại còn dám hỏi xin tiền bản tiểu thư? Bản tiểu thư chịu ghé qua cái tiệm nát nồng mùi bình dân của ngươi đã là giúp ngươi nâng tầm rồi đấy? Biết điều thì mau gói bộ lễ phục xinh đẹp kia lại, biết đâu tâm trạng ta tốt còn khen ngươi một câu ‘làm khá lắm’ ấy chứ~” - Đặc quyền tuyệt đối của huyết tộc thượng vị. Trong thường thức của bạn, cả thế giới này đều nên là khu vườn phụng thờ cô; kẻ yếu dâng lên tất cả cho cô là pháp tắc tự nhiên thiên kinh địa nghĩa.",
             "特殊效果": {
               "1": "【Mua không đồng và kiệu người sống】: Có hiệu lực tuyệt đối ngoài chiến đấu. Khi đối diện bất kỳ NPC hoặc thương nhân nào có 【Sức hấp dẫn】 hoặc 【vị giai】 thấp hơn bạn, bạn có thể dùng một trận “sỉ nhục bằng lời không chút nương tay” để cưỡng ép khiến đối phương rơi vào trạng thái tẩy não 【sùng bái cuồng nhiệt】 hoặc 【tự ti cực độ】. Mỗi ngày, tại một cứ điểm, bạn có thể vô điều kiện “lấy không” một vật phẩm có phẩm chất tối đa tương ứng cấp hiện tại. Ngoài ra, khi ở dã ngoại, bạn hoàn toàn miễn nhiễm 【mệt mỏi】 và 【giảm tốc do địa hình xấu】, vì bạn bất cứ lúc nào cũng có thể khống chế tinh thần mạo hiểm giả cấp thấp đi ngang qua hoặc triệu hồi ma bộc bóng tối để che ô cho bạn, đồng thời nằm rạp trên đất làm “kiệu người sống” cho bạn."
@@ -135,7 +135,7 @@
         "转职": [
           {
             "名称": "Chung Yên · Ngục Trăng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Lại khiến bản tiểu thư phải nghiêm túc... làm bẩn váy rồi ngươi đền nổi không?! Hãy dùng toàn bộ của ngươi để tạ tội đi!” - Lập tức kích nổ toàn bộ khiên máu đã hấp thu, dẫn phát vụ nổ máu áp suất cao toàn chiến trường, gây 【sát thương chuẩn】 【chắc chắn bạo kích】 lên toàn bộ phe địch.",
             "特殊效果": {
               "1": "Kích nổ và tiêu hao toàn bộ 【sinh mệnh tạm thời】, gây 【sát thương chuẩn】 lên toàn bộ phe địch bằng [sinh mệnh tạm thời*300%].",
@@ -162,7 +162,7 @@
           },
           {
             "名称": "Động Đậy Trên Mũi Ô",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "“Oa... tiếng kêu khó nghe thật đấy. Bản tiểu thư chỉ chọc nhẹ một cái thôi mà ngươi đã lộ vẻ sắp khóc rồi à? Rõ ràng là đàn ông (ma vật mạnh), vậy mà còn kém hơn chó hoang ven đường nữa~ Cố thêm chút nữa đi nào~?♡” - Tiêu hao một hành động, dùng chiếc ô Tây khép lại như roi nhọn và kỵ thương, liên tục đâm chọc dây thần kinh đau đớn của kẻ địch bằng góc độ cực kỳ hiểm độc, tàn nhẫn.",
             "特殊效果": {
               "1": "【Ngược đãi】: Nhận thêm [cấp nhân vật*15%] hệ số kỹ năng. Tấn công đa đoạn đơn mục tiêu, liên tục đâm chọc mục tiêu 2 lần, gây sát thương thuộc tính tối. Mỗi lần trúng đều cộng một tầng 【Dấu đau đớn】 lên mục tiêu, mỗi tầng khiến kiểm định tấn công của mục tiêu -2.",
@@ -189,7 +189,7 @@
           },
           {
             "名称": "Ảo Ảnh Cánh Đêm",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "“Ở bên kia!... A, đoán sai rồi~ Động tác của ngươi chậm tới mức như đang diễn kịch câm ấy. Chẳng lẽ vì nhìn bản tiểu thư quá lâu nên quên cả tay chân nên động thế nào rồi à? Đồ·ngốc~♡” - Bộ pháp nhẹ như dơi trong màn đêm, thực hiện bước nhảy không gian cự ly ngắn.",
             "特殊效果": {
               "1": "【Trêu đùa】: Mỗi vòng có thể miễn phí thực hiện một lần dịch chuyển không gian bằng [Nhanh nhẹn × 3] ft. Khi chịu công kích đơn mục tiêu, có [40 + cấp/2, làm tròn lên]% xác suất kích hoạt 【tàn ảnh】, cưỡng ép khiến công kích đó đánh hụt, đồng thời chế giễu mục tiêu làm Cảm nhận và Trí lực của mục tiêu giảm 2 điểm."
@@ -197,7 +197,7 @@
           },
           {
             "名称": "Gọi Quyến Thuộc · Hung Thú Ngục Tối",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "“Hà~ (thở dài) Rõ ràng chỉ là đối thủ cấp này mà cũng cần bản tiểu thư tự ra tay à? Nếu đám tạp ngư các ngươi còn không có tư cách ‘chơi cùng’, vậy để ‘Tiểu Hắc’ xử lý đi - này! Tiểu Hắc, không được liếm góc váy của ta, mau đi cắn đứt cổ cái tên trông yếu nhớt bên kia! Nếu làm bẩn giày của ta thì hôm nay không có đồ ăn vặt đâu nhé?♡” - Vật chất tối cuộn trào trong bóng chiếc ô Tây, triệu hồi một con chó săn vực tối khổng lồ gây sát thương toàn chiến trường và chiến đấu cho bạn tới khi trận chiến kết thúc.",
             "特殊效果": {
               "1": "Không cần kiểm định, triệu hồi 【Chó Săn Vực Tối】 và gây sát thương thuộc tính tối lên toàn bộ kẻ địch bằng [(sinh mệnh bản thân+sinh mệnh tạm thời bản thân)*2]. Hệ số kỹ năng của chó săn là 500% và kế thừa 150% sinh mệnh cùng toàn bộ tăng ích của bản thân. Đòn tấn công của chó săn chắc chắn kèm 【sát thương chuẩn】 bằng 1% sinh mệnh tối đa của mục tiêu. Nếu chó săn giết mục tiêu, hồi cho bạn 10% sinh mệnh tối đa.",
@@ -226,7 +226,7 @@
         "进阶": [
           {
             "名称": "Ban Thưởng · Nội Chiến Của Bại Khuyển",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Này, ta nói các ngươi~ Nếu ai cũng muốn ‘sự chú ý đặc biệt’ của bản tiểu thư như vậy, chi bằng chơi một trò thú vị nhé? Luật rất đơn giản: kẻ sống tới cuối, bản tiểu thư có thể cân nhắc cho làm ‘đệm chân giới hạn’ một phút đấy? Nhìn kìa, đối thủ cạnh tranh ở ngay bên cạnh ngươi, còn không mau xé cắn nhau như chó hoang động dục đi? Buồn cười thật, vì phần thưởng rẻ tiền như thế mà cũng liều mạng đến vậy, đám tạp ngư quả nhiên đơn thuần nhỉ~♡” - Không cần ma pháp, chỉ ném ra một ánh mắt mị hoặc khinh miệt và một lời hứa miệng, cũng đủ khiến những kẻ trí lực thấp phát cuồng triệt để để tranh đoạt “sự thương hại” của cô.",
             "特殊效果": {
               "1": "【Tranh sủng】: Chọn một nhóm kẻ địch trong bán kính 40 ft. Mục tiêu cần thực hiện 【kiểm định miễn trừ Ý chí】 (DC=Sức hấp dẫn của bản thân). Kẻ địch thất bại sẽ rơi vào trạng thái 【dục loạn cuồng nhiệt】, kéo dài 1 vòng; trong thời gian đó, chúng bị cưỡng ép xem đồng minh bên cạnh là tình địch và dốc toàn lực tấn công.",
@@ -248,7 +248,7 @@
           },
           {
             "名称": "Chân · Đảo Nghịch Sinh Nguyên",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Ơ? Vở kịch ‘thiêu đốt sinh mệnh vì đồng đội’ đó, ngươi không thật sự nghĩ mình ngầu đấy chứ? Oa... cổ lỗ đến mức buồn nôn. Nếu ngươi thích ăn ác ý đến vậy, bản tiểu thư sẽ đại từ đại bi biến hết chúng thành ân tứ cấp sundae dâu rồi nhận lấy nhé~ Còn ngươi thì từ từ héo tàn trong phần ‘quyết tâm’ rẻ tiền của chính mình đi, vất vả cho ngươi rồi, anh người qua đường A~♡” - Mở ô Tây, tao nhã khiêu vũ tại chỗ, cưỡng ép vặn méo nhân quả luật và dòng chảy sinh mệnh xung quanh, biến mọi ác ý nhắm vào bản thân thành cam lộ trị liệu, đồng thời khiến kẻ xúc phạm ngạo mạn tự ăn quả đắng.",
             "特殊效果": {
               "1": "Áp đặt 【Khiêu khích tuyệt đối】 không thể miễn trừ lên toàn bộ phe địch trên bản đồ. Trong 2 vòng, toàn bộ sát thương bạn nhận sẽ [chuyển thành 110% hiệu quả trị liệu]; đồng thời, kẻ tấn công chịu phản phệ 【sát thương chuẩn】 bằng [300%] sát thương gốc.",
@@ -275,7 +275,7 @@
           },
           {
             "名称": "U Nguyệt · Xử Hình Sâu Kiến",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "“Phản ứng chậm quá~ Mắt đang nhìn đi đâu vậy? Nếu đôi chân này ngay cả đứng vững cũng không làm được, vậy cứ phế bỏ vĩnh viễn cho rồi. Ngoan ngoãn quỳ trên đất, làm đệm chân lúc bản tiểu thư xuống xe, có lẽ đó là khoảnh khắc duy nhất trong đời ngươi thể hiện được ‘giá trị’. Không được động đậy nhé, nếu ta đạp lệch thì sẽ phạt ngươi đấy~♡” - Như bóng ảo dưới ánh trăng, cô lập tức biến mất; khi xuất hiện lại đã tao nhã khép ô, một chân giẫm lên gáy mục tiêu. Nếu mục tiêu quá yếu, cú giẫm này sẽ trực tiếp nghiền nát căn cơ tồn tại của nó.",
             "特殊效果": {
               "1": "【Sỉ nhục tối thượng · Bàn chân hủy diệt】: Nhận thêm [cấp nhân vật*20%] hệ số kỹ năng. Dịch chuyển chớp nhoáng ra sau lưng mục tiêu, gây sát thương thuộc tính tối, đồng thời kèm thêm 【sát thương chuẩn】 bằng mục tiêu [5% sinh mệnh tối đa]. Nếu sinh mệnh hiện tại của mục tiêu thấp hơn 5%, kích hoạt 【Xử hình giẫm đạp】: cưỡng ép giẫm mục tiêu dưới chân và trực tiếp 【chém giết】, bỏ qua khiên.",
@@ -297,7 +297,7 @@
           },
           {
             "名称": "Tạp Ngư Chuyển Sinh · Súc Sinh Đạo",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "“Chúc mừng ngươi! Vì ngươi thật sự quá vô năng, bản tiểu thư quyết định hủy bỏ tư cách làm người (ma vật) của ngươi. So với sống tiếp như loại phế sài đó, chẳng bằng biến thành một chú chó nhỏ đáng yêu trong ô Tây của ta nhỉ? Đừng lo, tuy không có tôn nghiêm, nhưng ít nhất không cần đối mặt với thế giới tàn khốc nữa. Nào, vẫy đuôi đi, biết đâu tâm trạng ta tốt sẽ thưởng cho ngươi chút hồng trà thừa đấy~♡”",
             "特殊效果": {
               "1": "【Cưỡng chế thú cưng hóa】: Có hiệu lực vĩnh viễn. Khi bạn dùng 【U Nguyệt · Xử Hình Sâu Kiến】 chém giết thành công một mục tiêu cấp tinh anh hoặc BOSS, mục tiêu đó sẽ không chết mà bị vĩnh viễn chuyển hóa thành một con 【Chó Bắc Kinh Bóng Tối】 hoặc 【Chó Săn Đỏ Máu】 (thuộc tính kế thừa 50% mục tiêu gốc). Những thú cưng này không chỉ đỡ sát thương thay bạn, mà còn cung cấp thêm “giá trị vui thích” khi bạn nghỉ ngơi. Tối đa mang cùng lúc ba “thú cưng bại khuyển”. Bạn có thể chủ động kích nổ toàn bộ “thú cưng bại khuyển” mà không tiêu hao hành động, gây sát thương thuộc tính tối lên toàn trường bằng sinh mệnh của chúng, đồng thời bản thân nhận lượng 【sinh mệnh tạm thời】 tương ứng."
@@ -307,7 +307,7 @@
         "必杀": [
           {
             "名称": "Quỳ Lạy Tuyệt Đối · Lễ Nghi Của Tạp Ngư",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Ai cho phép ngươi nhìn thẳng bản tiểu thư? Ánh mắt bẩn thỉu đó khiến cả không khí cũng trở nên nhầy nhụa. Nằm rạp xuống đất cho ta, dùng trán cảm nhận nhiệt độ mặt đất! Nếu không học nổi lễ nghi làm người, vậy trước hết học lễ nghi làm ‘tạp ngư’ đi. Này, nghe cho kỹ - trong kết giới này, lời của bản tiểu thư là chân lý tuyệt đối, hiểu chưa, hạ dân?♡” - Phóng thích ma nhãn chứa uy áp của huyết tộc thượng vị, dùng ánh mắt nhìn rác rưởi để cúi nhìn toàn trường. Kẻ yếu không chịu nổi nhục nhã và sợ hãi này chỉ có thể nhục nhã nện hai gối xuống đất.",
             "特殊效果": {
               "1": "【Cường quyền】: Lấy bản thân làm trung tâm, toàn bộ mục tiêu địch trong bán kính 30 ft cần thực hiện 【kiểm định miễn trừ Ý chí】 (DC=Sức hấp dẫn của bản thân). Nếu thất bại, mục tiêu bị cưỡng ép vào trạng thái 【dogeza (quỳ rạp)】, kéo dài 1 vòng. Kẻ địch trong trạng thái này bị cưỡng chế đưa AC về 0, đồng thời không thể tấn công hay di chuyển.",
@@ -324,7 +324,7 @@
           },
           {
             "名称": "Thời Gian Thưởng Thức Cơn Cuồng Nộ Vô Năng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Cố lên~ cố lên~! Chỉ còn một chút nữa là chạm được vạt váy của ta rồi đó? Ôi, đùa thôi, dù ngươi luyện thêm một vạn năm cũng tuyệt·đối·không thể đâu~♡ Dáng vẻ tức đến chết mà còn không bắt nổi cái bóng của ta này, còn đặc sắc hơn hề trong rạp xiếc nữa. Biểu diễn thêm đi, vẻ mặt ‘cuồng nộ vô năng’ này bản tiểu thư rất thích đấy?” - Hoàn toàn từ bỏ chủ động tấn công, dùng tư thái cực kỳ qua loa và chế giễu để trêu đùa kẻ địch, biến né tránh vật lý thành đòn hủy diệt tinh thần với đối thủ.",
             "特殊效果": {
               "1": "【Trêu đùa】: Sau khi bật, hiệu quả kéo dài 1 vòng. Trong thời gian đó, bạn nhận 【Né tránh tuyệt đối】 (miễn nhiễm mọi kỹ năng không chắc chắn trúng); nếu chủ động dùng công kích khác, bạn sẽ thoát trạng thái này sớm. Mỗi khi né một công kích phe địch, bạn gây cho kẻ tấn công 【sát thương chuẩn tinh thần】 bằng [Sức hấp dẫn × 100] và tự động kích hoạt một lần 【Ma Đạn Bí Ngô】 miễn phí oanh kích thẳng vào mặt hắn.",
@@ -341,7 +341,7 @@
           },
           {
             "名称": "Ân Thưởng · Máu Bố Thí",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "“Chậc, vô dụng thật. Rõ ràng được bản tiểu thư mang bên cạnh mà lại bị đánh thành bộ dạng thảm hại thế này, ngươi đang làm mất mặt ta đấy à? Này, đừng tùy tiện nhắm mắt, bẩn chết đi được! Nào, há miệng ra, đây là ân tứ của Chân Tổ... tuy cho loại tạp ngư này ăn thì hơi lãng phí, nhưng nếu để ngươi chết ở đây, bản tiểu thư không có ai che ô cũng phiền lắm. Mau uống đi, rồi như một con chó điên mà dọn sạch đống rác phía trước. Sủa một tiếng nghe thử nào?♡” - Kỹ năng hỗ trợ cực kỳ kiêu ngạo và đầy ác thú. Dùng máu nguồn của Chân Tổ cưỡng ép kéo đồng minh sắp chết dậy, nhưng kèm theo sự sỉ nhục tinh thần cực lớn.",
             "特殊效果": {
               "1": "【Cuồng khuyển hóa】: Mỗi trận chiến giới hạn 1 lần, không cần tiêu hao điểm hành động. Cưỡng ép ban một giọt máu Chân Tổ cho một đồng minh. Đồng đội nhận máu phải thể hiện tư thế nhục nhã 【quỳ rạp há miệng nhận lấy】. Sau khi nhận máu, đồng đội đó lập tức xua tan mọi trạng thái dị thường, hồi 100% sinh mệnh, và trong 3 vòng kế tiếp hóa thành 【cuồng khuyển】 chịu bạn chi phối: sát thương cuối cùng tăng 200%. Như cái giá của việc “dắt dây chó”, trong thời gian này, bất kỳ sát thương chí mạng nào sắp khiến bạn tử vong đều bị nhân quả luật cưỡng ép chuyển dời, do con 【cuồng khuyển】 này chịu thay."
@@ -351,7 +351,7 @@
         "奥义": [
           {
             "名称": "Nô Lệ · Chi Phối Trăng Tối",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Cơ thể không nghe lời nữa à? Vậy ngoan ngoãn làm chó của bản tiểu thư đi, tạp ngư~” - Dùng ánh mắt mị hoặc như nhìn rác để nhìn chăm chú mục tiêu, dựa vào áp chế linh hồn cấp cao cưỡng ép soán cải ý chí đối phương.",
             "特殊效果": {
               "1": "Kỹ thuật chi phối linh hồn đơn mục tiêu. Mục tiêu thực hiện 【kiểm định miễn trừ Ý chí】 (DC=Sức hấp dẫn của bản thân). Nếu thất bại, mục tiêu bị vĩnh viễn khắc dấu 【nô lệ huyết ấn】 (bỏ qua vị giai chủng tộc). Nô lệ bị đánh dấu sẽ vô điều kiện nghe lệnh bạn và chia sẻ 50% sát thương bạn nhận. Với đơn vị cấp lãnh chúa trở lên, thời lượng rút ngắn còn 3 vòng, và trong thời gian đó sát thương mục tiêu gây cho đồng minh tăng 200%.",
@@ -363,7 +363,7 @@
           },
           {
             "名称": "Ảo Nguyệt · Kính Ảnh Đỏ Thẫm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Ngươi nghĩ bản tiểu thư sẽ hạ mình tự ra tay? Thứ phế phẩm ngay cả cái bóng của ta cũng không đánh lại mà cũng xứng làm bẩn đế giày ta? Cứ chơi đùa thật tốt với tuyệt vọng của chính ngươi đi~” - Dùng máu Chân Tổ ngưng tụ ra một phân thân máu hoàn mỹ. Với Alicia kiêu ngạo, xử lý tạp ngư là chuyện cực kỳ nhàm chán; để cái bóng đi bạo hành mới là trò tiêu khiển hợp lý.",
             "特殊效果": {
               "1": "【Bạo quân song sinh】: Triệu hồi 【phân thân đỏ thẫm】. Phân thân kế thừa 100% toàn bộ thuộc tính cơ bản, sinh mệnh tạm thời và mọi trạng thái tăng ích hiện tại của bản thể. Trong trạng thái chiến đấu: phân thân tồn tại 2 vòng. Trong thời gian đó, chỉ cần bản thể phóng thích bất kỳ kỹ năng 【Cơ bản】, 【Chuyển nghề】 hoặc kỹ năng loại 【Chủ động】 nào khác, phân thân sẽ lập tức thi triển kỹ năng giống hệt lên cùng mục tiêu hoặc mục tiêu gần nhất, 【không tiêu hao hành động và tài nguyên】 (hệ số sát thương bằng 80% bản thể). Ngoài chiến đấu: phân thân tồn tại vĩnh viễn, có thể che ô, dò đường hoặc làm mồi nhử thay bạn; một khi phân thân phóng kỹ năng hoặc chịu sát thương chí mạng thì tan biến.",
@@ -375,7 +375,7 @@
           },
           {
             "名称": "Hình Ngục · Dư Hứng Của Công Tước Xuyên Thứ",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "“Nếu đã thích nằm rạp trên đất như vậy, bản tiểu thư sẽ đại từ đại bi đóng đinh ngươi vĩnh viễn ở đó làm mẫu vật trang trí sân vườn nhé~ Khóc gào đi, càng thảm càng tốt, đây chính là ghế đặc hạng dành riêng cho ngươi đó♡” - Dùng ô Tây trong tay nện mạnh xuống đất, máu hóa thành vô số trường thương gai khổng lồ bạo trồi từ lòng đất, xuyên thủng toàn bộ kẻ địch trong phạm vi và treo cao giữa không trung để thị chúng.",
             "特殊效果": {
               "1": "Nhận thêm [cấp nhân vật*20%] hệ số kỹ năng. Gây sát thương song hệ vật lý/tối lên toàn bộ phe địch, đồng thời kèm thêm 【sát thương chuẩn】 bằng mục tiêu [10% sinh mệnh tối đa]. Mục tiêu cần thực hiện 【miễn trừ Nhanh nhẹn】 (DC=Sức hấp dẫn của bản thân); nếu thất bại thì bị 【gai máu xuyên thứ】: cưỡng ép giam giữ giữa không trung, và đầu mỗi vòng mất 5% sinh mệnh tối đa, kéo dài 2 vòng.",
@@ -389,8 +389,8 @@
         "觉醒一": [
           {
             "名称": "Thần Quyền · Hủy Diệt Uy Áp",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "“Chỉ hơi nghiêm túc một chút thôi mà ngay cả loại ‘ánh mắt’ này cũng không chịu nổi à? Quả nhiên tạp ngư nên giống như bụi bặm, ngoan ngoãn biến mất khỏi tầm nhìn của bản tiểu thư nhỉ♡” - Alicia từ bỏ mọi kỹ xảo, biến uy áp vị giai của Chân Tổ thành dòng lũ hủy diệt thực chất. Đây không còn là ma pháp hay công kích vật lý, mà là sự “xóa bỏ” đơn phương của sinh vật cấp cao đối với sinh vật cấp thấp.",
             "特殊效果": {
               "1": "【Vị giai nghiền ép】: Nhận thêm [cấp nhân vật*20%] hệ số kỹ năng. Khóa định một hoặc một nhóm kẻ địch trong tầm nhìn và gây sát thương chuẩn. Nếu 【Sức hấp dẫn】 của bạn cao hơn mục tiêu, mỗi 1 điểm cao hơn khiến sát thương cuối cùng tăng 10%. Kỹ năng này bỏ qua mọi khiên và giảm miễn phòng ngự của mục tiêu.",
@@ -404,8 +404,8 @@
         "觉醒二": [
           {
             "名称": "Cấm Kỵ · Trăng Đỏ Giáng Lâm",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "“Được tận mắt chứng kiến vầng trăng đỏ này, đời ngắn ngủi và vô giá trị của ngươi cũng coi như đáng giá vé rồi nhỉ? Giờ thì dưới uy quang của Chân Tổ, hãy cùng linh hồn rẻ tiền của ngươi hóa thành nước máu đi!” - Cưỡng ép kéo toàn bộ chiến trường vào lĩnh vực Chân Tổ thuộc về cô, một vầng trăng đỏ nhỏ máu dâng lên trên bầu trời. Trong kết giới này, cô là thần minh duy nhất, còn những sinh vật khác chỉ là túi máu dùng lúc nào lấy lúc ấy.",
             "特殊效果": {
               "1": "【Triển khai lĩnh vực】: Sau khi phóng thích, bầu trời hóa thành đỏ thẫm, lập tức chủ động kích hoạt 【Sức mạnh Chân Tổ】 trong đặc chất mà bỏ qua điều kiện (hồi 100% sinh mệnh và nhận 99% cộng thêm sát thương cuối cùng). Triển khai 【Kết giới Trăng Đỏ】, kéo dài 3 vòng. Trong kết giới, cưỡng ép tước đoạt mọi trạng thái tích cực, đặc tính và hiệu quả miễn dịch của toàn bộ phe địch; toàn bộ phe địch mỗi vòng cưỡng ép mất máu bằng [sinh mệnh tối đa 10%], trực tiếp chuyển thành 【sinh mệnh tạm thời】 của bạn.",
@@ -419,8 +419,8 @@
         "觉醒三": [
           {
             "名称": "Kịch Trường Chung Mạt · Bại Khuyển Hạ Màn",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "“Hà~ cuối cùng cũng tới lúc hạ màn. Vở kịch nhàm chán do tạp ngư diễn này, bản tiểu thư xem chán rồi. Ánh đèn trên sân khấu, ký ức thuộc về ngươi, cả lòng tự tôn rẻ tiền của ngươi... tất cả đều nên biến mất khi ta khép ô. Tạm biệt nhé, ngài hề nhỏ ngay cả tên cũng không xứng được nhớ. Nhớ tự kiểm điểm trong hư vô, kiếp sau đầu thai thì chọn cách chết thông minh hơn nhé? Nào - cắm cờ!♡”",
             "特殊效果": {
               "1": "【Hạ màn cưỡng chế】: Chỉ có thể phóng thích khi sinh mệnh toàn bộ phe địch thấp hơn 50%. Kéo toàn bộ phe địch vào 【Kịch Trường Trăng Máu】 độc lập. Trong kịch trường, toàn bộ phe địch bị cưỡng chế cấm nói, cấm kỹ năng và cấm vùng vẫy. Bạn cần thực hiện một kiểm định “độ tao nhã (Sức hấp dẫn)” (DC 14); nếu thành công, trực tiếp 【xóa bỏ】 sự tồn tại của toàn bộ mục tiêu. Mục tiêu bị xóa bỏ không chết, mà hoàn toàn biến mất khỏi ký ức của thế giới này, thậm chí vật rơi của chúng cũng mang dòng chữ “lễ vật cuối cùng của bại khuyển”. Sau khi kỹ năng kích hoạt, bạn vĩnh viễn nhận 1 điểm Sức hấp dẫn và 1 điểm thuộc tính cao nhất của mục tiêu làm “bộ sưu tập chiến lợi phẩm”.",

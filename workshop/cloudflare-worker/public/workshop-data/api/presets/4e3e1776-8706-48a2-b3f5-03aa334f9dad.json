@@ -16,13 +16,13 @@
       "Trò lạ",
       "Dọn quái"
     ],
-    "likes": 4,
+    "likes": 9,
     "liked": false,
-    "downloads": 22,
+    "downloads": 71,
     "status": "published",
     "createdAt": "2026-03-31 02:24:39",
-    "updatedAt": "2026-05-17 06:02:04",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 09:09:11",
+    "lastLikedAt": "2026-10-20 06:40:49",
     "presetData": {
       "name": "Sweet Liberty",
       "class": "Lính Đổ Bộ Địa Ngục",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/4e3e1776-8706-48a2-b3f5-03aa334f9dad/file"
+    "downloadUrl": "/api/presets/4e3e1776-8706-48a2-b3f5-03aa334f9dad/file",
+    "lastDownloadedAt": "2026-12-03 11:04:27",
+    "activityAt": "2026-12-03 11:04:27"
   }
 }

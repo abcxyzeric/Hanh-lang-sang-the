@@ -16,13 +16,13 @@
       "Phụ thuộc đồng đội",
       "Sinh tồn"
     ],
-    "likes": 0,
+    "likes": 1,
     "liked": false,
-    "downloads": 4,
+    "downloads": 27,
     "status": "published",
     "createdAt": "2026-06-04 11:08:33",
-    "updatedAt": "2026-06-09 00:06:06",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 11:23:40",
+    "lastLikedAt": "2026-09-22 14:05:30",
     "presetData": {
       "name": "Không tên",
       "class": "Vua Hư Không (Crown of Void)",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/66c74546-3d43-4925-a126-b9a855827638/file"
+    "downloadUrl": "/api/presets/66c74546-3d43-4925-a126-b9a855827638/file",
+    "lastDownloadedAt": "2026-10-19 12:58:03",
+    "activityAt": "2026-10-19 12:58:03"
   }
 }

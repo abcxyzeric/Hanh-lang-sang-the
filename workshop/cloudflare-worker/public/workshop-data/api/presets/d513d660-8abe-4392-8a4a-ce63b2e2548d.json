@@ -3,8 +3,8 @@
   "preset": {
     "id": "d513d660-8abe-4392-8a4a-ce63b2e2548d",
     "ownerId": "1271574516115439686",
-    "ownerName": "Kurokura",
-    "author": "Kurokura",
+    "ownerName": "库罗库拉",
+    "author": "库罗库拉",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1271574516115439686/024230e62639ee437b2653b5ea7b3443.png?size=128",
     "name": "BlackSouls - Grimm",
     "title": "BlackSouls - Grimm",
@@ -16,13 +16,13 @@
       "Trình diễn 5 võ nghệ",
       "Alice vẫn chưa đủ"
     ],
-    "likes": 11,
+    "likes": 44,
     "liked": false,
-    "downloads": 109,
+    "downloads": 619,
     "status": "published",
     "createdAt": "2026-04-28 00:09:29",
-    "updatedAt": "2026-05-25 05:33:17",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 06:06:45",
+    "lastLikedAt": "2026-11-25 19:53:22",
     "presetData": {
       "name": "Grimm",
       "class": "Linh Hồn Đen",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/d513d660-8abe-4392-8a4a-ce63b2e2548d/file"
+    "downloadUrl": "/api/presets/d513d660-8abe-4392-8a4a-ce63b2e2548d/file",
+    "lastDownloadedAt": "2026-12-03 19:17:54",
+    "activityAt": "2026-12-03 19:17:54"
   }
 }

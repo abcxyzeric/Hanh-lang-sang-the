@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "f9180a9a-3a95-45e7-943b-3060ef0f30b2",
+    "ownerId": "947614326624223262",
+    "ownerName": "Eleven🌟",
+    "author": "Eleven🌟",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/947614326624223262/e45d623bbeabc4a7a000fa392b0ea5c1.png?size=128",
+    "name": "Hắc Y Kiếm Sĩ",
+    "title": "Hắc Y Kiếm Sĩ",
+    "intro": "Viết theo bảng kỹ năng của Kirito, kỹ năng bị động ai đọc không hiểu nên không viết, bạn có thể tự viết đặc chất để dùng; mở đầu nhớ chọn đặc chất hai tay, không khuyến nghị đặt tên nhân vật chính là Kirito vì AI không phân biệt được, trong worldbook Kirito sẽ đổi thành Kiriko, dùng tên khác sẽ tốt hơn",
+    "coverUrl": "/api/presets/f9180a9a-3a95-45e7-943b-3060ef0f30b2/cover",
+    "className": "Hắc Y Kiếm Sĩ",
+    "race": "Nhân Loại Chủng",
+    "tags": [],
+    "likes": 3,
+    "liked": false,
+    "downloads": 120,
+    "status": "published",
+    "createdAt": "2026-07-03 07:05:13",
+    "updatedAt": "2026-07-03 07:20:40",
+    "lastLikedAt": "2026-08-17 09:14:14",
+    "lastDownloadedAt": "2026-11-30 14:16:56",
+    "activityAt": "2026-11-30 14:16:56",
+    "presetData": {
+      "name": "Kirito",
+      "class": "Hắc Y Kiếm Sĩ",
+      "customClassName": "Hắc Y Kiếm Sĩ",
+      "race": "Nhân Loại Chủng",
+      "customRace": null,
+      "customClassStyle": "Kiếm kỹ một tay, kiếm kỹ hai tay, thể thuật, bị động, kỹ năng ẩn; chú trọng Sức mạnh và Nhanh nhẹn, không thêm kỹ năng ngoài cây kỹ năng, phải tách riêng và viết đầy đủ toàn bộ kỹ năng có mô tả",
+      "backstory": "",
+      "selectedCustomLevel": null
+    },
+    "downloadUrl": "/api/presets/f9180a9a-3a95-45e7-943b-3060ef0f30b2/file"
+  }
+}

@@ -19,13 +19,13 @@
       "Phản chế nhân quả",
       "Bộc phát"
     ],
-    "likes": 0,
+    "likes": 2,
     "liked": false,
-    "downloads": 8,
+    "downloads": 41,
     "status": "published",
     "createdAt": "2026-06-05 09:21:38",
-    "updatedAt": "2026-06-09 01:13:05",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-13 19:20:44",
+    "lastLikedAt": "2026-07-13 05:14:58",
     "presetData": {
       "name": "Aisun",
       "class": "Quan trắc giả Singularity",
@@ -38,6 +38,8 @@
       "backstory": "Một hình chiếu bậc cao đến từ vũ trụ siêu Turing, là chút sức mạnh rất nhỏ mà chủ Singularity 『Godzilla』 thả xuống để đặt chân vào vũ trụ vật chất. Về bản chất, cô không có khái niệm quá khứ và tương lai; Hồng Trần đã đọc tương tác vũ trụ cùng thông tin di truyền sinh vật rồi tái tạo ra nhục thân này cho cô. Cô đang mơ trong một giấc mơ vĩnh viễn không kết thúc.",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/e873cfd1-2880-45ad-a47e-4fa6a82a9f4d/file"
+    "downloadUrl": "/api/presets/e873cfd1-2880-45ad-a47e-4fa6a82a9f4d/file",
+    "lastDownloadedAt": "2026-11-26 22:54:23",
+    "activityAt": "2026-11-26 22:54:23"
   }
 }

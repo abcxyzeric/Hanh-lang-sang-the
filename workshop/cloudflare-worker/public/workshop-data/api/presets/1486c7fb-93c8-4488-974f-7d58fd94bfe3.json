@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "1486c7fb-93c8-4488-974f-7d58fd94bfe3",
+    "ownerId": "947614326624223262",
+    "ownerName": "Eleven🌟",
+    "author": "Eleven🌟",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/947614326624223262/e45d623bbeabc4a7a000fa392b0ea5c1.png?size=128",
+    "name": "Tachibana Junnosuke",
+    "title": "Tachibana Junnosuke",
+    "intro": "Thành lập thế lực chống giao phối \"NLNS (No Love No Sex)\" để phản kháng sắc lệnh của hòn đảo.\n\"――Tôi sẽ đập tan cái sắc lệnh dâm đãng đó!\"",
+    "coverUrl": "/api/presets/1486c7fb-93c8-4488-974f-7d58fd94bfe3/cover",
+    "className": "Xử Nam Tinh Thần (Tính Đế)",
+    "race": "Nhân Loại Chủng",
+    "tags": [],
+    "likes": 3,
+    "liked": false,
+    "downloads": 6,
+    "status": "published",
+    "createdAt": "2026-07-05 06:33:40",
+    "updatedAt": "2026-07-05 06:58:48",
+    "lastLikedAt": "2026-07-06 13:31:42",
+    "lastDownloadedAt": "2026-10-18 13:58:41",
+    "activityAt": "2026-10-18 13:58:41",
+    "presetData": {
+      "name": "Tachibana Junnosuke",
+      "class": "Xử Nam Tinh Thần (Tính Đế)",
+      "customClassName": "Xử Nam Tinh Thần (Tính Đế)",
+      "race": "Nhân Loại Chủng",
+      "customRace": null,
+      "customClassStyle": "Kỹ năng sắc tình kỳ quái hài hước",
+      "backstory": "",
+      "selectedCustomLevel": null
+    },
+    "downloadUrl": "/api/presets/1486c7fb-93c8-4488-974f-7d58fd94bfe3/file"
+  }
+}

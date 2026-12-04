@@ -9,7 +9,7 @@
     "updatedAt": 1774514867422,
     "data": {
       "name": "Nguyên Thấm",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 871,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo nổi Trung Ương · hẻm sau thành bang Bạch Thạch",
       "class": "“Con Đường Bình Phàm”",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "“Con Đường Bình Phàm”",
       "customClassStyle": "",
       "customClassWeapon": "Trường kiếm/quyền chưởng/cung",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Tư Thái Thương Khung · Gió Vô Tướng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Mênh mông như cưỡi gió giữa hư không mà chẳng biết dừng nơi đâu; phiêu diêu như rời khỏi thế gian, mọc cánh mà lên tiên.” - Phóng thích không cần [hành động], vĩnh viễn nhận năng lực bay lượn và điều khiển gió, tăng tầm đánh thường thêm 30 thước; hiệu quả liên tục cường hóa đánh thường và nhận năng lực phản kích.",
             "特殊效果": {
               "1": "【Thương khung】: Hiệu quả liên tục. Hệ số đánh thường tăng [100%+cấp độ bản thân*20%] và chuyển thành sát thương phạm vi AOE. 【Tốn】: Hiệu quả liên tục. Khi bị tấn công (bất kể có trúng hay không), có 50% dùng 【Thương khung】 để phản kích.",
@@ -63,7 +63,7 @@
           },
           {
             "名称": "Thiên Diễn Tứ Cửu",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Đại đạo năm mươi, trời diễn bốn chín, một phần lẩn đi.” - Phóng thích không cần [hành động], toàn phe ta được tăng tỷ lệ trúng đích, loại sát thương chuyển hóa thành 【Sát thương chuẩn】 và tăng sát thương cuối cùng.",
             "特殊效果": {
               "1": "Kiểm định công kích +3. Mọi loại sát thương chuyển hóa thành 【Sát thương chuẩn】, sát thương cuối cùng tăng 20%, kéo dài 3 vòng.",
@@ -90,7 +90,7 @@
           },
           {
             "名称": "Dòng Chảy Vô Tận · Ảnh Ngược",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Chảy mãi không ngừng, vạn vật đều là hư ảnh.” Chiêu thức này sinh ra sau khi cảm ngộ quỹ tích vận hành của thế giới: xem đòn tấn công lao tới như viên đá rơi xuống mặt hồ, dùng nhân quả đảo ngược của ‘ảnh ngược’ để khiến kẻ tấn công gánh lấy kết cục từ chính hành vi của mình. Đây không chỉ là đỡ đòn vật lý, mà còn là sự hiệu chỉnh cưỡng chế của số mệnh.",
             "特殊效果": {
               "1": "Sau khi chủ động mở, có thể đỡ hoàn toàn và miễn nhiễm sát thương từ một đòn tấn công bất kỳ kế tiếp nhận phải (bao gồm vật lý, ma pháp và đả kích khái niệm), đồng thời trả lại toàn bộ 100% 【Sát thương gốc】 của đòn đó (chịu ảnh hưởng từ khuếch đại sát thương của bản thân) cho phe địch.",
@@ -117,7 +117,7 @@
           },
           {
             "名称": "Bài Ca Chung Yên Không Vong",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Không hiểu vì sao, dù đã mất ký ức, mình vẫn luôn nhớ đến giai điệu này... hình như từng có một thiếu nữ thường hát nó cho mình nghe...” - Phóng thích không cần [hành động]. Giai điệu buồn từ ký ức xa xôi vang lên, dẫn tới hồi kết không thể cứu vãn. Một khi bài ca này bắt đầu thì không thể dừng lại, thế giới sẽ bị chôn cùng nó.",
             "特殊效果": {
               "1": "Sau khi mở, hư không cộng minh, khúc ca thê lương hồi sinh từ ký ức phủ bụi, chiến trường bị giai điệu không thuộc thế gian này bao phủ. Nếu trong vòng 4 vòng bản thân chưa chết, chiến trường sẽ đi tới hồi kết, HP của mọi đơn vị (không phân địch ta) cưỡng chế giảm xuống 0 【Tử vong】, bỏ qua mọi kháng tính, hiệu quả và đặc tính bị động. Trong thời gian ca hát, bản thân nhận 15% giảm sát thương.",
@@ -146,7 +146,7 @@
         "转职": [
           {
             "名称": "Một Phần Lẩn Đi",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "“Đại đạo năm mươi, trời diễn bốn chín, một phần lẩn đi.” - Là phần dư nằm ngoài công thức thiên đạo, bạn sở hữu đặc quyền có thể ‘thoát đăng nhập’ bất cứ lúc nào. Nếu bạn không nằm trong logic tính toán của thế giới, thì không gian đối với bạn cũng chỉ là tham số có thể tùy ý viết lại.",
             "特殊效果": {
               "1": "【Chuồn là thượng sách】: Hiệu quả dịch chuyển tức thời. Phạm vi là [cấp độ × 1000] thước. Khi phát động, bỏ qua mọi khóa không gian, hạn chế trận pháp hoặc ngăn cách vị diện, cưỡng chế rời khỏi tọa độ hiện tại.\n\n【Trở lại chốn cũ】: Khi không ở trạng thái chiến đấu, bạn có thể dịch chuyển tức thời tới bất kỳ tọa độ nào từng đến, từng đánh dấu hoặc từng sinh ra ràng buộc sâu sắc (chốn cũ). Hiệu quả này vượt qua hạn chế vị diện và khoảng cách.\n\n【Dư ấm kẻ được trời chọn】: Khi sinh mệnh thấp hơn 20%, có 50% xác suất kích hoạt ‘cưỡng chế đứt đoạn’: khiến đòn tấn công của kẻ địch xảy ra độ lệch tuyệt đối vì ‘lỗi logic hệ thống’ (ví dụ vấp ngã trên đất bằng, chiêu thức vô cớ tịt ngòi, vừa khéo bị sao băng rơi trúng).\n\n【Biển số mệnh】: Mỗi hiệp một lần, bạn có thể cưỡng chế sửa bất kỳ kết quả gieo xúc xắc nào (bao gồm của bản thân hoặc kẻ địch) thành 【Đại thành công/20】 hoặc 【Đại thất bại/1】."
@@ -154,7 +154,7 @@
           },
           {
             "名称": "Nuốt Chửng · Vạn Vật Làm Củi",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "“Dùng cho ta.” - Sự cướp đoạt tuyệt đối không nói lý lẽ. Cưỡng ép nuốt chửng ‘khái niệm’ của vạn vật trong trời đất, bóc tách pháp tắc của chúng để dùng cho bản thân. Đây không đơn giản là chiếm làm của riêng, mà là xem vạn vật như củi đốt, nung luyện và tái tổ hợp trong cơ thể, cuối cùng thai nghén ra cực ý hoàn toàn mới vượt khỏi nguyên điển.",
             "特殊效果": {
               "1": "【Củi đốt】: Gây cho mục tiêu (sinh linh, vũ khí trang bị, thậm chí kết giới và các khái niệm đã cụ thể hóa) sát thương bằng 100% hệ số kỹ năng, đồng thời cưỡng chế cướp đoạt vĩnh viễn một 【dòng/đặc chất/bị động】 có lợi của mục tiêu.\n【Lò nung】: Dòng bị cướp đoạt sẽ chuyển hóa thành 【trạng thái】 vĩnh viễn của bản thân. Bạn có thể tùy lúc đưa 2 dòng hoặc nhiều hơn đã cướp đoạt trong cơ thể vào 【dung hợp thăng hoa】, hướng thăng hoa do ý định đại khái của bạn quyết định; có thể chọn 【Đặc chất】 và 【Kỹ năng tài nguyên】. Không giới hạn số lần dung hợp."
@@ -162,7 +162,7 @@
           },
           {
             "名称": "Triệu Thỉnh: Đạo Nguyên Vạn Hữu",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Thông với cội nguồn vạn pháp, triệu gọi sinh linh trong hoàn vũ. Có thể gọi tới mọi “cố nhân” bạn từng chứng kiến, thậm chí từng nghĩ đến, giáng lâm chiến trường để chiến đấu cho bạn. Khi phóng thích cần thực hiện 【xúc xắc triệu thỉnh đạo nguyên】 (1D20) để khóa vị giai sinh vật; vị giai sẽ hiệu chỉnh bằng hệ số đối với mọi trị số nền do cấp kỹ năng này cung cấp (tỷ lệ sinh mệnh, hệ số công kích): \nGieo 1-3: sinh vật thường, hệ số trị số ×1;\nGieo 4-7: sinh vật tinh anh, hệ số trị số ×2;\nGieo 8-11: sinh vật thủ lĩnh, hệ số trị số ×3;\n Gieo 12-15: sinh vật lãnh chúa, hệ số trị số ×4;\nGieo 16-19: sinh vật huyền thoại, hệ số trị số ×5;\nGieo 20 (đại thành công): sinh vật thần thoại, hệ số trị số ×6. Vật triệu hồi vừa giáng lâm đã gây xung kích đạo nguyên, tạo sát thương phạm vi lên toàn bộ kẻ địch.",
             "特殊效果": {
               "1": "Xung kích đạo nguyên khi giáng lâm gây thêm sát thương AOE toàn trường bằng [giới hạn sinh mệnh tối đa cuối cùng của vật triệu hồi × 20%], kẻ địch cần thực hiện 【kiểm định miễn trừ Ý chí】 (DC 10), thất bại thì rơi vào trạng thái 【sợ hãi】 kéo dài 2 vòng. Sinh mệnh cơ bản của vật triệu hồi bằng 130% sinh mệnh bản thân, hệ số công kích cơ bản 300%. Vật triệu hồi sẽ tiếp tục chiến đấu cho đến khi trận chiến kết thúc.",
@@ -189,7 +189,7 @@
           },
           {
             "名称": "Chín Thức Ngoài Trời",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cực ý chưởng pháp/kiếm pháp tối cao đến từ bên ngoài vị diện, cũng có thể thi triển bằng vũ khí khác. Cần tiêu hao [toàn bộ hành động có thể thực hiện] của hiệp hiện tại để phát động; mỗi [hành động có thể thực hiện] bị tiêu hao (không có tăng giảm thì mỗi hiệp là 3 hành động) làm sát thương cuối cùng tăng 10%. [Không chịu giảm trúng đích do liên kích], [khi đánh hụt không ngắt các đòn sau], [lực công kích cơ bản lấy trị số cao nhất để tính]. Liên tục oanh kích phạm vi cực rộng trên toàn bản đồ; sát thương mỗi chưởng/kiếm tăng theo cấp số nhân (1.2 lần). Mỗi chưởng/kiếm có 30% xác suất áp đặt 【Chấn nhiếp】. Có thể chọn thi triển thẳng đòn cuối.",
             "特殊效果": {
               "1": "Hệ số khởi đầu [120%+cấp độ bản thân*5%], giới hạn 3 chưởng/kiếm, sát thương mỗi chưởng/kiếm tiếp theo bằng 120% chưởng/kiếm trước.",
@@ -219,7 +219,7 @@
           {
             "名称": "Thời Không: Dư Âm Ngày Cũ",
             "描述": "Kéo ra từ nếp gấp thời không những ‘bạn cũ’ từng theo bạn chinh chiến vạn giới. Chúng không có thực thể, chỉ giáng lâm trong tay bạn dưới dạng khái niệm. Kỹ năng này không triệu hồi sinh vật độc lập, mà trao cho bản thân trạng thái 【Vũ trang phụ thể】. Có thể chọn một trong hai: kiếm 【Không Thiền】 hoặc cung 【Quán Tinh】, trực tiếp thay thế vũ khí hiện tại của bạn để chiến đấu.",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "特殊效果": {
               "1": "Phán định bậc là 【Thần khí】. Trạng thái kéo dài đến khi trận chiến hiện tại kết thúc: cưỡng chế thay 【xúc xắc sát thương】 vũ khí của chính bạn thành [3d10]. Sát thương kết toán cuối cùng của bạn nhận thêm tăng ích 1.1 lần.",
               "2": "Phán định bậc là 【Truyền thuyết】. Trạng thái kéo dài đến khi trận chiến hiện tại kết thúc: cưỡng chế thay 【xúc xắc sát thương】 vũ khí của chính bạn thành [3d12]. Sát thương kết toán cuối cùng của bạn nhận thêm tăng ích 1.2 lần, mọi đòn tấn công kèm 【Sát thương chuẩn】 bằng [3% giới hạn sinh mệnh tối đa] của mục tiêu.",
@@ -241,14 +241,14 @@
           {
             "名称": "Đảo Nghịch Sinh Nguyên",
             "描述": "“Ngươi hỏi chiêu này học từ đâu à...? Linh cảm ban đầu đúng là đến từ một đại tiểu thư tính nết rất tệ.” - Dẫn sức mạnh của địch phản bổ cho bản thân, lấy công làm thủ, khiến nguồn lực của địch cắn trả chính nó.",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "特殊效果": {
               "1": "Mọi sát thương [chuyển hóa thành hiệu quả trị liệu ngang bằng] để hồi phục sinh mệnh cho bạn, kéo dài 1 vòng. Đồng thời, mục tiêu bị tấn công chịu phản phệ bằng 【Sát thương gốc】 mà nó gây ra (chịu ảnh hưởng từ khuếch đại sát thương của bản thân) × [300%] dưới dạng 【Sát thương chuẩn】, kéo dài 1 vòng."
             }
           },
           {
             "名称": "Nước Dâng Liền · Lửa Bình Minh",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Âm luật của nước chữa lành sinh cơ, chân diễm của lửa tái tạo vật chất. Bỏ qua pháp tắc vật lý thông thường để tái tổ hợp luyện đan và luyện khí.",
             "特殊效果": {
               "1": "【Khảm】: Một ngày một lần. Chạm vào để chữa lành 100% sinh mệnh, tái tạo chi bị đứt, tái sinh linh hồn, có thể hồi sinh người chết; trị liệu vượt mức chuyển thành sinh mệnh tạm thời. 【Ly】: Chạm vào để giải trừ toàn bộ trạng thái bất thường (bỏ qua không thể xua tan). Khi dùng ngoài chiến đấu, sử dụng “Chân Hỏa Bình Minh” để luyện đan luyện khí, phán định gieo xúc xắc +5, phẩm chất thành phẩm tăng mạnh."
@@ -256,7 +256,7 @@
           },
           {
             "名称": "Cực Ý Thương Khung · Gió Vô Lượng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "“Gió khởi từ ngọn cỏ xanh, rồi gầm thét trên chín tầng trời.” - Cực ý nâng cao của 【Gió Vô Tướng】. Khi quỹ tích của gió chồng lên nhau nhiều lần trong thời gian cực ngắn, lượng biến sẽ dẫn tới chất biến xé rách không gian. Không cần cố ý dẫn dắt, bão tố sẽ tự động giáng xuống theo ý hướng của bạn.",
             "特殊效果": {
               "1": "Hiệu quả bị động. Trong một vòng, nếu bạn đã tích lũy thực hiện hơn 3 lần đánh thường (bao gồm phản kích của 【Tốn】), thì không cần tiêu hao [hành động], tự động kích nổ bão tại khu vực mục tiêu hiện tại (đòn bổ sung do kích nổ bão được xem là [đánh thường]): gây cho toàn bộ kẻ địch sát thương bổ sung bằng 【tổng sát thương đánh thường đã gây trong vòng này * 100%】.",
@@ -280,7 +280,7 @@
         "必杀": [
           {
             "名称": "Áo Nghĩa · Trăm Phần Trăm Bị Tay Không Bắt Lưỡi Sắc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vung “bất kỳ vật thể” nào trong tay (dù chỉ là một ngọn cỏ hay không khí). Trong khoảnh khắc động tác này hạ xuống, luật nhân quả trong phạm vi trăm mét bị cưỡng ép viết lại: toàn bộ mục tiêu chỉ định phải lập tức dịch chuyển đến trước mặt bạn, cưỡng chế vào tư thế 【quỳ một gối】 và dùng hai tay đỡ lấy đòn đánh của bạn. Động tác này có 【ưu tiên tuyệt đối】, lập tức ngắt mọi chiêu thức hoặc ngâm xướng mà mục tiêu đang thực hiện.",
             "特殊效果": {
               "1": "Khi mục tiêu ở trạng thái 【quỳ một gối】, trong 1 vòng không thể thực hiện bất kỳ hành động hữu hiệu nào; nếu chịu sát thương trong trạng thái này, trạng thái sẽ lập tức được giải trừ sớm; các đòn tấn công bổ sung trong 【liên kích】 sau đó của bạn chắc chắn gây 99% sát thương bạo kích.",
@@ -297,7 +297,7 @@
           },
           {
             "名称": "Thiên Hành Đạo · Định Chỉ Thời Tự",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lấy tính duy nhất khái niệm của bản thân làm nền móng, khi chiến cục nguy cấp thì dẫn động cội nguồn thời không; trong một sát-na làm ngưng trệ thời tự toàn vực, gây kẹt dòng sông thời không và rối loạn cấp quy tắc, rồi khi thời tự trở lại sẽ bộc phát phản phệ thời không không thể đảo ngược.",
             "特殊效果": {
               "1": "【Càn】: Động tác này có 【ưu tiên tuyệt đối】 cao nhất. Trong 1 vòng, tốc độ dòng chảy thời gian của toàn bộ vũ trụ bị cưỡng chế dừng lại (có hiệu lực với mọi sinh vật và hiện tượng tự nhiên). Trong thời gian đó, bạn có thể an toàn hồi phục HP hoặc điều chỉnh trang bị, thậm chí làm những việc không tiện mô tả; mọi đòn tấn công đều không thể kết toán trong 1 vòng này. Khi thời gian vũ trụ khôi phục lưu động, “phản phệ thời không” sẽ tạo ra vụ nổ lớn. Gây sát thương hệ số kỹ năng cho toàn bộ kẻ địch trên sân và kèm một lần sát thương xé rách thời không không thể né tránh (bằng [(cấp độ bản thân+cấp độ mục tiêu) * 1000]), đồng thời ngẫu nhiên xảy ra xáo trộn vị trí đứng, hoán đổi chi thể, rơi trang bị. Bạn có thể chủ động lựa chọn ngăn sát thương này, thời gian duy trì tăng gấp đôi.",
@@ -314,7 +314,7 @@
           },
           {
             "名称": "Núi Đứng Yên · Sấm Giáng Giữa Ngày",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Bất động như núi, động thì như sấm rung. Đổi việc chịu đòn lấy một đòn diệt thế tăng vọt theo cấp số nhân. Mỗi lần bạn bị đánh đều đang tích tụ năng lượng có thể xuyên thủng vị diện cho đòn phản kích tiếp theo.",
             "特殊效果": {
               "1": "【Cấn】: Sau khi mở, kéo dài 5 vòng. Trong thời gian này, mỗi lần bạn chịu một đòn tấn công của kẻ địch (bất kể sát thương cao thấp), sát thương đánh thường tiếp theo của bạn sẽ tăng vọt theo cấp số nhân (có thể cộng dồn với các tăng ích đánh thường khác): chịu đòn 1 lần thành 200%, 2 lần thành 400%, 3 lần thành 800%, 4 lần thành 1600%... không giới hạn trên. 【Chấn】: Nếu trong trạng thái này bạn tích lũy chịu đòn quá 3 lần, cưỡng chế thức tỉnh động tác phản kích: có thể phóng thích một đòn đánh thường cường hóa phủ kín toàn bản đồ. Trút [hệ số đã tích lũy * 10] sát thương không góc chết, kèm 80% xác suất gây 【đầu óc quay cuồng】 (mục tiêu bị xóa cấu hình cây kỹ năng, chỉ có thể dùng đánh thường)."
@@ -324,7 +324,7 @@
         "奥义": [
           {
             "名称": "Chú Nguyên Căn · Đầm Nước Nuôi Vui Vạn Vật",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Sức mạnh của “đầm nước” mềm dẻo, khiến người ta sa lún, nuôi dưỡng và thấm nhuần. Hàm chứa ý nghĩa trói buộc, huyễn hóa và nhân quả.",
             "特殊效果": {
               "1": "Mục tiêu cần thực hiện 【kiểm định miễn trừ Ý chí】 độ khó cực cao (DC 30), thất bại thì toàn bộ AC, hộ thuẫn, giảm sát thương và khung vô địch của mục tiêu cưỡng chế mất hiệu lực. 【Đoài】: Trong 3 hiệp tiếp theo, mỗi lần mục tiêu thực hiện một hành động (bao gồm tấn công, ngâm xướng, di chuyển), đều vì khí huyết chảy ngược mà chịu 【Sát thương chuẩn】 bằng [10% sinh mệnh hiện tại của mục tiêu].",
@@ -341,7 +341,7 @@
           },
           {
             "名称": "Đảo Nghịch Sinh Nguyên · Đất Chồng Thành Núi",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Cưỡng ép tái cấu trúc nhân quả sinh mệnh, kéo thước đo sinh mệnh của tồn tại vị giai cao xuống đường chân trời - “Nếu thanh máu của các ngươi dày đến mức vô lý, thì ta cũng chẳng định chơi theo quy củ của loài người nữa. Vạn vật đều là đất, chúng sinh chia đều.”",
             "特殊效果": {
               "1": "【Khôn】: Không cần kiểm định, cưỡng chế cộng [sinh mệnh hiện tại] và [giới hạn sinh mệnh] của bản thân với mục tiêu rồi chia đều ngang nhau (mỗi bên nhận 50%). Trong thời gian duy trì, mục tiêu bị sức nặng của đại địa áp chế và mất toàn bộ đặc tính lãnh chúa. Khi chiến đấu kết thúc hoặc liên kết bị cắt, [giới hạn sinh mệnh] của người chơi sẽ ánh xạ theo tỷ lệ phần trăm để trở về thể lượng ban đầu. Nếu mục tiêu chết trong trạng thái này, linh hạch của nó bị đại địa phong cố vĩnh viễn, linh hồn tan biến và không thể phục sinh bằng biện pháp thông thường (thánh vật của Remedias), chỉ Tetto mới có thể giải."
@@ -349,7 +349,7 @@
           },
           {
             "名称": "Vượt Qua Tất Cả",
-            "类型": "Đặc thù nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Sự thăng hoa tối thượng của “ý chí bình phàm”, quan trắc và nghiền nát nhân quả. Sau khi kỹ năng này mở ra, đòn tấn công của nhân vật sẽ vượt qua mọi xiềng xích pháp tắc, chạm thẳng tới căn nguyên tồn tại của kẻ địch.",
             "特殊效果": {
               "1": "Cần chủ động phóng thích. Sau khi phóng thích, bản thân nhận các hiệu quả sau, kéo dài 1 vòng; nếu giết bất kỳ đơn vị nào thì kéo dài thời gian duy trì thêm 1 vòng:\n【Bóc tách căn nguyên】: Khóa phán định: kiểm định công kích không cần lấy xúc xắc, kết quả trực tiếp khóa thành phán định 【Bạo kích】 từ [AC + ngưỡng bạo kích] trở lên. Viết lại tính toán: bỏ qua AC mục tiêu, mọi phòng ngự bị động, miễn dịch, phần trăm giảm thương hoặc đặc tính; sát thương trực tiếp kết toán thành 【Sát thương chuẩn】 và trừ HP của mục tiêu. Nếu trước kết toán đã là 【Sát thương chuẩn】, thì kết toán thành 【vĩnh viễn trừ [Sát thương chuẩn * 1.5] giới hạn sinh mệnh tối đa】."
@@ -359,8 +359,8 @@
         "觉醒一": [
           {
             "名称": "Thân Thể Thần Tích · Lò Nung Vạn Pháp",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Nuốt chửng khái niệm và vật thể linh tính, gây sát thương cực lớn kèm sát thương chuẩn, vĩnh viễn tăng giới hạn sinh mệnh của bản thân.",
             "特殊效果": {
               "1": "Kèm 【Sát thương chuẩn】 bằng 20% giới hạn sinh mệnh tối đa của phe địch; sau khi phóng thích, vĩnh viễn tăng 1% giới hạn sinh mệnh của bản thân.",
@@ -372,8 +372,8 @@
           },
           {
             "名称": "《Trời Người Chưa Tuyệt》",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh một",
+            "类型": "特殊",
+            "阶位": "觉醒一",
             "描述": "“Thiên đạo có thường, mạng người có hạn; chỉ cần ý chí chưa tuyệt, có thể khiến càn khôn đảo ngược.” Khi rơi vào đường cùng hoặc theo đuổi sát phạt đến cực hạn, cưỡng ép đảo nghịch khí cơ quanh thân, khiến mọi chiêu thức võ học phá vỡ ràng buộc của thời gian và không gian, biến sát-na thành vĩnh hằng.",
             "特殊效果": {
               "1": "Lập tức đặt lại hồi chiêu của toàn bộ kỹ năng trừ kỹ năng này, đồng thời cưỡng chế các kỹ năng khác dùng trong hiệp này không đi vào hồi chiêu. Trong hiệp này, bỏ qua quy tắc “mỗi vòng chỉ được dùng kỹ năng cùng tên một lần”; sát thương kết toán cuối cùng của bản thân tăng 50%.",
@@ -387,8 +387,8 @@
         "觉醒二": [
           {
             "名称": "Đại Đạo Chí Giản · Lĩnh Vực Của Lý",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Triển khai Lĩnh Vực Của Lý, gây sát thương cho toàn bộ kẻ địch và áp đặt hiệu ứng giảm ích không thể miễn dịch, đồng thời trao tăng ích siêu cấp cho toàn phe ta.",
             "特殊效果": {
               "1": "Gây sát thương hệ số kỹ năng cho toàn bộ kẻ địch và áp đặt hiệu quả 【phong ấn bị động và đặc tính】; phe ta nhận tăng ích: [lực công kích cơ bản tăng gấp đôi], [nhận sinh mệnh tạm thời bằng giới hạn sinh mệnh của bản thân]. Kéo dài đến khi chiến đấu kết thúc.",
@@ -400,8 +400,8 @@
           },
           {
             "名称": "Vạn Luật Đồng Điều · Khúc Dạo Đầu Sánh Trời",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "“Tôi muốn ở lại bên mọi người, từ quá khứ - cùng nhau đi tới ngày mai.”",
             "特殊效果": {
               "1": "Trao cho toàn thể phe ta 【Vô địch】 và thêm [2 hành động độc lập]; khi đồng đội tấn công thì chuyển thành 【3 liên kích】, bỏ qua hạn chế đồng đội chỉ được thực hiện một lần kiểm định công kích trong một lượt. Sau khi phóng thích, toàn bộ đồng đội lập tức tiến hành phản ứng phối hợp 【3 liên kích】 với phe địch. Kéo dài 1 vòng.",
@@ -415,8 +415,8 @@
         "觉醒三": [
           {
             "名称": "Người Định Thắng Trời · Khoảnh Khắc Quy Vô",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Thi triển đòn kết liễu bỏ qua pháp tắc nhân quả. Kèm hiệu quả 【Tức tử】 và 【Xóa bỏ】 không thể gỡ, bỏ qua mọi bị động và trở ngại, trực tiếp tác động lên căn nguyên mục tiêu. Trạng thái bản thân càng tệ thì uy lực càng cao; thần tính hoặc vị giai của mục tiêu càng cao, xác suất 【Xóa bỏ】 càng cao.",
             "特殊效果": {
               "1": "Đối với 【Sứ Đồ】【Huyễn Tưởng Chủng】【Long Tinh Chủng】, xác suất 【Xóa bỏ】 là 42%. Mỗi khi sinh mệnh giảm 1%, hệ số kỹ năng tăng 100%, xác suất 【Xóa bỏ】 tăng 0.1%.",

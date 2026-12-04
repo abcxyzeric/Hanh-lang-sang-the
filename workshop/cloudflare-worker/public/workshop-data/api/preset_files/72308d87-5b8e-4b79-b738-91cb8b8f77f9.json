@@ -9,7 +9,7 @@
     "updatedAt": 1774545434809,
     "data": {
       "name": "Amon",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 20,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Hạ tầng chợ vách Cảng Hoàn Uyên · Bờ biển ngoại vi",
       "class": "Lữ giả quỷ bí · Amon",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Lữ giả quỷ bí · Amon",
       "customClassStyle": "Trộm cắp vận mệnh, lừa dối quy tắc, đùa bỡn nhân quả",
       "customClassWeapon": "Kính một tròng / Trùng của thời gian / Tơ vận mệnh",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Linh quang lừa dối",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bản năng lừa dối của Amon khiến lời dối trá nghe còn đáng tin hơn cả chân tướng. Mọi hành vi muốn nhìn thấu ý đồ của ngươi đều sẽ bị quấy nhiễu.",
             "特殊效果": {
               "1": "Kiểm định Sức hấp dẫn +2; DC để đối phương nhìn thấu lời nói dối của ngươi +2.",
@@ -55,11 +55,11 @@
               "14": "Kiểm định Sức hấp dẫn +20; có thể dệt nên 【Lời nói dối vận mệnh】.",
               "15": "Kiểm định Sức hấp dẫn +24; 【Lừa dối tối thượng】 - lời nói dối của ngươi chính là sự thật."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Trùng thời gian · Phân liệt",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bản chất của Amon là tập hợp của \"Trùng của thời gian\". Hắn có thể phân tách ra phân thân, đồng thời tồn tại tại nhiều nơi.",
             "特殊效果": {
               "1": "Có thể phân liệt ra 1 phân thân, phân thân sở hữu 20% thuộc tính bản thể, kéo dài 3 lượt.",
@@ -78,11 +78,11 @@
               "14": "Phân thân sở hữu 85% thuộc tính bản thể, kéo dài 10 lượt.",
               "15": "【Hình thái trùng đàn】 - phân liệt ra 20 phân thân sở hữu 50% thuộc tính bản thể, các phân thân chia sẻ cảm nhận, chỉ cần còn bất kỳ phân thân nào sống sót thì bản thể sẽ không diệt."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Trộm cắp · Vận mệnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đánh cắp khả năng của vận mệnh nơi mục tiêu. Có thể trộm đi may mắn, cơ hội, thậm chí cả \"tai họa sắp xảy ra\".",
             "特殊效果": {
               "1": "Trộm đi lợi thế của lần kiểm định kế tiếp của mục tiêu, rồi chuyển nó cho bản thân hoặc đồng đội.",
@@ -101,11 +101,11 @@
               "14": "Trộm đi 【đặc trưng thân phận】 của mục tiêu - tạm thời nhận được một đặc chất hoặc năng lực chủng tộc của mục tiêu.",
               "15": "Trộm đi 【sự tồn tại】 của mục tiêu - trong 1 lượt kế tiếp, mục tiêu sẽ \"không tồn tại trong nhân quả\", còn ngươi nhận được một cơ hội 【Viết lại vận mệnh】."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Sai lầm · Ghép nối",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ghép nối sai lầm của \"nơi này\" sang \"nơi kia\". Chuyển dời sát thương, trạng thái, thậm chí cả nhân quả từ một mục tiêu sang mục tiêu khác.",
             "特殊效果": {
               "1": "Chuyển một hiệu ứng tiêu cực trên người đồng minh sang kẻ địch.",
@@ -124,13 +124,13 @@
               "14": "Ghép nối 【vận mệnh】 - hoán đổi đường dây vận mệnh của hai người.",
               "15": "【Ghép nối tối thượng】 - ghép \"không tồn tại\" sang \"tồn tại\", hoặc ghép \"tồn tại\" sang \"không tồn tại\"."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Kẻ trộm thời gian",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tên trộm đánh cắp thời gian. Có thể tăng tốc thời gian của chính mình, hoặc làm chậm thời gian của kẻ địch.",
             "特殊效果": {
               "1": "Tăng tốc thời gian của bản thân, trong lượt này nhận thêm một hành động tặng thêm.",
@@ -149,20 +149,20 @@
               "14": "Có thể khiến thời gian của bản thân \"phân nhánh\" - đồng thời thực hiện hai hành động rồi chọn giữ lại một kết quả.",
               "15": "【Chúa tể thời gian】 - đường thời gian của bản thân tách biệt độc lập, miễn nhiễm mọi hiệu ứng liên quan tới thời gian, mỗi lượt có thể thực hiện một lần 【Quay ngược thời gian】."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Sai lầm · Lỗ hổng",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Bản thân Amon chính là hiện thân của \"Sai lầm\". Hắn có thể tìm ra lỗ hổng của mọi quy tắc, kết giới, hệ thống, rồi \"chui\" qua đó.",
             "特殊效果": {
               "1": "Bị động: Có thể tìm thấy lỗ hổng trong 【minh ước】 hoặc 【luật chơi】 của kẻ địch, khiến bản thân không bị một phần điều khoản ràng buộc."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Trò chơi lừa dối",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trò chơi mà Amon giỏi nhất. Biến chiến đấu thành một ván cờ lừa dối, còn quy tắc do chính hắn đặt ra.",
             "特殊效果": {
               "1": "Mở ra 【Trò chơi lừa dối】 kéo dài 3 lượt. Kẻ vi phạm quy tắc sẽ chịu sát thương tinh thần bằng 10% sinh mệnh tối đa.",
@@ -176,13 +176,13 @@
               "9": "Kéo dài 7 lượt; sát thương bằng 50% sinh mệnh tối đa.",
               "10": "Kéo dài 8 lượt; sát thương bằng 60% sinh mệnh tối đa; 【Trò chơi lừa dối tối thượng】 - quy tắc do Amon tùy ý đặt ra, đồng thời Amon có thể sửa đổi một điều lệ giữa chừng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Kẻ trộm mộng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Lẻn vào mộng cảnh và tiềm thức của mục tiêu. Đánh cắp ký ức, bí mật, thậm chí cả nỗi sợ hãi.",
             "特殊效果": {
               "1": "Có thể đọc ký ức tầng nông của một mục tiêu.",
@@ -201,11 +201,11 @@
               "14": "Có thể trộm đi 【giấc mộng vận mệnh】 của mục tiêu, biết trước một biến cố trọng đại trong tương lai của mục tiêu.",
               "15": "【Kẻ thống trị mộng cảnh】 - có thể tự do ra vào mộng cảnh của mọi sinh vật, đồng thời sở hữu quyền chi phối tuyệt đối trong mộng cảnh."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Tơ vận mệnh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Amon có thể nhìn thấy và thao túng những sợi tơ của vận mệnh. Cắt đứt, nối liền, thắt nút, tùy tâm sở dục.",
             "特殊效果": {
               "1": "Có thể nhìn thấy 【tơ vận mệnh】 của mọi sinh vật.",
@@ -224,11 +224,11 @@
               "14": "Có thể dệt nên 【vòng khép kín vận mệnh】, khiến vận mệnh của mục tiêu rơi vào vòng lặp.",
               "15": "【Kẻ dệt vận mệnh】 - có thể dệt lại toàn bộ đường dây vận mệnh hoàn chỉnh của một con người."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Xúc chạm của Amon",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cái chạm của Amon có thể \"trộm đi\" bất cứ thứ gì. Không chỉ là vật phẩm, mà còn là năng lực, thân phận, thậm chí cả bản thân sự tồn tại.",
             "特殊效果": {
               "1": "Chạm vào mục tiêu để trộm đi một vật phẩm không ma pháp.",
@@ -247,13 +247,13 @@
               "14": "Chạm vào mục tiêu để trộm đi 【xác thực thân phận】 của mục tiêu.",
               "15": "【Xúc chạm tối thượng】 - chạm vào mục tiêu rồi trộm đi 【sự tồn tại】 của mục tiêu."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Lĩnh vực sai lầm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triển khai một lĩnh vực của \"Sai lầm\". Trong lĩnh vực ấy, mọi quy luật, logic và nhân quả đều bị bẻ cong.",
             "特殊效果": {
               "1": "Triển khai lĩnh vực bán kính 20 ft, kéo dài 3 lượt. Trong lĩnh vực, đòn công kích có 20% xác suất lệch khỏi mục tiêu.",
@@ -264,11 +264,11 @@
               "6": "Bán kính 70 ft, kéo dài 6 lượt; 【Sai lầm tràn lan】 - trong lĩnh vực, mỗi lượt sẽ ngẫu nhiên kích hoạt một hiệu ứng sai lầm.",
               "7": "Bán kính 100 ft, kéo dài 7 lượt; 【Sai lầm tuyệt đối】 - trong lĩnh vực, Amon có thể chỉ định một \"sai lầm\" xảy ra."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Mắt quỷ bí",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Bên dưới chiếc kính một tròng của Amon là con mắt có thể nhìn thấu mọi điều quỷ bí. Nó có thể nhìn xuyên chân tướng, lời nói dối, ngụy trang và mọi thứ ẩn giấu.",
             "特殊效果": {
               "1": "Mở 【Mắt quỷ bí】, kéo dài 3 lượt. Có thể nhìn thấu ảo thuật và ngụy trang.",
@@ -282,11 +282,11 @@
               "9": "Kéo dài 7 lượt; có thể nhìn thấy 【chân tướng】.",
               "10": "Kéo dài 8 lượt; 【Góc nhìn toàn tri】 - có thể đồng thời nhìn thấy vận mệnh, nhân quả, thời gian, quy tắc và chân tướng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Trùng thời gian · Giáng lâm",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Triệu hồi vô số phân thân \"Trùng của thời gian\". Mỗi một con đều là một Amon.",
             "召唤物名称": "Quần thể Trùng của thời gian",
             "特殊效果": {
@@ -298,13 +298,13 @@
               "6": "Triệu hồi 20 Trùng của thời gian, mỗi con có 25% thuộc tính bản thể, kéo dài 6 lượt.",
               "7": "Triệu hồi 30 Trùng của thời gian, mỗi con có 30% thuộc tính bản thể, kéo dài 7 lượt."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Tính duy nhất của sai lầm · Giải phóng quyền bính",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tạm thời giải phóng quyền bính tính duy nhất của \"Sai lầm\". Trở thành chính bản thân sai lầm.",
             "特殊效果": {
               "1": "Tiến vào trạng thái 【Quyền bính sai lầm】, kéo dài 3 lượt. Mọi kỹ năng có CD giảm một nửa.",
@@ -313,11 +313,11 @@
               "4": "Kéo dài 5 lượt; có thể đồng thời tiến hành ba ván 【Trò chơi lừa dối】.",
               "5": "Kéo dài 6 lượt; 【Sai lầm tuyệt đối】 - Amon có thể phủ định một lần \"sự thật\", mỗi lượt một lần."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Thị giả quỷ bí",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Amon không chỉ có một, hắn là tập hợp của \"mọi Amon\".",
             "特殊效果": {
               "1": "Mọi phân thân đều tăng lên tới 50% thuộc tính bản thể.",
@@ -326,11 +326,11 @@
               "4": "Mọi phân thân đều tăng lên tới 80% thuộc tính bản thể.",
               "5": "【Tụ hợp quỷ bí】 - toàn bộ phân thân bị xem là cùng một tồn tại; chỉ cần còn một phân thân sống sót thì Amon sẽ không chết."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Hình chiếu Nguyên Bảo",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Triệu hồi hình chiếu của Nguyên Bảo. Nguyên Bảo là đầu nguồn của vận mệnh, quỷ bí và mọi \"Sai lầm\".",
             "特殊效果": {
               "1": "Triệu hồi hình chiếu Nguyên Bảo, kéo dài 3 lượt. Hiệu quả của mọi kỹ năng thuộc loại 【Trộm cắp】, 【Lừa dối】, 【Sai lầm】 tăng +50%.",
@@ -339,14 +339,14 @@
               "4": "Kéo dài 5 lượt; hiệu quả +200%.",
               "5": "Kéo dài 6 lượt; 【Nguyên Bảo giáng lâm】 - hình chiếu phủ trùm toàn chiến trường, Amon sở hữu 【quyền bính của thần】."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Thức tỉnh một: Thần của sai lầm",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Hình thái cuối cùng của Amon - Thần của sai lầm. Không còn là \"nắm giữ sai lầm\", mà là \"chính là sai lầm\".",
             "特殊效果": {
               "1": "Biến thân thành 【Thần của sai lầm】, kéo dài 5 lượt. Toàn bộ thuộc tính +10; mọi kỹ năng không tiêu hao, không có CD; miễn nhiễm mọi năng lực thuộc loại 【Tiên tri】, 【Vận mệnh】, 【Nhân quả】; mỗi lượt có thể chỉ định một 【sai lầm】 xảy ra.",
@@ -358,8 +358,8 @@
         "觉醒二": [
           {
             "名称": "Thức tỉnh hai: Trùng thời gian · Vô hạn",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "Hình thái tối thượng của Amon - \"vô hạn Amon\". Trong mỗi dòng thời gian, trong mỗi khả năng, đều tồn tại một Amon.",
             "特殊效果": {
               "1": "【Phân thân vô hạn】 - có thể triệu hồi những Amon thuộc các \"khả năng\" khác từ mọi đường thời gian song song. Mỗi lượt có thể triệu hồi 3 【phân thân khả năng】 (sở hữu 80% thuộc tính bản thể, kéo dài tới hết chiến đấu).",
@@ -370,8 +370,8 @@
         "觉醒三": [
           {
             "名称": "Thức tỉnh ba: Sai lầm · Nguồn đầu",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "Chạm tới nguồn đầu của \"Sai lầm\" - nơi mà \"chân thật\" và \"hư giả\" không còn khác biệt nữa.",
             "特殊效果": {
               "1": "Mỗi trận chiến 1 lần. Tiến vào trạng thái 【Nguồn đầu sai lầm】, kéo dài 3 lượt. Có thể chọn một trong các mục sau: 1. phủ định một \"tồn tại\"; 2. tạo ra một \"sai lầm\"; 3. trộm đi 【chân thật】; 4. trở thành 【sai lầm của vạn vật】; 5. đặt lại 【kết quả】 của một ván chơi."

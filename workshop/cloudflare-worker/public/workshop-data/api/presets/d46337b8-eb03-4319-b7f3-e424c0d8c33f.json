@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "d46337b8-eb03-4319-b7f3-e424c0d8c33f",
+    "ownerId": "1271574516115439686",
+    "ownerName": "库罗库拉",
+    "author": "库罗库拉",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1271574516115439686/024230e62639ee437b2653b5ea7b3443.png?size=128",
+    "name": "Wuthering Waves - Người Lữ Hành",
+    "title": "Wuthering Waves - Người Lữ Hành",
+    "intro": "“Tôi muốn ở lại bên cạnh mọi người... từ quá khứ, cùng nhau bước về ngày mai”. Nói chung là đã làm hệ thống chuyển đổi 4 thuộc tính và Thanh Hài; chỉ số đầu game so với mấy preset trước của mình khá khiêm tốn, lối chơi chính là đổi thuộc tính tích năng lượng để kích hoạt đặc tính chủng tộc và tung Cộng Hưởng Giải Phóng, còn ghép thêm chiêu cuối của Catissia và Shorekeeper nữa",
+    "coverUrl": "/api/presets/d46337b8-eb03-4319-b7f3-e424c0d8c33f/cover",
+    "className": "Điều Luật Quần Tinh",
+    "race": "Người Lữ Hành",
+    "tags": [
+      "Sát thương chủ lực",
+      "Sinh tồn trị liệu",
+      "Làm chậm thời gian",
+      "Hiệu ứng Phong Thực"
+    ],
+    "likes": 10,
+    "liked": false,
+    "downloads": 163,
+    "status": "published",
+    "createdAt": "2026-08-29 17:49:23",
+    "updatedAt": "2026-08-29 17:59:26",
+    "lastLikedAt": "2026-11-25 14:41:04",
+    "lastDownloadedAt": "2026-12-04 05:02:31",
+    "activityAt": "2026-12-04 05:02:31",
+    "presetData": {
+      "name": "Người Lữ Hành",
+      "class": "Điều Luật Quần Tinh",
+      "customClassName": "Điều Luật Quần Tinh",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Người Lữ Hành"
+      },
+      "customClassStyle": "Chuyển đổi các thuộc tính khác nhau để ứng phó nhiều tình huống chiến đấu, tích lũy năng lượng cộng hưởng để tung ra Cộng Hưởng Giải Phóng uy lực lớn",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/d46337b8-eb03-4319-b7f3-e424c0d8c33f/file"
+  }
+}

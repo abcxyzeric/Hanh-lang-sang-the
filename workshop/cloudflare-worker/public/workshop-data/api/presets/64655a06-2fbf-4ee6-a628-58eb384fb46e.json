@@ -3,8 +3,8 @@
   "preset": {
     "id": "64655a06-2fbf-4ee6-a628-58eb384fb46e",
     "ownerId": "987284148223893514",
-    "ownerName": "Hòa Cốc Lang",
-    "author": "Hòa Cốc Lang",
+    "ownerName": "dujiaoxian",
+    "author": "dujiaoxian",
     "authorAvatar": "https://cdn.discordapp.com/avatars/987284148223893514/e4520e6b814d9489f08182c0c9ef1236.png?size=128",
     "name": "Ryomen Sukuna",
     "title": "Ryomen Sukuna",
@@ -13,13 +13,13 @@
     "className": "Vua Nguyền Hồn",
     "race": "Vua Nguyền Hồn · Nguyền linh",
     "tags": [],
-    "likes": 1,
+    "likes": 6,
     "liked": false,
-    "downloads": 3,
+    "downloads": 45,
     "status": "published",
     "createdAt": "2026-05-08 10:42:51",
-    "updatedAt": "2026-05-11 14:11:25",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-05 07:04:05",
+    "lastLikedAt": "2026-09-18 17:30:04",
     "presetData": {
       "name": "Ryomen Sukuna",
       "class": "Vua Nguyền Hồn",
@@ -32,6 +32,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/64655a06-2fbf-4ee6-a628-58eb384fb46e/file"
+    "downloadUrl": "/api/presets/64655a06-2fbf-4ee6-a628-58eb384fb46e/file",
+    "lastDownloadedAt": "2026-10-28 14:30:18",
+    "activityAt": "2026-10-28 14:30:18"
   }
 }

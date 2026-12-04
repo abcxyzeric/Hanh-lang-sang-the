@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "3d4ffcc3-2520-48cf-ba3d-bd00b49b05f2",
+    "ownerId": "454265637896716298",
+    "ownerName": "二五仔",
+    "author": "二五仔",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/454265637896716298/b7c2406ab89824044be1d60001d57b7c.png?size=128",
+    "name": "Thuật Sĩ World of Warcraft",
+    "title": "Thuật Sĩ World of Warcraft",
+    "intro": "Như tiêu đề, mình làm một bộ kỹ năng Thuật Sĩ World of Warcraft, ai thích thì dùng thử nhé.",
+    "coverUrl": "/api/presets/3d4ffcc3-2520-48cf-ba3d-bd00b49b05f2/cover",
+    "className": "Thuật Sĩ Ác Ma",
+    "race": "Bán Tinh Linh",
+    "tags": [
+      "Triệu hồi",
+      "Đơn mục tiêu",
+      "Khống chế",
+      "World of Warcraft"
+    ],
+    "likes": 0,
+    "liked": false,
+    "downloads": 11,
+    "status": "published",
+    "createdAt": "2026-11-20 11:31:24",
+    "updatedAt": "2026-11-20 11:31:24",
+    "lastLikedAt": "",
+    "lastDownloadedAt": "2026-12-03 15:48:41",
+    "activityAt": "2026-12-03 15:48:41",
+    "presetData": {
+      "name": "David",
+      "class": "Thuật Sĩ Ác Ma",
+      "customClassName": "Thuật Sĩ Ác Ma",
+      "race": "Bán Tinh Linh",
+      "customRace": null,
+      "customClassStyle": "Nghề nghiệp sát thương tầm xa lấy bóng tối, tà năng và triệu hồi ác ma làm cốt lõi, sở hữu ba chuyên tinh lớn: Thống Khổ (sát thương DOT duy trì), Ác Ma Học Thức (phối hợp thú triệu hồi) và Hủy Diệt (bộc phát sát thương lửa), sử dụng ma lực và Mảnh Linh Hồn để thi pháp, đồng thời có thể triệu hồi Tiểu Quỷ, Kẻ Hành Hư Không, Mị Ma, Địa Ngục Khuyển cùng các ác ma khác hỗ trợ chiến đấu.",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/3d4ffcc3-2520-48cf-ba3d-bd00b49b05f2/file"
+  }
+}

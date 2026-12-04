@@ -4,8 +4,8 @@
     "id": "d055bbe5-81d1-4656-8a45-8730357d43b8",
     "type": "extension",
     "ownerId": "1466649975227154432",
-    "ownerName": "lianka",
-    "author": "lianka",
+    "ownerName": "Lianka",
+    "author": "Lianka",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1466649975227154432/353c96e5e420daa07dff605dae22ad29.png?size=128",
     "name": "Hệ thống Ngự Ma Sứ V1.1",
     "title": "Hệ thống Ngự Ma Sứ V1.1",
@@ -29,12 +29,13 @@
     "worldbookPositionType": "before_character_definition",
     "worldbookDepth": 0,
     "worldbookOrder": 23,
-    "likes": 13,
+    "likes": 30,
     "liked": false,
     "contentText": "",
     "status": "published",
     "createdAt": "2026-05-03 04:51:33",
     "updatedAt": "2026-05-20 14:36:04",
-    "lastLikedAt": ""
+    "lastLikedAt": "2026-09-27 11:55:17",
+    "activityAt": "2026-10-10 14:09:20"
   }
 }

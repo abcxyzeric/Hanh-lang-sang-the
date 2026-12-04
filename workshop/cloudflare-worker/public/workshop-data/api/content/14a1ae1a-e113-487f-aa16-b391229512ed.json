@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "item": {
+    "id": "14a1ae1a-e113-487f-aa16-b391229512ed",
+    "type": "character",
+    "ownerId": "1123306089098793121",
+    "ownerName": "樱来瑞花",
+    "author": "樱来瑞花",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1123306089098793121/4ff13b1ba5fd7d1d2bdf3addc1057198.png?size=128",
+    "name": "Yuuki",
+    "title": "Yuuki",
+    "intro": "Tuyệt Kiếm - Yuuki là nhân vật nguyên tác Sword Art Online, giống như Asuna nên không cần ghi vào Worldbook, chỉ cần thêm Yuuki vào từ khóa và nội dung của mục ⚙️Chèn minh họa là được (có ảnh minh họa). Theo tiến triển cốt truyện nguyên tác bình thường, bạn sẽ gặp Yuuki ở tầng 27",
+    "overviewText": "",
+    "coverUrl": "/api/content/14a1ae1a-e113-487f-aa16-b391229512ed/cover",
+    "tags": [
+      "Đồng nhân"
+    ],
+    "triggerWords": [],
+    "contentSections": [
+      {
+        "id": "cw-section-1795961827897-4",
+        "kind": "content",
+        "content": "Nội dung giữ chỗ",
+        "triggerWords": []
+      }
+    ],
+    "worldbookPositionType": "after_character_definition",
+    "worldbookDepth": 0,
+    "worldbookOrder": 401,
+    "likes": 2,
+    "liked": false,
+    "contentText": "Nội dung giữ chỗ",
+    "status": "published",
+    "createdAt": "2026-11-29 14:25:51",
+    "updatedAt": "2026-11-29 14:25:51",
+    "lastLikedAt": "2026-12-02 01:34:39",
+    "activityAt": "2026-12-02 01:34:39"
+  }
+}

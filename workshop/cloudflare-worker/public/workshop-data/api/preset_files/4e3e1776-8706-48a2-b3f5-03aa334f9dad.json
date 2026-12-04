@@ -9,7 +9,7 @@
     "updatedAt": 1774925204128,
     "data": {
       "name": "Sweet Liberty",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 28,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": null,
       "class": "Lính Đổ Bộ Địa Ngục",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Lính Đổ Bộ Địa Ngục",
       "customClassStyle": "Giỏi phá hoại sau tuyến địch và tác chiến đặc nhiệm. Ở Siêu Trái Đất, họ là lực lượng đổ bộ quỹ đạo chuyên thực hiện nhiệm vụ xung kích; nhưng tại dị giới, vì không có siêu khu trục hạm của hải quân Siêu Trái Đất nên không có năng lực thả dù. Với những “dị tộc” có ngoại hình không giống nhân loại, họ giữ cảnh giác rất cao, thậm chí có thái độ thù địch.",
       "customClassWeapon": "Các dòng vũ khí cá nhân của Siêu Trái Đất; sau khi đến dị giới có thể thay bằng ma đạo thương hoặc vũ khí ma pháp tương tự.",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Quét bắn ma đạo thương cá nhân",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng vũ khí ma đạo được trang bị để quét bắn nhanh về phía trước. Nếu mục tiêu đang ở trạng thái [đánh dấu chiến thuật], độ ổn định khi trúng được nâng cao.",
             "特殊效果": {
               "1": "Thực hiện một đòn tấn công tầm xa, sát thương cuối cùng +5%; nếu sinh mệnh mục tiêu đang đầy, kiểm định trúng đòn +1.",
@@ -55,11 +55,11 @@
               "14": "Thực hiện một đòn tấn công tầm xa, sát thương cuối cùng +31%; phạm vi quét bắn mở rộng 1 ô, DC miễn trừ Thể chất đối với sinh vật cỡ trung trở xuống +2.",
               "15": "Quét bắn hóa thành màn đạn xuyên giáp, sát thương cuối cùng +35%; mục tiêu phi nhân loại bị bắn trúng sẽ bị AC (cấp giáp) -1 ở hiệp sau."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Kim trị liệu cường hóa",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tiêm vào cổ một loại thuốc cường hóa bất hợp pháp... không đúng, là thuốc cường hóa mang tính dân chủ. Xóa trạng thái bất lợi và tạm thời nâng cao thể năng.",
             "特殊效果": {
               "1": "Hồi phục 10% sinh mệnh tối đa, xóa trạng thái [chảy máu] và [trúng độc], kéo dài 2 hiệp.",
@@ -78,11 +78,11 @@
               "14": "Hồi phục 24% sinh mệnh tối đa, trong 1 hiệp sau khi tiêm, sát thương phải chịu giảm 18%; tốc độ +2 ô, kiểm định Sức mạnh +2.",
               "15": "Lập tức hồi 25% sinh mệnh và xóa mọi hiệu ứng khống chế phi ma pháp; trong 4 hiệp, sát thương cuối cùng +10%, đồng thời nhận một cơ hội giữ lại 1 máu khi chịu sát thương chí tử."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Nhào người chiến thuật",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhào người về hướng chỉ định, né tránh tấn công và nhanh chóng vào tư thế [nằm bắn] sau khi tiếp đất. Dùng để né vụ nổ phạm vi lớn.",
             "特殊效果": {
               "1": "Dịch chuyển 2 ô; lần dịch chuyển này không kích hoạt đòn đánh cơ hội. Sau khi tiếp đất, AC+1, kéo dài 1 hiệp.",
@@ -101,22 +101,22 @@
               "14": "Dịch chuyển 5 ô; sau khi tiếp đất AC+2, đồng thời có thể lập tức phát động một lần bắn, phát bắn này không tiêu hao hành động.",
               "15": "Lao nhanh 5 ô và kích nổ một quả đạn dụ hướng, khiến kẻ địch trong phạm vi 3 ô quanh vị trí tiếp đất bị phân tán chú ý. Đòn tấn công kế tiếp có sát thương cuối cùng +20%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Chỉ lệnh: tín tiêu trang bị chiến lược",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Cơ chế cốt lõi của Lính Đổ Bộ Địa Ngục. Ném một tín tiêu đỏ hoặc xanh phát sáng để chỉ dẫn tọa độ cho thả dù hoặc đòn đánh tiếp theo. Không thể nâng cấp.",
             "特殊效果": {
               "1": "Thông qua nhập lệnh thủ công, ném ra một tín tiêu. Các kỹ năng [Đại Bàng], [quỹ đạo], [thả dù] được phóng thích sau đó sẽ lấy tín tiêu làm tâm kích hoạt. Nếu tín tiêu trực tiếp trúng mục tiêu, có thể áp thêm [đánh dấu chiến thuật]: khiến AC của mục tiêu -1, đồng thời sát thương cuối cùng của lính đổ bộ lên mục tiêu đó tăng 10%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Triệu hồi: tháp pháo tự động",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Yêu cầu thả dù một tháp pháo tự động hoàn toàn. Tháp pháo sẽ tự động bắn đơn vị địch trong tầm nhìn.",
             "召唤物名称": "Tháp pháo tự động A/MG-43",
             "特殊效果": {
@@ -136,11 +136,11 @@
               "14": "Tháp pháo sở hữu 46% sinh mệnh của bạn, số lần tấn công tăng lên ba lần mỗi hiệp; sát thương cuối cùng tăng lên 52%.",
               "15": "Tháp pháo trang bị đầu đạn xuyên giáp. Đòn tấn công bỏ qua 10% kháng tính. Khi bị phá hủy, nó tự nổ, gây một đòn phạm vi có sát thương cuối cùng 50% lên kẻ địch trong phạm vi 1 ô."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Đại Bàng: quét súng máy",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Máy bay tấn công “Đại Bàng” lao thấp và bắn quét theo đường đi của tín tiêu. Dùng để dọn những nhóm dị loại tụ tập.",
             "特殊效果": {
               "1": "Gây sát thương lên vùng đường thẳng 3 ô phía sau tín tiêu; sát thương cuối cùng +10%.",
@@ -159,13 +159,13 @@
               "14": "Đường quét bắn kéo dài thêm 2 ô, sát thương +32%.",
               "15": "Cuối cùng sẽ thả một quả bom nảy nhỏ tại điểm kết thúc, gây thêm một lần nổ sát thương cuối cùng 20% lên mục tiêu trong phạm vi 1 ô quanh tâm cuối đường."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Quỹ đạo: bom napalm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ném bom napalm xuống khu vực tín tiêu, tạo địa hình cháy liên tục. Thiêu đốt mọi tổ chức phi nhân loại.",
             "特殊效果": {
               "1": "Tạo địa hình [biển lửa] phạm vi 3x3, kéo dài 2 hiệp. Mỗi hiệp gây sát thương thiêu đốt liên tục bằng 5% sát thương cuối cùng lên sinh vật bên trong.",
@@ -179,11 +179,11 @@
               "9": "Sát thương thiêu đốt cuối cùng lên sinh vật trong biển lửa tăng lên 12%.",
               "10": "Nhiệt độ cao từ biển lửa khiến đơn vị bên trong nhận trạng thái yếu ớt (sát thương hệ lửa +10%). Phạm vi [biển lửa] mở rộng thành 5x5."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Khiên Dân Chủ: ba lô phản lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kích hoạt ba lô phản lực thử nghiệm để cơ động cự ly ngắn. Cơ động hóa cao nghĩa là tự do.",
             "特殊效果": {
               "1": "Tốn một hành động phụ, nhảy ngang 4 ô theo bất kỳ hướng nào. Trong 2 hiệp, sát thương cuối cùng cộng thêm +3%.",
@@ -197,11 +197,11 @@
               "9": "Nhảy ngang tăng lên 8 ô. Sát thương cuối cùng cộng thêm +14%.",
               "10": "Luồng khí từ phản lực tạo sóng xung kích; đơn vị trong phạm vi 1 ô quanh vị trí tiếp đất cần thực hiện miễn trừ Sức mạnh, thất bại sẽ bị [đẩy lùi] 2 ô. Sát thương cuối cùng cộng thêm +20%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Quỹ đạo: loạt pháo 120mm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Yêu cầu pháo quỹ đạo tiến hành bắn phủ quy mô vừa và nhỏ. Uy lực lớn nhưng điểm rơi không ổn định, thể hiện sự ngẫu nhiên của dân chủ.",
             "特殊效果": {
               "1": "Ngẫu nhiên phát động 3 lần pháo kích trong khu vực. Mỗi lần trúng gây sát thương cuối cùng +15%.",
@@ -215,13 +215,13 @@
               "9": "Ngẫu nhiên phát động 5 lần pháo kích. Mỗi lần trúng, sát thương cuối cùng tăng lên 34%.",
               "10": "Phạm vi mảnh đạn mở rộng. Dù không trực tiếp trúng, đơn vị trong phạm vi 1 ô quanh điểm rơi vẫn chịu hiệu ứng bắn tóe bằng một nửa sát thương. Sát thương cuối cùng +40%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Đại Bàng: bom 500KG",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Câu trả lời cuối cùng của Dân Chủ Quản Lý. Một quả bom khổng lồ được dẫn đường chính xác; phạm vi nổ không lớn nhưng uy lực lõi cực kỳ đáng sợ. Phối hợp tốt với đánh dấu chiến thuật.",
             "特殊效果": {
               "1": "Gây xung kích cực lớn lên ô tín tiêu; nếu lõi nổ trúng đơn vị mang [đánh dấu chiến thuật], sát thương cuối cùng +30%.",
@@ -232,11 +232,11 @@
               "6": "Sát thương cuối cùng lên ô tín tiêu +60%. Lúc này ánh lửa vụ nổ sẽ làm lóa đơn vị xung quanh (kiểm định Cảm nhận -2).",
               "7": "Chung cuộc của dân chủ. Nếu trực tiếp trúng và giết chết mục tiêu, uy lực nổ còn lại sẽ chuyển thành sóng xung kích, khiến kẻ địch trong phạm vi 3 ô xung quanh bị [chấn nhiếp] 1 hiệp. Sát thương cuối cùng +80%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Đôi Cánh Tự Do: bộ xương ngoài cơ động",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Thả dù một bộ giáp đi bộ hạng nặng Patriot. Lính đổ bộ có thể lái nó tác chiến; nó có thanh máu độc lập và hỏa lực hạng nặng (trang bị một súng máy hạng nặng và một ổ rocket xuyên giáp).",
             "召唤物名称": "Bộ xương ngoài Ái Quốc EXO-45",
             "特殊效果": {
@@ -248,11 +248,11 @@
               "6": "Sinh mệnh giáp máy tăng lên 90%. Rocket hiện có hiệu ứng xuyên giáp, sát thương cuối cùng +35%.",
               "7": "Linh hồn Ái Quốc: sinh mệnh giáp máy bằng 100% sinh mệnh của bạn. Trang bị hỏa pháo hạng nặng; mỗi lần bắn vào sinh vật cỡ lớn gây sát thương cuối cùng +50%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Sắc lệnh Dân Chủ",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Lính Đổ Bộ Địa Ngục tuyên đọc tín ước của Siêu Trái Đất cho toàn đội, khích lệ đồng minh hoặc tạm thời bóp méo hiện thực để đạt mục tiêu.",
             "特殊效果": {
               "1": "Đồng minh trong phạm vi hào quang có sát thương cuối cùng +5%, kéo dài 2 hiệp.",
@@ -263,13 +263,13 @@
               "6": "Sát thương cuối cùng +10%, trúng đòn +2, kéo dài 3 hiệp.",
               "7": "Dân Chủ Quản Lý cực hạn: tất cả mọi người có sát thương cuối cùng +15%, kéo dài 3 hiệp. Trong thời gian đó, kỹ năng dạng chỉ lệnh của lính đổ bộ không còn cần kiểm định QTE."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Quỹ đạo: hỏa lực phủ 380mm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dồn phần lớn đạn dược của một đại đội pháo hủy diệt để trút xuống. Địa ngục thật sự giáng lâm dị giới, đủ sức san phẳng cả một ngôi làng.",
             "特殊效果": {
               "1": "Trong 6 hiệp (mỗi hiệp 2 lần), ngẫu nhiên pháo kích khu vực 5x5. Mỗi lần trúng tạo bắn tóe phạm vi lớn, tối đa gây sát thương cuối cùng +30%.",
@@ -278,11 +278,11 @@
               "4": "Mỗi quả đạn pháo kèm thêm hiệu ứng đẩy lùi mạnh (3 ô). Sát thương cuối cùng +45%.",
               "5": "Tán ca hủy diệt. Đợt pháo kích cuối cùng sẽ ngưng tụ thành một đòn kết thúc, đánh trúng điểm trung tâm tín tiêu, gây 20% tổng sát thương của mọi phát pháo trước đó không trúng làm sát thương bảo đảm. Sát thương cuối cùng +60%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Bom nhiệt hạch Địa Ngục Hỏa",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đóa hoa chỉ có thể nở rộ trong địa ngục. Tự tay triển khai và đặt đếm ngược; sau khi nổ sẽ hủy diệt mọi thứ trong bán kính. Lính Đổ Bộ Địa Ngục bắt buộc phải nhào người thoát đi trước vụ nổ.",
             "特殊效果": {
               "1": "Ném một quả bom nhiệt hạch, cần 1 hiệp chuẩn bị (kích nổ trễ). Vụ nổ gây lượng lớn sát thương cuối cùng +80%, bỏ qua mọi kháng tính của mục tiêu.",
@@ -291,11 +291,11 @@
               "4": "Dư lượng nhiệt hạch tạo vùng phóng xạ kéo dài 2 hiệp, ngăn mọi ngâm xướng pháp thuật trong khu vực; dị tộc chịu kiểm định Sức mạnh -4.",
               "5": "Hiến thân vì dân chủ hoặc đỉnh cao tự do: nếu bạn ở trong phạm vi 3 ô quanh tâm nổ, sát thương cuối cùng tăng thêm +50%; nếu vì vậy kích hoạt miễn chết của [Sắc lệnh Dân Chủ], bạn sẽ lập tức đặt lại mọi kỹ năng Đại Bàng."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Quỹ đạo: chiếu laser dày đặc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Từ quỹ đạo bắn xuống một luồng nhiệt năng cao liên tục. Nó sẽ tự động truy đuổi đơn vị địch có sinh mệnh cao nhất.",
             "特殊效果": {
               "1": "Laser khóa mục tiêu mạnh nhất, mỗi giây gây sát thương cuối cùng +15%, kéo dài 3 hiệp. Chướng ngại trên đường laser sẽ bị nung chảy.",
@@ -304,14 +304,14 @@
               "4": "Laser phân tách: nếu mục tiêu chính chết, laser sẽ tách thành hai luồng. Sát thương cuối cùng +25%.",
               "5": "Điểm kỳ dị nhiệt dung: sau 5 giây chiếu laser sẽ sinh ra một lần sụp đổ lỗ đen vi hình, hút kẻ địch hạng nhẹ trong phạm vi 10 ô vào tâm chiếu và khiến chúng bị [giam giữ] 1 hiệp. Sát thương cuối cùng +40%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Chính nghĩa đổ bộ (HELLDIVE INBOUND)",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Lính đổ bộ từ trên trời giáng xuống. Khoảnh khắc chạm đất tạo xung kích khổng lồ và lập tức đặt lại tiếp tế, để kẻ địch chứng kiến tôn nghiêm của Siêu Trái Đất.",
             "特殊效果": {
               "1": "Toàn bộ kẻ địch trên sân thực hiện miễn trừ Nhanh nhẹn; thất bại sẽ chịu uy áp và bị [chấn nhiếp] 1 hiệp. Lính đổ bộ nhận 20% cộng thêm sát thương cuối cùng cho đến khi chiến đấu kết thúc. Sau khi tiếp đất, tự động tạo tín tiêu chồng lớp của mọi kỹ năng cấp thấp dưới chân, bộc phát tức thì.",
@@ -323,8 +323,8 @@
         "觉醒二": [
           {
             "名称": "Khu trục hạm khai hỏa toàn lực (TOTAL DISTRACTION)",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Kết nối quyền hạn toàn tải của siêu khu trục hạm. Mọi quyền hạn quỹ đạo và Đại Bàng được mở khóa tới giới hạn, tiến hành phủ hỏa lực bão hòa không phân biệt.",
             "特殊效果": {
               "1": "Sau khi kích hoạt, trong 3 hiệp tiếp theo, thời gian hồi ô pháp thuật giảm về 0 (không chịu hạn chế bởi quy tắc quản lý). Sát thương cuối cùng và sinh mệnh của mọi tháp pháo, giáp máy thuộc loại triệu hồi tăng 50%. Khi tấn công mục tiêu [dị tộc phi nhân], nhận thế chí mạng tăng cường.",
@@ -335,8 +335,8 @@
         "觉醒三": [
           {
             "名称": "Chỉ huy liên sao: Chính nghĩa ngân hà (GALAXY CONQUEROR)",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Dẫn dắt ý chí chính nghĩa của toàn bộ hạm đội Siêu Trái Đất. Trước sức mạnh này, cả thần linh phi nhân cũng chỉ là sâu bọ chờ được dọn sạch.",
             "特殊效果": {
               "1": "Khoảnh khắc thức tỉnh đặt lại toàn bộ kỹ năng (bao gồm thức tỉnh). Trong trận này, lính đổ bộ không còn bị giảm hiệu quả do tấn công tầm xa. Sát thương cuối cùng tăng 80%. Chỉ cần còn đồng minh tồn tại, khi lính đổ bộ chịu sát thương chí tử, chắc chắn kích hoạt một vụ nổ hạt nhân toàn bản đồ và cưỡng ép giữ lại 1 máu rồi truyền tống tới rìa chiến trường (mỗi trận một lần). Với kẻ địch mang dấu hiệu dị giới, kiểm định trúng đòn có lợi thế vĩnh viễn."

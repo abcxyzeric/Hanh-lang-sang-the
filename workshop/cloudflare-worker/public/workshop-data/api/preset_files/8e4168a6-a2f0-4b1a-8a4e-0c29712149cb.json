@@ -9,7 +9,7 @@
     "updatedAt": 1780608598738,
     "data": {
       "name": "Nahobino",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -30,7 +30,7 @@
       "selectedJiuzhouSpawn": null,
       "selectedJiuzhouSect": "",
       "class": "Nahobino",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Nahobino",
       "customClassStyle": "Sự kết hợp giữa thần và người, Nahobino là thần minh chân chính trở về tư thái cổ xưa; bất kể tiến công hay hỗ trợ đều không thành vấn đề, sở hữu lợi ích né tránh mạnh mẽ, hơn nữa còn có kỹ năng Magatsuhi phá cách.",
       "customClassWeapon": "Kết tinh Magatsuhi",
@@ -39,7 +39,7 @@
         "基础": [
           {
             "名称": "Aramasa Liên Trảm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hóa tay thành lưỡi sáng để liên tục chém, ngưỡng bạo kích của đòn tấn công này -2.",
             "特殊效果": {
               "1": "kiểm định trúng +1, đòn tấn công nàyngưỡng bạo kíchthêm -2, sát thương cuối +5%.",
@@ -58,11 +58,11 @@
               "14": "kiểm định trúng +14, đòn tấn công nàyngưỡng bạo kíchthêm -2, sát thương cuối +70%.",
               "15": "kiểm định trúng +15, đòn tấn công nàyngưỡng bạo kíchthêm -2, sát thương cuối +75%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Gourai",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Pháp thuật sấm sét dạng quần thể, công kích thuộc tính sét.",
             "特殊效果": {
               "1": "lêntrong 30 yardmọi kẻ địchgâysát thương thuộc tính sét, mục tiêumiễn trừ Nhanh nhẹnDCtăng 1, sát thương cuối +5%.",
@@ -81,11 +81,11 @@
               "14": "lêntrong 30 yardmọi kẻ địchgâysát thương thuộc tính sét, mục tiêumiễn trừ Nhanh nhẹnDCtăng 14, sát thương cuối +70%.",
               "15": "lêntrong 30 yardmọi kẻ địchgâysát thương thuộc tính sét, mục tiêumiễn trừ Nhanh nhẹnDCtăng 15, sát thương cuối +75%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Shinrei Sui",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dâng nước thần linh để trị liệu phe ta, hồi phục một lượng sinh mệnh nhất định cho toàn bộ phe ta.",
             "特殊效果": {
               "1": "phe tatoàn thểhồi phụcsinh mệnh, hồi phụchiệu quảtăng thêm 10%.",
@@ -104,11 +104,11 @@
               "14": "phe tatoàn thểhồi phụcsinh mệnh, hồi phụchiệu quảtăng thêm 140%.",
               "15": "phe tatoàn thểhồi phụcsinh mệnh, hồi phụchiệu quảtăng thêm 150%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Kannabi no Mamori",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trong ba hiệp, sát thương toàn bộ đồng minh phải chịu giảm.",
             "特殊效果": {
               "1": "ba hiệptrong, toàn thểphe tachịu tất cảsát thươnggiảm 5%.",
@@ -127,11 +127,11 @@
               "14": "ba hiệptrong, toàn thểphe tachịu tất cảsát thươnggiảm 70%.",
               "15": "ba hiệptrong, toàn thểphe tachịu tất cảsát thươnggiảm 75%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Tụ lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kỹ năng hệ tụ lực, sát thương đòn tấn công kế tiếp của bản thân tăng.",
             "特殊效果": {
               "1": "kế tiếpmột lầnbản thântấn côngkhi trúng, sát thương cuối +10%.",
@@ -150,22 +150,22 @@
               "14": "kế tiếpmột lầnbản thântấn côngkhi trúng, sát thương cuối +140%.",
               "15": "kế tiếpmột lầnbản thântấn côngkhi trúng, sát thương cuối +150%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Magatsuhi Burst",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Kỹ năng đặc biệt, sử dụng kỹ năng này không tiêu hao số lần hành động trong hiệp, chỉ có thể dùng khi giá trị Magatsuhi là 100; chọn một trong các hiệu quả sau để phát động: Magatsuhi - Sáng tạo phân thần, Magatsuhi - Bạo tâm, Magatsuhi - Tự tại, Magatsuhi - Duy trì tụ lực, Magatsuhi - May mắn.",
             "特殊效果": {
               "1": "Magatsuhi -tạo raphân thần: hệ tụ lựckỹ năng, bản thânđòn tấn công kế tiếpthêmlặp lại bốn lần; Magatsuhi -bạo tâm: hiệp nàytrongphe tamọi đòn tấn côngnhất định bạo tâm; Magatsuhi -tự tại: hiệp nàybản thânthêmnhậnhai lầnsố lần hành động; Magatsuhi -duy trì tụ lực: hiệp nàytronghệ tụ lựchiệu quảtức làkhiếntấn côngcũngkhôngsẽbiến mất; Magatsuhi -may mắn: chiến đấukết thúcsaunhận tiền vàngvàđiểm kinh nghiệmtăng 100%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Sakasagi",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tích sức mạnh ở đầu ngón tay rồi quét về phía kẻ địch, là công kích bỏ qua kháng tính.",
             "特殊效果": {
               "1": "đòn tấn công nàybỏ quamục tiêu tất cảsát thươngkháng tính, sát thương cuối +10%.",
@@ -184,11 +184,11 @@
               "14": "đòn tấn công nàybỏ quamục tiêu tất cảsát thươngkháng tính, sát thương cuối +140%.",
               "15": "đòn tấn công nàybỏ quamục tiêu tất cảsát thươngkháng tính, sát thương cuối +150%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Buru Kotodama",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Niệm kotodama 'Buru bu, yura yura, buru bu' để ngẫu nhiên triệu hồi một quái vật thường tại địa phương hỗ trợ chiến đấu; mỗi trận chiến chỉ có thể dùng một lần, quái vật biến mất sau khi chiến đấu kết thúc.",
             "召唤物名称": "Quái vật bản địa",
             "特殊效果": {
@@ -208,11 +208,11 @@
               "14": "vật triệu hồikiểm định toàn thuộc tínhnhận +14 cộng trị, nótấn côngkhi trúnggây thêmtương đươngnócơ sởsát thương 70% sát thương.",
               "15": "vật triệu hồikiểm định toàn thuộc tínhnhận +15 cộng trị, nótấn côngkhi trúnggây thêmtương đươngnócơ sởsát thương 75% sát thương."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Kami no Imibi",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Khiến bản thân hoặc một đồng minh nhận trạng thái [Lửa Thần] trong ba hiệp; lực công kích, AC và giảm sát thương tăng.",
             "特殊效果": {
               "1": "ba hiệptrong, mục tiêukiểm định tấn công +1, AC +1, chịu tất cảsát thươnggiảm 5%.",
@@ -231,11 +231,11 @@
               "14": "ba hiệptrong, mục tiêukiểm định tấn công +14, AC +14, chịu tất cảsát thươnggiảm 70%.",
               "15": "ba hiệptrong, mục tiêukiểm định tấn công +15, AC +15, chịu tất cảsát thươnggiảm 75%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Haki Bạo Tâm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kỹ năng hệ tụ lực, đòn tấn công kế tiếp của bản thân nhất định bạo tâm.",
             "特殊效果": {
               "1": "kế tiếpmột lầnbản thântấn côngnhất định bạo tâm, và khi bạo tâmsát thương cuối tăng thêm +10%.",
@@ -254,11 +254,11 @@
               "14": "kế tiếpmột lầnbản thântấn côngnhất định bạo tâm, và khi bạo tâmsát thương cuối tăng thêm +140%.",
               "15": "kế tiếpmột lầnbản thântấn côngnhất định bạo tâm, và khi bạo tâmsát thương cuối tăng thêm +150%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Wadatsumi no Wazawai",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Công kích thuộc tính nước điều khiển sóng triều xung kích kẻ địch, có xác suất gắn trạng thái giảm tốc lên kẻ địch.",
             "特殊效果": {
               "1": "nướcthuộc tínhtấn công, sau khi trúngkhiếnmục tiêutiến hànhmiễn trừ Thể chất, thất bạithìgắngiảmtốc độ, tốc độ di chuyểngiảm xuống 5 yard, sát thương cuối +5%.",
@@ -277,13 +277,13 @@
               "14": "nướcthuộc tínhtấn công, sau khi trúngkhiếnmục tiêutiến hànhmiễn trừ Thể chất, thất bạithìgắngiảmtốc độ, tốc độ di chuyểngiảm xuống 70 yard, sát thương cuối +70%.",
               "15": "nướcthuộc tínhtấn công, sau khi trúngkhiếnmục tiêutiến hànhmiễn trừ Thể chất, thất bạithìgắngiảmtốc độ, tốc độ di chuyểngiảm xuống 75 yard, sát thương cuối +75%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Aragami Rasen Zan",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chiêu thức liên tục đột tiến cắt chém kẻ địch; nếu bạo tâm thì sát thương tăng thêm.",
             "特殊效果": {
               "1": "nếuđòn tấn công nàyphát sinhbạo tâm, sát thương cuối tăng thêmtăng 10%.",
@@ -297,11 +297,11 @@
               "9": "nếuđòn tấn công nàyphát sinhbạo tâm, sát thương cuối tăng thêmtăng 90%.",
               "10": "nếuđòn tấn công nàyphát sinhbạo tâm, sát thương cuối tăng thêmtăng 100%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Kunitsu Tsumi no Kegare",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dâng ô uế của Hoàng Tuyền để nó ô nhiễm phe địch, công kích thuộc tính bóng tối, có xác suất gắn trạng thái trúng độc lên kẻ địch.",
             "特殊效果": {
               "1": "sau khi trúngmục tiêucần tiến hànhmiễn trừ Thể chất, thất bạithìrơi vàoTrúng độc, miễn trừDCthêm +1, sát thương cuối +10%.",
@@ -315,11 +315,11 @@
               "9": "sau khi trúngmục tiêucần tiến hànhmiễn trừ Thể chất, thất bạithìrơi vàoTrúng độc, miễn trừDCthêm +9, sát thương cuối +90%.",
               "10": "sau khi trúngmục tiêucần tiến hànhmiễn trừ Thể chất, thất bạithìrơi vàoTrúng độc, miễn trừDCthêm +10, sát thương cuối +100%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Saseki no Mai",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cầm cây Sase múa, khiến giá trị Magatsuhi tăng 50; kỹ năng này mỗi trận chiến chỉ có thể dùng một lần.",
             "特殊效果": {
               "1": "Magatsuhitrịtăng 50, phát độngkhibản thânthêmnhận 10 điểm sinh mệnh tạm thời.",
@@ -333,11 +333,11 @@
               "9": "Magatsuhitrịtăng 50, phát độngkhibản thânthêmnhận 90 điểm sinh mệnh tạm thời.",
               "10": "Magatsuhitrịtăng 50, phát độngkhibản thânthêmnhận 100 điểm sinh mệnh tạm thời."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Oborozuki",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Sau khi sử dụng, tiến vào trạng thái [Oborozuki] trong ba hiệp, AC tăng; khi đòn tấn công của địch sượt qua hoặc không trúng, phát động phản kích thuộc tính ánh sáng. Kỹ năng này không thể cùng tồn tại với [Uruuzuki].",
             "特殊效果": {
               "1": "ba hiệptrong, bản thânACtăng 2 điểm , thành côngné tránhtấn côngkích hoạt ánh sángthuộc tínhphản kíchsát thương cuối +10%.",
@@ -351,11 +351,11 @@
               "9": "ba hiệptrong, bản thânACtăng 18 điểm , thành côngné tránhtấn côngkích hoạt ánh sángthuộc tínhphản kíchsát thương cuối +90%.",
               "10": "ba hiệptrong, bản thânACtăng 20 điểm , thành côngné tránhtấn côngkích hoạt ánh sángthuộc tínhphản kíchsát thương cuối +100%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Đấu khí xuyên thấu",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Kỹ năng hệ tụ lực, đòn tấn công kế tiếp bỏ qua AC, phòng ngự, kháng tính của kẻ địch, đồng thời sát thương tăng.",
             "特殊效果": {
               "1": "đòn tấn công kế tiếpbỏ quakẻ địch AC、phòng ngựvàkháng tính, sát thương cuối +15%.",
@@ -369,13 +369,13 @@
               "9": "đòn tấn công kế tiếpbỏ quakẻ địch AC、phòng ngựvàkháng tính, sát thương cuối +135%.",
               "10": "đòn tấn công kế tiếpbỏ quakẻ địch AC、phòng ngựvàkháng tính, sát thương cuối +150%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Trục Thần",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Sau khi tụ lực ngắn, bắn vô số chùm sáng oanh kích kẻ địch, bỏ qua kháng tính; kẻ địch trúng càng nhiều thì sát thương càng cao.",
             "特殊效果": {
               "1": "bỏ quakháng tính, trúngtrong phạm vimỗithêmmộtđịchlênmục tiêu, đòn tấn công nàysát thương cuối tăng 5%.",
@@ -386,11 +386,11 @@
               "6": "bỏ quakháng tính, trúngtrong phạm vimỗithêmmộtđịchlênmục tiêu, đòn tấn công nàysát thương cuối tăng 30%.",
               "7": "bỏ quakháng tính, trúngtrong phạm vimỗithêmmộtđịchlênmục tiêu, đòn tấn công nàysát thương cuối tăng 35%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Uruuzuki",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Sau khi sử dụng, tiến vào trạng thái [Uruuzuki] trong ba hiệp, AC tăng; khi đòn tấn công của địch sượt qua hoặc không trúng, số lần hành động của bản thân ở hiệp sau +1. Kỹ năng này không thể cùng tồn tại với [Oborozuki].",
             "特殊效果": {
               "1": "ba hiệptrong, bản thânACtăng 3 điểm .",
@@ -401,11 +401,11 @@
               "6": "ba hiệptrong, bản thânACtăng 18 điểm .",
               "7": "ba hiệptrong, bản thânACtăng 21 điểm ."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Oboro Issen",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Một khi trúng thì nhất định bạo tâm, và khi bạo tâm sát thương tăng; nhưng tỷ lệ trúng giảm mạnh.",
             "特殊效果": {
               "1": "đòn tấn công nàykiểm định trúng -5, khi trúngnhất định bạo tâmvàsát thương cuối tăng thêm +20%.",
@@ -416,11 +416,11 @@
               "6": "đòn tấn công nàykiểm định trúng -5, khi trúngnhất định bạo tâmvàsát thương cuối tăng thêm +120%.",
               "7": "đòn tấn công nàykiểm định trúng -5, khi trúngnhất định bạo tâmvàsát thương cuối tăng thêm +140%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Getsuka Hyosou",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng băng sương giáng xuống qua ánh trăng để cắt kẻ địch; công kích thuộc tính băng bỏ qua kháng băng, có xác suất gắn trạng thái đóng băng lên kẻ địch.",
             "特殊效果": {
               "1": "sau khi trúngmục tiêutiến hànhmiễn trừ Thể chấtvớikháng cựĐóng băng, miễn trừDCthêm +2, đòn tấn công nàysát thương cuối +10%.",
@@ -431,13 +431,13 @@
               "6": "sau khi trúngmục tiêutiến hànhmiễn trừ Thể chấtvớikháng cựĐóng băng, miễn trừDCthêm +12, đòn tấn công nàysát thương cuối +60%.",
               "7": "sau khi trúngmục tiêutiến hànhmiễn trừ Thể chấtvớikháng cựĐóng băng, miễn trừDCthêm +14, đòn tấn công nàysát thương cuối +70%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Amayumi Kafuu",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Gảy dây cung, từ trời cao bắn mũi tên xuống xuyên qua kẻ địch, bỏ qua kháng tính; trạng thái xấu trên người kẻ địch càng nhiều thì sát thương càng cao.",
             "特殊效果": {
               "1": "mục tiêutrên ngườimỗitồn tại 1 hiệu quả xấu, đòn tấn công nàysát thương cuối tăng thêmtăng 10%.",
@@ -446,11 +446,11 @@
               "4": "mục tiêutrên ngườimỗitồn tại 1 hiệu quả xấu, đòn tấn công nàysát thương cuối tăng thêmtăng 40%.",
               "5": "mục tiêutrên ngườimỗitồn tại 1 hiệu quả xấu, đòn tấn công nàysát thương cuối tăng thêmtăng 50%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Ame-no-Murakumo",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giải phóng lưỡi sáng trong tay, đưa nó trở về hình dạng Ame-no-Murakumo rồi chém xuống kẻ địch, bỏ qua kháng tính; khi bạo tâm, sát thương tăng mạnh.",
             "特殊效果": {
               "1": "bỏ quatất cảkháng tính, nếuđòn tấn công nàyphát sinhbạo tâm, sát thương cuối tăng thêmtăng 30%.",
@@ -459,11 +459,11 @@
               "4": "bỏ quatất cảkháng tính, nếuđòn tấn công nàyphát sinhbạo tâm, sát thương cuối tăng thêmtăng 120%.",
               "5": "bỏ quatất cảkháng tính, nếuđòn tấn công nàyphát sinhbạo tâm, sát thương cuối tăng thêmtăng 150%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Gengetsu Senkou",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Công kích thuộc tính ánh sáng cùng ảo ảnh chớp đánh kẻ địch; kỹ năng này có thể tự động phát động khi né tránh đòn tấn công của địch.",
             "特殊效果": {
               "1": "làmlàné tránhthành côngsau tự độngphản kíchkhi, kiểm định trúng +2, sát thương cuối +20%.",
@@ -472,11 +472,11 @@
               "4": "làmlàné tránhthành côngsau tự độngphản kíchkhi, kiểm định trúng +8, sát thương cuối +80%.",
               "5": "làmlàné tránhthành côngsau tự độngphản kíchkhi, kiểm định trúng +10, sát thương cuối +100%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Getsufuu Renjin",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chém ra các phong nhận liên tục để công kích kẻ địch; sau khi dùng, kiểm định Nhanh nhẹn (tốc độ) hiệp này +10, sau đó đối kháng kiểm định Nhanh nhẹn (tốc độ) với kẻ địch. Đây là công kích thuộc tính gió, chênh lệch kết quả tung của bản thân càng cao hơn địch thì sát thương kỹ năng càng cao.",
             "特殊效果": {
               "1": "bản thânkết quả kiểm định tốc độmỗicao hơnmục tiêu 1 điểm , đòn tấn công nàysát thương cuối tăng thêmtăng 5%.",
@@ -485,14 +485,14 @@
               "4": "bản thânkết quả kiểm định tốc độmỗicao hơnmục tiêu 1 điểm , đòn tấn công nàysát thương cuối tăng thêmtăng 20%.",
               "5": "bản thânkết quả kiểm định tốc độmỗicao hơnmục tiêu 1 điểm , đòn tấn công nàysát thương cuối tăng thêmtăng 25%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Kyoka Suigetsu",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Nhận trạng thái [Kyoka Suigetsu] trong một hiệp, tăng mạnh AC và trúng đòn; nếu bản thân chịu sát thương thì cưỡng chế xem là đã né. Kỹ năng này mỗi trận chiến chỉ có thể dùng một lần.",
             "特殊效果": {
               "1": "một hiệptrong, bản thânACtăng 5 điểm , mọi đòn tấn côngkiểm định trúng +5, chịubất kỳsát thươngcưỡng chếkết toánlàné tránh thành công.",
@@ -504,8 +504,8 @@
         "觉醒二": [
           {
             "名称": "Can thiệp nguyệt tướng",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Trong đội cứ có một người thì hiệp này nhận thêm một lần hành động, giới hạn 5; kỹ năng này mỗi trận chiến chỉ có thể dùng một lần.",
             "特殊效果": {
               "1": "số người trong độimỗicó 1 ngườithìhiệp nàythêmsố lần hành động +1 (tối đa +5), phát độngsautoàn thểphe tahiệp nàykiểm định trúng +5.",
@@ -516,8 +516,8 @@
         "觉醒三": [
           {
             "名称": "Ame-no-Ohabari",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Dùng sức mạnh Nahobino thay đổi thần cách bản thân để chém ra đòn tối hậu; kỹ năng này bỏ qua mọi kháng tính và phòng ngự, sát thương cuối với kẻ địch [Thần tính] [Ma tính] tăng 1000%.",
             "特殊效果": {
               "1": "đòn tấn công nàybỏ quamục tiêutất cả kháng tínhvàphòng ngự (ACkết toánlàgiá trị thấp nhất), nếumục tiêu có[Thần tính]hoặc[Ma tính]nhãn, thìđòn tấn công nàysát thương cuối +1000%."

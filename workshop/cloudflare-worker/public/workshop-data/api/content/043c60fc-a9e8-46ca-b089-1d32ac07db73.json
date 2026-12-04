@@ -36,12 +36,13 @@
     "worldbookPositionType": "after_character_definition",
     "worldbookDepth": 0,
     "worldbookOrder": 20,
-    "likes": 36,
+    "likes": 72,
     "liked": false,
     "contentText": "",
     "status": "published",
     "createdAt": "2026-03-23 12:54:28",
     "updatedAt": "2026-05-19 16:04:23",
-    "lastLikedAt": ""
+    "lastLikedAt": "2026-11-23 18:52:47",
+    "activityAt": "2026-11-23 18:52:47"
   }
 }

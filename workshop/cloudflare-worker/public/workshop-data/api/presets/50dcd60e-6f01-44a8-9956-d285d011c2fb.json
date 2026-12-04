@@ -17,11 +17,11 @@
     ],
     "likes": 1,
     "liked": false,
-    "downloads": 8,
+    "downloads": 9,
     "status": "published",
     "createdAt": "2026-03-28 17:07:01",
     "updatedAt": "2026-05-18 00:58:27",
-    "lastLikedAt": "",
+    "lastLikedAt": "2026-03-29 07:01:19",
     "presetData": {
       "name": "Robot lỗi",
       "class": "Robot lỗi",
@@ -34,6 +34,8 @@
       "backstory": "Một cơ thể máy móc tự động không ngừng tự cải tạo bản thân. Sau khi bị thương nặng rồi ẩn mình trong bãi phế liệu, nó kết bạn với một robot khác tên Flaw, rồi lại bước vào tòa tháp để tìm kiếm kẻ sáng tạo ra mình là “kiến trúc sư”. Nó chiến đấu bằng công nghệ quả cầu nạp năng lượng, có thể liên tục điều chỉnh và tối ưu chương trình của bản thân ngay trong chiến đấu.",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/50dcd60e-6f01-44a8-9956-d285d011c2fb/file"
+    "downloadUrl": "/api/presets/50dcd60e-6f01-44a8-9956-d285d011c2fb/file",
+    "lastDownloadedAt": "2026-07-29 16:19:47",
+    "activityAt": "2026-08-05 14:49:12"
   }
 }

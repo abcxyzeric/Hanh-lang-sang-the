@@ -20,11 +20,11 @@
     ],
     "likes": 1,
     "liked": false,
-    "downloads": 19,
+    "downloads": 33,
     "status": "published",
     "createdAt": "2026-03-24 17:43:26",
-    "updatedAt": "2026-05-22 09:44:02",
-    "lastLikedAt": "",
+    "updatedAt": "2026-05-29 17:18:41",
+    "lastLikedAt": "2026-05-17 03:50:53",
     "presetData": {
       "name": "",
       "class": "Hề Ác Ma",
@@ -37,6 +37,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/4bca27dc-340a-48ed-a331-af38159eb3fc/file"
+    "downloadUrl": "/api/presets/4bca27dc-340a-48ed-a331-af38159eb3fc/file",
+    "lastDownloadedAt": "2026-08-24 02:09:01",
+    "activityAt": "2026-08-24 02:09:01"
   }
 }

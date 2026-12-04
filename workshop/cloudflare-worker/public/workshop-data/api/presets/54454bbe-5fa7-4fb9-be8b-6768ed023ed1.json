@@ -3,8 +3,8 @@
   "preset": {
     "id": "54454bbe-5fa7-4fb9-be8b-6768ed023ed1",
     "ownerId": "1429093155424309248",
-    "ownerName": "Jing",
-    "author": "Jing",
+    "ownerName": "景",
+    "author": "景",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1429093155424309248/c2ee46fc25af9df7c158c318e0cded34.png?size=128",
     "name": "Nanoha Takamachi",
     "title": "Nanoha Takamachi",
@@ -17,13 +17,13 @@
       "Tấu hài cơ chế",
       "Thiếu nữ ma pháp"
     ],
-    "likes": 4,
+    "likes": 13,
     "liked": false,
-    "downloads": 57,
+    "downloads": 119,
     "status": "published",
     "createdAt": "2026-03-20 16:55:02",
-    "updatedAt": "2026-05-24 06:43:34",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 05:18:12",
+    "lastLikedAt": "2026-11-22 15:17:51",
     "presetData": {
       "name": "Nanoha Takamachi",
       "class": "Ma đạo sư không chiến",
@@ -34,6 +34,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/54454bbe-5fa7-4fb9-be8b-6768ed023ed1/file"
+    "downloadUrl": "/api/presets/54454bbe-5fa7-4fb9-be8b-6768ed023ed1/file",
+    "lastDownloadedAt": "2026-11-27 18:43:41",
+    "activityAt": "2026-11-27 18:43:41"
   }
 }

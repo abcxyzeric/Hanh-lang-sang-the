@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "aba90392-f470-4302-bef3-ae79002bb298",
+    "ownerId": "723863922515378226",
+    "ownerName": "喵喵喵问号",
+    "author": "喵喵喵问号",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/723863922515378226/8932233775e9e79550469d6a61c00322.png?size=128",
+    "name": "Chú Thuật Sư Ngẫu Nhiên kèm Hắc Thiểm",
+    "title": "Chú Thuật Sư Ngẫu Nhiên kèm Hắc Thiểm",
+    "intro": "Đúng như tên gọi",
+    "coverUrl": "/api/presets/aba90392-f470-4302-bef3-ae79002bb298/cover",
+    "className": "Chú thuật sư",
+    "race": "Nhân Loại Chủng",
+    "tags": [],
+    "likes": 2,
+    "liked": false,
+    "downloads": 17,
+    "status": "published",
+    "createdAt": "2026-11-01 09:40:07",
+    "updatedAt": "2026-11-01 09:40:07",
+    "lastLikedAt": "2026-11-12 19:19:35",
+    "lastDownloadedAt": "2026-11-29 10:41:11",
+    "activityAt": "2026-11-29 10:41:11",
+    "presetData": {
+      "name": "",
+      "class": "Chú thuật sư",
+      "customClassName": "Chú thuật sư",
+      "race": "Nhân Loại Chủng",
+      "customRace": null,
+      "customClassStyle": "Nghề nghiệp được tạo nên từ hai đặc điểm lớn: thứ nhất là mỗi ngày làm mới và ngẫu nhiên chọn một thuật thức chỉ định trong Jujutsu Kaisen để chiến đấu kèm nhận được hiệu ứng tăng cường cùng đặc tính; thứ hai là dùng Hắc Thiểm trong Jujutsu Kaisen làm thủ đoạn tấn công thể thuật, và giống như nguyên tác, khi kích hoạt Hắc Thiểm sẽ nhận được cường hóa. Cả thuật thức lẫn thể thuật đều dựa vào chú lực của tôi để thi triển; kỹ năng dung lượng chú lực có thể nâng cấp liên tục, hơn nữa chú lực của tôi là chú lực thuần khiết, đồng thời Thuật thức đảo ngược cùng các kỹ xảo cao cấp khác cũng nằm trong nghề nghiệp của tôi, tương tự như Triển Khai Lãnh Địa có thể thi triển theo thuật thức ngẫu nhiên rút được trong ngày. Trọng tâm nằm ở thuật thức ngẫu nhiên chứ không phải thể thuật, đồng thời sở hữu thêm ba kỹ năng đặc biệt nghề nghiệp tách riêng gồm Chú Lực, Thể Thuật Hắc Thiểm và Thuật Thức Ngẫu Nhiên; Thuật Thức Ngẫu Nhiên có 20 loại bao gồm cả thuật thức của Chú Linh",
+      "backstory": "",
+      "selectedCustomLevel": null
+    },
+    "downloadUrl": "/api/presets/aba90392-f470-4302-bef3-ae79002bb298/file"
+  }
+}

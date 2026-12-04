@@ -9,7 +9,7 @@
     "updatedAt": 1775131236410,
     "data": {
       "name": "Vệ Tịch",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới thành phố vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Luyện Khí Sĩ",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Luyện Khí Sĩ",
       "customClassStyle": "Tôi luyện thân thể bản thân tới cực hạn - lấy thân làm đỉnh, lấy khí làm lửa, lấy máu làm mồi dẫn, rèn thể xác thành một món binh khí vượt khỏi phàm tục. Trong dị giới ma pháp hoành hành này, không có pháp thuật hoa mỹ, không có thần minh chiếu cố, chỉ có một thân thể thuần túy được rèn luyện qua nghìn búa trăm lửa, gần như một pháp bảo.",
       "customClassWeapon": "Thân thể",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Xung Kích Băng Sơn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng sức mạnh cực kỳ bá đạo cưỡng ép đột tiến tới trước mục tiêu, lấy vai va chạm để gây một lần sát thương vật lý cực lớn.",
             "特殊效果": {
               "1": "Đột tiến tới trước mục tiêu và gây sát thương đơn đoạn; sát thương cuối cùng của đòn này +5%.",
@@ -55,11 +55,11 @@
               "14": "Đột tiến tới trước mục tiêu và gây sát thương đơn đoạn; kiểm định trúng đòn có lợi thế, phạm vi bạo kích của đòn này mở rộng thành (19-20), sát thương cuối cùng của đòn này +60%.",
               "15": "Đột tiến tới trước mục tiêu và gây sát thương đơn đoạn; kiểm định trúng đòn có lợi thế, phạm vi bạo kích của đòn này mở rộng thành (18-20), sát thương cuối cùng của đòn này +70%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Khí Lãng Hất Trời",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đột ngột phóng chân khí trong cơ thể ra ngoài, hình thành một vòng khí lãng mạnh mẽ, gây sát thương phạm vi đơn đoạn lên toàn bộ kẻ địch xung quanh.",
             "特殊效果": {
               "1": "Gây sát thương đơn đoạn lên kẻ địch xung quanh; sát thương cuối cùng của đòn này +5%.",
@@ -78,11 +78,11 @@
               "14": "Gây sát thương đơn đoạn lên kẻ địch xung quanh; phạm vi lan rộng hơn, đòn này bỏ qua 15% phòng ngự của mục tiêu, sát thương cuối cùng của đòn này +55%.",
               "15": "Gây sát thương đơn đoạn lên kẻ địch xung quanh; phạm vi lan rộng hai lần, đòn này bỏ qua 20% phòng ngự của mục tiêu, sát thương cuối cùng của đòn này +65%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Khí Huyết Kim Cang",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tự động có hiệu lực khi mở trận. Khí huyết như rồng, tôi luyện thân thể tới cảnh giới kim cang bất hoại.",
             "特殊效果": {
               "1": "Đầu trận tự động nhận [Kim Cang tầng một](kiểm định Sức mạnh +1, toàn bộ công kích có sát thương cuối cùng +5%, kéo dài tới khi chiến đấu kết thúc).",
@@ -101,22 +101,22 @@
               "14": "Đầu trận tự động nhận [Kim Cang tầng mười bốn](kiểm định Sức mạnh +5, toàn bộ công kích có sát thương cuối cùng +40%, đầu mỗi vòng hồi 8% sinh mệnh tối đa, mỗi vòng thanh tẩy 1 hiệu ứng xấu trên bản thân, kéo dài tới khi chiến đấu kết thúc).",
               "15": "Đầu trận tự động nhận [Kim Cang viên mãn](kiểm định Sức mạnh +6, toàn bộ công kích có sát thương cuối cùng +50%, đầu mỗi vòng hồi 10% sinh mệnh tối đa, mỗi vòng thanh tẩy 2 hiệu ứng xấu trên bản thân, kéo dài tới khi chiến đấu kết thúc)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Bá Thể Quyết",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Pháp môn ngạnh công đặc hữu của luyện khí sĩ, nền tảng cho con đường thân thể thành thánh, tự động có hiệu lực khi mở trận.",
             "特殊效果": {
               "1": "Đầu trận tự động nhận [Bá Thể](miễn nhiễm mọi hiệu ứng cưỡng chế dịch chuyển và hất bay, sát thương cuối cùng phải chịu giảm 20%, kéo dài tới khi chiến đấu kết thúc)."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Súc Địa Thành Thốn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Mượn sức bộc phát của thân thể để vượt qua không gian mà đột tiến, tung trọng quyền thẳng vào yếu hại kẻ địch, gây một lần sát thương lớn.",
             "特殊效果": {
               "1": "Đột tiến chớp nhoáng tới mục tiêu và gây sát thương đơn đoạn; sát thương cuối cùng của đòn này +10%.",
@@ -135,11 +135,11 @@
               "14": "Đột tiến chớp nhoáng tới mục tiêu và gây sát thương đơn đoạn; bỏ qua mọi chướng ngại khi đột tiến, đòn này chắc chắn trúng và sát thương cuối cùng của đòn này +75%.",
               "15": "Đột tiến chớp nhoáng tới mục tiêu và gây sát thương đơn đoạn; bỏ qua mọi chướng ngại khi đột tiến, đòn này chắc chắn trúng, chắc chắn bạo kích và sát thương cuối cùng của đòn này +85%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Lĩnh Vực Hỗn Nguyên Vô Cực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Lấy bản thân làm trung tâm phóng thích chân khí hùng hậu, hình thành một lĩnh vực áp chế kẻ địch.",
             "特殊效果": {
               "1": "Triển khai lĩnh vực. Toàn bộ kẻ địch trong lĩnh vực bị -1 vào kiểm định mọi thuộc tính, sát thương cuối cùng phải chịu tăng 5%, kéo dài 3 vòng.",
@@ -158,13 +158,13 @@
               "14": "Triển khai lĩnh vực. Toàn bộ kẻ địch trong lĩnh vực bị -4 vào kiểm định mọi thuộc tính, sát thương cuối cùng phải chịu tăng 40%, kéo dài 7 vòng. Đồng minh trong lĩnh vực nhận +2 vào kiểm định mọi thuộc tính.",
               "15": "Triển khai lĩnh vực. Toàn bộ kẻ địch trong lĩnh vực bị -5 vào kiểm định mọi thuộc tính, sát thương cuối cùng phải chịu tăng 50%, kéo dài 8 vòng. Đồng minh trong lĩnh vực nhận +3 vào kiểm định mọi thuộc tính, và mọi công kích đều chắc chắn trúng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Cương Khí Chấn Địa",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dẫm mạnh xuống đất, rót cương khí vào lòng đất để gây nổ phạm vi lớn, tạo sát thương phạm vi đơn đoạn.",
             "特殊效果": {
               "1": "Gây sát thương đơn đoạn lên kẻ địch trong phạm vi; sát thương cuối cùng của đòn này +10%.",
@@ -178,11 +178,11 @@
               "9": "Gây sát thương đơn đoạn lên kẻ địch trong phạm vi; sát thương cuối cùng của đòn này +50%. Nếu mục tiêu thực hiện miễn trừ Thể chất thất bại, giáp bị tổn hại khiến lực phòng ngự -15%.",
               "10": "Gây sát thương đơn đoạn lên kẻ địch trong phạm vi; sát thương cuối cùng của đòn này +60%. Hoàn toàn bỏ qua phán định lực phòng ngự của phe địch."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Toái Tinh Quyền",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ngưng tụ toàn bộ tinh, khí, thần vào một quyền, đánh ra một cú oanh kích đơn đoạn đủ nghiền nát tinh tú lên mục tiêu đơn lẻ.",
             "特殊效果": {
               "1": "Gây một đòn trọng kích đơn đoạn lên mục tiêu đơn lẻ; sát thương cuối cùng của đòn này +15%.",
@@ -196,11 +196,11 @@
               "9": "Gây một đòn trọng kích đơn đoạn lên mục tiêu đơn lẻ; đòn này chắc chắn bạo kích và bỏ qua 50% giáp của mục tiêu, sát thương cuối cùng của đòn này +90%.",
               "10": "Gây một đòn trọng kích đơn đoạn lên mục tiêu đơn lẻ; đòn này chắc chắn trọng kích và bỏ qua toàn bộ giáp cùng miễn dịch của mục tiêu, sát thương cuối cùng của đòn này +120%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Quy Nguyên Thổ Nạp",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tự động có hiệu lực khi mở trận. Pháp hô hấp sinh sinh bất tức, cường hóa rất mạnh năng lực hồi phục và kháng dị thường của bản thân.",
             "特殊效果": {
               "1": "Đầu trận tự động nhận [Quy Nguyên cấp một](hiệu quả trị liệu nhận được tăng 10%, kiểm định Thể chất +1, kéo dài tới khi chiến đấu kết thúc).",
@@ -214,13 +214,13 @@
               "9": "Đầu trận tự động nhận [Quy Nguyên cấp chín](hiệu quả trị liệu nhận được tăng 50%, kiểm định Thể chất +5, sau mỗi lần chịu sát thương hồi 4% sinh mệnh tối đa, kéo dài tới khi chiến đấu kết thúc).",
               "10": "Đầu trận tự động nhận [Quy Nguyên viên mãn](hiệu quả trị liệu nhận được tăng 100%, kiểm định Thể chất +6, sau mỗi lần chịu sát thương trực tiếp hồi 5% sinh mệnh tối đa và lập tức giải trừ 1 trạng thái khống chế, kéo dài tới khi chiến đấu kết thúc)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Phá Không Đạp",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đạp vỡ hư không, cưỡng ép đột tiến tới phía trên mục tiêu rồi giẫm xuống, gây một đòn tấn công đơn đoạn mang tính hủy diệt.",
             "特殊效果": {
               "1": "Đột tiến tới mục tiêu và gây sát thương đơn đoạn; sát thương cuối cùng của đòn này +20%.",
@@ -231,11 +231,11 @@
               "6": "Đột tiến tới mục tiêu và gây sát thương đơn đoạn; đòn này có đặc tính nghiền nát, bỏ qua bình chướng, sát thương cuối cùng của đòn này +75%.",
               "7": "Đột tiến tới mục tiêu và gây sát thương đơn đoạn; đòn này tuyệt đối trúng, bỏ qua mọi khiên và trạng thái vô địch, sát thương cuối cùng của đòn này +100%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Bát Hoang Câu Diệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thúc ép sức mạnh thân thể tới cực hạn, oanh ra cương khí như dời non lấp biển về bốn phía, gây sát thương đơn đoạn phạm vi cực rộng.",
             "特殊效果": {
               "1": "Gây sát thương đơn đoạn lên kẻ địch trong phạm vi cực lớn; sát thương cuối cùng của đòn này +20%.",
@@ -246,11 +246,11 @@
               "6": "Gây sát thương đơn đoạn lên kẻ địch trong phạm vi cực lớn; tỷ lệ bạo kích của đòn này tăng gấp đôi, sát thương cuối cùng của đòn này +80%.",
               "7": "Gây sát thương đơn đoạn lên kẻ địch trong phạm vi cực lớn; chắc chắn bạo kích, sát thương cuối cùng của đòn này +120%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Long Tượng Bát Nhã",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tự động có hiệu lực khi mở trận, ban cho bản thân sức mạnh long tượng viễn cổ, khiến công kích kèm sức phá hoại tuyệt đối như bẻ cành khô mục.",
             "特殊效果": {
               "1": "Đầu trận tự động nhận [Long Tượng tầng một](kiểm định Sức mạnh +2, toàn bộ công kích đơn đoạn có sát thương cuối cùng +10%, kéo dài tới khi chiến đấu kết thúc).",
@@ -261,13 +261,13 @@
               "6": "Đầu trận tự động nhận [Long Tượng tầng sáu](kiểm định Sức mạnh +7, toàn bộ công kích đơn đoạn bỏ qua 30% giảm miễn sát thương của mục tiêu, sát thương cuối cùng +40%, kéo dài tới khi chiến đấu kết thúc).",
               "7": "Đầu trận tự động nhận [Long Tượng viên mãn](kiểm định Sức mạnh +10, toàn bộ công kích đơn đoạn bỏ qua toàn bộ giảm miễn sát thương và kháng tính của mục tiêu, sát thương cuối cùng +60%, kéo dài tới khi chiến đấu kết thúc)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Nhất Kích Diệt Thiên",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Áo nghĩa không cầu bên ngoài, ngưng tụ sức mạnh thân thể thuần túy vào một điểm, tạo một đòn đơn phát hủy thiên diệt địa.",
             "特殊效果": {
               "1": "Gây sát thương đơn đoạn cực mạnh lên mục tiêu đơn lẻ; sát thương cuối cùng của đòn này +40%.",
@@ -276,11 +276,11 @@
               "4": "Gây sát thương đơn đoạn cực mạnh lên mục tiêu đơn lẻ; sát thương cuối cùng của đòn này +110%. Đồng thời khiến mục tiêu trực tiếp mất 10% sinh mệnh hiện tại.",
               "5": "Gây sát thương đơn đoạn cực mạnh lên mục tiêu đơn lẻ; sát thương cuối cùng của đòn này +150%. Bỏ qua mọi phòng ngự, kháng tính và cơ chế miễn chết; nếu sinh mệnh mục tiêu thấp hơn 20%, trực tiếp kích hoạt chết ngay."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Nhất Kích Trầm Lục",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Áo nghĩa dùng sức vạn quân nện xuống đại địa, khiến mảng lục địa nứt vỡ, gây sát thương hủy diệt đơn đoạn trong phạm vi toàn tầm nhìn.",
             "特殊效果": {
               "1": "Gây một lần sát thương động đất đơn đoạn lên kẻ địch trong phạm vi cực rộng; sát thương cuối cùng của đòn này +30%.",
@@ -289,11 +289,11 @@
               "4": "Gây một lần sát thương động đất đơn đoạn lên kẻ địch trong phạm vi cực rộng; sát thương cuối cùng của đòn này +100%. Chắc chắn ngắt niệm chú của toàn bộ kẻ địch.",
               "5": "Gây một lần sát thương động đất đơn đoạn lên kẻ địch trong phạm vi cực rộng; sát thương cuối cùng của đòn này +130%. Chắc chắn bạo kích và vĩnh viễn phá hủy toàn bộ công trình địa hình không phải cấp thần thoại trong phạm vi."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Vẫn Nhật Phá",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Áo nghĩa đột tiến ngang ngược như thiên thạch rơi mặt trời lặn, phá hủy mọi thứ trên đường đi rồi cuối cùng va vào mục tiêu.",
             "特殊效果": {
               "1": "Khóa định mục tiêu, thực hiện đột tiến không bị cản trở và gây sát thương đơn đoạn; sát thương cuối cùng của đòn này +35%.",
@@ -302,14 +302,14 @@
               "4": "Khóa định mục tiêu, thực hiện đột tiến không bị cản trở và gây sát thương đơn đoạn; trong quá trình đột tiến, miễn nhiễm mọi sát thương và khống chế. Sát thương cuối cùng của đòn này +100%.",
               "5": "Khóa định mục tiêu, thực hiện đột tiến tuyệt đối không bị cản trở và gây sát thương đơn đoạn; trong quá trình đột tiến, đạt trạng thái vô địch cấp khái niệm. Sát thương cuối cùng của đòn này +140%, đồng thời khi đánh trúng mục tiêu sẽ nhận thêm sát thương cuối cùng dựa trên phần trăm sinh mệnh hiện tại."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Chân Võ Giáng Thế",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Thân thể phá vỡ gông xiềng phàm nhân, thành tựu chân võ chi thể. Đây là trạng thái tăng ích tối thượng khiến luyện khí sĩ biến chất.",
             "特殊效果": {
               "1": "Sau khi phóng thích, trong trận chiến này, sinh mệnh tối đa của bạn tăng gấp đôi, mọi kiểm định thuộc tính cưỡng chế xem như 20, sát thương cuối cùng của toàn bộ kỹ năng chủ động tăng thêm 100%; mỗi lần công kích đơn đoạn của bạn đều kích thêm một lần cương khí chấn động lan khắp toàn trường, gây 【sát thương chuẩn】 bằng 20% sát thương mục tiêu chính phải chịu.",
@@ -321,8 +321,8 @@
         "觉醒二": [
           {
             "名称": "Càn Khôn Tịch Diệt",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Thân thể hóa thành cự đỉnh khai thiên, trong nháy mắt hút cạn linh khí giữa trời đất rồi nén tới cực hạn và dẫn nổ, thanh toán toàn màn hình không có góc chết.",
             "特殊效果": {
               "1": "Mỗi trận chiến giới hạn 1 lần. Gây một lần tấn công đơn đoạn hủy diệt lên toàn bộ mục tiêu phe địch trên toàn trường; sát thương cuối cùng của đòn này tăng 300%, chắc chắn trúng, chắc chắn bạo kích, bỏ qua mọi phòng ngự không gian và pha vị. Nếu mục tiêu sống sót sau đòn này, toàn bộ kháng tính và giáp của mục tiêu đó sẽ vĩnh viễn về 0 trong trận chiến này.",
@@ -333,8 +333,8 @@
         "觉醒三": [
           {
             "名称": "Phá Toái Hư Không",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Tuyệt sát đơn mục tiêu mạnh nhất của luyện khí sĩ, dùng pháp tắc vật lý thuần túy tới cực hạn để một quyền đánh vỡ chính không gian và mục tiêu.",
             "特殊效果": {
               "1": "Mỗi trận chiến giới hạn 1 lần. Vung ra một quyền lên mục tiêu đơn lẻ, quyền này có thể nghiền nát cả nhân quả; đòn này gây sát thương đơn đoạn, sát thương cuối cùng tăng 500%. Phán định này bỏ qua né tránh, đỡ đòn, giảm miễn sát thương, thế mạng và hiệu quả che chở của thần minh bên địch. Nếu đòn này không thể giết mục tiêu, bạn lập tức nhận thêm 1 vòng hành động hoàn chỉnh."

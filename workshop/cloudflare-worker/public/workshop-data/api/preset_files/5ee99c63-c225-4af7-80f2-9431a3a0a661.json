@@ -1,0 +1,93 @@
+{
+  "exportedAt": "2026-09-17T07:35:00.000Z",
+  "version": "1.0",
+  "preset": {
+    "id": "fate_breaker_xuan",
+    "name": "Thiên Mệnh Đại Phản Diện",
+    "timestamp": 1789895142263,
+    "createdAt": 1789895142263,
+    "updatedAt": 1789895142263,
+    "data": {
+      "name": "Hiên",
+      "gender": "男性",
+      "age": 22,
+      "race": "天命大反派",
+      "identity": "Kẻ Nghịch Mệnh Vạn Giới / Phản Diện Cấp Thiên Mệnh",
+      "avatar": "",
+      "attributes": {
+        "strength": 12,
+        "dexterity": 14,
+        "constitution": 12,
+        "intelligence": 15,
+        "wisdom": 14,
+        "charisma": 13
+      },
+      "backstory": "Một tồn tại đặc biệt đứng ngoài vận mệnh chư giới, trời sinh mang vị cách phản diện ngang hàng để đối kháng với nhân vật chính của thế giới. Có thể tiến vào các thế giới hư cấu khác nhau, ngẫu nhiên thay thế một phản diện nguyên tác trong đó, kế thừa thân phận, quan hệ xã hội, tài nguyên và năng lực vốn có của kẻ ấy, đồng thời giữ nguyên ý thức và quyền tự chủ hành động của bản thân. Có thể nhìn thấu lộ trình trưởng thành và các cơ duyên lớn của nhân vật chính nguyên tác; thông qua việc nẫng tay trên cơ duyên, đoạt lấy truyền thừa, chiếm đoạt tài nguyên, thay đổi cốt truyện và cướp đoạt khí vận để không ngừng lớn mạnh. Thiên phú, truyền thừa, huyết mạch và cơ duyên định mệnh của nhân vật chính đều có thể trở thành chiến lợi phẩm của mình. Bất kể nhân vật chính nguyên tác có thiên phú và sự ưu ái của vận mệnh đến đâu, đều có thể trở thành con mồi. Lấy Thiên Mệnh Chi Tử của chư giới làm mục tiêu, lấy việc cướp đoạt mệnh cách và cơ duyên của nhân vật chính làm con đường trưởng thành — đó chính là Thiên Mệnh Đại Phản Diện bước đi giữa vô số câu chuyện.",
+      "selectedLevelMode": "custom",
+      "selectedCustomLevel": 1,
+      "selectedSpawnPoint": "Giao điểm Vạn Giới · Ngoài Vận Mệnh",
+      "selectedAmberSpawn": null,
+      "selectedJiuzhouSpawn": null,
+      "selectedDragonSpawn": null,
+      "selectedJiuzhouSect": "",
+      "class": "Kẻ Cướp Đoạt Vạn Giới",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Kẻ Cướp Đoạt Vạn Giới",
+      "customClassStyle": "Thế thân phản diện / Nẫng tay trên cơ duyên / Cướp đoạt khí vận / Sửa đổi vận mệnh",
+      "customClassWeapon": "Bàn Tay Đoạt Mệnh / Quyền Bính Mệnh Cách / Vật Chứa Vạn Giới",
+      "customClassCombatStyle": "Tận dụng chênh lệch thông tin nguyên tác và thân phận phản diện để bố cục, sớm nẫng tay trên cơ duyên của nhân vật chính, đoạt truyền thừa và tài nguyên, dùng nhiều thủ đoạn làm suy yếu khí vận nhân vật chính; khi khí vận tích lũy của bản thân vượt qua mục tiêu, triệt để đánh tan hào quang nhân vật chính và cướp đoạt toàn bộ mệnh cách còn lại.",
+      "skillTree": {
+        "基础": [],
+        "转职": [],
+        "进阶": [],
+        "必杀": [],
+        "奥义": []
+      },
+      "skillTreeForClass": "Kẻ Cướp Đoạt Vạn Giới",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "Lấy nhân vật chính chư giới làm con mồi, nẫng tay trên cơ duyên định mệnh, đoạt truyền thừa thiên mệnh, cuối cùng chiếm hữu tất cả những gì vốn thuộc về nhân vật chính.",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [],
+      "customTraits": [
+        {
+          "name": "Ngưng Luyện Khí Vận",
+          "effect": "Điểm khí vận cướp đoạt được có thể lưu trữ vĩnh viễn hoặc chuyển hóa không hao hụt. Khi lưu trữ sẽ tăng kháng nhân quả, cộng thêm trúng đòn và miễn nhiễm cho bản thân; khi tiêu hao chuyển thành điểm bản nguyên có thể dùng trực tiếp để suy diễn đột phá thuộc tính, đặc chất và bậc kỹ năng hiện có."
+        },
+        {
+          "name": "Chân Thị Chi Nhãn",
+          "effect": "Có thể trực tiếp nhìn thấu kiến trúc bất thường sâu trong linh hồn mục tiêu. Nhìn rõ cấp độ hệ thống, chức năng hệ thống, tốc độ rút bản nguyên trong cơ thể mục tiêu và phán định trực tiếp xem ký chủ có biết hành vi hệ thống đánh cắp bản nguyên hay không."
+        }
+      ],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Kẻ Nghịch Mệnh Vạn Giới",
+        "desc": "Giáng lâm chư giới dưới thân phận phản diện nguyên tác, đại phản diện vạn giới chuyên nẫng tay trên cơ duyên, đoạt truyền thừa thiên mệnh và cướp đoạt khí vận nhân vật chính.",
+        "cardExpanded": false,
+        "tierIndex": 0
+      },
+      "starterShopSelection": [],
+      "selectedWorldview": "amber",
+      "selectedOpening": "amber_custom",
+      "customOpeningText": "Bức màn vận mệnh mở ra trước mắt, ba tọa độ thế giới hoàn toàn khác biệt hiện lên giữa hư không. Mỗi thế giới đều có Thiên Mệnh Chi Tử của riêng mình, cùng những cơ duyên và truyền thừa chưa bị đoạt lấy. Chọn bãi săn, định thân phận, bước vào câu chuyện nguyên tác dưới lốt phản diện. Từ khoảnh khắc này, vận mệnh vốn thuộc về nhân vật chính có lẽ sẽ đón chủ nhân thực sự của nó.",
+      "selectedCombatValueMode": "new",
+      "selectedDifficulty": "normal",
+      "customRace": {
+        "enabled": true,
+        "name": "Thiên Mệnh Đại Phản Diện",
+        "trait1": {
+          "name": "Kẻ Nghịch Mệnh Vạn Giới",
+          "detail": "Đặc quyền sàng lọc chư giới, thế thân phản diện và cướp đoạt mệnh cách nhân vật chính. Mỗi lần kích hoạt đặc chất sẽ tự động tạo ngẫu nhiên ba thế giới hoàn chỉnh khác nhau để ký chủ tự do lựa chọn, thế giới có thể đến từ tiểu thuyết, anime, manga, phim ảnh và các tác phẩm hư cấu khác; mỗi thế giới đều phân tích và hiển thị trước thân phận, lộ trình trưởng thành, cơ duyên chính, truyền thừa ẩn, huyết mạch đặc biệt, vật phẩm then chốt, mốc cốt truyện quan trọng và nguồn khí vận tiềm tàng của nhân vật chính nguyên tác, đảm bảo thông tin cơ duyên đầy đủ không bỏ sót. Sau khi chọn thế giới, ký chủ sẽ ngẫu nhiên thay thế một nhân vật phản diện sẵn có trong thế giới đó và tung 1d100 để quyết định đối tượng thay thế: 1-20 là phản diện quần chúng chỉ xuất hiện một lần hoặc cực ít đất diễn, 21-40 là phản diện theo giai đoạn, 41-60 là phản diện quan trọng xuất hiện nhiều lần, 61-80 là phản diện cốt lõi xuyên suốt một phần tuyến chính, 81-95 là phản diện chính toàn truyện, 96-100 là phản diện cuối cùng hoặc kẻ chủ mưu tối thượng sau màn; sau khi thay thế sẽ kế thừa thân phận, quan hệ xã hội, tài nguyên sẵn có và năng lực vốn có của nhân vật đó, đồng thời giữ nguyên ý thức và quyền tự chủ hành động của ký chủ. Sau khi vào thế giới sẽ nhận ẩn giấu nhân quả tuyệt đối, miễn dịch tiên tri, khóa mục tiêu và ép chỉnh sửa cốt truyện từ ý chí thế giới nguyên tác cùng hệ thống khí vận. Có thể cướp đoạt khí vận bằng cách nẫng tay trên cơ duyên nhân vật chính, đoạt bảo vật truyền thừa, chiếm tài nguyên then chốt, thay đổi cốt truyện lớn, thu phục đồng đội định mệnh của họ hoặc đánh sập tâm cảnh nhân vật chính; trước khi phá vỡ lớp bảo hộ khí vận, không thể trực tiếp giết chết hoàn toàn nhân vật chính. Khi khí vận cướp đoạt tích lũy của ký chủ vượt qua khí vận còn lại của nhân vật chính, có thể phá tan hào quang nhân vật chính và tự do xử lý. Mọi thứ cướp đoạt được đều giữ nguyên nghiêm ngặt phẩm chất gốc, hiệu quả trọn vẹn và tiềm năng trưởng thành, bỏ qua giới hạn quy thuộc nguyên tác, không được tự ý suy yếu, hạ bậc, cắt xén hay thay đổi hiệu quả gốc; khí vận thu được có thể lưu trữ vĩnh viễn hoặc chuyển hóa thành điểm bản nguyên để cường hóa nhục thân, thần hồn, tu vi hoặc nâng cấp bất kỳ kỹ năng và đặc chất nào.",
+          "negative": false
+        },
+        "trait2": {
+          "name": "Vận Mệnh Ưu Ái",
+          "detail": "Đặc chất cường hóa phán định toàn năng. Khi ký chủ thực hiện bất kỳ phán định thuộc tính, kỹ năng, chiến đấu, giao tiếp, cảm nhận, ý chí hay sự kiện đặc biệt nào đều nhận cộng thêm phán định cố định +3; khi liên quan đến phán định may mắn, cơ duyên, tìm kho báu và khí vận sẽ nhận thêm cộng thêm +2.",
+          "negative": false
+        }
+      },
+      "buildReview": null
+    }
+  }
+}

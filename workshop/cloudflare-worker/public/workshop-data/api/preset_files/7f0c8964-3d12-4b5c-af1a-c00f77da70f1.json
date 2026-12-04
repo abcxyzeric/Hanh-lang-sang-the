@@ -9,7 +9,7 @@
     "updatedAt": 1778603203803,
     "data": {
       "name": "Vạn Tân Mạc",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -28,7 +28,7 @@
       "selectedSpawnPoint": "Hạ tầng chợ vách Cảng Hoàn Uyên · Bờ biển ngoại vi",
       "selectedAmberSpawn": null,
       "class": "Kamen Rider Zeztz",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Kamen Rider Zeztz",
       "customClassStyle": "Biến thân thành đặc vụ giấc mơ vô địch Kamen Rider zzz, sử dụng năng lực độc đáo của các viên nang giấc mơ để đánh bại kẻ địch.",
       "customClassWeapon": "Zeztz Driver (không thể thay đổi)",
@@ -37,7 +37,7 @@
         "基础": [
           {
             "名称": "Hệ cơ bắp - Xung kích",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Gắn [hình thái · Xung kích] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], tăng sát thương của đòn tấn công kế tiếp; khi tuyên bố là [tất sát], tăng mạnh sát thương của đòn tấn công lần này.",
             "特殊效果": {
               "1": "[kích phát] khiến đòn tấn công kế tiếp tăng 40% sát thương; [tất sát] khiến sát thương cuối cùng của đòn tấn công lần này tăng thêm 100%.",
@@ -56,11 +56,11 @@
               "14": "[kích phát] khiến đòn tấn công kế tiếp tăng 53% sát thương; [tất sát] khiến sát thương cuối cùng của đòn tấn công lần này tăng thêm 126%.",
               "15": "[kích phát] khiến đòn tấn công kế tiếp tăng 55% sát thương; [tất sát] khiến sát thương cuối cùng của đòn tấn công lần này tăng thêm 130%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Kích phát năng lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Xoay viên nang trước ngực để kích phát sức mạnh. Dựa trên hình thái hiện tại để thi triển hiệu quả [kích phát] tương ứng; lần đầu dùng mỗi hiệp không tiêu hao số lần hành động.",
             "特殊效果": {
               "1": "Khi khởi động [kích phát], khiến sát thương cuối cùng của đòn tấn công kế tiếp tăng thêm 1%, kéo dài 1 hiệp.",
@@ -79,11 +79,11 @@
               "14": "Khi khởi động [kích phát], khiến sát thương cuối cùng của đòn tấn công kế tiếp tăng thêm 14%, kéo dài 1 hiệp.",
               "15": "Khi khởi động [kích phát], khiến sát thương cuối cùng của đòn tấn công kế tiếp tăng thêm 15%, kéo dài 1 hiệp."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Hệ cơ bắp - Cánh bay",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Gắn [hình thái · Cánh bay] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], bản thân nhận trạng thái bay cho tới khi đổi hình thái.",
             "特殊效果": {
               "1": "Nhận trạng thái bay; trong thời gian lơ lửng, kiểm định trúng đòn +1.",
@@ -102,11 +102,11 @@
               "14": "Nhận trạng thái bay; trong thời gian lơ lửng, kiểm định trúng đòn +7, AC+7.",
               "15": "Nhận trạng thái bay; trong thời gian lơ lửng, kiểm định trúng đòn +8, AC+8."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Hệ linh tê - Hồi phục",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Gắn [hình thái · Hồi phục] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], hồi máu cho bản thân hoặc đồng đội; khi tuyên bố là [tất sát], khiến đòn tấn công lần này gây thêm 200% sát thương lên kẻ địch bị [độc].",
             "特殊效果": {
               "1": "[kích phát] hồi cho mục tiêu 10% HP tối đa; [tất sát] khi tấn công mục tiêu bị [độc], sát thương cuối cùng +200%.",
@@ -125,11 +125,11 @@
               "14": "[kích phát] hồi cho mục tiêu 23% HP tối đa; [tất sát] khi tấn công mục tiêu bị [độc], sát thương cuối cùng +200%, bỏ qua 13 điểm kháng tính.",
               "15": "[kích phát] hồi cho mục tiêu 25% HP tối đa; [tất sát] khi tấn công mục tiêu bị [độc], sát thương cuối cùng +200%, bỏ qua 15 điểm kháng tính."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Tất sát thể thuật",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Thi triển thể thuật tấn công kẻ địch, kèm hiệu quả [tất sát] của hình thái hiện tại.",
             "特殊效果": {
               "1": "Kèm hiệu quả [tất sát] của viên nang đang nạp; kiểm định trúng đòn của lần tấn công này +1.",
@@ -148,22 +148,22 @@
               "14": "Kèm hiệu quả [tất sát] của viên nang đang nạp; kiểm định trúng đòn của lần tấn công này +14.",
               "15": "Kèm hiệu quả [tất sát] của viên nang đang nạp; kiểm định trúng đòn của lần tấn công này +15."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Zeztz Drive",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Gắn [Zeztz Drive - hệ xx] lên thanh trạng thái, duy trì tới khi đổi hình thái; nhận các cộng thêm năng lực khác nhau dựa trên hệ viên nang giấc mơ đã nạp.",
             "特殊效果": {
               "1": "Hệ cơ bắp: kiểm định Sức mạnh, Nhanh nhẹn, Thể chất +2. Hệ công nghệ: kiểm định Trí lực, Nhanh nhẹn +3. Hệ linh tê: kiểm định Thể chất, Cảm nhận +3. Hệ pháp tắc: kiểm định Trí lực, Cảm nhận +3. Cộng thêm duy trì tới khi đổi hình thái."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Hệ công nghệ - Hình chiếu",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "召唤物名称": "Hình chiếu bản thân",
             "描述": "Gắn [hình thái · Hình chiếu] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], triệu hồi một hình chiếu hỗ trợ; khi tuyên bố là [tất sát], số lần tấn công của đòn này +1.",
             "特殊效果": {
@@ -183,11 +183,11 @@
               "14": "[kích phát] triệu hồi hình chiếu tồn tại 3 hiệp; [tất sát] sau chuỗi liên kích, nhát thứ hai gây sát thương cuối cùng +49%.",
               "15": "[kích phát] triệu hồi hình chiếu tồn tại 3 hiệp; [tất sát] sau chuỗi liên kích, nhát thứ hai gây sát thương cuối cùng +55%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Hệ linh tê - Bình chướng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Gắn [hình thái · Bình chướng] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], cung cấp cho bản thân một bình chướng sinh mệnh tạm thời cường độ cao.",
             "特殊效果": {
               "1": "Khi [kích phát], nhận sinh mệnh tạm thời tương đương 10% HP tối đa.",
@@ -206,11 +206,11 @@
               "14": "Khi [kích phát], nhận sinh mệnh tạm thời tương đương 23% HP tối đa.",
               "15": "Khi [kích phát], nhận sinh mệnh tạm thời tương đương 25% HP tối đa."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Tất sát cực hạn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhấn nút Driver liên tục ba lần để kích phát toàn bộ sức mạnh viên nang, chuẩn bị Rider Kick, kèm hiệu quả [tất sát] của hình thái hiện tại.",
             "特殊效果": {
               "1": "Phát động Rider Kick; nếu kèm hiệu quả tất sát, kết quả điều chỉnh cường độ hiệu quả / sát thương cuối cùng của hiệu quả đó tăng 5%.",
@@ -229,13 +229,13 @@
               "14": "Phát động Rider Kick; nếu kèm hiệu quả tất sát, kết quả điều chỉnh cường độ hiệu quả / sát thương cuối cùng của hiệu quả đó tăng 70%.",
               "15": "Phát động Rider Kick; nếu kèm hiệu quả tất sát, kết quả điều chỉnh cường độ hiệu quả / sát thương cuối cùng của hiệu quả đó tăng 80%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Hệ pháp tắc - Kỳ ảo",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Gắn [hình thái · Kỳ ảo] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], bản thân có thể thu nhỏ hoặc phóng lớn cơ thể gấp hàng chục lần.",
             "特殊效果": {
               "1": "Khi [kích phát], phóng lớn có thể khiến xúc xắc miền sát thương cận chiến +1; thu nhỏ khiến kiểm định Ẩn nấp +2, kéo dài 1 hiệp.",
@@ -249,11 +249,11 @@
               "9": "Khi [kích phát], phóng lớn có thể khiến xúc xắc miền sát thương cận chiến +3; thu nhỏ khiến kiểm định Ẩn nấp +8, kéo dài 5 hiệp.",
               "10": "Khi [kích phát], phóng lớn có thể khiến xúc xắc miền sát thương cận chiến +4; thu nhỏ khiến kiểm định Ẩn nấp +10, kéo dài 5 hiệp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Hệ pháp tắc - Trọng lực",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Gắn [hình thái · Trọng lực] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], áp đặt trạng thái [mất trọng lực] lên một kẻ địch trong 30 yard khiến AC của nó giảm; khi tuyên bố là [tất sát], đòn tấn công lần này chắc chắn nhận lợi thế trúng đòn và chịu điều chỉnh bổ sung.",
             "特殊效果": {
               "1": "[kích phát] gắn trạng thái [mất trọng lực] 1 hiệp khiến mục tiêu AC-2; [tất sát] khiến lần tấn công toàn lực này kiểm định trúng đòn +1, sát thương cuối cùng +10%.",
@@ -267,11 +267,11 @@
               "9": "[kích phát] gắn trạng thái [mất trọng lực] 3 hiệp khiến mục tiêu AC-2; [tất sát] khiến lần tấn công toàn lực này kiểm định trúng đòn +4, sát thương cuối cùng +26%.",
               "10": "[kích phát] gắn trạng thái [mất trọng lực] 4 hiệp khiến mục tiêu AC-2; [tất sát] khiến lần tấn công toàn lực này kiểm định trúng đòn +4, sát thương cuối cùng +30%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Tất sát vũ khí - Chém nuốt mộng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi Tuyệt Trảo Nuốt Mộng để thực hiện một nhát chém hủy diệt lên kẻ địch trong phạm vi 15 yard phía trước, đồng thời áp dụng hiệu quả [tất sát] khác nhau dựa trên hình thái hiện tại.",
             "特殊效果": {
               "1": "Sau khi nhát chém phát động, mọi hiệu quả [tất sát] hiện đang kèm theo đều được phóng đại phạm vi ảnh hưởng hoặc miền sát thương thêm 5%; nếu không kèm hiệu quả [tất sát] thì gắn dấu bị thương 1 hiệp.",
@@ -285,13 +285,13 @@
               "9": "Sau khi nhát chém phát động, mọi hiệu quả [tất sát] hiện đang kèm theo đều được phóng đại phạm vi ảnh hưởng hoặc miền sát thương thêm 45%; nếu không kèm hiệu quả [tất sát] thì gắn dấu bị thương 5 hiệp.",
               "10": "Sau khi nhát chém phát động, mọi hiệu quả [tất sát] hiện đang kèm theo đều được phóng đại phạm vi ảnh hưởng hoặc miền sát thương thêm 50%; nếu không kèm hiệu quả [tất sát] thì gắn dấu bị thương 5 hiệp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Hệ đặc biệt - Bộ khuếch đại",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Gắn [hình thái · Bộ khuếch đại] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], nhận trạng thái [khuếch đại] cường hóa mọi kiểm định trong ba hiệp.",
             "特殊效果": {
               "1": "[kích phát] nhận trạng thái [khuếch đại] 3 hiệp, mọi kiểm định thuộc tính +2.",
@@ -302,11 +302,11 @@
               "6": "[kích phát] nhận trạng thái [khuếch đại] 3 hiệp, mọi kiểm định thuộc tính +4, kiểm định miễn trừ +3.",
               "7": "[kích phát] nhận trạng thái [khuếch đại] 3 hiệp, mọi kiểm định thuộc tính +5, kiểm định miễn trừ +4."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Hệ đặc biệt - Plasma chớp điện",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Gắn [hình thái · Plasma] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], tăng một tầng [tăng tốc]; khi tuyên bố là [tất sát], đòn tấn công lần này là sát thương thuộc tính sét và tăng sát thương dựa trên số tầng cộng dồn.",
             "特殊效果": {
               "1": "Trong hình thái này, kiểm định Nhanh nhẹn +5, kiểm định Sức mạnh +3; [kích phát] nhận 1 tầng [tăng tốc] (AC+1, kiểm định Nhanh nhẹn +1, tối đa 3 tầng); [tất sát] mỗi tầng [tăng tốc] khiến sát thương cuối cùng của đòn tấn công tăng thêm 10%.",
@@ -317,11 +317,11 @@
               "6": "Trong hình thái này, kiểm định Nhanh nhẹn +5, kiểm định Sức mạnh +3; [kích phát] nhận 1 tầng [tăng tốc] (AC+1, kiểm định Nhanh nhẹn +1, tối đa 3 tầng); [tất sát] mỗi tầng [tăng tốc] khiến sát thương cuối cùng của đòn tấn công tăng thêm 35%.",
               "7": "Trong hình thái này, kiểm định Nhanh nhẹn +5, kiểm định Sức mạnh +3; [kích phát] nhận 1 tầng [tăng tốc] (AC+1, kiểm định Nhanh nhẹn +1, tối đa 3 tầng); [tất sát] mỗi tầng [tăng tốc] khiến sát thương cuối cùng của đòn tấn công tăng thêm 40%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Tất sát vũ khí - Chớp điện lóe tức thì",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi cung plasma bắn tĩnh điện vào mục tiêu trong phạm vi 50 yard để hạn chế thi pháp, sau đó tụ lực bắn mũi tên sét xuyên thấu kết liễu mục tiêu.",
             "特殊效果": {
               "1": "Đòn đầu trúng sẽ kèm [câm lặng] 1 hiệp khiến mục tiêu không thể thi pháp, đồng thời mũi tên sét sau đó gây sát thương cuối cùng +10%.",
@@ -332,13 +332,13 @@
               "6": "Đòn đầu trúng sẽ kèm [câm lặng] 3 hiệp khiến mục tiêu không thể thi pháp, đồng thời mũi tên sét sau đó gây sát thương cuối cùng +35%.",
               "7": "Đòn đầu trúng sẽ kèm [câm lặng] 3 hiệp khiến mục tiêu không thể thi pháp, đồng thời mũi tên sét sau đó gây sát thương cuối cùng +50%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Tất sát vũ khí - Tam Yểm Tuyệt Bạo",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi pháo tuyệt diệt ba tầng, nạp ba viên nang rồi phóng hỏa lực tối thượng quét ngang khu vực chữ nhật 90 yard phía trước; có thể đồng thời dung hợp và kích hoạt hiệu quả [tất sát] độc lập của ba viên nang đã nạp.",
             "特殊效果": {
               "1": "Đòn tấn công này có thể gánh liên kết ba viên nang; trong thời gian phóng thích, bản thân kiểm định Thể chất +2, đồng thời khiến mục tiêu trong khu vực trung tâm chịu sát thương cuối cùng tăng thêm 20%.",
@@ -347,11 +347,11 @@
               "4": "Đòn tấn công này có thể gánh liên kết ba viên nang; trong thời gian phóng thích, bản thân kiểm định Thể chất +5, đồng thời khiến mục tiêu trong khu vực trung tâm chịu sát thương cuối cùng tăng thêm 50%.",
               "5": "Đòn tấn công này có thể gánh liên kết ba viên nang; trong thời gian phóng thích, bản thân mọi kiểm định miễn trừ có lợi thế, đồng thời khiến mục tiêu trong khu vực trung tâm chịu sát thương cuối cùng tăng thêm 70%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Hệ đặc biệt - Tai ách",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Gắn [hình thái · Tai ách] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], tùy ý mượn hiệu quả viên nang khác ngoài hệ đặc biệt; khi tuyên bố là [tất sát], xé rách phòng ngự để tung một đòn chí mạng.",
             "特殊效果": {
               "1": "Trong hình thái này, sát thương cuối cùng +50%, sát thương nhận vào giảm 30%; khi [tất sát], kiểm định trúng đòn của lần tấn công này +4, ngưỡng bạo kích giảm thêm 1, sát thương cuối cùng khi bạo kích tăng thêm 40%.",
@@ -360,11 +360,11 @@
               "4": "Trong hình thái này, sát thương cuối cùng +57%, sát thương nhận vào giảm 37%; khi [tất sát], kiểm định trúng đòn của lần tấn công này +4, ngưỡng bạo kích giảm thêm 2, sát thương cuối cùng khi bạo kích tăng thêm 55%.",
               "5": "Trong hình thái này, sát thương cuối cùng +60%, sát thương nhận vào giảm 40%; khi [tất sát], kiểm định trúng đòn của lần tấn công này +4, ngưỡng bạo kích giảm thêm 2, sát thương cuối cùng khi bạo kích tăng thêm 60%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Tất sát phá giới hạn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhấn nút Driver liên tục bốn lần để ép sức mạnh viên nang tới cảnh giới vượt giới hạn, thực hiện Rider Kick cuối cùng và áp dụng gấp đôi hiệu quả của viên nang tương ứng.",
             "特殊效果": {
               "1": "Kích nổ Rider Kick quá tải; mọi phán định điều kiện, thời lượng hoặc hệ số khuếch đại trị số sát thương phái sinh từ bất kỳ viên nang nào kèm theo đều nhân lên 2 lần; sát thương cuối cùng cơ sở tăng thêm 20%.",
@@ -373,14 +373,14 @@
               "4": "Kích nổ Rider Kick quá tải; mọi phán định điều kiện, thời lượng hoặc hệ số khuếch đại trị số sát thương phái sinh từ bất kỳ viên nang nào kèm theo đều nhân lên 2 lần; sát thương cuối cùng cơ sở tăng thêm 50%.",
               "5": "Kích nổ Rider Kick quá tải; mọi phán định điều kiện, thời lượng hoặc hệ số khuếch đại trị số sát thương phái sinh từ bất kỳ viên nang nào kèm theo đều nhân lên 2 lần; sát thương cuối cùng cơ sở tăng thêm 60%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Hệ đặc biệt - Trật tự",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh một",
+            "类型": "特殊",
+            "阶位": "觉醒一",
             "描述": "Gắn [hình thái · Trật tự] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], tự động xóa đòn tấn công tầm xa kế tiếp phải chịu; khi tuyên bố là [tất sát], đòn tấn công gắn trạng thái [đã phân tích] lên kẻ địch.",
             "特殊效果": {
               "1": "Trong thời gian duy trì, sát thương cuối cùng +30%, kiểm định trúng đòn +2, kiểm định Trí lực / Cảm nhận +5; [kích phát] tự động chống đỡ đòn tấn công tầm xa kế tiếp; [tất sát] gắn trạng thái [đã phân tích] 1 hiệp (AC-3, ngẫu nhiên mất một kháng tính).",
@@ -392,8 +392,8 @@
         "觉醒二": [
           {
             "名称": "Hệ đặc biệt - Siêu Mộng",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "Gắn [hình thái · Siêu Mộng] lên thanh trạng thái, duy trì tới khi đổi hình thái; kích hoạt tính toán: khi gặp tuyên bố hành động là [kích phát], kéo bản thân và kẻ địch vào không gian giấc mơ sâu. Khi ở trong không gian giấc mơ, mỗi lần kiểm định thất bại hoặc sinh mệnh về 0 đều có thể sửa thế giới tuyến; khi tuyên bố là [tất sát], tuyên cáo một đòn nhân quả tuyệt đối xóa bỏ hiện thực.",
             "特殊效果": {
               "1": "Toàn thuộc tính kiểm định +5, AC+5, sát thương cuối cùng +100%, sát thương cuối cùng phải chịu -50%; [kích phát] triển khai môi trường [lãnh vực giấc mơ], mỗi lần kiểm định thất bại hoặc sinh mệnh về 0 đều có thể sửa thế giới tuyến, xem như thành công và hồi sinh mệnh tới 80%; hiệu quả này có hiệu lực ba lần mỗi trận chiến. [tất sát] Đòn tấn công lần này bỏ qua miễn trừ và mọi kháng tính của mục tiêu, chắc chắn trúng và tự động chuyển thành trọng kích.",
@@ -404,8 +404,8 @@
         "觉醒三": [
           {
             "名称": "Hệ đặc biệt - Sáng Thế",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "Viên nang giấc mơ đặc biệt sinh ra trong thế giới này. Gắn [hình thái · Sáng Thế] lên thanh trạng thái, duy trì tới khi đổi hình thái; nhận hiệu quả khác nhau dựa trên quân cờ chủng tộc đã có. Nếu số quân cờ chủng tộc đạt 15, mở khóa [kích phát]; khi tuyên bố hành động là [kích phát], nhận trạng thái [thần cách] (đòn tấn công lên kẻ địch được xem là thuộc tính khắc chế kẻ địch, vô điều kiện xem là bạo kích và sát thương bạo kích tăng 200%), kéo dài ba hiệp.",
             "特殊效果": {
               "1": "Mỗi khi có một quân cờ chủng tộc, toàn thuộc tính kiểm định +1, sát thương phải chịu -5%, sát thương gây ra +10%. Khi số lượng đạt 5 quân, tự động miễn trừ hiệu ứng xấu; khi đạt 10 quân, tấn công lên đơn vị phi thần tính sẽ trực tiếp thực hiện phán định chém chết (DC miễn trừ lấy thuộc tính cao nhất, thất bại thì chết ngay); khi đạt 15 quân, [kích phát] nhận trạng thái [thần cách] (đòn tấn công lên kẻ địch được xem là thuộc tính khắc chế kẻ địch, vô điều kiện xem là bạo kích và sát thương bạo kích tăng 200%), kéo dài ba hiệp."

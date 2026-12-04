@@ -9,7 +9,7 @@
     "updatedAt": 1777173465021,
     "data": {
       "name": "Mộc Hâm",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "Kẻ bại trận vô danh",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": 1,
       "selectedSpawnPoint": "Tầng dưới chợ vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Pháp sư Tinh Tú",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Pháp sư Tinh Tú",
       "customClassStyle": "Thông qua việc kích phát tinh văn trên hai tay, sử dụng nhiều loại ma pháp, bao gồm nhưng không giới hạn ở sát thương đơn mục tiêu, sát thương quần thể, kỹ năng hỗ trợ, kỹ năng hồi phục và kỹ năng khống chế. Sở hữu cơ chế [dấu sao] độc đáo với kẻ địch và cơ chế [ánh sao] với đồng minh; hai cơ chế phối hợp với nhau để hình thành liên kết.",
       "customClassWeapon": "Tinh văn",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Hành lang tinh tú",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Lấy bản thân làm trung tâm, mở ra một hành lang sao trời rực rỡ. Trong lĩnh vực này, chiến hữu sẽ được ánh sao dẫn đường và che chở.",
             "特殊效果": {
               "1": "Sau khi chủ động thi triển, bản thân và mọi đồng minh trong phạm vi 30 yard nhận lợi thế kiểm định tấn công, sát thương cuối cùng gây ra +10%, sát thương cuối cùng phải chịu giảm 10%, kéo dài 2 hiệp.",
@@ -55,11 +55,11 @@
               "14": "Sau khi chủ động thi triển, bản thân và mọi đồng minh trong phạm vi 30 yard nhận lợi thế kiểm định tấn công, sát thương cuối cùng gây ra +35%, sát thương cuối cùng phải chịu giảm 25%, kéo dài 5 hiệp.",
               "15": "Sau khi chủ động thi triển, bản thân và mọi đồng minh trong phạm vi 40 yard nhận lợi thế kiểm định tấn công và di chuyển không kích hoạt tấn công mượn cơ hội, sát thương cuối cùng gây ra +35%, sát thương cuối cùng phải chịu giảm 30%, kéo dài 5 hiệp."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Chùm sao băng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Khóa mọi mục tiêu địch trong khu vực phía trước rồi bắn dày đặc các chùm sáng sao băng, bắt giữ không góc chết và đánh dấu kẻ địch.",
             "特殊效果": {
               "1": "Khóa mọi kẻ địch trong phạm vi 30 yard rồi bắn chùm sao băng; kiểm định tấn công nhận lợi thế. Sau khi trúng đòn, kèm 1 tầng [dấu sao] kéo dài 3 hiệp; trong thời gian này AC của mục tiêu -1.",
@@ -78,11 +78,11 @@
               "14": "Khóa mọi kẻ địch trong phạm vi 50 yard rồi bắn chùm sao băng; kiểm định tấn công nhận lợi thế. Sau khi trúng đòn, sát thương cuối cùng một lần +35%, kèm 2 tầng [dấu sao] kéo dài 6 hiệp; trong thời gian này AC của mục tiêu -4.",
               "15": "Quét bắn mọi quân địch trong phạm vi 50 yard, bỏ qua địa hình che chắn và cưỡng chế trúng đòn. Sát thương cuối cùng một lần +40%, kèm 2 tầng [dấu sao] kéo dài 6 hiệp; trong thời gian này AC của mục tiêu -5."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Dòng sao chổi",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dẫn dắt quỹ tích sao chổi đơn phát cháy dữ dội xuyên thủng mục tiêu đơn lẻ, đốt cháy vi hạt sao trên người mục tiêu để phản hồi lại bản thân.",
             "特殊效果": {
               "1": "Khi đánh trúng mục tiêu, nếu mục tiêu mang [dấu sao], tiêu hao 1 tầng [dấu sao] trên người mục tiêu để sát thương cuối cùng của lần này +10%; đồng thời bản thân nhận 1 tầng [ánh sao] kéo dài 3 hiệp, trong thời gian này sát thương cuối cùng của toàn bộ kỹ năng cộng thêm +2%.",
@@ -101,22 +101,22 @@
               "14": "Khi trúng đòn, tối đa có thể tiêu hao 2 tầng [dấu sao] trên người mục tiêu. Mỗi lần tiêu hao 1 tầng khiến sát thương cuối cùng của lần này +30%, đồng thời trao cho bản thân số tầng [ánh sao] tương ứng kéo dài 6 hiệp; mỗi tầng khiến sát thương cuối cùng của toàn bộ kỹ năng cộng thêm +6%.",
               "15": "Khi trúng đòn, tối đa có thể tiêu hao 3 tầng [dấu sao] trên người mục tiêu. Mỗi lần tiêu hao 1 tầng khiến sát thương cuối cùng của lần này +30%, đồng thời trao cho bản thân số tầng [ánh sao] tương ứng kéo dài 6 hiệp; mỗi tầng khiến sát thương cuối cùng của toàn bộ kỹ năng cộng thêm +7%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Vận hành tinh lý",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Xác lập pháp tắc vận hành cốt lõi để Pháp sư Tinh Tú thấu suốt chân lý vũ trụ, dùng tinh văn tạo cộng hưởng sâu sắc giữa sự suy sụp của kẻ địch và sự thăng hoa của bản thân.",
             "特殊效果": {
               "1": "Khung hiệu lực bị động: giới hạn cộng dồn [dấu sao] trên cùng một mục tiêu đổi thành 5 tầng. Khi mục tiêu đang có [dấu sao], kết quả kiểm định miễn trừ Thể chất và Nhanh nhẹn của mục tiêu khi kết toán sẽ giảm một giá trị tương đương tổng số tầng [dấu sao]; giới hạn cộng dồn [ánh sao] trên bản thân đổi thành 5 tầng. Mỗi khi có 1 tầng [ánh sao], mọi kiểm định Trí lực và kiểm định trúng đòn pháp thuật của bản thân +1. Thời gian tự nhiên tiêu tán cơ bản của [dấu sao] và [ánh sao] đều là 3 hiệp; mỗi lần nhận thành công trạng thái đó, thời lượng của mọi tầng hiện có sẽ được đặt lại về đầy."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Lụa bụi sao",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Cưỡng chế dẫn động cộng hưởng tinh lý, dệt một lớp lụa sao chuyển động trên bề mặt cơ thể, lập tức lấp đầy sức mạnh và miễn dịch đòn chí mạng.",
             "特殊效果": {
               "1": "Sau khi chủ động thi triển, bản thân lập tức nhận đầy tầng [ánh sao] (5 tầng), đồng thời trên bề mặt cơ thể sinh ra trạng thái [lụa bụi sao]: vô hiệu hóa sát thương và khống chế từ 1 đòn công kích địch ý kế tiếp nhằm vào bản thân; trong 1 hiệp tiếp theo, số xúc xắc sát thương của mọi kỹ năng chủ động +1.",
@@ -135,11 +135,11 @@
               "14": "Sau khi chủ động thi triển, nhận đầy tầng [ánh sao]. Trạng thái [lụa bụi sao] có thể vô hiệu hóa 3 đòn công kích địch ý kế tiếp nhằm vào bản thân; trong 5 hiệp tiếp theo, số xúc xắc sát thương của kỹ năng chủ động +4, đồng thời kiểm định tấn công cộng thêm +4.",
               "15": "Sức mạnh Ngân Hà giáng xuống trong khoảnh khắc, giúp bản thân nhận đầy tầng [ánh sao]. Trạng thái [lụa bụi sao] có thể hoàn toàn vô hiệu hóa 3 lần sát thương và khống chế từ bất kỳ nguồn nào kế tiếp; trong 5 hiệp, số xúc xắc sát thương của mọi kỹ năng chủ động +5, kiểm định tấn công nhận lợi thế và +4."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Song tinh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tiêu hao ánh sao để thiết lập liên kết cấp hằng tinh với chiến hữu. Hai quang cầu rực rỡ sẽ xoay quanh đồng minh như cặp sao đôi, cung cấp cường hóa và phản kích.",
             "特殊效果": {
               "1": "Chủ động tiêu hao 2 tầng [ánh sao] và chọn 1 đồng minh trong phạm vi 30 yard, khiến người đó được [song tinh] xoay quanh trong 3 hiệp. Trong thời gian này, sát thương cuối cùng do mục tiêu gây ra tăng 10%; khi mục tiêu chịu tấn công cận chiến, [song tinh] sẽ kích nổ, tiêu hao trạng thái này và gây cho kẻ tấn công một lần phản kích sao trời, kèm 1 tầng [dấu sao].",
@@ -158,13 +158,13 @@
               "14": "Tiêu hao 2 tầng [ánh sao] để chọn đồng minh và kèm [song tinh] trong 6 hiệp. Trong thời gian này, sát thương cuối cùng mục tiêu gây ra tăng 32%; khi bị đánh và kích nổ phản kích, đẩy kẻ địch trong phạm vi ra 10 yard, kèm 3 tầng [dấu sao] và bất lợi Sức mạnh trong 1 hiệp, đồng thời gây giảm tốc nặng trong 1 hiệp.",
               "15": "Tiêu hao 2 tầng [ánh sao] để chọn đồng minh và thiết lập [song tinh] chí cao kéo dài 6 hiệp. Trong thời gian này, sát thương cuối cùng của đồng minh tăng 35% và tự kèm kháng pháp thuật; khi bị bất kỳ đòn tấn công nào kích nổ, triệu hồi vụ nổ tân tinh đẩy quân địch trong phạm vi 20 yard ra 15 yard và hất bay, cắt ngang hành động của chúng, cưỡng chế treo đầy 3 tầng [dấu sao] và khiến chúng rơi vào [choáng] 1 hiệp."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Sao ước nguyện",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Dẫn dắt ánh sao diện rộng rơi xuống, triệu hồi trên chiến trường một thiết bị sao ước nguyện khổng lồ lơ lửng, mở ra trận bảo hộ sinh mệnh phủ khắp sân.",
             "召唤物名称": "Lõi sao ước nguyện",
             "特殊效果": {
@@ -179,11 +179,11 @@
               "9": "Tiêu hao 2 tầng [ánh sao] để triệu hồi [lõi sao ước nguyện], mở trận bán kính 40 yard kéo dài 5 hiệp. Đồng minh trong khu vực nhận giảm 40% sát thương cuối cùng phải chịu, miễn dịch sát thương môi trường; mỗi đầu hiệp nhận sinh mệnh tạm thời bằng 15% sinh mệnh tối đa của mình.",
               "10": "Tiêu hao 2 tầng [ánh sao] để triệu hồi [lõi sao ước nguyện] không thể phá hủy, mở trận địa sinh mệnh tuyệt đối bao phủ bán kính 50 yard kéo dài 5 hiệp. Đồng minh trong trận cưỡng chế giảm một nửa sát thương cuối cùng phải chịu (giảm 50%), kiểm định kháng trạng thái có lợi thế tuyệt đối; mỗi đầu hiệp nhận lượng lớn sinh mệnh tạm thời bằng 20% sinh mệnh tối đa của mình."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Tán xạ tinh hoa",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tinh văn trên hai tay cộng hưởng, tán xạ về phía trước một mảng tinh hoa rực rỡ truy đuổi mục tiêu, xé rách trận tuyến địch từ cả hai tầng vật lý và ma lực.",
             "特殊效果": {
               "1": "Phóng ra một mảng tán xạ tinh hoa chắc chắn trúng quân địch trong tầm nhìn. Mỗi khi đánh trúng 1 mục tiêu, bản thân hồi 2 tầng [ánh sao]. Nếu mục tiêu bị đánh mang [dấu sao], đòn này bỏ qua 10% kháng pháp thuật của mục tiêu và sát thương cuối cùng tăng +10%.",
@@ -197,11 +197,11 @@
               "9": "Chắc chắn trúng. Mỗi khi đánh trúng 1 mục tiêu, hồi 2 tầng [ánh sao]. Nếu mục tiêu bị đánh mang [dấu sao], đòn này bỏ qua 50% kháng pháp thuật của mục tiêu và sát thương cuối cùng tăng +22%.",
               "10": "Quét bắn cấp tai họa chắc chắn trúng mục tiêu diện rộng. Mỗi khi đánh trúng 1 mục tiêu, hồi 2 tầng [ánh sao]. Nếu mục tiêu mang bất kỳ [dấu sao] nào, đòn này cưỡng chế xuyên qua 50% kháng pháp thuật của mục tiêu và khiến sát thương cuối cùng tăng dữ dội +30%; nếu số tầng [dấu sao] của mục tiêu từ 3 trở lên, cưỡng chế kèm thêm [cấm bước] 1 hiệp để ngăn dịch chuyển."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Mạch xung quỹ sao",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dẫn dắt tia mạch xung thiên thể đơn mục tiêu có sức xuyên thấu cực mạnh. Nếu mục tiêu đang ở trạng thái đánh dấu suy thoái ma lực, kỹ năng này sẽ cưỡng chế phá hỏng năng lực phản kích của mục tiêu.",
             "特殊效果": {
               "1": "Tiêu hao 3 tầng [ánh sao] của bản thân để phóng mạch xung dày đặc vào một mục tiêu đơn lẻ. Nếu mục tiêu hiện đang mang [dấu sao], đòn này có sát thương cuối cùng cộng thêm +10%; sau khi trúng đòn, gây tổn hại ma lực tầng sâu lên mục tiêu, khiến đối phương vĩnh viễn giảm 1 xúc xắc sát thương cơ bản của mọi hành động tấn công trong phần còn lại của trận chiến (tối thiểu giảm tới 1 xúc xắc và không thể giảm thêm).",
@@ -215,13 +215,13 @@
               "9": "Tiêu hao 3 tầng [ánh sao] để phóng mạch xung đơn mục tiêu. Nếu mục tiêu mang [dấu sao], đòn này có sát thương cuối cùng cộng thêm +30%, vĩnh viễn giảm 2 xúc xắc sát thương của đối phương, đồng thời khiến kiểm định Thể chất và Sức mạnh của đối phương đều chịu bất lợi trong 2 hiệp.",
               "10": "Tiêu hao 3 tầng [ánh sao] để phóng mạch xung vỡ sao cực hạn không thể sửa chữa. Nếu bản thân mục tiêu mang [dấu sao], sát thương cuối cùng của đòn này tăng dữ dội +40%; cưỡng chế nghiền nát mạch ma lực lõi của mục tiêu, khiến mục tiêu vĩnh viễn giảm tới 3 xúc xắc sát thương của mọi hành động tấn công, đồng thời mọi kiểm định thuộc tính của mục tiêu trong 2 hiệp tiếp theo đều tuyệt vọng rơi vào trạng thái đại bất lợi."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Thập tự song tinh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng tinh văn trên hai tay giao nhau để trực tiếp bổ mở trục chiến trường, hình thành trận liệt chém ánh sao hình X và giáng xử hình lên con mồi đã bị đánh dấu.",
             "特殊效果": {
               "1": "Vạch trong khu vực đã khóa một dải sát thương thập tự dài 50 yard với góc giao nhau. Kẻ địch mang [dấu sao] đứng trong quỹ đạo cắt thập tự chịu sát thương cuối cùng +30%, đồng thời bị cưỡng chế rơi vào [choáng] để cắt ngang hành động trong 1 hiệp.",
@@ -232,11 +232,11 @@
               "6": "Dải thập tự có sát thương cuối cùng cơ bản +30%, đồng thời kích phát hiệu ứng thất thoát sinh mệnh lên đối tượng mang [dấu sao]: lần trúng đòn này gây lượng lớn phá giáp, sát thương tối hậu bổ sung +60%, cưỡng chế [choáng] 2 hiệp.",
               "7": "Bổ mở khu thập tự song tinh phán xét dài tới 80 yard trên toàn bộ chiến trường. Sát thương cuối cùng cơ bản tăng vọt +40%; chỉ cần kẻ địch ở trong quỹ đạo và có bất kỳ tầng [dấu sao] nào, kẻ đó lập tức được xem như bị bạo kích, bỏ qua mọi giáp và phản chế, sát thương phải chịu tăng vọt thêm +80%, đồng thời tê liệt 2 hiệp và mất mọi hành động phản ứng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Sụp đổ trọng lực",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Tạo một hố đen vi hình mất khống chế tại nơi không gian yếu, dùng lực hút khủng khiếp kéo giật những kẻ địch tản mát trên chiến trường và để lại dấu sao trong áp lực xé rách.",
             "召唤物名称": "Hố đen vi hình",
             "特殊效果": {
@@ -248,11 +248,11 @@
               "6": "Triệu hồi [hố đen vi hình] kéo dài 4 hiệp. Vào đầu mỗi hiệp, cưỡng chế kéo kẻ địch trong bán kính 30 yard đi 15 yard, kèm 2 tầng [dấu sao]; quân địch bị kéo vào phạm vi 10 yard quanh trung tâm bị cưỡng chế chuyển thành trạng thái [trói buộc] và không thể di chuyển trong 1 hiệp.",
               "7": "Triệu hồi [hố đen vi hình] có lực bắt giữ tuyệt đối, kéo dài 5 hiệp. Mỗi hiệp quét bán kính 35 yard và cưỡng chế xé kéo mọi sinh vật về phía trung tâm 20 yard, kèm 3 tầng [dấu sao] cuồng loạn; một khi bị kéo về phạm vi 10 yard quanh trung tâm, đối tượng sẽ hoàn toàn rơi vào [trói buộc] dưới vũng lầy trọng lực, đồng thời miễn trừ Nhanh nhẹn và động tác né tránh bị tước sạch (rơi vào trạng thái đại bất lợi) trong 1 hiệp."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Nứt vỡ dấu sao",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lạnh lùng kéo những sợi tơ ma lực trải khắp chiến trường, kích nổ mọi vết sao đã khắc trong cơ thể quân địch để thi hành chuỗi xử quyết không thể hụt.",
             "特殊效果": {
               "1": "Chủ động kích hoạt và kích nổ toàn bộ [dấu sao] trên người kẻ địch toàn trường. Kỹ năng này cưỡng chế cắt đứt mọi phán định né tránh và chắc chắn trúng mục tiêu. Khi kết toán sát thương, mỗi 1 tầng [dấu sao] bị kích nổ trên đối tượng khiến sát thương cuối cùng lên mục tiêu đó +100%, sau đó xóa sạch số tầng. 5% tổng sát thương toàn trường do động tác kích nổ gây ra sẽ lập tức chuyển hóa thành sinh mệnh tạm thời của bản thân, kéo dài 2 hiệp.",
@@ -263,13 +263,13 @@
               "6": "Chắc chắn trúng và kích nổ toàn bộ [dấu sao]. Uy lực nổ mạnh hơn khiến mỗi tầng được kích nổ làm sát thương cuối cùng +120%. Chuyển hóa 8% tổng sát thương kết toán thành sinh mệnh tạm thời, kéo dài 3 hiệp, đồng thời kèm trạng thái [trói buộc] do vụ nứt vỡ tầng sâu gây ra trong 1 hiệp.",
               "7": "Thi triển tinh đồ hủy diệt để kích nổ và tuyệt đối trúng toàn trường. Mỗi khi kích nổ 1 tầng [dấu sao] bất lực, sát thương cuối cùng mục tiêu phải chịu sẽ vọt tới mức cuồng bạo +150%. Đồng thời rút lấy 10% tổng lượng sát thương thất thoát do vụ kích nổ trong sân tạo ra, toàn bộ chuyển hóa thành tường chắn sinh mệnh tạm thời không thể lay chuyển, kéo dài 4 hiệp dài. Không chỉ vậy, quân địch chịu nổ giới hạn sẽ vì trọng thương mà hoàn toàn bị [trói buộc], đồng thời trong hiệp kế tiếp bị cưỡng chế tước mọi quyền hành động phụ và phản ứng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Khúc xạ cực quang",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dẫn dắt ma lực cao cấp hóa thành tia cực quang xuyên thấu, liên tục khúc xạ và nhảy giữa các dấu sao trong trận địch như tử thần lướt qua mặt gương để hành thích.",
             "特殊效果": {
               "1": "Phóng cực quang liên tục lóe nhảy giữa các kẻ địch mang [dấu sao] trong phạm vi 30 yard, tối đa nhảy 3 lần. Mỗi lần đánh xuyên đều làm mới thời lượng tồn tại của [dấu sao] trên đối tượng về đầy, đồng thời mỗi lần nhảy thành công khiến sát thương cuối cùng của chùm cực quang này lăn cầu tuyết +10%.",
@@ -278,11 +278,11 @@
               "4": "Mặt săn tìm mở rộng tới 40 yard, điên cuồng nhảy liên tiếp tới 6 lần. Mỗi lần nhảy đặt lại thời gian tồn tại của [dấu sao], khiến đánh dấu không thể mài mòn, đồng thời cưỡng chế [áp chế] con mồi và cấm bước trong trọn 1 hiệp; mỗi lần xuyên qua khiến cực quang sôi trào thêm, sát thương cuối cùng +20%.",
               "5": "Bắn ra một chùm ánh sáng kỳ tích có thể khúc xạ và cắt vô hạn miễn là trong phạm vi phán định vẫn còn kẻ địch bị [dấu sao] đánh dấu (giới hạn duy nhất là cùng một mục tiêu trong cùng một lượt tối đa chịu 2 lần khúc xạ). Mỗi lần khúc xạ đáng sợ làm sát thương cuối cùng tăng vọt +25% (giới hạn trên 100%). Quân địch bị xẹt qua không chỉ [áp chế] 1 hiệp và bị tước năng lực phản kháng; nếu lúc đó mục tiêu vừa khéo đã chồng đầy [dấu sao] cực hạn, dòng sáng cắt mở phòng tuyến ý chí, khiến dây đàn ma lực trong não đứt đoạn và trực tiếp rơi vào [choáng] cứng người 1 hiệp."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Nghi quỹ tinh giới",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Dệt trên mặt đất một pháp trận sao phức tạp và sâu xa, chuyển chiến trường thành tọa độ vũ trụ thu nhỏ hoàn toàn được tinh lý quyến cố.",
             "召唤物名称": "Pháp trận nghi quỹ",
             "特殊效果": {
@@ -292,11 +292,11 @@
               "4": "Mở pháp trận bán kính 35 yard, kéo dài 4 hiệp. Toàn bộ đồng minh trong trận nhận hiệu chỉnh kiểm định tấn công mạnh +2; phe địch không chỉ bị giảm một nửa tốc độ di chuyển mà còn bị cưỡng chế kèm 2 tầng [dấu sao]. Bản thân mỗi hiệp hồi 2 tầng [ánh sao].",
               "5": "Mở [pháp trận nghi quỹ] cấp chân lý bán kính 40 yard có quyền chi phối hiện thực, kéo dài 5 hiệp. Khi bản thân ở trong trận, mỗi hiệp tự động đầy 5 tầng [ánh sao]; đồng minh phản kích hoặc liên kết trong lĩnh vực này có kiểm định tấn công +3. Nhóm địch bị kẹt trong trận di chuyển khó khăn, tốc độ di chuyển sa xuống điểm đóng băng, đồng thời bị cưỡng chế bôi lên 2 tầng ấn sao bản cường hóa không thể xóa."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Lụa sao lan tỏa",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dẫn dắt ánh sáng nguyên sơ từ sâu trong thiên hà, khoác lên đồng minh lớp áo lông sao không bao giờ phai, vừa phòng ngự vừa kích phát uy năng săn giết đồng lòng căm địch.",
             "特殊效果": {
               "1": "Sau khi chủ động thi triển, hiệu quả kéo dài suốt cả trận. Toàn thể đồng minh nhận trạng thái [lụa bụi sao] (có thể hoàn toàn vô hiệu hóa 3 lần sát thương địch ý từ bất kỳ nguồn nào). Trong thời gian trạng thái [lụa bụi sao] duy trì, đồng minh sở hữu trạng thái này khi tấn công mục tiêu mang [dấu sao] sẽ nhận thêm 3 xúc xắc sát thương cho mọi hành động sát thương.",
@@ -305,15 +305,15 @@
               "4": "Toàn thể đồng minh nhận trạng thái [lụa bụi sao] kéo dài suốt cả trận (vô hiệu hóa 4 lần sát thương địch ý). Trong thời gian này, đồng minh sở hữu trạng thái đó khi tấn công mục tiêu mang [dấu sao] sẽ có kiểm định tấn công cộng thêm +2, đồng thời nhận thêm 4 xúc xắc sát thương.",
               "5": "Thần thánh hiển hiện. Toàn thể đồng minh nhận trạng thái [lụa bụi sao] hoàn mỹ không thể bị lẽ thường xua tan (kéo dài suốt cả trận và tuyệt đối vô hiệu hóa 5 lần sát thương cấp tai họa). Dưới sự quyến cố của trạng thái này, khi đồng minh tấn công bất kỳ mục tiêu nào đã khắc tọa độ [dấu sao], kiểm định tấn công trực tiếp nhận hiệu chỉnh +2, ngưỡng bạo kích cưỡng chế -1, đồng thời mọi kết toán sát thương cưỡng chế rót thêm 4 xúc xắc sát thương có tính hủy diệt cực mạnh."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Sao trời rơi xuống biển",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dẫn dắt sao trời đầy trời rơi vào chiến trường như mưa bão, gột rửa thân thể và linh hồn cho toàn thể đồng minh, ban phúc tăng ích toàn diện và xa hoa đến cực điểm.",
-            "阶位": "Thức tỉnh một",
+            "阶位": "觉醒一",
             "特殊效果": {
               "1": "Chủ động thi triển để khơi dậy kỳ quan sao rơi diện rộng, ban cho toàn thể đồng minh [phúc lành vực sao] kéo dài 3 hiệp: trong thời gian này, mọi kiểm định tấn công của phe mình nhận lợi thế, mọi đòn trúng gây sát thương cuối cùng +15%, đồng thời miễn dịch mọi giảm ích thuộc tính và hạn chế di chuyển.",
               "2": "Khơi dậy sao rơi phạm vi lớn, ban cho toàn thể đồng minh [phúc lành vực sao] kéo dài 4 hiệp: trong thời gian này, phe mình nhận lợi thế kiểm định tấn công, lợi thế kiểm định miễn trừ, sát thương cuối cùng gây ra +20%; mỗi đầu hiệp nhận sinh mệnh tạm thời bằng 10% sinh mệnh tối đa, đồng thời hoàn toàn miễn dịch giảm ích thuộc tính và hạn chế di chuyển.",
@@ -324,8 +324,8 @@
         "觉醒二": [
           {
             "名称": "Dòng Ngân Hà chuyển vận",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "Đảo lật từ căn nguyên nhân quả và tốc độ dòng chảy thời không trong pháp trận, chỉ bằng một ý niệm đã tước đoạt tương lai của quân địch và ban cho phe mình thần tủy bất diệt.",
             "特殊效果": {
               "1": "Đảo ngược pháp tắc vận hành của Ngân Hà, giáng [lời nguyền sao] lên mọi kẻ địch trong tầm nhìn (trạng thái này xuyên suốt cả trận và không thể miễn trừ): kẻ chịu nguyền mỗi đầu hiệp cố định mất 5% sinh mệnh hiện tại, đồng thời mọi đối kháng thuộc tính và kiểm định tiếp theo đều bị cưỡng chế rơi vào bất lợi. Cùng lúc đó, ánh sao thuận chiều kim đồng hồ mênh mông bao phủ toàn thể đồng minh; trong 2 hiệp sau đó, phe mình hoàn toàn miễn dịch mọi trạng thái dị thường tiêu cực và được [định quỹ tinh hồn] che chở: sinh mệnh tuyệt đối sẽ không bị bất kỳ đòn đánh nào hạ xuống dưới 1.",
@@ -336,8 +336,8 @@
         "觉醒三": [
           {
             "名称": "Giả · Sao neutron",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Thiên thể phá hoại tối hậu do pháp sư thấu chi toàn bộ quyền bính để tạo ra, rút cạn từng tấc trọng lực trên chiến trường rồi nén tới cực hạn tại trung tâm quân địch, sau đó phóng thích vụ nổ thủy triều ánh sáng xóa bỏ lẽ thường sinh mệnh.",
             "特殊效果": {
               "1": "Lập tức vắt cạn toàn bộ [dấu sao] và toàn bộ [ánh sao] đang chiếm cứ trong sân, làm chúng sụp đổ tại trung tâm cụm địch chỉ định để tạo thành một ngôi sao neutron giả rồi ngang nhiên kích nổ. Vụ nổ này hoàn toàn vượt lên trên quy tắc miễn trừ, tạo ra một vụ nổ hạt nhân cấp vũ trụ bỏ qua mọi giáp, kháng pháp thuật và trạng thái giảm sát thương. Vụ nổ sẽ lập tức phán định mọi sinh vật chịu nạn, cưỡng chế xóa sổ hoàn toàn mọi đối tượng có HP hiện tại dưới 20% (bao gồm cả hình chiếu sứ đồ và sinh mệnh bậc cao); với những mục tiêu còn sống sót, chúng sẽ bị xé rách và cưỡng chế trừ sát thương chân thực vô thuộc tính bằng 30% sinh mệnh tối đa. Đứt gãy trọng lực do vụ nổ lớn gây ra sẽ khiến nhóm địch sống sót bị cuốn hoàn toàn vào hố đen [chấn nhiếp] trong 5 hiệp khủng khiếp tiếp theo (trực tiếp tước toàn bộ quyền hành động lượt và mọi dạng quyền phản ứng của chúng)."

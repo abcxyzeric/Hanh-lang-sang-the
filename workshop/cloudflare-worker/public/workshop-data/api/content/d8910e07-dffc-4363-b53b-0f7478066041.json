@@ -4,8 +4,8 @@
     "id": "d8910e07-dffc-4363-b53b-0f7478066041",
     "type": "extension",
     "ownerId": "1092094498256998453",
-    "ownerName": "Tiểu Mie",
-    "author": "Tiểu Mie",
+    "ownerName": "小咩",
+    "author": "小咩",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1092094498256998453/d3d6e25bf0851ff1afc3dff7810b1756.png?size=128",
     "name": "Tuyến nhiệm vụ vũ khí cày của Samurai",
     "title": "Tuyến nhiệm vụ vũ khí cày của Samurai",
@@ -32,12 +32,13 @@
     "worldbookPositionType": "after_character_definition",
     "worldbookDepth": 0,
     "worldbookOrder": 401,
-    "likes": 18,
+    "likes": 23,
     "liked": false,
     "contentText": "",
     "status": "published",
     "createdAt": "2026-03-23 08:45:39",
     "updatedAt": "2026-05-10 18:57:21",
-    "lastLikedAt": ""
+    "lastLikedAt": "2026-10-04 11:30:58",
+    "activityAt": "2026-10-04 11:30:58"
   }
 }

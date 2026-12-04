@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "5ee99c63-c225-4af7-80f2-9431a3a0a661",
+    "ownerId": "1459382615323705444",
+    "ownerName": "轩",
+    "author": "轩",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1459382615323705444/d34e1dda8bbfd38fe95c59f2ebd964af.png?size=128",
+    "name": "Thiên Mệnh Đại Phản Diện",
+    "title": "Thiên Mệnh Đại Phản Diện",
+    "intro": "Lối chơi có thể rút thế giới để cướp khí vận và cơ duyên của nhân vật chính, bạn muốn chơi kiểu gợi cảm cũng được, nhớ xóa hai đặc chất cho có trong phần đặc chất cá nhân nhé.",
+    "coverUrl": "/api/presets/5ee99c63-c225-4af7-80f2-9431a3a0a661/cover",
+    "className": "Kẻ Cướp Đoạt Vạn Giới",
+    "race": "Thiên Mệnh Đại Phản Diện",
+    "tags": [
+      "Chơi ý tưởng",
+      "Ecchi nhẹ",
+      "Ác nhân",
+      "Xuyên không",
+      "Cướp đoạt"
+    ],
+    "likes": 3,
+    "liked": false,
+    "downloads": 72,
+    "status": "published",
+    "createdAt": "2026-11-04 10:02:06",
+    "updatedAt": "2026-11-04 10:02:06",
+    "lastLikedAt": "2026-11-15 14:07:04",
+    "lastDownloadedAt": "2026-12-04 06:37:44",
+    "activityAt": "2026-12-04 06:37:44",
+    "presetData": {
+      "name": "Hiên",
+      "class": "Kẻ Cướp Đoạt Vạn Giới",
+      "customClassName": "Kẻ Cướp Đoạt Vạn Giới",
+      "race": "Thiên Mệnh Đại Phản Diện",
+      "customRace": {
+        "name": "Thiên Mệnh Đại Phản Diện"
+      },
+      "customClassStyle": "Thế thân phản diện / Nẫng tay trên cơ duyên / Cướp đoạt khí vận / Sửa đổi vận mệnh",
+      "backstory": "Một tồn tại đặc biệt đứng ngoài vận mệnh chư giới, trời sinh mang vị cách phản diện ngang hàng để đối kháng với nhân vật chính của thế giới. Có thể tiến vào các thế giới hư cấu khác nhau, ngẫu nhiên thay thế một phản diện nguyên tác trong đó, kế thừa thân phận, quan hệ xã hội, tài nguyên và năng lực vốn có của kẻ ấy, đồng thời giữ nguyên ý thức và quyền tự chủ hành động của bản thân. Có thể nhìn thấu lộ trình trưởng thành và các cơ duyên lớn của nhân vật chính nguyên tác; thông qua việc nẫng tay trên cơ duyên, đoạt lấy truyền thừa, chiếm đoạt tài nguyên, thay đổi cốt truyện và cướp đoạt khí vận để không ngừng lớn mạnh. Thiên phú, truyền thừa, huyết mạch và cơ duyên định mệnh của nhân vật chính đều có thể trở thành chiến lợi phẩm của mình. Bất kể nhân vật chính nguyên tác có thiên phú và sự ưu ái của vận mệnh đến đâu, đều có thể trở thành con mồi. Lấy Thiên Mệnh Chi Tử của chư giới làm mục tiêu, lấy việc cướp đoạt mệnh cách và cơ duyên của nhân vật chính làm con đường trưởng thành — đó chính là Thiên Mệnh Đại Phản Diện bước đi giữa vô số câu chuyện.",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/5ee99c63-c225-4af7-80f2-9431a3a0a661/file"
+  }
+}

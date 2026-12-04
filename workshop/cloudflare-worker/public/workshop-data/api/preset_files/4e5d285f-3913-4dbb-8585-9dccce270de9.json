@@ -9,7 +9,7 @@
     "updatedAt": 1778008303970,
     "data": {
       "name": "Mordekaiser",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 9999,
       "race": "__custom__",
       "identity": "__custom__",
@@ -28,7 +28,7 @@
       "selectedSpawnPoint": "Tầng dưới Nhai Thị Cảng Hoàn Uyên · bờ biển ngoại vi",
       "selectedAmberSpawn": null,
       "class": "Chúa Tể Minh Giới",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Chúa Tể Minh Giới",
       "customClassStyle": "Thành thạo điều khiển bộ trọng giáp hắc thiết không thể phá hủy cùng ma pháp tử linh hủy diệt, dùng trị số và sức mạnh tuyệt đối nghiền ép mọi phản kháng. Phương thức chiến đấu trầm ổn mà không thể ngăn cản, những cú vung đại chùy khai đại hợp luôn đi cùng cơn bão u minh rút lấy sinh mệnh kẻ địch. Phong cách kỹ năng tràn đầy cảm giác thống trị và áp bức: không chỉ có thể cưỡng ép câu thúc linh hồn người chết làm của riêng mình, mà còn giỏi dùng man lực kéo con mồi vào lĩnh vực tử giới cách ly với thế gian để tiến hành một trận tử đấu không cánh nào bay thoát. Đây là một bạo chúa vô tình thống trị chiến trường, càng đánh càng hăng.",
       "customClassWeapon": "Đại chùy hai tay",
@@ -37,7 +37,7 @@
         "基础": [
           {
             "名称": "Cái nắm tử vong",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi vuốt u minh khổng lồ, cưỡng ép kéo kẻ địch ở xa đến trước mặt để chuẩn bị cho cuộc tàn sát.",
             "特殊效果": {
               "1": "Kéo 1 kẻ địch trong phạm vi 8 yard; sát thương cuối cùng +10%, gắn [Ấn ký linh hồn] 1 hiệp.",
@@ -56,11 +56,11 @@
               "14": "Kéo 5 kẻ địch trong phạm vi 20 yard; sát thương cuối cùng +115%, gắn [Ấn ký linh hồn] 3 hiệp, trạng thái ngã kéo dài thành việc đứng dậy phải tiêu hao gấp đôi tốc độ di chuyển.",
               "15": "Kéo 5 kẻ địch trong phạm vi 25 yard; sát thương cuối cùng +130%, gắn [Ấn ký linh hồn] 4 hiệp, cưỡng ép xóa bỏ toàn bộ ma pháp tăng ích trên mục tiêu và kích hoạt [Ngã]."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Búa hủy diệt",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nắm đại chùy bằng cả hai tay, dồn toàn bộ sức mạnh cùng cơn giận tử linh rồi giáng mạnh về phía trước, nghiền nát mọi vật cản.",
             "特殊效果": {
               "1": "Khu vực hình quạt 5 yard, sát thương cuối cùng +15%; với mục tiêu cô lập không có đồng đội trong phạm vi 3 yard xung quanh, nhận thêm +20% sát thương cuối cùng.",
@@ -79,11 +79,11 @@
               "14": "Khu vực hình quạt 10 yard, sát thương cuối cùng +155%; mục tiêu cô lập nhận thêm +210% sát thương cuối cùng, bỏ qua 20% kháng vật lý.",
               "15": "Khu vực hình quạt 12 yard, sát thương cuối cùng +180%; mục tiêu cô lập nhận thêm +250% sát thương cuối cùng, kiểm định tấn công +6, bỏ qua 25% kháng vật lý và để lại một dải mặt đất nứt vỡ tồn tại lâu dài."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Thân thể bất hoại",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dẫn sức mạnh tử vong phản hồi vào bản thân, chuyển hóa những đòn đánh mà thân thể gánh chịu thành khiên linh hồn vững như bàn thạch.",
             "特殊效果": {
               "1": "Nhận sinh mệnh tạm thời bằng 10% tổng sát thương đã chịu trong 1 hiệp trước đó, kéo dài 2 hiệp.",
@@ -102,22 +102,22 @@
               "14": "Nhận sinh mệnh tạm thời bằng 115% tổng sát thương đã chịu trong 3 hiệp trước đó, kéo dài 5 hiệp; trong thời gian đó AC+4 và giảm toàn bộ sát thương +10%.",
               "15": "Nhận sinh mệnh tạm thời bằng 130% tổng sát thương đã chịu trong 3 hiệp trước đó, kéo dài 6 hiệp; trong thời gian đó AC+6, tuyệt đối miễn nhiễm mọi hiệu ứng khống chế và dời vị trí."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Chúa tể minh giáp",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Từ bỏ sự yếu mềm của xác thịt người sống, cưỡng ép tưới ý chí vào bộ minh giáp hắc thiết, xác lập những quy tắc chiến đấu nền tảng của bạo chúa tuyệt đối.",
             "特殊效果": {
               "1": "Thụ động thay đổi quy luật chiến đấu: miễn nhiễm độc / bệnh / chảy máu và ma pháp khống tâm; không thể nhận trị liệu thần thánh thông thường và dược thủy sinh mệnh, mọi hồi phục đều bị cưỡng ép chuyển thành Khiên linh hồn thay cho máu; mọi kiểm định Nhanh nhẹn (né tránh) đều cưỡng ép bất lợi, nhưng mọi kiểm định đối kháng Sức mạnh đều tự mang cộng thêm áp chế +5."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Khởi nghĩa u minh",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dẫn nộ khí vong linh tiềm tàng trong cơ thể bộc phát ra ngoài, hình thành cơn bão kim loại và xương vụn xoáy quanh thân.",
             "特殊效果": {
               "1": "Gây một vụ nổ trong phạm vi 3 yard quanh bản thân, sát thương cuối cùng +15%; trong 2 hiệp sau đó, mọi đòn cận chiến của bản thân kèm thêm 10% sát thương cuối cùng.",
@@ -136,11 +136,11 @@
               "14": "Phạm vi 8 yard, sát thương cuối cùng +140%; trong 5 hiệp sau đó, mọi đòn cận chiến kèm thêm 110% sát thương cuối cùng; kẻ địch bị cơn bão quét trúng sẽ bị cản trở di chuyển.",
               "15": "Phạm vi 10 yard, sát thương cuối cùng +160%; trong 6 hiệp sau đó, mọi đòn cận chiến kèm thêm 130% sát thương cuối cùng, tốc độ di chuyển +12 yard, mỗi lần đánh trúng mục tiêu mang ấn ký đều nhận 20 điểm sinh mệnh tạm thời."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Chấn kích u minh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhấc đại chùy rồi nện dữ dội xuống mặt đất, để chấn động kinh khủng xé toạc địa hình và truyền cái lạnh của minh giới vào chân kẻ địch qua các vết nứt.",
             "特殊效果": {
               "1": "Bán kính 5 yard quanh điểm nện, sát thương cuối cùng +15%; khu vực chuyển thành [Địa hình khó] kéo dài 1 hiệp.",
@@ -159,13 +159,13 @@
               "14": "Bán kính 15 yard, sát thương cuối cùng +165%; [Địa hình khó] kéo dài 5 hiệp, trong địa hình mọc ra xúc tu oán linh khiến di chuyển phải tiêu hao gấp 3 tốc độ.",
               "15": "Bán kính 20 yard sụp đổ kinh hoàng, sát thương cuối cùng +190%; khu vực rộng này trở thành [Địa hình khó] gần như bán vĩnh viễn trong 8 hiệp, kèm [Giảm tốc nặng] và phong ấn kỹ năng dịch chuyển, mọi kiểm định tấn công của quân địch -6."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Hút siphon linh hồn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng sức mạnh tử giới mà hít mạnh một hơi, cưỡng ép bóc tách rồi nuốt trọn mọi mảnh linh hồn của sinh vật sống lẫn xác chết trong vùng hình nón.",
             "特殊效果": {
               "1": "Phạm vi hình nón 6 yard, sát thương cuối cùng +20%; nếu đánh trúng mục tiêu mang [Ấn ký linh hồn] sẽ tiêu hao ấn ký đó và khiến kiểm định tấn công của bản thân tạm thời +1.",
@@ -179,11 +179,11 @@
               "9": "Phạm vi hình nón 14 yard, sát thương cuối cùng +122%; tiêu hao ấn ký để nhận lợi thế, hồi 45 điểm sinh mệnh tạm thời, ngưỡng bạo kích -2.",
               "10": "Phạm vi hình nón khổng lồ 18 yard, sát thương cuối cùng +150%; kích nổ toàn bộ ấn ký mà không tiêu hao, trực tiếp cho đòn tấn công lợi thế tuyệt đối và 80 điểm sinh mệnh tạm thời trọn vẹn, hai đòn kế tiếp chắc chắn kích hoạt phán định ngưỡng bạo kích -3."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Bia trận minh giới",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "召唤物名称": "Bia mộ tử giới",
             "描述": "Những tấm bia đen kịt từ trên trời giáng xuống chiến trường, vừa là mộ bia của kẻ chết, vừa là vật che chắn nặng nề ngăn lối sống.",
             "特殊效果": {
@@ -198,11 +198,11 @@
               "9": "Triệu hồi 4 bia mộ minh uyên, mở rộng phạm vi trận; linh hồn của kẻ địch chết hoặc trọng thương trong trận sẽ tự động chuyển hóa thành sinh mệnh tạm thời bồi dưỡng lại cho chúa tể.",
               "10": "Triệu hồi 5 bia mộ bất hủ không thể bị phá hủy theo cách thông thường, tạo thành khu táng địa rộng lớn; địch trong 15 yard AC-8, hoàn toàn mất mọi quyền che chắn địa hình, và bất kỳ kẻ nào bước vào trận bia đều tự động, không thể miễn trừ mà nhận [Ấn ký linh hồn]."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Nghiền ép vô tình",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phát động xung phong như chiến xa bóng tối không thể ngăn cản, dùng trọng giáp và đại chùy cán phẳng mọi kẻ phản kháng trên đường thành bùn nát.",
             "特殊效果": {
               "1": "Xung phong theo đường thẳng 8 yard, đâm va toàn bộ kẻ địch trên đường đi, sát thương cuối cùng +15%.",
@@ -216,13 +216,13 @@
               "9": "Xung phong 20 yard, sát thương cuối cùng +120%; cưỡng ép nghiền nát các tạo vật pháp thuật cỡ nhỏ cùng lớp khiên cấp thấp trên đường đi, không ai có thể cản lại.",
               "10": "Xung phong tối đa 30 yard, sát thương cuối cùng +150%; mục tiêu bị đánh trúng mà đang [Giảm tốc] sẽ chắc chắn chịu phán định bạo kích, cả đường đi giống như máy ủi cán phẳng mọi bộ binh, và tại điểm cuối bộc phát một làn sóng nghiền nát khổng lồ cưỡng ép toàn bộ kẻ địch rơi vào trạng thái tê liệt trong 1 hiệp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Tuyệt cảnh luân hồi",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Xé rách cõi hiện thế, cưỡng ép kéo mục tiêu vào lĩnh vực Mitna Rachnun tĩnh mịch để tiến hành trận quyết đấu không ai cứu nổi, không cánh nào bay thoát.",
             "特殊效果": {
               "1": "Chỉ định 1 kẻ địch rời khỏi cõi chính để bước vào không gian quyết đấu, kéo dài 2 hiệp; trong thời gian đó hai bên không thể bị bất kỳ ngoại lực nào can thiệp, mục tiêu AC-1 còn bản thân AC+1.",
@@ -233,11 +233,11 @@
               "6": "Không gian quyết đấu kéo dài 5 hiệp; cưỡng ép cách ly mọi cơ chế dịch chuyển dưới cấp thần tối cao, mục tiêu AC-5, bản thân AC+5. Nếu giết mục tiêu, có thể đúc linh hồn của nó vào đại chùy để duy trì 5% lợi tức công kích cho toàn trận.",
               "7": "Không gian quyết đấu cực hạn kéo dài 6 hiệp; bỏ qua toàn bộ dẻo dai để kéo đối phương vào, tước đi 8 điểm Sức mạnh và Nhanh nhẹn của đối phương rồi hoàn trả cho bản thân; trong không gian này tiêu hao kỹ năng của địch tăng gấp đôi. Nếu thành công chém giết đối phương, phần cộng thêm thuộc tính bị cướp sẽ đi theo bạn suốt cả một ngày như tế phẩm trên vương tọa."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Đại quân người chết",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "召唤物名称": "Binh sĩ bóng tối",
             "描述": "Quân vương minh giới hạ lệnh trưng binh, để những linh hồn hèn nhát chết dưới búa một lần nữa đứng dậy với hình thái khô lâu hắc thiết, lao lên xung phong vì nhà vua.",
             "特殊效果": {
@@ -249,11 +249,11 @@
               "6": "Không cần môi giới, triệu hồi 4 binh sĩ trọng giáp, kéo dài 5 hiệp; khi chết, những binh sĩ này sẽ tự động bổ sung cho chúa tể một đoạn Khiên linh hồn nhỏ.",
               "7": "Trực tiếp mở tung cánh cổng địa ngục, lập tức triệu hồi 6 cấm vệ hắc thiết có 55% sinh mệnh của bản thân và thừa hưởng 10% giảm sát thương vật lý, kéo dài 7 hiệp để tuần tra toàn trận. Cấm vệ có thể tự chủ di chuyển cắt đứt hỏa lực tầm xa của địch; khi chúa tể đối mặt đòn đánh cấp tất chết, cấm vệ gần nhất sẽ tự động thi triển [Hiến tế đỡ đòn], nuốt trọn toàn bộ sát thương tràn rồi tự tan nát."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Cuồng kích vỡ hồn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Từ bỏ toàn bộ phòng bị, dồn hết khiên linh hồn tích tụ trên người vào một điểm trên đại chùy để trút ra cú xử quyết thuần túy có thể hủy thiên diệt địa.",
             "特殊效果": {
               "1": "Bắt buộc tiêu hao toàn bộ Khiên linh hồn hiện tại để tung một đòn nặng nề, sát thương cuối cùng cơ sở +25%; cứ mỗi 10 điểm khiên đang có sẽ tăng thêm 2% sát thương cuối cùng cho cú đánh này.",
@@ -264,13 +264,13 @@
               "6": "Tiêu hao toàn bộ khiên để phát động, sát thương cuối cùng cơ sở +130%; cứ mỗi 10 điểm khiên chuyển hóa sẽ tăng thêm 8% sát thương cuối cùng, với mục tiêu máu thấp sẽ có xác suất hành quyết cực lớn khi ngưỡng bạo kích -3.",
               "7": "Đòn kết liễu của bạo chúa vô tận! Tiêu hao toàn bộ khiên để giáng xuống hủy diệt, sát thương cuối cùng cơ sở +200%; cứ mỗi 10 điểm khiên sẽ làm sát thương cuối cùng tăng thêm 12% một cách kinh hoàng. Nếu mục tiêu tại thời điểm trúng đòn còn dưới 25% tổng sinh mệnh, sẽ không có bất kỳ khả năng miễn trừ nào: trực tiếp bỏ qua phòng ngự và lượng máu còn lại để kích hoạt [Xử quyết tức tử], nghiền nát hoàn toàn mục tiêu thành màn máu bùn đen không thể hồi phục!"
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Thiết thủ thống trị",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Không cần thêm bất kỳ chiêu thức rườm rà nào. Nắm chặt chiến chùy rồi quét một vòng trăng lưỡi liềm tử vong rộng đến mức khoa trương, chỉ dùng man lực để cưỡng ép xé nát các hàng ngũ pháp trận trước mặt.",
             "特殊效果": {
               "1": "Quét ngang nửa vòng tròn rộng 10 yard trước mặt, sát thương cuối cùng +60%; cưỡng ép bào mòn độ bền của 2 lớp khiên năng lượng đầu tiên chạm phải.",
@@ -279,11 +279,11 @@
               "4": "Cực hạn quét ngang 20 yard trước mặt, sát thương cuối cùng +170%; mọi bình chướng và kết giới pháp thuật cấp trung thấp bị vùng quét chạm tới sẽ trực tiếp vỡ vụn và tan biến.",
               "5": "Một cú quét tuyên ngôn bạo quyền! Đòn quét lưỡi liềm siêu rộng 28 yard gây sát thương cuối cùng tới +260%! Trực tiếp bỏ qua mọi kháng pháp mang tính khái niệm và trạng thái vô địch ngắn hạn của phàm nhân như ẩn thân hay hư hóa né tránh. Mọi bức tường pháp thuật, khiên thánh bị chạm tới đều bị man lực này nghiền nát; toàn bộ kẻ còn sống đều mang hiệu ứng [Trọng thương] cấp cao, mỗi hiệp mất 3% HP tối đa."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Tuyên cáo tử vong",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chỉ lạnh lùng giơ tay chỉ về một khu vực. Khu vực đó liền như bị ghi tên vào sổ chết của tử thần, từng giây gây sát thương chân thực bằng 10% sinh mệnh tối đa lên mọi sinh vật sống bên trong.",
             "特殊效果": {
               "1": "Chỉ định khu vực bán kính 8 yard tồn tại 2 hiệp; toàn bộ địch trong vùng đều chịu -2 ở mọi loại phán định miễn trừ.",
@@ -292,11 +292,11 @@
               "4": "Chỉ định khu vực bán kính 15 yard tồn tại 3 hiệp; khu vực này biến thành tế trường tử vong, khiến địch trong đó nhận thêm 20% sát thương khi chịu đòn tấn công hệ minh giới và đòn nện cùn từ đại chùy.",
               "5": "Một phán bút thực sự của vị phán quan. Chỉ định khu vực bán kính 18 yard như tiếng chuông tang mênh mông, tồn tại 4 hiệp; mọi tồn tại trong đó bị tuyệt đối tước mất ưu thế Cảm nhận và Trí lực, cưỡng ép rơi vào hoảng loạn cực độ khiến mọi kiểm định thuộc tính của chúng rơi vào bất lợi tuyệt đối, gieo 2 xúc xắc lấy kết quả thấp. Bất kỳ mục tiêu nào mang [Ấn ký linh hồn] mà tử trận trong vùng này sẽ lập tức đặt lại toàn bộ hồi chiêu Tier4 của chúa tể để tuyên bố vòng tàn sát long trọng kế tiếp bắt đầu."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Minh giới giáng lâm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Không cần xé rách không gian nữa, Mordekaiser trực tiếp khiến một góc thế giới lún xuống vực sâu, cưỡng ép bóc tách và tái tạo toàn bộ địa hình hiện tại thành vùng hoang thổ Mitna Rachnun dưới vương tọa của hắn.",
             "特殊效果": {
               "1": "Cưỡng ép đồng hóa 15 yard địa hình xung quanh thành vùng hoang thổ, kéo dài 2 hiệp; khi đứng trong lĩnh vực này bản thân AC+1, còn sinh vật sống bước vào sẽ bị tước mất 5 yard tốc độ di chuyển vì cảm nhận cái chết thấu xương.",
@@ -305,14 +305,14 @@
               "4": "Đồng hóa vùng đất mênh mông 35 yard trong 4 hiệp; trong tử vực này, mọi vật triệu hồi của chúa tể, bao gồm bia mộ và binh sĩ bóng tối, đều có khả năng tự tái sinh hồi phục chậm rãi, còn kháng ma pháp của địch bị sụp đổ toàn diện và chịu phạt tàn phế gấp đôi.",
               "5": "Sự phô bày của quyền năng tuyệt đối. Một kết giới vương giả quy mô thần tích 50 yard xung quanh bị đồng hóa, bá chiếm chiến trường suốt 5 hiệp! Đây trở thành thiên đường của người chết: mọi sinh giả phe địch mắc kẹt trong vương thổ này sẽ bị không khí rút mất không thể nghịch 5% sinh mệnh tối đa mỗi vòng như một loại tử thuế. Khi Mordekaiser đặt chân trên vương thổ chân chính của mình, hắn nhận phán định lợi thế tấn công cực lớn không bao giờ hụt, còn mọi [Bia trận minh giới] trong thời gian đồng hóa đều mang vô địch cơ chế, thậm chí đủ sức đứng vững trước cả long tức."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Cuồng nộ bạo chúa",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Tạm thời vứt bỏ sự ung dung của kẻ thống trị, chỉ còn lại cơn điên méo mó muốn hủy diệt vô tận xác thịt như khi còn sống. Vung chiến chùy diệt tuyệt liên hoàn, nghiền nát cả linh hồn lẫn mặt đất.",
             "特殊效果": {
               "1": "Đòn thứ nhất và thứ hai đan thành hai nhát chẻ dọc phạm vi lớn, mỗi cú đều kèm +150% sát thương cuối cùng và cưỡng ép cứng đờ; cú kết thúc thứ ba quét ngang 15 yard, sát thương tăng gấp đôi thành +300%, đồng thời quét sạch tàn hài trên đường đi.",
@@ -324,8 +324,8 @@
         "觉醒二": [
           {
             "名称": "Hủy diệt linh hồn",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Hắn không còn đơn thuần vung Nightfall nữa, mà cắm mạnh đầu kim loại nặng nề vào hư không, hút lấy sức mạnh của cả một mạch linh rồi chiếu thẳng xuống lõi đại địa, sau đó bộc phát thành cột tử quang tiếp dẫn trời đất, xóa bỏ cả khái niệm tồn tại.",
             "特殊效果": {
               "1": "Giơ cao đại chùy để khóa cứng quy tắc không gian tại vùng trung tâm bán kính 25 yard, sau khi dẫn động sẽ bộc nổ cột tử quang chói mắt. Đòn tuyệt sát này xuyên thấu, nung chảy và bỏ qua hoàn toàn mọi lớp khiên ma pháp lẫn lượng máu tích trữ trên người địch, giáng xuống mọi kẻ bị bắt giữ phán quyết trọng thương cực nặng với +1200% sát thương cuối cùng, đồng thời khiến kẻ sống sót hoàn toàn không thể dùng bất kỳ vật phẩm tăng ích nào trong 3 vòng tiếp theo.",
@@ -336,8 +336,8 @@
         "觉醒三": [
           {
             "名称": "Vạn vật đều là thần dân",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Xé bỏ vỏ ngụy trang, phô bày chân thần pháp tướng của minh giới chủ quân đủ sức kéo cả đại lục Arad xuống làm một tỉnh thuộc hạ. Dưới bóng tối che phủ của hắn, sinh mệnh tự thân đã trở thành một loại dị đoan phạm tội; kết cục duy nhất được cho phép chỉ có thể là quy phục trước cái chết.",
             "特殊效果": {
               "1": "Pháp tắc bị viết lại! Chúa tể cắm chiến chùy xuống lõi đất, để pháp tướng trăm thước vĩ ngạn đến cực điểm của mình dâng lên sau màn trời, dùng vị cách tuyệt đối không thể miễn trừ để cưỡng ép cuốn toàn bộ “kẻ cự tuyệt” trong bán kính hàng nghìn yard vào tuyệt cảnh cuối cùng. Trong quá trình bị pháp tướng nhìn thẳng, dù là thần linh giáng ảnh hay tàn ảnh sứ đồ, tất cả đều bị cưỡng ép chém mất 30% toàn bộ thuộc tính chủ. Ngay sau đó là cú xử hình tận thế do cự thủ chân thần giáng xuống: bùng nổ trừng phạt hạt nhân với +4000% sát thương trên toàn vùng, đi kèm trúng đích vô điều kiện và bạo kích tuyệt đối! Bất kỳ tồn tại nào chết dưới phán quyết này, dù là đại địch của người chơi hay bá chủ tối hậu, đều không thể được pháp tắc hồi sinh nào cứu vãn; thi thể lẫn linh cách của chúng sẽ bị định dạng, khắc vào vương tọa bạch cốt khổng lồ của chủ quân, trở thành nô thuộc tuyệt vọng bị hắn vĩnh thế nô dịch!"
@@ -669,7 +669,7 @@
       "customTeammate": {
         "enabled": true,
         "name": "Cốt long tử giới · Oergas",
-        "gender": "Khác",
+        "gender": "其他",
         "race": "Chủng minh thú",
         "affinity": 100,
         "oath": true,
@@ -687,9 +687,9 @@
         "equipment": [
           {
             "name": "Yên rồng tuyệt vọng của bạo chúa",
-            "type": "Phòng cụ",
-            "slot": "Áo trên",
-            "quality": "Thần thoại",
+            "type": "防具",
+            "slot": "上衣",
+            "quality": "神话",
             "effect": "Oergas gánh thay 50% sát thương mà Mordekaiser phải chịu; khi xung phong sẽ miễn nhiễm giảm tốc và trói chân, đồng thời húc nát các lớp khiên không phải cấp thần thoại.",
             "desc": "Bộ yên cỡ nặng khắc đầy phù văn tử giới.",
             "strength": 10,
@@ -713,9 +713,9 @@
           },
           {
             "name": "Xiềng xích câu hồn của tai ách",
-            "type": "Trang sức",
-            "slot": "Dây chuyền",
-            "quality": "Truyền thuyết",
+            "type": "首饰",
+            "slot": "项链",
+            "quality": "传说",
             "effect": "Đòn tấn công kèm [Cấm trị liệu nặng]; với kẻ địch còn dưới 30% máu sẽ bị cưỡng ép chuyển thành bạo kích.",
             "desc": "Xiềng xích câu hồn nối liền với ý chí của Mordekaiser.",
             "strength": 10,
@@ -739,24 +739,24 @@
         ],
         "skills": [
           {
-            "quality": "Thần thoại",
+            "quality": "神话",
             "name": "Hơi thở minh hỏa hủy diệt",
-            "type": "Sát thương",
+            "type": "伤害",
             "effect": "Minh hỏa hình nón 30 yard; khi trúng đích gắn [Linh hồn tan chảy]: trong 3 hiệp, mỗi hiệp chịu 5% sát thương chân thực, mọi hồi phục đều bị chuyển thành lượng sát thương tương đương.",
             "desc": "Nghiệp hỏa tử giới có thể thiêu rụi cả linh hồn."
           },
           {
-            "quality": "Thần thoại",
+            "quality": "神话",
             "name": "Thiên mạc tử giới",
-            "type": "Hỗ trợ",
+            "type": "辅助",
             "effect": "Mở ra lĩnh vực tử giới trong 3 hiệp, khiến kẻ địch chịu bất lợi khi miễn trừ; kẻ địch chết trong đó lập tức biến thành binh sĩ bóng tối.",
             "desc": "Đôi cánh tuyệt vọng che khuất cả mặt trời."
           }
         ],
         "combo": {
           "name": "Chung yên · Tử giới trụy vẫn",
-          "type": "Sát thương",
-          "quality": "Thần thoại",
+          "type": "伤害",
+          "quality": "神话",
           "effect": "Cự long giam cầm toàn bộ mục tiêu, chủ nhân nhảy xuống trọng kích: gây sát thương chân thực trên phạm vi cực lớn, bỏ qua khiên và vô địch; kẻ địch dưới 30% máu sẽ bị xử quyết trực tiếp và bị cướp đoạt thuộc tính.",
           "desc": "Hồi chuông tang tận thế khi bạo chúa giáng lâm."
         }

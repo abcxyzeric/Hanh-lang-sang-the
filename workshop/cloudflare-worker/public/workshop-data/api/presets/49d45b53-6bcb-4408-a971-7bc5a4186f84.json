@@ -3,8 +3,8 @@
   "preset": {
     "id": "49d45b53-6bcb-4408-a971-7bc5a4186f84",
     "ownerId": "1429093155424309248",
-    "ownerName": "Jing",
-    "author": "Jing",
+    "ownerName": "景",
+    "author": "景",
     "authorAvatar": "https://cdn.discordapp.com/avatars/1429093155424309248/c2ee46fc25af9df7c158c318e0cded34.png?size=128",
     "name": "Kamen Rider Kabuto",
     "title": "Kamen Rider Kabuto",
@@ -18,13 +18,13 @@
       "Chơi ý tưởng",
       "Bộc phát"
     ],
-    "likes": 6,
+    "likes": 8,
     "liked": false,
-    "downloads": 56,
+    "downloads": 77,
     "status": "published",
     "createdAt": "2026-03-20 01:57:43",
-    "updatedAt": "2026-05-15 18:03:01",
-    "lastLikedAt": "",
+    "updatedAt": "2026-05-30 15:53:55",
+    "lastLikedAt": "2026-07-13 02:12:41",
     "presetData": {
       "name": "",
       "gender": "Nam",
@@ -383,6 +383,8 @@
       "selectedDifficulty": "normal",
       "customRace": null
     },
-    "downloadUrl": "/api/presets/49d45b53-6bcb-4408-a971-7bc5a4186f84/file"
+    "downloadUrl": "/api/presets/49d45b53-6bcb-4408-a971-7bc5a4186f84/file",
+    "lastDownloadedAt": "2026-11-30 13:59:48",
+    "activityAt": "2026-11-30 13:59:48"
   }
 }

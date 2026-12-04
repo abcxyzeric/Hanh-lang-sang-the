@@ -9,7 +9,7 @@
     "updatedAt": 1774182068240,
     "data": {
       "name": "Uchiha Madara",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới Chợ Vách Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Ninja",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Ninja",
       "customClassStyle": "Uchiha Madara theo đuổi phong cách chiến đấu dùng nhẫn thuật toàn năng tiêu hao thấp để nghiền ép, lấy Susanoo làm sức mạnh chiến đấu cốt lõi. Hỏa Độn và Mộc Độn dùng để khống chế sân và bộc phát, Rinnegan giúp duy trì và phản chế, thiên thạch cùng Susanoo hoàn chỉnh có thể hủy thiên diệt địa. Toàn bộ lối đánh là áp chế bằng bá thể, bất tử bất diệt, đúng kiểu Tu La cấp thần của nhẫn giới.",
       "customClassWeapon": "Katana",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Hỏa Độn · Hào Hỏa Diệt Khước",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phun về phía trước một bức tường lửa mênh mông như biển, thiêu đốt mọi kẻ địch trong khu vực. Dùng để mở màn áp chế hoặc châm cháy địa hình do Mộc Độn tạo ra, tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Phun một bức tường lửa về phía xa, thiêu đốt mọi kẻ địch trong khu vực 1 lần, gây sát thương ma pháp nguyên tố lửa, kỹ năng chắc chắn trúng đích.",
@@ -55,11 +55,11 @@
               "14": "Phun một phạm vi lớn bức tường lửa về phía xa, thiêu đốt mọi kẻ địch trong khu vực 4 lần, sát thương cuối cùng +50%, gây sát thương ma pháp nguyên tố lửa, kỹ năng chắc chắn trúng đích.",
               "15": "Phun một phạm vi lớn bức tường lửa về phía xa, thiêu đốt mọi kẻ địch trong khu vực 4 lần, sát thương cuối cùng +60%, gây sát thương ma pháp nguyên tố lửa, kỹ năng chắc chắn trúng đích; nếu mục tiêu đang ở trong địa hình [rừng], khu vực đó lập tức bị châm cháy, tạo thành luyện ngục lửa kéo dài 2 vòng."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Rinnegan · Luân Mộ · Biên Ngục",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phân tách bóng tồn tại trong không gian Luân Mộ để công kích, hoặc hoán đổi vị trí với bản thể, gây sát thương vật lý lên toàn bộ kẻ địch, tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Phân tách 1 bóng để gây sát thương vật lý lên mục tiêu, kỹ năng chắc chắn trúng đích.",
@@ -78,11 +78,11 @@
               "14": "Phân tách 4 bóng để gây sát thương vật lý lên toàn bộ kẻ địch, tổng sát thương cuối cùng +55%, kỹ năng chắc chắn trúng đích, sau khi hoán đổi vị trí, kiểm định né tránh có lợi thế, kéo dài 2 vòng.",
               "15": "Phân tách 4 bóng để gây sát thương vật lý lên toàn bộ kẻ địch, tổng sát thương cuối cùng +60%, kỹ năng chắc chắn trúng đích; hoán đổi vị trí gây nhiễu mạnh phán đoán của địch, khiến mọi kiểm định trúng đích đơn thể của phe địch nhằm vào bạn ở vòng sau chắc chắn bất lợi."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Mộc Độn · Thụ Giới Giáng Đản",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nhanh chóng tạo ra một khu rừng, gây sát thương ma pháp nguyên tố mộc, dùng để thay đổi địa hình và tăng mạnh năng lực trận địa chiến của phe mình. Tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Tạo địa hình [rừng], trong phạm vi đó người chơi và đồng đội nhận 10% cộng thêm sát thương, kẻ địch tốc độ di chuyển giảm 10%, kéo dài 1 vòng.",
@@ -101,13 +101,13 @@
               "14": "Tạo địa hình [rừng], trong phạm vi đó người chơi và đồng đội nhận 50% cộng thêm sát thương, kẻ địch rơi vào trạng thái [trói buộc], tốc độ di chuyển giảm 50%, kéo dài 3 vòng, kỹ năng Mộc Độn/Hỏa Độn trong [rừng] kiểm định +3.",
               "15": "Tạo địa hình [rừng], trong phạm vi đó người chơi và đồng đội nhận 50% cộng thêm sát thương, kẻ địch rơi vào trạng thái [trói buộc sâu], tốc độ di chuyển giảm 50%, kéo dài 3 vòng; người chơi và đồng đội miễn dịch mọi ảnh hưởng bất lợi của địa hình. Khi kẻ địch cố thoát khỏi khu rừng, chúng chịu thêm sát thương phản phệ nguyên tố mộc tương đương thuộc tính Trí lực của người chơi."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Hỏa Độn · Hào Hỏa Diệt Thất",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phun ra ngọn lửa địa ngục mang tính hủy diệt, gây sát thương ma pháp nguyên tố lửa và điểm sát nhiều mục tiêu. Tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Phun lửa vào 1 kẻ địch, gây sát thương ma pháp nguyên tố lửa, sát thương cuối cùng +0%, kỹ năng chắc chắn trúng đích.",
@@ -126,11 +126,11 @@
               "14": "Phun lửa vào 3 kẻ địch, gây sát thương ma pháp nguyên tố lửa, sát thương cuối cùng +60%, kỹ năng chắc chắn trúng đích và chắc chắn bạo kích.",
               "15": "Phun lửa vào 3 kẻ địch, gây sát thương ma pháp nguyên tố lửa, sát thương cuối cùng +70%, kỹ năng chắc chắn trúng đích và chắc chắn bạo kích; châm cháy mọi địa hình đặc biệt tại vị trí hiện tại của mục tiêu, tạo ra ngọn lửa địa ngục không thể dập tắt."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Mộc Độn · Hoa Thụ Giới Giáng Đản",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tạo nên một khu rừng khổng lồ rậm rạp; cây rừng phóng thích phấn hoa có thể làm tê liệt kẻ địch, suy yếu phe địch đến mức thảm khốc, phối hợp với Susanoo để nghiền ép không tổn thương. Tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Tạo khu rừng khổng lồ tỏa phấn hoa, kẻ địch trong rừng rơi vào trạng thái [tê liệt], sát thương gây ra giảm 10%, kéo dài 1 vòng.",
@@ -149,11 +149,11 @@
               "14": "Tạo khu rừng khổng lồ tỏa phấn hoa, kẻ địch trong rừng rơi vào trạng thái [tê liệt sâu], sát thương gây ra giảm 50%, kéo dài 3 vòng; kẻ địch ở trong rừng khi thi pháp sẽ bị cưỡng chế gián đoạn, DC miễn trừ Thể chất +2.",
               "15": "Tạo khu rừng khổng lồ tỏa phấn hoa, kẻ địch trong rừng rơi vào trạng thái [tê liệt hoàn toàn], sát thương gây ra giảm 50%, kéo dài 2 vòng (không thể di chuyển và phản ứng), miễn trừ Thể chất toàn diện bất lợi; trong thời gian này, bất kỳ ma pháp lửa nào cũng có thể châm phấn hoa gây nổ phạm vi dữ dội, đồng thời giải trừ trạng thái tê liệt."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Phong Thuật Hấp Ấn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vận chuyển chakra ngược chiều, hút sinh mệnh đối thủ để gây sát thương chuẩn, dùng cho khả năng duy trì cao và thanh lọc trạng thái trong chiến cuộc. Tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Hút sinh mệnh đối thủ để gây sát thương chuẩn, chuyển hóa 10% sát thương đã gây ra thành sinh mệnh hồi phục cho bản thân.",
@@ -172,13 +172,13 @@
               "14": "Hút sinh mệnh đối thủ để gây sát thương chuẩn, chuyển hóa 140% sát thương đã gây ra thành sinh mệnh hồi phục cho bản thân.",
               "15": "Hút sinh mệnh đối thủ để gây sát thương chuẩn, chuyển hóa 150% sát thương đã gây ra thành sinh mệnh hồi phục cho bản thân."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Hỏa Độn · Long Viêm Phóng Ca Chi Thuật",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nhẫn thuật Hỏa Độn mạnh mẽ. Người thi thuật nhảy lùi về sau, đồng thời phun nhiều luồng lửa hình rồng xuống phía trước, gây sát thương ma pháp cao và kèm bỏng nặng. Tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Nhảy lùi 1 ô, phun 2 luồng lửa hình rồng chắc chắn trúng đích, khiến mục tiêu rơi vào trạng thái bỏng 1 vòng (chịu sát thương lửa bằng 5% sinh mệnh tối đa).",
@@ -192,11 +192,11 @@
               "9": "Nhảy lùi 2 ô, phun 5 luồng lửa hình rồng chắc chắn trúng đích, sát thương cuối cùng +45%, khiến mục tiêu rơi vào trạng thái bỏng 3 vòng (chịu sát thương lửa bằng 20% sinh mệnh tối đa).",
               "10": "Nhảy lùi 2 ô, phun 6 luồng lửa hình rồng chắc chắn trúng đích, sát thương cuối cùng +50%, khiến mục tiêu rơi vào trạng thái bỏng 3 vòng (chịu sát thương lửa bằng 20% sinh mệnh tối đa)."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Sharingan",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Mở Sharingan để nhìn thấu mọi động tác; không chỉ có thể vô hiệu hóa công kích chí mạng, mà còn dùng một ánh mắt kéo đối phương vào vực sâu ảo thuật để phản chế. Tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Mở Sharingan, nhìn thấu và vô hiệu hóa 1 đòn công kích tiếp theo của kẻ địch.",
@@ -210,11 +210,11 @@
               "9": "Mở Sharingan, nhìn thấu và vô hiệu hóa 3 đòn công kích tiếp theo của kẻ địch, kiểm định Cảm nhận +3, lập tức thi triển ảo thuật lên nguồn sát thương, gây sát thương ma pháp tinh thần và khống chế khiến mục tiêu không thể hành động 1 vòng.",
               "10": "Mở Sharingan, nhìn thấu và vô hiệu hóa 3 đòn công kích tiếp theo của kẻ địch, kiểm định Cảm nhận +3, lập tức thi triển ảo thuật lên nguồn sát thương, gây sát thương ma pháp tinh thần cường hóa và khống chế khiến mục tiêu không thể hành động 1 vòng."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Mộc Độn · Mộc Long Chi Thuật",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi mộc long khổng lồ quấn siết công kích, cưỡng ép hút chakra và trói buộc kẻ địch, phối hợp với Hỏa Độn để hoàn thành xử hình tuyệt đối. Tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Triệu hồi mộc long công kích, chắc chắn trúng đích, cưỡng chế trói buộc kẻ địch 1 vòng, người thi thuật lùi 1 ô.",
@@ -228,13 +228,13 @@
               "9": "Triệu hồi mộc long công kích, sát thương cuối cùng +45%, chắc chắn trúng đích và chắc chắn bạo kích, cưỡng chế trói buộc kẻ địch 2 vòng, mục tiêu bị mộc long quấn siết mỗi vòng chịu sát thương nguyên tố mộc kéo dài, người thi thuật lùi 2 ô.",
               "10": "Triệu hồi mộc long công kích, sát thương cuối cùng +50%, chắc chắn trúng đích và chắc chắn bạo kích, cưỡng chế trói buộc kẻ địch 2 vòng, mộc long sẽ hấp thu Buff tăng ích của mục tiêu và chuyển hóa cho người thi thuật, người thi thuật lùi 2 ô."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Susanoo giai đoạn hai",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Ngưng tụ hình thái bộ xương nửa thân trên hoàn chỉnh, hiện thành trạng thái xương chakra tím đen và bao bọc hoàn toàn người chơi, hóa thân Tu La nghiền ép chiến trường. Tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Trong hình thái này, sát thương nhận vào giảm 20%, sát thương của mọi kỹ năng tăng 10%, kéo dài 2 vòng.",
@@ -245,11 +245,11 @@
               "6": "Trong hình thái này, sát thương nhận vào giảm 35%, sát thương của mọi kỹ năng tăng 35%, kéo dài 3 vòng, mỗi vòng có thể phát động 1 lần [trảm kích] gây sát thương vật lý + sát thương ma pháp lửa trong phạm vi.",
               "7": "Trong hình thái này, sát thương nhận vào giảm 35%, sát thương của mọi kỹ năng tăng 40%, kéo dài 3 vòng, mỗi vòng có thể phát động 2 lần [trảm kích] gây sát thương vật lý + sát thương ma pháp lửa trong phạm vi và kèm giảm tốc."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Chữa lành không ấn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cưỡng ép hấp thu sinh mệnh của mọi sinh vật hữu cơ chạm phải, gây sát thương ma pháp tinh thần và trọng thương cơ năng thân thể của kẻ địch. Tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Hấp thu sinh mệnh để gây sát thương, sát thương cuối cùng +0%, khiến phe địch suy yếu 1 vòng (sát thương giảm 25%, tốc độ di chuyển giảm 25%).",
@@ -260,11 +260,11 @@
               "6": "Hấp thu sinh mệnh để gây sát thương, sát thương cuối cùng +30%, khiến phe địch suy yếu 2 vòng (sát thương giảm 50%, tốc độ di chuyển giảm 50%).",
               "7": "Hấp thu sinh mệnh để gây sát thương, sát thương cuối cùng +35%, khiến phe địch suy yếu 2 vòng (sát thương giảm 55%, tốc độ di chuyển giảm 55%)."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Phản Đạn Uchiha",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng vũ khí đỡ về phía trước, bá đạo trả lại nguyên vẹn niềm kiêu hãnh của phe địch. Chỉ tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Đỡ về phía trước, chặn một lần sát thương ma pháp hoặc kỹ năng và phản lại 30% sát thương, kéo dài 1 vòng.",
@@ -275,13 +275,13 @@
               "6": "Đỡ về phía trước, phản lại mọi sát thương ma pháp và kỹ năng đánh tới từ phía trước và phản lại 70% sát thương, kéo dài 2 vòng.",
               "7": "Đỡ về phía trước, phản lại mọi sát thương ma pháp và kỹ năng đánh tới từ phía trước và phản lại 80% sát thương, kéo dài 2 vòng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Phân thân Mộc Độn",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "召唤物名称": "Cụm phân thân Mộc Độn",
             "描述": "Tạo ra phân thân Mộc Độn giống thật đến mức lẫn giả thành thật, cùng bản thể đồng bộ thi triển tổ hợp nhẫn thuật hủy thiên diệt địa. Tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
@@ -291,11 +291,11 @@
               "4": "Tạo 6 phân thân Mộc Độn, kế thừa 60% thuộc tính của bản thể, đồng bộ phóng kỹ năng, kéo dài 2 vòng.",
               "5": "Tạo 8 phân thân Mộc Độn, kế thừa 70% thuộc tính của bản thể, đồng bộ phóng kỹ năng, kéo dài 3 vòng."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Thiên Ngại Chấn Tinh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi thiên thạch khổng lồ oanh kích kẻ địch, gây đòn đánh giáng chiều hủy thiên diệt địa. Tiêu hao thể lực mức vừa.",
             "特殊效果": {
               "1": "Triệu hồi thiên thạch đường kính 10 km gây sát thương chuẩn phạm vi, sát thương cuối cùng +0%, chắc chắn trúng đích.",
@@ -304,11 +304,11 @@
               "4": "Triệu hồi thiên thạch đường kính 20 km gây sát thương chuẩn phạm vi, sát thương cuối cùng +30%, chắc chắn trúng đích và chắc chắn bạo kích.",
               "5": "Triệu hồi thiên thạch đường kính 20 km gây sát thương chuẩn phạm vi, sát thương cuối cùng +40%, chắc chắn trúng đích và chắc chắn bạo kích, kèm chấn nhiếp toàn sân 1 vòng; chắc chắn trúng đích và chắc chắn bạo kích."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Rinnegan",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Đôi mắt tối cao khống chế cân bằng âm dương, vượt qua sống chết, hấp thu tàn tích thế gian để bồi dưỡng ngược lại bản thân. Chỉ tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Hấp thu 1 tàn tích vật chết, chuyển hóa ma lực ẩn chứa trong đó, với hiệu suất chuyển hóa 50% để hồi phục sinh mệnh cho bản thân.",
@@ -317,14 +317,14 @@
               "4": "Hấp thu thi thể kẻ địch, với hiệu suất chuyển hóa 80% để hồi phục sinh mệnh cho bản thân và 1 đồng đội.",
               "5": "Hấp thu thi thể kẻ địch, với hiệu suất chuyển hóa 90% để hồi phục sinh mệnh cho bản thân và đồng đội xung quanh."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Yasaka no Magatama",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Áp chế tầm xa tối thượng trong trạng thái Susanoo, như một trận trút năng lượng liên tiếp tựa thiên phạt. Tiêu hao thể lực mức vừa.",
             "特殊效果": {
               "1": "[Điều kiện: chỉ dùng được trong hình thái Susanoo] Cánh tay năng lượng Susanoo được triệu hồi nắm thành quyền, hai tay xếp một trên một dưới tạo thành pháp trận magatama khổng lồ, ném dữ dội vào toàn bộ kẻ địch trong khu vực cực xa phía trước, gây 10 lần nổ năng lượng không thể né tránh; mỗi lần trúng đều kèm hiệu quả xé giáp và đánh lui, triệt để nghiền nát trận tuyến phe địch.",
@@ -336,8 +336,8 @@
         "觉醒二": [
           {
             "名称": "Chibaku Tensei",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Cực hạn của lực hút, phong ấn thuật vô thượng tạo ra tinh thể mới, trấn áp mọi kẻ phản kháng. Tiêu hao thể lực mức nhỏ.",
             "特殊效果": {
               "1": "Giơ tay ném quả cầu đen cực hạn chứa lực hút siêu cường lên không trung, cưỡng ép hút và nghiền ép toàn bộ kẻ địch cùng mảnh địa hình trong phạm vi rộng lớn, tạo thành một lồng giam thiên thạch khổng lồ treo cao giữa trời. Những kẻ bị hút vào sẽ bị phong ấn hoàn mỹ và chịu lượng sát thương chuẩn cực lớn bỏ qua mọi kháng tính; kỹ năng cấp pháp tắc này chắc chắn trúng đích và chắc chắn bạo kích, là lăng mộ tối hậu dành cho kẻ bất kính với thần minh.",
@@ -348,8 +348,8 @@
         "觉醒三": [
           {
             "名称": "Susanoo hoàn chỉnh",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "Phô bày “sức mạnh của thần” thực sự, hóa thân thành thân Võ Thần trăm mét có thể chém mở núi sông, vượt lên trên vạn vật thế gian. Tiêu hao thể lực mức vừa.",
             "特殊效果": {
               "1": "Mặt nạ Tengu, đôi cánh che trời. Triệu hồi hình thái Võ Thần trăm mét khoác giáp samurai cấp thiên thần, tay cầm thái đao khổng lồ có thể phá núi chặt non, có thể bay lên không trung để bước vào áp chế lập thể ba chiều. Người chơi được bao bọc hoàn toàn trong lõi tinh thể phòng ngự tuyệt đối; trong thời gian này, mọi sát thương nhận vào giảm 80%, sát thương cuối cùng của mọi kỹ năng tăng theo cấp số nhân thêm 150%, tốc độ di chuyển tăng vọt 200%, kéo dài 5 vòng. Mỗi vòng có thể dùng một đòn hủy diệt phát động [trảm kích] không cần động tác chuẩn bị, gây sát thương tai kiếp hỗn hợp không thể đo lường gồm vật lý + ma pháp lửa + ma pháp nguyên tố mộc trong khu vực bán kính 10 km; nơi kiếm khí đi qua, mọi sinh mệnh rơi vào tê liệt toàn thuộc tính tuyệt đối kéo dài 2 vòng (xóa bỏ quyền hành động, thi pháp và miễn trừ). Bạn chính là đồng nghĩa của hủy diệt."

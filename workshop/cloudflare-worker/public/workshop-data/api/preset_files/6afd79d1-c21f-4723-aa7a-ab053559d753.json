@@ -1,0 +1,109 @@
+{
+  "exportedAt": "2026-09-25T06:28:24.674Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1790271320418",
+    "name": "Thiết Bị Đầu Cuối GAL · Nguồn Ô Nhiễm Meme",
+    "timestamp": 1790271320418,
+    "createdAt": 1790271320418,
+    "updatedAt": 1790317556958,
+    "data": {
+      "name": "",
+      "gender": "男性",
+      "age": "",
+      "race": "__custom__",
+      "identity": "__custom__",
+      "avatar": "",
+      "attributes": {
+        "strength": 10,
+        "dexterity": 10,
+        "constitution": 15,
+        "intelligence": 10,
+        "wisdom": 11,
+        "charisma": 15
+      },
+      "backstory": "Bản chất của thực thể sở hữu meme này đã bị thực tại cao chiều cưỡng chế đồng hóa thành một thiết bị đầu cuối vận hành tầng đáy của trò chơi hẹn hò mỹ thiếu nữ sống. Mọi quy luật thực tại phát sinh tương tác vật lý hoặc xã giao với thực thể này đều bị cưỡng chế biên dịch thành lệch pha nhận thức bộ lọc đồng giới hai chiều, lựa chọn nhánh hẹn hò bắt buộc và phản phệ từ giấy ghi chú sở thích thật giả. Bản thân vật chủ hoàn toàn nằm trong vùng mù thông tin tuyệt đối, chẳng hề hay biết thế giới và phương thức tương tác trong mắt người khác dưới ảnh hưởng của mình đã sụp đổ triệt để, là hạt nhân nhân quả duy nhất trong cơn meme phi lý toàn cục này.",
+      "selectedLevelMode": "custom",
+      "selectedCustomLevel": 1,
+      "selectedSpawnPoint": "Nam Kinh",
+      "selectedAmberSpawn": null,
+      "selectedJiuzhouSpawn": null,
+      "selectedDragonSpawn": {
+        "名称": "Nam Kinh",
+        "大陆": "Thế giới hiện đại",
+        "区域": "Nam Kinh",
+        "场所": "Nam Kinh",
+        "层级": "Đô thị thường nhật / Nơi mọi thứ bắt đầu",
+        "地区等级": "★☆☆☆☆",
+        "危险等级": "★☆☆☆☆",
+        "地貌特征": "Tường thành nhà Minh ôm trọn phố cổ, hồ Huyền Vũ, núi Tử Kim và sông Tần Hoài cắt những khu phố dày đặc thành mặt nước và bóng cây xanh. Khu vực Cổ Lâu có hàng ngô đồng che rợp khuôn viên cũ Đại học Nam Kinh, dãy phòng học cũ và tường viện cơ quan; lối đi ngầm Tân Nhai Khẩu nối liền trung tâm thương mại, tàu điện ngầm và tòa nhà văn phòng; Tân khu Giang Bắc trải rộng ra ngoài bằng các khu dân cư mới, khu công nghiệp và những con đường thênh thang. Mùa mưa phùn không khí ẩm dính, nắng nóng đỉnh điểm mùa hè đè nặng lên gạch thành và mặt đường nhựa, còn mùa thu hương hoa quế sẽ theo tường trường lan qua mấy con phố.",
+        "聚落描述": "Học sinh trường Trung học Sĩ Lan xoay quanh thi cử, câu lạc bộ, hội văn học, tự học tối và họp phụ huynh suốt cả năm; sinh viên Đại học Nam Kinh đi lại giữa khu Cổ Lâu, phòng thí nghiệm, thư viện và nơi thực tập. Xe buýt khu công viên phần mềm qua sông từ sáng sớm, tiểu thương chợ rau quen khẩu vị từng gia đình quanh đó; hàng xếp số bệnh viện, khách du lịch điểm danh thắng và khách gia đình cuối tuần đều có khung giờ cao điểm riêng. Quan hệ hàng xóm kéo dài qua nhóm phụ huynh, nhóm ban quản lý tòa nhà và khách quen buôn bán; chuyển trường, thuê nhà, khám sức khỏe, kỷ yếu cựu học sinh, đăng ký định danh quán net và lịch sử ra vào cổng đại học đều có thể để lại manh mối.",
+        "周边威胁": "",
+        "地点类型": "Thành phố lớn",
+        "节点ID": "city_hometown",
+        "地图层级": 0
+      },
+      "selectedJiuzhouSect": "",
+      "class": "Nguồn Lây Nhiễm Meme",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Nguồn Lây Nhiễm Meme",
+      "customClassStyle": "Ghi đè nhận thức đồng giới / Cưỡng chế chọn nhánh / Độ hảo cảm xã giao tụt dốc nhân quả",
+      "customClassWeapon": "Đoản đao / Giấy ghi chú công lược / Gậy ba khúc hợp kim bỏ túi",
+      "customClassCombatStyle": "Can thiệp khái niệm và viết lại nhân quả trò chơi hẹn hò",
+      "skillTree": {
+        "基础": [],
+        "转职": [],
+        "进阶": [],
+        "必杀": [],
+        "奥义": []
+      },
+      "skillTreeForClass": "Nguồn Lây Nhiễm Meme",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "Không có kỹ năng vật lý mang tính phá hoại thông thường, dựa vào ghi đè khái niệm toàn cục và can thiệp nhân quả quái đàm",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [],
+      "customTraits": [
+        {
+          "name": "Đồng Giới Hút Nhau · Tứ Tấu Định Mệnh",
+          "effect": "[Meme Toàn Cục · Biên Dịch Lựa Chọn Cấp Bản Năng] Mọi sinh vật có trí tuệ tương tác với vật chủ đều bị cấy vô điều kiện tầng tương tác trò chơi hẹn hò vào trung khu nhận thức:\n1. [Bốn Nhánh Động]: Mỗi khi nhân vật đối diện vật chủ, trong tầm nhìn và ý thức của họ chắc chắn sẽ tự nhiên hiện lên bốn lựa chọn tình huống tức thời [A/B/C/D]. Cấm áp dụng khuôn mẫu cứng nhắc cho nội dung lựa chọn; hệ thống bắt buộc phải tạo động dựa trên tính cách thật, thân phận, tâm tư riêng lúc đó và bầu không khí tại chỗ của nhân vật.\n2. [Hợp Lý Hóa Nhận Thức Tuyệt Đối]: Mục tiêu hoàn toàn coi cơ chế này là lẽ thường của trời đất, tự nhiên như người chơi trò chơi hẹn hò bấm chọn nhánh, tuyệt không có bất kỳ cảm giác kỳ quặc hay tâm lý kháng cự nào, và tự nhiên chọn một phương án để thực hiện ngay khi mở lời.\n3. [Thiên Hướng Hội Tụ Nhân Quả]:\n- [Khi đối diện nữ giới (tuyến chị em thân thiết)]: Các lựa chọn chắc chắn tập trung cao độ vào sự thân mật cực độ giữa hội chị em thân thiết — bao gồm nhưng không giới hạn ở tiếp xúc cơ thể, chia sẻ chuyện riêng tư thường ngày, đổi quần áo cho nhau, dựa dẫm cảm xúc hoặc quấn quýt thường nhật;\n- [Khi đối diện nam giới (tuyến anh em chí cốt)]: Các lựa chọn chắc chắn tập trung cao độ vào tình nghĩa sống chết có nhau giữa những đấng mày râu — bao gồm nhưng không giới hạn ở nghĩa khí cứng cỏi, tặng tiền bạc, chia sẻ trang bị hoặc bênh vực nhau sống chết."
+        },
+        {
+          "name": "Giấy Ghi Chú Quái Đàm · Phán Quyết Động Và Cảnh Báo",
+          "effect": "Tự động hiện ra 《Giấy Ghi Chú Công Lược Hảo Cảm》 trong túi áo hoặc lòng bàn tay của cá thể tương tác (gồm 4 sở thích tiềm ẩn, phân nhánh nam nữ):\n【Góc nhìn nam giới (anh em cốt lõi)】: ① Trang bị chiến thuật và đồ bảo hộ cao cấp; ② Tiền mặt số lượng lớn hoặc tiền tệ cứng Nguyên Chất; ③ Nghĩa khí sẵn sàng đứng ra gánh vác, che chở cho anh em; ④ Hiểu nhầm rằng vật chủ thích xem anh em chí cốt đấu vật tay đôi hoặc so tài cận chiến để chứng minh tình chiến hữu.\n【Góc nhìn nữ giới (chị em thân thiết)】: ① Vật dụng cá nhân hay trang phục quen dùng mang mùi hương quen thuộc; ② Tiếp xúc thân mật gần gũi và chăm sóc tận tình giữa hội chị em; ③ Vũ trang giả kim chế tác từ vật liệu kỷ niệm riêng tư mang dấu ấn của đối phương; ④ Hiểu nhầm rằng vật chủ có tính chiếm hữu cực cao, mong muốn chị em thân thiết giao điện thoại kiểm tra danh sách bạn bè và báo cáo hành trình 24/24 để được dẫn dắt.\n【Phán quyết thật giả động và phản phệ】: Sở thích trên giấy ghi chú là thật hay giả hoàn toàn do phản ứng tức thời của vật chủ quyết định.\n- Nếu vật chủ tỏ ra thuận theo, ngại ngùng mặc nhận hoặc không bài xích rõ ràng, phán định là [Thật], độ hảo cảm tăng vọt và đẩy sâu tiến độ công lược;\n- Nếu vật chủ tỏ ra bài xích, chán ghét, châm chọc hoặc cố tình làm giả, phán định là [Giả]! Tầm nhìn của mục tiêu lập tức bật lên [Cảnh báo độ hảo cảm tụt dốc] đỏ rực (giảm mạnh 20–50 điểm) kèm [Xếp hạng nguy hiểm], gây ra cơn hoảng loạn xã giao cực độ, buộc đối phương phải nghiêm túc nhận lỗi ngay tại chỗ và ra sức bù đắp."
+        }
+      ],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Thiết Bị Đầu Cuối GAL · Nguồn Ô Nhiễm Meme",
+        "desc": "Thiết bị đầu cuối khái niệm di động cưỡng chế biên dịch thực tại khách quan thành ghi đè nhận thức đồng giới, khung lựa chọn độ hảo cảm bắt buộc và giấy ghi chú công lược thật giả.",
+        "cardExpanded": false,
+        "tierIndex": 0
+      },
+      "starterShopSelection": [
+        "[object Object]"
+      ],
+      "selectedWorldview": "dragon",
+      "selectedOpening": "dragon_custom",
+      "customOpeningText": "Bề ngoài là một học sinh trung học bình thường sống cuộc đời yên ả không sóng gió. Thế nhưng trong lúc bản thân chẳng hề hay biết, chính sự tồn tại của cậu đang tỏa ra làn sóng meme ghi đè nhận thức đồng giới cực mạnh: mọi nam giới tiến lại gần đều xem cậu là anh em chí cốt tâm đầu ý hợp, sống chết có nhau, liều mạng bênh vực tranh nhau kết nghĩa; mọi nữ giới tiến lại gần đều xem cậu là chị em tri kỷ dịu dàng đáng yêu không gì không kể, tranh nhau quấn quýt chia sẻ bí mật riêng tư. Đi kèm khung bốn lựa chọn không thể cưỡng lại hiện ra trước mắt cùng bốn mẩu giấy ghi chú công lược phân nhánh nam nữ thật giả khó lường lặng lẽ nhét vào túi áo, một chuỗi ngày thường kỳ lạ nơi độ hảo cảm tụt dốc không phanh vì dẫm nhầm sở thích giả, ép đám người công lược phải cuống cuồng thanh minh tại chỗ đang lặng lẽ mở màn.",
+      "selectedCombatValueMode": "new",
+      "selectedDifficulty": "normal",
+      "customRace": {
+        "enabled": true,
+        "name": "Thiết Bị Đầu Cuối GAL · Nguồn Ô Nhiễm Meme",
+        "trait1": {
+          "name": "Bộ Lọc Đồng Giới Hai Chiều Và Sụp Đổ Ranh Giới Thân Mật",
+          "detail": "【Hằng số toàn cục · Ghi đè nhận thức tuyệt đối thành lẽ thường】 (Định luật nền tảng cấp khái niệm của vũ trụ, hiệu lực toàn thời không, không giới hạn khoảng cách, không thể miễn trừ, không thể đảo ngược):\nNão bộ và ký ức của mọi sinh vật có trí tuệ trên toàn thế giới đã bị biên dịch triệt để, vĩnh viễn neo định vật chủ là “người đồng giới”, dù cách xa vạn dặm hay ngừng tiếp xúc cũng tuyệt đối không bao giờ nghi ngờ:\n1. 【Khi đối diện người đồng giới · Chị em tri kỷ / Anh em sống chết】: Mọi cá thể đồng giới trên toàn cầu vĩnh viễn mất đi sự đề phòng giới tính và cảm giác ngại ngùng xã giao trước vật chủ, thoải mái chia sẻ mọi sinh hoạt thân thiết nhất giữa người cùng giới (ngủ chung, mặc chung đồ cá nhân, chăm sóc nhau tự nhiên).\n2. 【Khi đối diện người khác giới · Đồng hóa nhận thức tuyệt đối (hai chiều bình đẳng)】: Bất kỳ người khác giới nào nhìn thấy vật chủ ngay từ giây đầu tiên đều tin chắc vật chủ là “anh em tốt / chị em tốt” cùng giới với mình.\n【Bóp méo nhận thức về đặc trưng cơ thể】: Bất kể vật chủ thể hiện bất kỳ đặc trưng ngoại hình khác giới nào, trong mắt đối phương tất cả đều bị cưỡng chế hợp lý hóa thành “chứng phù nề hạch bạch huyết nghiêm trọng / căn bệnh Nguyên Chất kỳ lạ đáng thương trên người đồng bào tốt”, chỉ thuần túy xuất phát từ tình nghĩa đồng giới mà tiến lên quan tâm hỏi han, giúp xoa bóp giảm sưng và chăm sóc sức khỏe, tuyệt đối không xem là khác giới hay nảy sinh hiểu lầm lệch lạc.",
+          "negative": false
+        },
+        "trait2": {
+          "name": "Đèn Sân Khấu Nhân Quả Và Dư Âm SL",
+          "detail": "Thể chất con dao hai lưỡi. Hiệu ứng bất lợi: do tầm nhìn của người lại gần chắc chắn bị bật khung lựa chọn cưỡng chế, kiểm định ẩn nấp trước sinh vật có trí tuệ luôn chịu bất lợi thường trực, xung quanh không thể tồn tại người qua đường thờ ơ, đời thường cực dễ châm ngòi tu la trường tranh cãi nhiều phía. Hiệu ứng có lợi: mỗi kỳ nghỉ dài có thể tiêu hao 1 cơ hội để phát động [Dư Âm Đại Pháp SL], khi gặp nguy cơ diệt đoàn thảm khốc hoặc hủy diệt toàn cục thì chịu cái giá 1 cấp kiệt sức, cưỡng chế tua ngược nhân quả không gian lại 3 giây, đặt lại về khoảnh khắc ngay trước khi đưa ra quyết định.",
+          "negative": false
+        }
+      },
+      "buildReview": null
+    }
+  }
+}

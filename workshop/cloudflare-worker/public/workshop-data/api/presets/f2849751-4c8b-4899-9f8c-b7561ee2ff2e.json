@@ -18,13 +18,13 @@
       "Sinh tồn",
       "Duy trì"
     ],
-    "likes": 3,
+    "likes": 6,
     "liked": false,
-    "downloads": 43,
+    "downloads": 77,
     "status": "published",
     "createdAt": "2026-03-18 11:15:56",
-    "updatedAt": "2026-05-25 02:56:28",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-04 21:09:45",
+    "lastLikedAt": "2026-10-10 16:10:54",
     "presetData": {
       "name": "Setti",
       "class": "Đại Ca",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/f2849751-4c8b-4899-9f8c-b7561ee2ff2e/file"
+    "downloadUrl": "/api/presets/f2849751-4c8b-4899-9f8c-b7561ee2ff2e/file",
+    "lastDownloadedAt": "2026-11-23 23:29:25",
+    "activityAt": "2026-11-23 23:29:25"
   }
 }

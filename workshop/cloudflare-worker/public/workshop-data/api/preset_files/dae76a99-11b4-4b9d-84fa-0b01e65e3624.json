@@ -9,7 +9,7 @@
     "updatedAt": 1777466313278,
     "data": {
       "name": "Lucia",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": 1,
       "selectedSpawnPoint": "Tầng dưới cảng Hoàn Uyên - bờ biển ngoài rìa",
       "class": "Cấu thể",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Cấu thể",
       "customClassStyle": "Đỡ gạt phản kích, kiếm khí, đại chiêu cường hóa hai đoạn, đại thái đao kết liễu",
       "customClassWeapon": "Đại thái đao và tiểu thái đao",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Bình Chướng Biển Ý Thức",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Biển ý thức đặc hữu của cấu thể bẩm sinh sở hữu tường lửa dữ liệu hóa, hoàn toàn miễn nhiễm hiệu ứng tinh thần. Khi rơi vào trạng thái tinh thần tiêu cực, đòn tấn công kế tiếp sẽ lấy 20.",
             "特殊效果": {
               "1": "Miễn nhiễm tinh thần; tuyệt đối trúng đích 1 lần mỗi trận.",
@@ -55,11 +55,11 @@
               "14": "Có thể chủ động tuyên bố tuyệt đối trúng đích 1 lần.",
               "15": "Tuyên bố 2 lần mỗi trận; phản phệ 5d8."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Giá Đao - Nha Vũ Tiệt Đoạn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Nâng đao đỡ gạt chuẩn xác, khi thành công vũ khí ngưng kết băng sương gây xâm thực lạnh và làm chậm kẻ tấn công. Phản kích sau khi đỡ thành công chắc chắn trúng.",
             "特殊效果": {
               "1": "Phản kích 1d8 + Sức mạnh (150%); Xâm Thực Lạnh 1 hiệp.",
@@ -78,11 +78,11 @@
               "14": "Phản kích 6d12 + Sức mạnh (220%).",
               "15": "Phản kích 6d12 + Sức mạnh (225%); Xâm Thực Lạnh 2 hiệp; phản kích tự động trọng kích."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Đột Tiến - Hồng Liên Nhất Thiểm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Hạ thấp thân hình rồi lao vọt đi trong khoảnh khắc, để lại vết đao nóng rực trên đường. Mục tiêu đang bị hạn chế trạng thái sẽ bị toàn chuỗi đòn tự động trúng.",
             "特殊效果": {
               "1": "Xuyên thấu 2d6 + Nhanh nhẹn / kích nổ 2d6 lửa (150%); lao tới 30 ft.",
@@ -101,13 +101,13 @@
               "14": "Xuyên thấu 8d8 + Nhanh nhẹn / kích nổ 7d10 lửa (220%).",
               "15": "Xuyên thấu 8d8 + Nhanh nhẹn / kích nổ 7d10 lửa (225%); lao tới 60 ft, toàn đoạn xuyên phá và bỏ qua khiên."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Lõi - Vết Khắc Lãnh Vực Đao",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Một nhát trảm hồ quang hất lùi kẻ địch xung quanh rồi tiến vào hình thái Bạch Nhận. Ở hình thái Bạch Nhận, đánh thường biến thành chém vòng, mỗi lần trúng sẽ cộng dồn dấu ấn Sương Ấn. Kết thúc hiệp 2 sẽ tự động kích nổ gây sát thương chuẩn.",
             "特殊效果": {
               "1": "Trảm hồ quang 2d8 + Sức mạnh (150%); Bạch Nhận 2 hiệp; kích nổ 1 tầng gây 1d8.",
@@ -126,11 +126,11 @@
               "14": "Trảm hồ quang 6d12 + Sức mạnh (220%); tỷ lệ bạo kích +15%.",
               "15": "Trảm hồ quang 7d12 + Sức mạnh (225%); sát thương kích nổ đổi thành sát thương chuẩn."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Kiếm Ý Ngưng Thần",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Mỗi lần công kích trúng đích sẽ ngưng tụ một đạo kiếm khí vô hình xoay quanh bản thân. Mỗi đạo kiếm khí tăng vĩnh viễn tỷ lệ bạo kích và xuyên giáp. Kiếm khí không tiêu tán theo thời gian, bị đánh ngã cũng không xóa sạch.",
             "特殊效果": {
               "1": "Giới hạn 5 đạo; mỗi đạo +2% bạo kích / +3% xuyên giáp.",
@@ -149,11 +149,11 @@
               "14": "Mỗi đạo +6% bạo kích / +10% xuyên giáp.",
               "15": "Giới hạn 10 đạo; mỗi đạo +7% bạo kích / +10% xuyên giáp; khi đủ tối đa thì mọi công kích đều có ưu thế và chắc chắn trúng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Tiếng Vọng Vực Sâu",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Khi kích nổ Sương Ấn, mỗi tầng sẽ tách thành một đạo kiếm khí vọng hưởng, bay thẳng về mục tiêu khóa định để gây sát thương xuyên thấu.",
             "召唤物名称": "Kiếm Thực Thể Vọng Hưởng",
             "特殊效果": {
@@ -173,13 +173,13 @@
               "14": "Kiếm vọng hưởng 4d12 + Cảm nhận.",
               "15": "Kiếm vọng hưởng 5d10 + Cảm nhận; toàn đoạn bỏ qua chướng ngại; mỗi đạo tự truy đuổi mục tiêu riêng."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Chung Thức - Nguyệt Luân Băng Lạc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tiêu hao ít nhất 3 đạo kiếm khí, chém ra một luồng kiếm khí hình trăng lưỡi liềm cỡ rộng bay 120 ft, gây sát thương lực trường lên toàn bộ kẻ địch trên đường đi và cưỡng ép đánh bật chúng tới điểm cuối.",
             "特殊效果": {
               "1": "Cơ sở 3d10 + Sức mạnh (230%); khi đầy kiếm khí, toàn đoạn chắc chắn trúng; kích nổ Sương Ấn gây 3d8.",
@@ -198,11 +198,11 @@
               "14": "9d12 + Sức mạnh (490%).",
               "15": "9d12 + Sức mạnh (650%); sát thương bạo kích tăng thêm ba nấc; kích nổ Sương Ấn gây 7d12; khi đầy kiếm khí thì toàn đoạn chắc chắn trúng và bỏ qua giảm sát thương."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Chuyển Hóa Tàn Tâm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Ở hình thái đại thái đao, mỗi lần cận chiến trúng đích sẽ nhận tầng Tàn Tâm. Mỗi tầng Tàn Tâm khiến đòn đánh đại thái đao kế tiếp được tung thêm một viên xúc xắc sát thương. Rút đao khi đầy tầng sẽ tự động trọng kích; đầy tầng còn có thể chuyển Tàn Tâm thành kiếm khí.",
             "特殊效果": {
               "1": "Giới hạn 5 tầng; mỗi tầng +1 viên xúc xắc sát thương.",
@@ -221,11 +221,11 @@
               "14": "Mỗi tầng cộng thêm 7 điểm sát thương lực trường.",
               "15": "Giới hạn 10 tầng; mỗi tầng thêm 4 viên xúc xắc sát thương; khi đầy tầng có thể chuyển thành 5 đạo kiếm khí; mỗi trận dùng được 2 lần."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Ngục Vô Minh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Khi đang giữ kiếm khí, mục tiêu bị đánh dấu Sương Ấn muốn dịch chuyển bắt buộc phải vượt miễn trừ Nhanh nhẹn; nếu thất bại thì dịch chuyển vô hiệu và bị kéo trở lại, chịu sát thương chuẩn. Mục tiêu Sương Ấn đầy tầng bị chặn sẽ hoàn trả kiếm khí.",
             "特殊效果": {
               "1": "Mỗi hiệp giới hạn 1 lần; kéo về gây 1d6 sát thương chuẩn.",
@@ -244,13 +244,13 @@
               "14": "Kéo về gây 5d8.",
               "15": "Chặn không giới hạn; kéo về gây 6d8 sát thương chuẩn."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Bạt Đao - Tù Ảnh Đoạn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cần 3 đạo kiếm khí và ở hình thái tiểu thái đao. Hạ người nắm chuôi rút đao, đoạn một phóng ra xung kích lôi quang gây tê liệt và đẩy lùi, đồng thời chuyển sang hình thái đại thái đao; đoạn hai tung một nhát chém ngang hình nón trên diện rộng, kích nổ toàn bộ Sương Ấn. Trong lúc thi triển, kẻ địch công kích bạn ở thế bất lợi.",
             "特殊效果": {
               "1": "Đoạn một 2d8 + Sức mạnh / đoạn hai 3d10 + Sức mạnh (290%); truy thương theo Sương Ấn là 1d6 mỗi tầng.",
@@ -269,11 +269,11 @@
               "14": "Đoạn một 6d12 / đoạn hai 9d10 (690%); tra đao xong vẫn giữ hình thái đại thái đao.",
               "15": "Đoạn một 7d12 / đoạn hai 10d10 (1060%); truy thương theo Sương Ấn 4d8 mỗi tầng; nếu đoạn hai giết được mục tiêu, các mục tiêu xung quanh rơi vào Tê Liệt và Sợ Hãi, mỗi trạng thái 1 hiệp."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Trảm Cộng Hưởng Vết Khắc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Mục tiêu mang Sương Ấn công kích bạn ở thế bất lợi. Kích nổ sẽ gây thêm sát thương chuẩn bằng số kiếm khí × d12. Với mục tiêu Sương Ấn đầy tầng, công kích của bạn chắc chắn trúng. Nếu có 2 kẻ địch đạt Sương Ấn đầy tầng, bạn nhận thêm một lượt.",
             "特殊效果": {
               "1": "Mục tiêu có Sương Ấn công kích bạn ở bất lợi; với mục tiêu Sương Ấn đầy tầng, công kích của bạn chắc chắn trúng.",
@@ -292,11 +292,11 @@
               "14": "Sát thương cộng thêm khi kích nổ tăng thành × d12.",
               "15": "Mục tiêu Sương Ấn đầy tầng không thể sử dụng bất kỳ động tác phản ứng nào."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Nguyệt Luân Liên Trảm",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Sau khi Nguyệt Luân Băng Lạc đánh trúng mà không giết chết mục tiêu, nó sẽ tách ra những nguyệt luân hồi chiết, ưu tiên truy đuổi mục tiêu có Sương Ấn. Sát thương hồi chiết tối đa 85%, toàn đoạn chắc chắn trúng, xuyên qua và bỏ qua chướng ngại, đánh trúng còn có thể kích nổ Sương Ấn.",
             "召唤物名称": "Nguyệt Luân Hồi Chiết",
             "特殊效果": {
@@ -316,13 +316,13 @@
               "14": "Nguyệt Luân Hồi Chiết đánh trúng sẽ kích nổ Sương Ấn trên người mục tiêu.",
               "15": "Sát thương hồi chiết 85%; toàn đoạn chắc chắn trúng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Thiên Nhận Vô Xá",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Cần đủ 5 đạo kiếm khí. Toàn bộ kiếm khí lao vút lên trời hóa thành vòng kiếm khổng lồ, mưa kiếm phủ kín màn hình lên mọi đơn vị địch, bỏ qua vật che chắn/tàng hình/khung vô địch. Cơ sở là 12d12 + Sức mạnh sát thương lực trường; mỗi tầng Sương Ấn cộng thêm 3d12 sát thương chuẩn.",
             "召唤物名称": "Kiếm Thúc Vô Xá",
             "特殊效果": {
@@ -342,11 +342,11 @@
               "14": "11d12 + Sức mạnh (830%); mỗi trận dùng được 2 lần.",
               "15": "12d12 + Sức mạnh (1640%); sau khi thi triển sẽ không trừ kiếm khí, giữ lại toàn bộ."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Lĩnh Vực Bỉ Ngạn",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Ở hình thái đại thái đao, toàn bộ địch trên sân mỗi hiệp đều phải miễn trừ Cảm nhận, thất bại thì rơi vào sợ hãi. Mục tiêu sợ hãi không thể di chuyển/không thể dùng phản ứng/toàn bộ miễn trừ -2/công kích bạn ở bất lợi chồng/bị 3d8 sát thương tinh thần mỗi hiệp. Sợ hãi không thể miễn nhiễm hay giải trừ. Bạn công kích mục tiêu sợ hãi sẽ chắc chắn trúng và trọng kích.",
             "特殊效果": {
               "1": "Ở hình thái đại thái đao, toàn trường rơi vào Sợ Hãi; bạn công kích mục tiêu Sợ Hãi chắc chắn trúng và trọng kích.",
@@ -365,11 +365,11 @@
               "14": "Sát thương tinh thần tăng thành 3d8.",
               "15": "Sợ Hãi không thể miễn nhiễm, cũng không thể giải trừ."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Áo Nghĩa - Vô Tưởng Trảm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cần đại thái đao + giá trị Vô Tưởng >= 2 + máu < 40%. Chọn chém đứt khoảng cách hoặc chém đứt trạng thái. Mỗi trận dùng được 2 lần.",
             "特殊效果": {
               "1": "Chém đứt khoảng cách: 8d12 + Sức mạnh sát thương tuyệt đối. Chém đứt trạng thái: 4d10 sát thương chuẩn.",
@@ -388,14 +388,14 @@
               "14": "14d12 / 10d10 (1050%); hai hiệu ứng có thể đồng thời phát động.",
               "15": "15d12 / 12d10 (2400%); mục tiêu có máu dưới 30% sẽ chết ngay lập tức."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Biển Ý Thức - Vĩnh Trú",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh một",
+            "类型": "特殊",
+            "阶位": "觉醒一",
             "描述": "Giữ lại miễn nhiễm tinh thần. Nguồn tấn công tinh thần sẽ chịu phản phệ. Tuyệt đối không thể dò biết. Đòn công kích đầu tiên ở hiệp đầu trận bỏ qua mọi kiểm định, trực tiếp đánh trúng và trọng kích. Hệ số 2000%.",
             "特殊效果": {
               "1": "Phản phệ tinh thần buộc nguồn tấn công phải miễn trừ Cảm nhận; nếu thất bại sẽ rơi vào Hỗn Loạn và cưỡng ép tấn công đồng đội trong 2 hiệp; phản phệ 5d8 và bỏ qua kháng tính. Không thể bị dò xét / tiên tri / định vị. Đòn công kích đầu tiên ở hiệp đầu chắc chắn trúng và trọng kích."
@@ -405,8 +405,8 @@
         "觉醒二": [
           {
             "名称": "Vô Hạn Kiếm Chế - Tàn Tâm Vạn Tượng",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "Giới hạn kiếm khí là 10 đạo; giới hạn Tàn Tâm là 10 tầng. Kiếm khí không bị xóa khi bị đánh ngã. Mỗi 2 đạo kiếm khí cho thêm 1 phản ứng. Tàn Tâm đầy tầng có thể chuyển thành 5 đạo kiếm khí. Khi giữ trên 7 đạo kiếm khí, mọi công kích đều có ưu thế và chắc chắn trúng. Hệ số 3000%.",
             "特殊效果": {
               "1": "Giới hạn kiếm khí là 10 đạo (mỗi đạo +7% bạo kích / +10% xuyên giáp); giới hạn Tàn Tâm là 10 tầng (mỗi tầng 4 viên xúc xắc sát thương). Kiếm khí không bị xóa khi ngã xuống. Mỗi 2 đạo kiếm khí cho thêm 1 phản ứng (mỗi hiệp tối đa +2). Tàn Tâm đầy tầng có thể chuyển thành 5 đạo kiếm khí (mỗi trận 2 lần). Khi giữ trên 7 đạo kiếm khí, mọi công kích đều có ưu thế và chắc chắn trúng."
@@ -416,8 +416,8 @@
         "觉醒三": [
           {
             "名称": "La Võng Bỉ Ngạn - Vô Minh Chung Mạc",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "Phong tỏa dịch chuyển không còn cần điều kiện tiên quyết là Sương Ấn; toàn bộ đơn vị địch trên sân hễ dịch chuyển đều phải miễn trừ Nhanh nhẹn, thất bại sẽ bị kéo trở lại và kích hoạt Đứt Gãy Vận Mệnh. Hệ số 4000%.",
             "特殊效果": {
               "1": "Toàn bộ địch trên sân khi dịch chuyển đều phải miễn trừ Nhanh nhẹn (DC = 8 + thành thạo + Sức mạnh); nếu thất bại sẽ bị kéo trở lại và chịu thêm sát thương chuẩn bằng số kiếm khí × d4. Chặn không tiêu hao phản ứng và không giới hạn số lần mỗi hiệp. Mục tiêu bị chặn liên tiếp 3 hiệp sẽ kích hoạt Đứt Gãy Vận Mệnh: mất 30% sinh mệnh hiện tại (bỏ qua mọi phòng ngự), toàn bộ buff bị xóa sạch, không thể miễn trừ và không thể kháng cự."
@@ -436,7 +436,7 @@
       "customTeammate": {
         "enabled": true,
         "name": "Lừa Nhỏ Phát Tài",
-        "gender": "Nữ",
+        "gender": "女",
         "race": "Yêu tinh chủng",
         "affinity": 100,
         "oath": true,
@@ -454,9 +454,9 @@
         "equipment": [
           {
             "name": "Vàng đầu chó",
-            "type": "Trang sức",
-            "slot": "Dây chuyền",
-            "quality": "Thần thoại",
+            "type": "首饰",
+            "slot": "项链",
+            "quality": "神话",
             "effect": "Khi chạy trốn, tốc độ di chuyển +9999%; hiệu quả này có thể chia sẻ cho đồng đội xung quanh.",
             "desc": "Thần khí thiết yếu để chạy trốn, độc nhất.",
             "bonuses": {
@@ -475,9 +475,9 @@
           },
           {
             "name": "Nhẫn hóa hình",
-            "type": "Trang sức",
-            "slot": "Nhẫn",
-            "quality": "Thần thoại",
+            "type": "首饰",
+            "slot": "戒指",
+            "quality": "神话",
             "effect": "Có thể hóa hình, là trang bị ràng buộc; có thể biến đổi vóc dáng, chiều cao và nhiều thứ khác ngoài khuôn mặt. Tác dụng phụ là sau khi hóa hình sẽ bước vào kỳ động dục, cần giải quyết một chút.",
             "desc": "Một món bảo bối có thể hóa hình.",
             "bonuses": {
@@ -498,20 +498,20 @@
         "skills": [
           {
             "name": "Lừa phát tài tung quà",
-            "type": "Đặc biệt",
+            "type": "特殊",
             "effect": "Lừa Nhỏ Phát Tài sẽ ngẫu nhiên tặng bạn một hộp quà. Điều kiện sử dụng là tiêu hao 10000 tiền tệ thông dụng để mở 1 cơ hội mở hộp, không giới hạn số lần.",
             "desc": "Lừa Nhỏ Phát Tài sẽ ngẫu nhiên đưa cho bạn hộp quà, bên trong có thể là tiền tệ thông dụng, nguyên liệu quý hiếm, hoặc vật phẩm từ thế giới khác như Như Ý Kim Cô Bổng, tọa kỵ hiếm, Cửu Chuyển Kim Đan (có thể cải tử hoàn sinh), khiên Vibranium của Captain America, v.v.; cùng nhiều vật phẩm dị thế khác, bắt buộc phải thực thi."
           },
           {
             "name": "May mắn nối tiếp",
-            "type": "Đặc biệt",
+            "type": "特殊",
             "effect": "Làm bất cứ việc gì cũng có xác suất thành công tăng gấp 5 lần; hiệu lực hết sau 1 lượt, thời gian hồi là 3 lượt.",
             "desc": "Vận may bùng nổ, ngồi không cũng nhặt được tiền; làm gì cũng cực kỳ may mắn, xác suất thành công tăng gấp 5 lần."
           }
         ],
         "combo": {
           "name": "Duyên tài từ trời rơi xuống",
-          "type": "Sát thương",
+          "type": "伤害",
           "effect": "Từ trên trời rơi xuống một thỏi vàng khổng lồ nặng tới một trăm triệu tấn, lao cực nhanh về phía địch, sát thương vật lý +1000%",
           "desc": "Tài vận từ trời đổ xuống, cuồn cuộn kéo đến."
         }

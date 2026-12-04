@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "7f5f695a-7f5b-436b-9aab-e38b78b7d9ae",
+    "ownerId": "1449485216128438290",
+    "ownerName": "0F",
+    "author": "0F",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1449485216128438290/04b5ee89afaebd6a923734738fd680d7.png?size=128",
+    "name": "Ushiromiya Ange",
+    "title": "Ushiromiya Ange",
+    "intro": "Cung cấp một lối chơi kiểu chuyên vặn vẹo tranh biện: dựa theo Chân Lý Chữ Đỏ ở trên là sự thật tuyệt đối mà mọi người vô điều kiện hiểu rõ, bạn có thể dùng Chữ Xanh để ép Hachimi nhả thêm thông tin, hoặc dùng Chữ Đỏ giăng bẫy tư duy để bảo kê cho Chữ Xanh thông qua, hay đơn giản là dùng Chữ Xanh cãi cùn vô hạn — tóm lại là cứ mở combat tranh biện thôi\nCây kỹ năng chủ yếu thiên về phong vị trình diễn",
+    "coverUrl": "/api/presets/7f5f695a-7f5b-436b-9aab-e38b78b7d9ae/cover",
+    "className": "Ma Nữ Phản Hồn và Hoàng Kim",
+    "race": "Ma Nữ",
+    "tags": [],
+    "likes": 1,
+    "liked": false,
+    "downloads": 6,
+    "status": "published",
+    "createdAt": "2026-07-15 16:15:31",
+    "updatedAt": "2026-07-15 16:15:31",
+    "lastLikedAt": "2026-11-30 14:42:12",
+    "lastDownloadedAt": "2026-10-25 11:56:03",
+    "activityAt": "2026-11-30 14:42:12",
+    "presetData": {
+      "name": "Ushiromiya Ange",
+      "class": "Ma Nữ Phản Hồn và Hoàng Kim",
+      "customClassName": "Ma Nữ Phản Hồn và Hoàng Kim",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Ma Nữ"
+      },
+      "customClassStyle": "Tham khảo Umineko no Naku Koro ni và Ougon Musoukyoku",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/7f5f695a-7f5b-436b-9aab-e38b78b7d9ae/file"
+  }
+}

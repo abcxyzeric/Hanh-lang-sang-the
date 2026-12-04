@@ -8,7 +8,7 @@
     "authorAvatar": "https://cdn.discordapp.com/avatars/1398903169483931780/a0b0ec9462f15fd17508ebd277d079ac.png?size=128",
     "name": "Hắc Thú Mão Khôi Thủ - Faust",
     "title": "Hắc Thú Mão Khôi Thủ - Faust",
-    "intro": "Build lấy phá vỡ và sát thương chân thật làm chủ đạo (còn nghi), kỹ năng tự tay làm, đang test.",
+    "intro": "Đã cập nhật quy tắc chiến đấu bản mới (giai đoạn đầu)... đại khái là vậy, chỉ số các thứ điền hơi bừa... build chủ yếu đánh sát thương chân thật từ Phá liệt (còn nghi ngờ), kỹ năng tự tay làm... đã thêm một mở đầu đi tìm Tinh Đao (là ý gì nhỉ),",
     "coverUrl": "/api/presets/13cf7372-252d-40eb-a1ed-9225d9c15484/cover",
     "className": "Hắc Thú - Mão Khôi Thủ",
     "race": "Hắc Thú Mão",
@@ -17,13 +17,15 @@
       "debuff",
       "Phá liệt"
     ],
-    "likes": 2,
+    "likes": 19,
     "liked": false,
-    "downloads": 18,
+    "downloads": 265,
     "status": "published",
     "createdAt": "2026-05-28 05:18:34",
-    "updatedAt": "2026-06-07 08:52:24",
-    "lastLikedAt": "",
+    "updatedAt": "2026-08-08 16:11:31",
+    "lastLikedAt": "2026-09-26 19:05:29",
+    "lastDownloadedAt": "2026-11-26 16:36:26",
+    "activityAt": "2026-11-26 16:36:26",
     "presetData": {
       "name": "Faust",
       "class": "Hắc Thú - Mão Khôi Thủ",
@@ -32,7 +34,7 @@
       "customRace": {
         "name": "Hắc Thú Mão"
       },
-      "customClassStyle": "Bản vẽ: Đấu lạp Dệt Bóng (đặc biệt - thần khí); Nhanh nhẹn +1, Cảm nhận +1, Cơ bản +1; [Ảnh hóa] kiểm định trúng của kẻ địch -1; [Kiềm chế] khi kích hoạt Phá liệt, gắn 1 tầng [Chú sát - Kiềm chế] lên kẻ địch, mỗi tầng khiến sát thương kẻ địch gây ra giảm 10%. Bản vẽ: Khảm Lưu Ly Chữ Sơn (vòng tay - truyền thuyết); Nhanh nhẹn +2, toàn kỹ năng +1; [Chú sát minh khắc] khi trúng gắn 1 tầng [Chú sát - Suy yếu] lên kẻ địch, mỗi tầng khiến mọi kháng tính của kẻ địch -10%; khi né tránh gắn 1 tầng [Chú sát - Kịch độc] lên kẻ địch, mỗi tầng khiến kẻ địch trước khi tấn công tổn thất [số tầng*10]% sinh mệnh; khi bạo kích gắn 1 tầng [Chú sát - Vật động] lên kẻ địch, mỗi tầng khiến kẻ địch trong 1 hiệp không thể dùng kỹ năng; khi một đòn tấn công ít nhất gây 50% sinh mệnh kẻ địch, gắn [Chú sát - Suy vong] lên kẻ địch, khiến khi kẻ địch nhận hệ [Chú sát] thì số tầng +1.",
+      "customClassStyle": "Nghề nghiệp cần tích lũy số tầng [Phá liệt] và số loại [Chú sát] để gây sát thương chân thật. Cần lưu ý là [Thiên Cứu Tinh Đao] cần nhiều hiệp để tích lũy, đồng thời không ít kỹ năng sẽ tiêu hao số tầng [Phá liệt], nếu bị đứt tầng thì giai đoạn sau sẽ hụt hơi.\n\nBản vẽ: Đấu Lạp Dệt Bóng (Đặc biệt - Xuất sắc); Nhanh nhẹn +1, Cảm nhận +1, Cơ bản +1; [Ảnh hóa] kiểm định trúng của kẻ địch -1; [Kiềm chế] khi kích hoạt Phá liệt, gắn 1 tầng [Chú sát - Kiềm chế] lên kẻ địch, mỗi tầng khiến sát thương kẻ địch gây ra giảm 10%. \n Bản vẽ: Khảm Lưu Ly Chữ Sơn (Vòng tay - Truyền thuyết); Nhanh nhẹn +2, toàn kỹ năng +1; [Chú sát minh khắc] khi đánh trúng gắn 1 tầng [Chú sát - Suy yếu] lên kẻ địch, mỗi tầng khiến mọi kháng tính của kẻ địch -10%; khi né tránh gắn 1 tầng [Chú sát - Kịch độc] lên kẻ địch, mỗi tầng khiến kẻ địch trước khi tấn công tổn thất [số tầng*10]% sinh lực; khi chí mạng gắn 1 tầng [Chú sát - Vật động] lên kẻ địch, mỗi tầng khiến kẻ địch trong 1 hiệp không thể dùng kỹ năng; khi đòn tấn công gây ít nhất 50% sinh lực của kẻ địch, gắn [Chú sát - Suy vong] lên kẻ địch, khiến khi kẻ địch nhận hệ [Chú sát] thì số tầng +1.",
       "backstory": "",
       "selectedCustomLevel": 1
     },

@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "99842db1-31ac-4d89-b653-ced9edc4a6f2",
+    "ownerId": "513533780057915414",
+    "ownerName": "magnuswooo",
+    "author": "magnuswooo",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/513533780057915414/50d4f6e6a4fd0cfd191d8d0024841b1c.png?size=128",
+    "name": "Tu Tiên Giả",
+    "title": "Tu Tiên Giả",
+    "intro": "[Tính giải trí cực cao + Độ tự do cực cao][Đạo lộ và cây kỹ năng theo phong cách tu tiên, chiến đấu hoàn toàn dựa vào pháp thuật tự mình lĩnh ngộ!]\n- Các tầng bậc đạo lộ từ thấp đến cao tương ứng: Nhập Đạo, Trúc Cơ, Kim Đan, Nguyên Anh, Hóa Thần, Phản Hư, Hợp Thể, Độ Kiếp, Đại Thừa, Phi Thăng.\n- Đã thiết lập mở màn liền Nhập Đạo, đạo lộ khá ngẫu nhiên; nếu muốn đi theo hệ thống tự chỉ định có thể bắt đầu từ con số 0 hoặc thêm ký ức tu hành kiếp trước liên quan vào thiết lập nền để chỉ định tạo lựa chọn đạo lộ.",
+    "coverUrl": "/api/presets/99842db1-31ac-4d89-b653-ced9edc4a6f2/cover",
+    "className": "Tu Tiên Giả",
+    "race": "Học Sinh Cao Trung (Tu Sĩ Chuyển Thế)",
+    "tags": [
+      "Tính giải trí cao",
+      "Độ tự do cao",
+      "Tu tiên"
+    ],
+    "likes": 6,
+    "liked": false,
+    "downloads": 541,
+    "status": "published",
+    "createdAt": "2026-07-29 12:36:45",
+    "updatedAt": "2026-07-29 14:54:42",
+    "lastLikedAt": "2026-11-29 06:11:05",
+    "lastDownloadedAt": "2026-12-04 05:19:44",
+    "activityAt": "2026-12-04 05:19:44",
+    "presetData": {
+      "name": "",
+      "class": "Tu Tiên Giả",
+      "customClassName": "Tu Tiên Giả",
+      "race": "__custom__",
+      "customRace": {
+        "name": "Học Sinh Cao Trung (Tu Sĩ Chuyển Thế)"
+      },
+      "customClassStyle": "Cây kỹ năng chủ yếu tập trung nhận tự cường hóa và tài nguyên cốt lõi của nghề nghiệp [Linh Khí], còn sát thương chủ yếu dựa vào kỹ năng tài nguyên do bản thân tự lĩnh ngộ.",
+      "backstory": "",
+      "selectedCustomLevel": 11
+    },
+    "downloadUrl": "/api/presets/99842db1-31ac-4d89-b653-ced9edc4a6f2/file"
+  }
+}

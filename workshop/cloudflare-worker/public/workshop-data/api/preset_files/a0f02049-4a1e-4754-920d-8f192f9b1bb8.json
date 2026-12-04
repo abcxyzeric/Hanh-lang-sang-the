@@ -9,7 +9,7 @@
     "updatedAt": 1774830564318,
     "data": {
       "name": "Anderson Klein",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới Nhai Thị Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Nghề Ta Nghĩ Là",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Nghề Ta Nghĩ Là",
       "customClassStyle": "Nghề Ta Nghĩ Là dựa vào Sức mạnh Ta Nghĩ Là để chiến đấu và hỗ trợ đời sống. Sức mạnh Ta Nghĩ Là là năng lực dùng niềm tin bóp méo hiện thực.",
       "customClassWeapon": "Vũ khí chủng tộc chuyên thuộc",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Sức mạnh Ta Nghĩ Là",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Gia hộ thường trú. Dùng ý chí tích lũy số tầng có thể thay đổi hiện thực, cung cấp năng lượng cho mọi kỹ năng Ta Nghĩ Là.",
             "特殊效果": {
               "1": "Sau khi chủ động mở, nhận trạng thái【Sức mạnh Ta Nghĩ Là】kéo dài cả trận. Mỗi đầu lượt tự động nhận 1 tầng trạng thái【ta nghĩ là】, kéo dài tới nghỉ dài. Trong lượt có thể tiêu hao thêm 5% sinh mệnh hiện tại để nhận thêm 1 tầng【ta nghĩ là】, mỗi lượt tối đa 4 lần. Giới hạn tầng là cấp nhân vật +10. Ngoài chiến đấu, có thể thiền một giờ, thực hiện một lần gieo xúc xắc 1d(trị số Trí lực), nhận số tầng【ta nghĩ là】tương ứng.",
@@ -55,11 +55,11 @@
               "14": "Trong trạng thái này, mỗi đầu lượt nhận 14 tầng【ta nghĩ là】. Tiêu hao 5% sinh mệnh để nhận thêm 14 tầng, tối đa 4 lần mỗi lượt. Giới hạn là cấp nhân vật +15.",
               "15": "Trong trạng thái này, mỗi đầu lượt nhận 15 tầng【ta nghĩ là】. Tiêu hao 5% sinh mệnh để nhận thêm 15 tầng, tối đa 4 lần mỗi lượt. Giới hạn là cấp nhân vật +20. Khi số tầng tích tới giới hạn, sát thương cuối cùng +20%, và tiêu hao của mọi kỹ năng “Ta Nghĩ Là” giảm 2. Ngoài chiến đấu, có thể thiền năm phút để nhận số tầng【ta nghĩ là】bằng cấp nhân vật +10."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Ta nghĩ là ta vẫn sống được",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bạn tin chắc mình sẽ không chết. Cung cấp hồi phục liên tục và hiệu quả miễn chết.",
             "特殊效果": {
               "1": "Tiêu hao 2 tầng【ta nghĩ là】để mở. Mỗi đầu lượt hồi 10% sinh mệnh tối đa. Khi sinh mệnh giảm về 0, giữ lại 1 điểm và miễn dịch mọi sát thương trong 1 lượt. Có thể kích hoạt vô hạn.",
@@ -78,11 +78,11 @@
               "14": "Tiêu hao 2 tầng【ta nghĩ là】để mở. Hiệu quả hồi phục như trên, và khi sinh mệnh thấp hơn 20%, sát thương cuối cùng tăng 25%.",
               "15": "Tiêu hao 2 tầng【ta nghĩ là】để mở. Mỗi lượt hồi 70% sinh mệnh tối đa. Khi sinh mệnh giảm về 0, vô địch 10 lượt và xóa mọi hiệu ứng bất lợi; đồng thời sát thương cuối cùng trong trận này vĩnh viễn tăng 30%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Ta nghĩ là ta là bậc thầy nghề",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Bạn tinh thông mọi kỹ nghệ trên đời. Tăng cường kiểm định phi chiến đấu và hiệu suất chế tạo.",
             "特殊效果": {
               "1": "Chủ động mở, kéo dài 1 giờ. Mọi kiểm định kỹ năng sinh hoạt + (trị số Sức mạnh ÷ 2). Có thể chế tạo vật phẩm phổ thông không cần công thức.",
@@ -101,22 +101,22 @@
               "14": "Trong thời gian trạng thái kéo dài, hiệu năng cuối cùng của đạo cụ được chế tạo bằng “Ta nghĩ là làm được” +20%.",
               "15": "Chủ động mở, kéo dài cả ngày. Mọi kiểm định kỹ năng sinh hoạt + (trị số Sức mạnh * 3). Có thể chế tạo bất kỳ vật phẩm nào dưới cấp sử thi, chế tạo hoàn thành tức thì và vật phẩm tồn tại vĩnh viễn."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Chứng nhận Ta Nghĩ Là",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Vì bạn tin chắc mình là tồn tại đặc biệt, logic của bạn phủ lên thường thức của thế giới.",
             "特殊效果": {
               "1": "Không thể nâng cấp. Bạn không còn bị giới hạn bởi bất kỳ logic “không thể nào” nào. Bạn có thể dùng bất kỳ thuộc tính nào làm thuộc tính chính cho bất kỳ kiểm định nào, ví dụ dùng Sức mạnh để thuyết phục, miễn là bạn cảm thấy nắm đấm có đạo lý. Ngoài ra, mọi loại sát thương của bạn có thể dựa theo tâm trạng của bạn (động tác tự do) chuyển hóa thành bất kỳ nguyên tố hoặc loại vật lý nào. Các sức mạnh liên quan đến【ta nghĩ là】không thể bị xua tan bằng bất kỳ phương thức nào."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Ta nghĩ là làm được",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tạo ra từ hư không bất cứ thứ gì bạn cho là làm được. Dùng để hỗ trợ hoặc trực tiếp tấn công.",
             "特殊效果": {
               "1": "Tiêu hao 3 tầng【ta nghĩ là】. Tạo ra một đạo cụ phổ thông. Có thể tiêu hao 10% sinh mệnh để nâng phẩm chất. Khi dùng đạo cụ tấn công, sát thương cuối cùng +5%.",
@@ -135,11 +135,11 @@
               "14": "Sát thương cuối cùng của tạo vật tấn công +80%.",
               "15": "Tiêu hao 20 tầng【ta nghĩ là】. Vật thể được tạo ra có đặc tính [không thể phá hủy], và đòn tấn công của nó chắc chắn gây trọng kích. Sát thương cuối cùng +150%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Ta nghĩ là ta bay được",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chỉ cần bạn cho rằng mình bay được, trọng lực sẽ không giữ nổi bạn. Cung cấp năng lực di chuyển và ưu thế không chiến.",
             "特殊效果": {
               "1": "Tiêu hao 2 tầng【ta nghĩ là】. Nhận tốc độ bay 10 mét, kéo dài 2 hiệp. Trong trạng thái bay, kiểm định Nhanh nhẹn +1.",
@@ -158,13 +158,13 @@
               "14": "Tiêu hao 10 tầng【ta nghĩ là】. Nhận năng lực bay vĩnh viễn. Khi ở trên không, AC +2, và mỗi lượt có thể lóe dịch 5 mét một lần không tiêu hao động tác.",
               "15": "Tiêu hao 10 tầng【ta nghĩ là】. Nhận năng lực bay vĩnh viễn. Khi ở trên không, AC +2, và mỗi lượt có thể lóe dịch 5 mét một lần không tiêu hao động tác."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Ta nghĩ là ta giúp được một tay",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Cường hóa đồng đội và phối hợp tấn công. Niềm tin của bạn khiến đồng đội cũng trở nên phi lý.",
             "特殊效果": {
               "1": "Tiêu hao 10 tầng【ta nghĩ là】. Đồng đội nhận cộng thêm + (trị số Sức hấp dẫn) trong kiểm định, kéo dài 3 lượt. Khi đồng đội tấn công, bạn đánh phối hợp thêm sát thương bằng 5% sát thương cuối cùng.",
@@ -178,11 +178,11 @@
               "9": "Sát thương cuối cùng của đánh phối hợp +45%.",
               "10": "Tiêu hao 40 tầng【ta nghĩ là】. Mọi tấn công của đồng đội có sát thương cuối cùng +50%, và mỗi lần bạn đánh phối hợp đều gây ra một lần hiệu ứng nổ [ta nghĩ cái này nổ được]."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Ta nghĩ là cú đấm này nặng đấy",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Bạn nghĩ cú đấm này có thể đập vỡ cả hành tinh. Gây một đòn bạo phá đơn thể khủng khiếp.",
             "特殊效果": {
               "1": "Tiêu hao 5 tầng【ta nghĩ là】. Gây một đòn cận chiến. Nếu mục tiêu ở trạng thái [ta nghĩ là yếu], sát thương cuối cùng +10%.",
@@ -196,11 +196,11 @@
               "9": "Sát thương cuối cùng +80%.",
               "10": "Tiêu hao 20 tầng【ta nghĩ là】. Sát thương cuối cùng +120%. Đòn này bỏ qua mọi phòng ngự và khiên, trực tiếp trừ sinh mệnh. Nếu giết chết kẻ địch, lập tức hồi 10 tầng【ta nghĩ là】."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Ta nghĩ là ta học được rồi",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tuyên bố rằng mình đã học được một năng lực nào đó. Sao chép và cường hóa chiêu thức của nghề khác.",
             "特殊效果": {
               "1": "Tiêu hao 10 tầng【ta nghĩ là】. Sao chép một chiêu thức nghề nghiệp nhìn thấy được, kiểm định trúng đòn có lợi thế. Sát thương cuối cùng của lần tấn công này +5%.",
@@ -214,13 +214,13 @@
               "9": "Sát thương cuối cùng của chiêu thức sao chép +50%.",
               "10": "Tiêu hao 30 tầng【ta nghĩ là】. Sát thương cuối cùng của chiêu thức sao chép +80%, và lần tấn công này bỏ qua mọi kháng tính cùng cộng thêm miễn trừ của mục tiêu."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Ta nghĩ là cái này có ích",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chế tạo đạo cụ mà tình thế hiện tại cần nhất, bất kể đó là bom hay thuốc giải.",
             "特殊效果": {
               "1": "Tiêu hao 30 tầng【ta nghĩ là】. Chế tạo một đạo cụ thích ứng với tình thế. Khi dùng đạo cụ đó, sát thương cuối cùng +20%.",
@@ -231,11 +231,11 @@
               "6": "Sát thương cuối cùng +50%.",
               "7": "Tiêu hao 50 tầng【ta nghĩ là】. Đạo cụ được nâng thành cấp truyền thuyết tùy chỉnh. Sát thương cuối cùng +100%. Khi trúng, kích hoạt một lần hiệu quả của [ta nghĩ đây là số mệnh]."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Ta nghĩ là ngươi khá yếu",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vì bạn cảm thấy đối phương yếu, đối phương thật sự yếu đi. Đây là đòn hạ chiều ở cấp nhân quả.",
             "特殊效果": {
               "1": "Tiêu hao 20 tầng【ta nghĩ là】. Mọi thuộc tính của mục tiêu -4, kéo dài 3 lượt. Sát thương cuối cùng của bạn lên mục tiêu đó +10%.",
@@ -246,11 +246,11 @@
               "6": "Sát thương cuối cùng +40%.",
               "7": "Tiêu hao 30 tầng【ta nghĩ là】. Hiệu quả suy yếu thuộc tính trở thành vĩnh viễn. Đồng thời mọi kiểm định tấn công của bạn lên mục tiêu đó tự động thành công, sát thương cuối cùng +100%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Ta nghĩ là chuyện này không đúng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phủ định một dạng logic tồn tại nào đó. Phản ngược sát thương hoặc xóa bỏ pháp tắc.",
             "特殊效果": {
               "1": "Tiêu hao 10 tầng【ta nghĩ là】. Phủ định một lần tấn công, khiến nó vô hiệu và phản lại 10% sát thương cuối cùng cho kẻ tấn công.",
@@ -261,13 +261,13 @@
               "6": "Sát thương cuối cùng phản lại tăng lên 60%.",
               "7": "Tiêu hao 50 tầng【ta nghĩ là】. Phủ định một năng lực cốt lõi của thủ lĩnh. Phản lại 100% sát thương cuối cùng, và trong lượt này bản thân ở trạng thái hư vô tuyệt đối, không thể bị chọn làm mục tiêu."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Ta nghĩ đây chính là...",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Định nghĩa một khái niệm mới, ví dụ “đây chính là cái chết” hoặc “đây chính là thắng lợi”.",
             "特殊效果": {
               "1": "Tiêu hao 60 tầng【ta nghĩ là】. Gán cho mục tiêu một thuộc tính mới, kéo dài 1 giờ. Quá trình này gây chấn nhiếp tinh thần bằng 20% sát thương cuối cùng.",
@@ -276,11 +276,11 @@
               "4": "Sát thương cuối cùng của chấn nhiếp +70%.",
               "5": "Tiêu hao 80 tầng【ta nghĩ là】. Sáng sinh khái niệm, viết lại hiện thực. Sát thương cuối cùng của chấn nhiếp +200%; nếu mục tiêu miễn trừ ý chí thất bại, nó bị xóa thẳng khỏi hiện thực."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Ta nghĩ đây là số mệnh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Viết lại nhân quả. Khiến kẻ địch bị vận rủi bám lấy, còn bản thân thì tâm tưởng sự thành.",
             "特殊效果": {
               "1": "Tiêu hao 50 tầng【ta nghĩ là】. Mọi kiểm định của kẻ địch chịu bất lợi. Khi bạn tấn công kẻ địch đó, sát thương cuối cùng +30%.",
@@ -289,11 +289,11 @@
               "4": "Sát thương cuối cùng +60%.",
               "5": "Tiêu hao 70 tầng【ta nghĩ là】. Bỏ qua miễn trừ và khiến toàn bộ kẻ địch chịu vận rủi. Mọi sát thương của bạn lên chúng chắc chắn đạt giá trị tối đa, sát thương cuối cùng +150%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Ta nghĩ ngươi không sao",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Chỉ cần bạn cảm thấy người đó chưa chết, người đó phải đứng dậy tiếp tục đánh. Đây là năng lực viết lại sinh mệnh đáng sợ.",
             "特殊效果": {
               "1": "Tiêu hao 50 tầng【ta nghĩ là】. Hồi sinh đồng đội, sinh mệnh hồi về 20%. Khoảnh khắc hồi sinh sinh ra sóng chấn động, sát thương cuối cùng +20%.",
@@ -302,14 +302,14 @@
               "4": "Sát thương cuối cùng của sóng chấn động +50%.",
               "5": "Tiêu hao 70 tầng【ta nghĩ là】. Hồi sinh nhóm, sinh mệnh hồi về 40%. Sát thương cuối cùng của sóng chấn động +100%, đồng thời khiến mọi người sống lại có sát thương cuối cùng +20%."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Ta nghĩ là ta nghĩ",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh một",
+            "类型": "特殊",
+            "阶位": "觉醒一",
             "描述": "Niềm tin cháy tới cực hạn. Tiến vào mô thức năng lượng vô hạn.",
             "特殊效果": {
               "1": "Tiêu hao 50% sinh mệnh để mở, kéo dài cả trận. Mọi kỹ năng “Ta Nghĩ Là” không còn tiêu hao số tầng. Sát thương cuối cùng và hiệu quả của mọi kỹ năng tăng 100%. Mỗi lượt nhận thêm một động tác tự do. Khi trạng thái kết thúc, nhận một cơ hội hồi sinh.",
@@ -321,8 +321,8 @@
         "觉醒二": [
           {
             "名称": "Ta nghĩ là ta mới đúng",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Niềm tin của bạn chính là chân lý tuyệt đối. Tạo ra pháp tắc thế giới thuộc về bạn.",
             "特殊效果": {
               "1": "Tiêu hao toàn bộ số tầng. Tạo ra sinh vật sống, lĩnh vực hoặc thần khí. Tuyên bố của bạn được xem là chân lý tuyệt đối, không thể bị phủ định. Sụp đổ thời không do động tác này gây ra khiến toàn bộ kẻ địch chịu 500% sát thương cuối cùng và bỏ qua mọi phòng ngự.",
@@ -333,8 +333,8 @@
         "觉醒三": [
           {
             "名称": "Ta nghĩ là ta là thần",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "Phàm nhân đã không còn gánh nổi ý chí của bạn. Bạn tạm thời hóa thân thành vị thần duy nhất của hiện thực.",
             "特殊效果": {
               "1": "Tiêu hao toàn bộ số tầng, sinh mệnh giảm còn 1. Nhận trạng thái【ta là thần】kéo dài cả trận. Trong thời gian này miễn dịch mọi bất lợi và sát thương. Mỗi lượt có thể phát động ba lần “thần tích” không cần kiểm định. Bạn có thể tuyên bố “đây chính là hiện thực” để trực tiếp tái định hình mọi vật chất, sinh mệnh và nhân quả trong bán kính 100 ô."

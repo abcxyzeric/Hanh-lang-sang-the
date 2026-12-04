@@ -18,13 +18,13 @@
       "Biết chút thứ",
       "Bìa chỉ để tham khảo"
     ],
-    "likes": 13,
+    "likes": 25,
     "liked": false,
-    "downloads": 140,
+    "downloads": 339,
     "status": "published",
     "createdAt": "2026-03-15 19:23:11",
-    "updatedAt": "2026-05-24 12:51:01",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 06:24:27",
+    "lastLikedAt": "2026-11-14 03:25:58",
     "presetData": {
       "name": "",
       "class": "Nhân Ngẫu Sư",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/d89025bb-bdbb-4ac5-b3d8-3eb9d6af41f9/file"
+    "downloadUrl": "/api/presets/d89025bb-bdbb-4ac5-b3d8-3eb9d6af41f9/file",
+    "lastDownloadedAt": "2026-11-16 09:55:26",
+    "activityAt": "2026-11-16 09:55:26"
   }
 }

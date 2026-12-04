@@ -18,13 +18,13 @@
       "Sinh tồn",
       "Vượt chuẩn"
     ],
-    "likes": 1,
+    "likes": 29,
     "liked": false,
-    "downloads": 40,
+    "downloads": 577,
     "status": "published",
     "createdAt": "2026-05-18 21:36:59",
-    "updatedAt": "2026-05-25 11:50:02",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-12 08:24:28",
+    "lastLikedAt": "2026-12-02 07:23:21",
     "presetData": {
       "name": "",
       "class": "Vũ Giả Hoa Anh Đào",
@@ -37,6 +37,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/61f73c53-0716-4667-97b0-6e34ee80bcb0/file"
+    "downloadUrl": "/api/presets/61f73c53-0716-4667-97b0-6e34ee80bcb0/file",
+    "lastDownloadedAt": "2026-12-01 03:44:11",
+    "activityAt": "2026-12-02 07:23:21"
   }
 }

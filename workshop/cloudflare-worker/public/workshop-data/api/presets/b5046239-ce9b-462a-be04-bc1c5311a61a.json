@@ -13,13 +13,13 @@
     "className": "Susano'o",
     "race": "Yêu ma chủng",
     "tags": [],
-    "likes": 0,
+    "likes": 4,
     "liked": false,
-    "downloads": 13,
+    "downloads": 28,
     "status": "published",
     "createdAt": "2026-04-22 12:12:31",
-    "updatedAt": "2026-05-14 05:22:21",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-11 01:52:28",
+    "lastLikedAt": "2026-06-30 12:05:20",
     "presetData": {
       "name": "Taichi Yagami",
       "class": "Susano'o",
@@ -30,6 +30,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/b5046239-ce9b-462a-be04-bc1c5311a61a/file"
+    "downloadUrl": "/api/presets/b5046239-ce9b-462a-be04-bc1c5311a61a/file",
+    "lastDownloadedAt": "2026-09-06 07:53:41",
+    "activityAt": "2026-09-06 07:53:41"
   }
 }

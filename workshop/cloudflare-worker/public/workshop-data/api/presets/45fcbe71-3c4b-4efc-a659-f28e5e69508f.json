@@ -17,13 +17,13 @@
       "Trò lạ",
       "Duy trì"
     ],
-    "likes": 4,
+    "likes": 9,
     "liked": false,
-    "downloads": 32,
+    "downloads": 88,
     "status": "published",
     "createdAt": "2026-03-18 18:58:16",
-    "updatedAt": "2026-05-19 03:06:19",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-12 09:03:32",
+    "lastLikedAt": "2026-10-11 15:21:14",
     "presetData": {
       "name": "Nakakura Tomoya",
       "class": "Lính đánh thuê đặc nhiệm",
@@ -36,6 +36,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/45fcbe71-3c4b-4efc-a659-f28e5e69508f/file"
+    "downloadUrl": "/api/presets/45fcbe71-3c4b-4efc-a659-f28e5e69508f/file",
+    "lastDownloadedAt": "2026-11-30 14:24:44",
+    "activityAt": "2026-11-30 14:24:44"
   }
 }

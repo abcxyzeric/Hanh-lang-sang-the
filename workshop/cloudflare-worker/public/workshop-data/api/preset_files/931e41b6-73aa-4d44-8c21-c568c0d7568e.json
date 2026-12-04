@@ -9,7 +9,7 @@
     "updatedAt": 1774151845597,
     "data": {
       "name": "Sứ đồ Minh Ước",
-      "gender": "Không",
+      "gender": "无",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Tầng dưới Nhai Thị Cảng Hoàn Uyên · bờ biển ngoại vi",
       "class": "Sứ đồ Minh Ước",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Sứ đồ Minh Ước",
       "customClassStyle": "Người dệt khế ước và bậc thầy trò chơi thuần túy. Không tham gia chiến đấu, chỉ đặt quân cờ bên ngoài bàn cờ.",
       "customClassWeapon": "Sách khế ước/Bút Minh Ước",
@@ -36,7 +36,7 @@
         "基础": [
           {
             "名称": "Mắt Minh Ước",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nhìn thấy vân mạch của mọi khế ước. Có thể nhận biết thật giả, lỗ hổng và điều khoản ẩn trong mọi minh ước, lời thề, lời hứa và hợp đồng.",
             "特殊效果": {
               "1": "Có thể nhận biết ý đồ chân thật trong lời hứa miệng; kiểm định Quan sát +2.",
@@ -50,11 +50,11 @@
               "9": "Có thể nhận biết dòng thời gian của minh ước, bao gồm mọi bản ghi sửa đổi trong quá khứ; kiểm định Quan sát +12; có thể phát hiện điều khoản tự hủy trong khế ước.",
               "10": "Có thể nhận biết chuỗi nhân quả của minh ước; kiểm định Quan sát +14; có thể nhìn trước mọi hệ quả phái sinh sau khi khế ước được thực hiện."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Phân tích luật chơi",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Lập tức hiểu quy tắc, điều kiện thắng thua, khuyết điểm cân bằng và chiến lược tất thắng của bất kỳ trò chơi nào.",
             "特殊效果": {
               "1": "Hiểu luật của trò chơi đơn giản, như cờ bài; kiểm định Trí lực +2.",
@@ -68,11 +68,11 @@
               "9": "Hiểu trò chơi mà bản thân quy tắc chính là cạm bẫy; kiểm định Trí lực +12; có thể tái cấu trúc quy tắc để khiến nó công bằng.",
               "10": "Hiểu bất kỳ trò chơi nào, bao gồm cả bản nháp quy tắc chưa hoàn thiện; kiểm định Trí lực +14; có thể cập nhật chiến lược tối ưu theo thời gian thực trong lúc trò chơi đang diễn ra."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Dệt khế ước",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng ngôn ngữ, chữ viết, ma pháp hoặc ý niệm để dệt nên khế ước có sức ràng buộc của pháp tắc thế giới.",
             "特殊效果": {
               "1": "Có thể ký kết khế ước miệng, hai bên phải thực hiện thành thật; kẻ vi phạm chịu 【Lương tâm khiển trách】, không thể nói dối trong 1 ngày.",
@@ -86,11 +86,11 @@
               "9": "Có thể ký kết khế ước pháp tắc; kẻ vi phạm bị pháp tắc đó 【Bài xích】, ví dụ vi phạm khế ước nước thì vĩnh viễn không thể chạm vào nước.",
               "10": "Có thể ký kết 【Khế ước tuyệt đối】; kẻ vi phạm bị pháp tắc thế giới 【Xóa bỏ】 dấu vết tồn tại, chỉ giới hạn với đối tượng phi thần tính."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Thấu thị tín nhiệm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nhìn thấu lịch sử tín nhiệm, hồ sơ thực hiện khế ước và khuynh hướng với khế ước của một sinh vật hoặc một chủng tộc.",
             "特殊效果": {
               "1": "Có thể cảm nhận mục tiêu có thường xuyên vi phạm khế ước hay không.",
@@ -104,13 +104,13 @@
               "9": "Có thể cảm nhận mọi bên liên quan trong chuỗi khế ước của mục tiêu; kiểm định Sức hấp dẫn +8.",
               "10": "Có thể cảm nhận người hưởng lợi ẩn trong khế ước của mục tiêu; kiểm định Sức hấp dẫn +10; có thể truy ngược tới bên liên quan ba tầng."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Bậc thầy trò chơi",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Không tham gia trò chơi, mà thiết kế trò chơi. Có thể đặt ra luật chơi, đảm nhiệm trọng tài và phân xử thắng bại.",
             "特殊效果": {
               "1": "Có thể thiết kế trò chơi đơn giản, xác suất thắng thua có thể khống chế trong khoảng 30%-70%.",
@@ -124,11 +124,11 @@
               "9": "Có thể thiết kế trò chơi tự tiến hóa, quy tắc tự thay đổi theo tiến trình; có thể đặt trước ba điều kiện thắng ẩn.",
               "10": "Có thể thiết kế 【Trò chơi tuyệt đối】: quy tắc không thể vi phạm, không thể lợi dụng lỗ hổng, không thể rút lui, trừ khi phân ra thắng bại."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Trung gian minh ước",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Là cơ cấu trung lập bên thứ ba, cung cấp bảo lãnh, chứng kiến và trọng tài cho việc ký kết khế ước giữa hai bên hoặc nhiều bên.",
             "特殊效果": {
               "1": "Có thể làm chứng cho khế ước song phương; sau khi chứng kiến, hiệu lực khế ước +10%.",
@@ -137,11 +137,11 @@
               "4": "Có thể đảm nhiệm trọng tài khế ước; kết quả trọng tài có hiệu lực pháp tắc thế giới.",
               "5": "Có thể cung cấp chứng kiến và trọng tài cho khế ước đa phương từ ba bên trở lên; có thể thiết lập cơ chế 【Tự động thực hiện】, đạt điều kiện thì tự động chấp hành."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Đấu trí điều khoản",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trong đàm phán khế ước, thông qua ngôn từ chính xác và đấu trí logic để bí mật cài những điều khoản có lợi vào khế ước.",
             "特殊效果": {
               "1": "Có thể cài một điều khoản có lợi nhưng kín đáo vào khế ước; đối phương phải thông qua kiểm định Trí lực DC12 mới phát hiện.",
@@ -150,11 +150,11 @@
               "4": "Có thể cài 【Điều khoản phản chế】, tự động kích hoạt trừng phạt khi đối phương vi phạm; DC phát hiện 18.",
               "5": "Có thể cài 【Điều khoản tắc kè】, tự động biến dạng thành phiên bản có lợi nhất tùy tình huống; DC phát hiện 20; đối phương phải thành công kiểm định Thấu hiểu mới phát hiện."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Mạng lưới tín nhiệm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dệt nên một mạng lưới tín nhiệm bao phủ khu vực hoặc tộc quần nhất định, ghi chép mọi khế ước và lịch sử thực hiện.",
             "特殊效果": {
               "1": "Có thể thiết lập mạng lưới tín nhiệm trong một thành phố, ghi lại mọi khế ước công khai của thành đó.",
@@ -163,13 +163,13 @@
               "4": "Mạng lưới tín nhiệm có thể bao phủ một chủng tộc, chỉ giới hạn khu cư trú tập trung của chủng tộc đó; có thể công bố 【Bảng đỏ đen tín nhiệm】.",
               "5": "Mạng lưới tín nhiệm có thể bao phủ tuyến thương mại xuyên chủng tộc; có thể thiết lập 【Hạn mức tín nhiệm】, tự động cấp tín dụng dựa trên tỷ lệ thực hiện lịch sử."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Ghép nối khế ước",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Chuyển giao quyền lợi và nghĩa vụ của một khế ước cho bên thứ ba, hoặc hợp nhất nhiều khế ước.",
             "特殊效果": {
               "1": "Có thể chuyển nhượng quyền thụ hưởng của một khế ước đơn giản cho bên thứ ba.",
@@ -178,11 +178,11 @@
               "4": "Có thể tách một khế ước thành nhiều khế ước độc lập; có thể đặt thứ tự ưu tiên.",
               "5": "Có thể 【Tái cấu trúc nợ】 cho một khế ước sắp vi phạm; kéo dài thời hạn thực hiện nhưng tăng chi phí thực hiện."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Truy đòi vi phạm",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Khi khế ước bị vi phạm, đại diện bên chịu thiệt để truy đòi bồi thường. Bản thân quá trình truy đòi có hiệu lực pháp tắc thế giới.",
             "特殊效果": {
               "1": "Có thể phát động truy đòi vi phạm; bên vi phạm phải bồi thường 100% giá trị khế ước.",
@@ -191,11 +191,11 @@
               "4": "Có thể phát động truy đòi tập thể, đại diện mọi bên bị thiệt hại; số tiền truy đòi có thể cộng dồn.",
               "5": "Có thể phát động 【Truy đòi tối hậu】: bên vi phạm phải trả 500% giá trị khế ước, hoặc chấp nhận 【Cưỡng chế thực hiện】 của pháp tắc thế giới."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Khai thác lỗ hổng quy tắc",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Phân tích sâu bất kỳ hệ thống quy tắc nào để tìm ra lỗ hổng, nghịch lý và vùng mù ở tầng sâu nhất.",
             "特殊效果": {
               "1": "Có thể phát hiện lỗ hổng logic trong hệ thống quy tắc đơn giản.",
@@ -204,13 +204,13 @@
               "4": "Có thể phát hiện 【Phụ thuộc vòng】 trong hệ thống quy tắc, ví dụ A phụ thuộc B, B lại phụ thuộc A; có thể khiến quy tắc tê liệt.",
               "5": "Có thể phát hiện 【Mệnh đề Godel】 trong hệ thống quy tắc, tức phát biểu không thể tự chứng minh thật giả trong hệ thống; có thể dựa vào đó yêu cầu tạm dừng trò chơi."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Trọng tài tuyệt đối",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Đưa ra phán quyết cuối cùng cho bất kỳ tranh chấp khế ước nào. Kết quả phán quyết bị pháp tắc thế giới cưỡng chế thực hiện.",
             "特殊效果": {
               "1": "Có thể phân xử tranh chấp khế ước đơn giản; sau phán quyết, hai bên bắt buộc phải thực hiện trong vòng một ngày.",
@@ -219,11 +219,11 @@
               "4": "Có thể phân xử tranh chấp khế ước lịch sử, truy ngược tới 100 năm trước; phán quyết có thể lật đổ mọi án lệ trước đó.",
               "5": "Có thể phân xử 【Tranh chấp không có khế ước】, khi hai bên chưa ký khế ước nhưng có thỏa thuận trên thực tế; kết quả phán quyết được xem như hai bên đã ký khế ước đó."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Tái định hình quy tắc",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tái định hình căn bản quy tắc của một trò chơi, thay đổi điều kiện thắng thua, cách tham gia hoặc cơ chế phần thưởng.",
             "特殊效果": {
               "1": "Có thể sửa một quy tắc đơn giản; cần hai bên đồng ý, hoặc trò chơi chưa bắt đầu.",
@@ -232,11 +232,11 @@
               "4": "Có thể viết lại hoàn toàn luật chơi; cần 2/3 toàn bộ bên tham gia đồng ý; quy tắc mới tự động có hiệu lực.",
               "5": "Có thể cưỡng ép chuyển một trò chơi thành 【Trò chơi minh ước】, thắng bại do tỷ lệ thực hiện khế ước quyết định."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Triệu hồi minh ước",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Triệu hồi một tồn tại từng ký khế ước với bạn trong lịch sử, hoặc hình chiếu của người đó, để hỗ trợ sự vụ khế ước hiện tại.",
             "召唤物名称": "Anh linh khế ước · [tên người lập ước]",
             "特殊效果": {
@@ -246,13 +246,13 @@
               "4": "Có thể triệu hồi bản thể của một người lập ước, cần đối phương tự nguyện, kéo dài 1 ngày; có thể hỗ trợ xử lý sự vụ khế ước phức tạp.",
               "5": "Có thể triệu hồi 【Linh thể khế ước】, ý thức tập thể của mọi người lập ước, kéo dài 1 giờ; có thể giải đáp mọi vấn đề liên quan tới khế ước và có sức thấu hiểu cấp 【Tiên tri】."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Khế ước thế giới",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Lấy pháp tắc thế giới làm chứng, ký kết một siêu khế ước bao phủ cả khu vực, chủng tộc, thậm chí thế giới.",
             "特殊效果": {
               "1": "Có thể ký kết khế ước bao phủ một thành phố, ví dụ 【Cấm lừa gạt trong thành】; mọi người đi vào tự động chịu ràng buộc.",
@@ -261,11 +261,11 @@
               "4": "Có thể ký kết khế ước bao phủ toàn bộ một phía Arad hoặc Disboard; cần nhân chứng cấp thần.",
               "5": "Có thể ký kết 【Khế ước song thế giới】 giữa Arad và Disboard; cần Tetto hoặc thần linh khác chứng kiến; khế ước có thuộc tính 【Vĩnh hằng】."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Vạch trần chân tướng",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Trong tranh chấp khế ước, cưỡng ép phơi bày sự thật bị che giấu, điều khoản bị sửa đổi hoặc ý đồ lừa gạt.",
             "特殊效果": {
               "1": "Có thể cưỡng ép một bên nói ra một thông tin đã che giấu trong đàm phán khế ước; đối phương không thể nói dối.",
@@ -274,11 +274,11 @@
               "4": "Có thể cưỡng ép phơi bày mọi bên liên quan ẩn trong chuỗi khế ước; có thể truy ngược tới năm tầng.",
               "5": "Có thể cưỡng ép phơi bày 【Chân tướng khế ước】: toàn bộ động cơ, chuỗi lợi ích, âm mưu chuẩn bị trước và ảnh hưởng tương lai đứng sau khế ước."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Lĩnh vực Minh Ước",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Triển khai một lĩnh vực lấy minh ước làm pháp tắc duy nhất. Trong lĩnh vực, mọi hành vi đều phải dựa trên khế ước.",
             "特殊效果": {
               "1": "Triển khai lĩnh vực bán kính 100 feet, kéo dài 1 giờ. Trong lĩnh vực, 【Không có khế ước thì không được hành động】: mọi hành vi đều phải có căn cứ khế ước rõ ràng.",
@@ -287,14 +287,14 @@
               "4": "Trong lĩnh vực, 【Khế ước có thể giao dịch】: khế ước có thể mua bán, chuyển nhượng và phân tách như hàng hóa.",
               "5": "Trong lĩnh vực, 【Khế ước chính là pháp tắc】: khế ước trong lĩnh vực có độ ưu tiên cao hơn pháp tắc thế giới bên ngoài."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Hóa thân Minh Ước · Thân quy tắc",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Hóa bản thân thành tồn tại cụ hiện của minh ước. Trong trạng thái này, bạn chính là khế ước, khế ước chính là bạn.",
             "特殊效果": {
               "1": "Tiến vào trạng thái 【Hóa thân Minh Ước】, kéo dài suốt cuộc đàm phán/trò chơi. Trong thời gian này: mọi đàm phán khế ước tự động thành công trong phạm vi hợp lý; mọi hành vi vi phạm nhắm vào bạn đều tự động kích hoạt trừng phạt gấp ba; bạn có thể cảm nhận trạng thái thực hiện của mọi khế ước trong bán kính 10 km; bạn có thể lấy bản thân làm cái giá để bảo lãnh bất kỳ khế ước nào, nếu bạn vi phạm, bạn bị pháp tắc thế giới 【Phong ấn】 một năm.",
@@ -306,8 +306,8 @@
         "觉醒二": [
           {
             "名称": "Ngoài ván cờ",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh hai",
+            "类型": "特殊",
+            "阶位": "觉醒二",
             "描述": "Vượt lên bản thân trò chơi. Bạn không tham gia ván cờ, bạn định nghĩa ván cờ. Bạn có thể nhìn thấy mọi nhánh ván cờ khả dĩ.",
             "特殊效果": {
               "1": "Tiến vào trạng thái 【Siêu nhiên】, kéo dài suốt trò chơi/chiến dịch lớn. Trong thời gian này: bạn có thể đồng thời quan sát và phân tích mười trò chơi/cuộc đàm phán khế ước độc lập; bạn có thể dự đoán mọi hướng đi khả dĩ trong mười lượt tương lai của từng trò chơi; bạn có thể truyền đề nghị 【Chiến lược tối ưu】 cho bất kỳ thành viên phe mình nào tham gia trò chơi, hiệu quả tương đương 【Tiên tri】; bạn có thể nhận biết 【Phương pháp tất thắng】 trong bất kỳ trò chơi nào và chọn có nói ra hay không.",
@@ -318,8 +318,8 @@
         "觉醒三": [
           {
             "名称": "Nguồn quy tắc",
-            "类型": "Đặc biệt",
-            "阶位": "Thức tỉnh ba",
+            "类型": "特殊",
+            "阶位": "觉醒三",
             "描述": "Chạm tới đầu nguồn của quy tắc thế giới: pháp tắc ban sơ khi Tetto sáng tạo thế giới trò chơi. Tạm thời trở thành người đặt ra quy tắc.",
             "特殊效果": {
               "1": "Mỗi chiến dịch lớn/trò chơi cấp thần được dùng 1 lần. Tiến vào trạng thái 【Nguồn quy tắc】, kéo dài tới khi trò chơi hiện tại kết thúc. Có thể chọn một trong các mục sau:\n\n1. 【Phế bỏ quy tắc】: vĩnh viễn phế bỏ một quy tắc trò chơi đang tồn tại ở Disboard, cần Tetto hoặc tồn tại tương đương công nhận.\n2. 【Sáng tạo quy tắc】: sáng tạo một quy tắc thế giới mới, mọi trò chơi và khế ước tự động đưa vào, cần Tetto công nhận.\n3. 【Viết lại quy tắc】: viết lại quy tắc của một trò chơi cấp thần đang diễn ra, quy tắc mới tự động có hiệu lực, không cần bất kỳ ai đồng ý.\n4. 【Miễn trừ quy tắc】: chỉ định một tồn tại, bản thân hoặc người khác, khiến họ được miễn trừ một quy tắc thế giới, ví dụ 【Mười sáu chủng tộc không được giết hại lẫn nhau】, kéo dài trong một trò chơi.\n5. 【Phán xét quy tắc】: xét xử truy ngược bất kỳ hành vi vi phạm khế ước nào trong lịch sử, kết quả phán quyết tự động thi hành.\n6. 【Ký ức quy tắc】: nhận ký ức hoàn chỉnh về 【Quy tắc khởi nguyên của thế giới】, có thể giải đáp bất kỳ vấn đề nào liên quan tới nguồn gốc quy tắc.\n\nSau khi sử dụng, tiến vào 【Quá tải quy tắc】: mọi năng lực liên quan tới khế ước bị phong ấn, kéo dài một năm thời gian trò chơi."

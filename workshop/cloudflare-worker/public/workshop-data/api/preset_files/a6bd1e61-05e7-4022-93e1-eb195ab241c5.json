@@ -9,7 +9,7 @@
     "updatedAt": 1774144959361,
     "data": {
       "name": "Ranni",
-      "gender": "Nữ",
+      "gender": "女性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -27,7 +27,7 @@
       "selectedCustomLevel": null,
       "selectedSpawnPoint": "Đảo Nổi Trung Tâm · hẻm sau Thành Bang Đá Trắng",
       "class": "Ma thuật sứ",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Ma thuật sứ",
       "customClassStyle": "",
       "customClassWeapon": "Pháp trượng",
@@ -36,16 +36,16 @@
         "基础": [
           {
             "名称": "Sức mạnh trăng tối",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Tài nguyên pháp thuật và cơ chế điều động ma lực độc hữu của Ranni.",
             "特殊效果": {
               "1": "Tăng ích chủ động, không tiêu hao số lần hành động. Khi thi triển kỹ năng, có thể kèm một trong hai hiệu ứng đặc biệt. 1. [Khuếch đại]: chỉ có hiệu lực với kỹ năng gây sát thương; lượng MP tiêu hao và hệ số kỹ năng đều nhân đôi. 2. [Bù chỗ]: miễn tiêu hao MP và sinh ra một [Bể MP tạm thời] ngang bằng lượng tiêu hao; MP tiêu hao trong vòng này ưu tiên trừ khỏi bể đó, phần dư cuối vòng chuyển thành trừ MP thật. Kỹ năng dùng bù chỗ có sát thương cuối cùng giảm 80%, kỹ năng kế tiếp thứ 1 giảm 60%, kỹ năng kế tiếp thứ 2 giảm 40% (bù chỗ chỉ ảnh hưởng sát thương kỹ năng, không ảnh hưởng hiệu quả buff và thuộc tính vật triệu hồi)."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Pháp thuật · Ưng kích",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng ma lực dệt thành chim ưng để gây sát thương cho kẻ địch. Có thể kích hoạt liên kích tần suất cao; liên kích không kích hoạt [Cộng hưởng].",
             "特殊效果": {
               "1": "Thi pháp tiêu hao 1MP. Sau khi trúng, có thể tiến hành kiểm định Trí lực (DC 16+số lần liên kích ×3); nếu thành công thì có thể thi triển thêm 1 lần không tiêu hao, lặp lại cho tới khi kiểm định thất bại.",
@@ -64,11 +64,11 @@
               "14": "Thi pháp tiêu hao 1MP. Sau khi trúng, có thể tiến hành kiểm định Trí lực (DC 14+số lần liên kích ×3); nếu thành công thì có thể thi triển thêm 1 lần không tiêu hao, lặp lại cho tới khi kiểm định thất bại. Sát thương cuối cùng khi đánh liên tục +28%.",
               "15": "Thi pháp tiêu hao 1MP. Sau khi trúng, có thể tiến hành kiểm định Trí lực (DC 13+số lần liên kích ×3); nếu thành công thì có thể thi triển thêm 1 lần không tiêu hao, lặp lại cho tới khi kiểm định thất bại. Sát thương cuối cùng khi đánh liên tục +30%, đồng thời kiểm định trúng đòn trong thời gian bắn liên tiếp có lợi thế."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Pháp thuật · Che chở",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Kích nổ ma lực để gây sát thương quanh thân; ma lực nổ tung sẽ đan thành khiên bảo hộ.",
             "特殊效果": {
               "1": "Thi pháp tiêu hao 2MP. Sát thương cuối cùng của kỹ năng này tăng 3%; gây sát thương quanh thân và nhận khiên ngang bằng sát thương gây ra. Khiên kéo dài 2 vòng, có thể cộng dồn; khi bạo kích, giá trị khiên +10%.",
@@ -87,11 +87,11 @@
               "14": "Thi pháp tiêu hao 2MP. Sát thương cuối cùng của kỹ năng này tăng 42%; gây sát thương quanh thân và nhận khiên ngang bằng sát thương gây ra. Khiên kéo dài 2 vòng, có thể cộng dồn; khi bạo kích, giá trị khiên +23%.",
               "15": "Thi pháp tiêu hao 2MP. Sát thương cuối cùng của kỹ năng này tăng 45%; gây sát thương quanh thân và nhận khiên ngang bằng sát thương gây ra. Khiên kéo dài 2 vòng, có thể cộng dồn; khi bạo kích, giá trị khiên +24%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Nạp đầy ma lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Nhanh chóng điều động ma lực quanh thân để rót vào bản thân. Đây là thủ đoạn nền tảng để hồi phục tài nguyên.",
             "特殊效果": {
               "1": "Động tác tặng kèm. Sau khi thi triển, lập tức hồi 2 điểm MP. Vòng kế tiếp, kiểm định liên quan tới Trí lực +1.",
@@ -110,14 +110,14 @@
               "14": "Động tác tặng kèm. Sau khi thi triển, lập tức hồi 3 điểm MP. Sát thương cuối cùng của đòn tấn công kế tiếp +18%. Vòng kế tiếp, kiểm định liên quan tới Trí lực +3.",
               "15": "Động tác tặng kèm. Sau khi thi triển, lập tức hồi 3 điểm MP. Sát thương cuối cùng của đòn tấn công kế tiếp +25%. Vòng kế tiếp, kiểm định liên quan tới Trí lực +4."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Cộng hưởng ma lực",
-            "类型": "Đặc biệt nghề nghiệp",
-            "阶位": "Chuyển nghề",
+            "类型": "职业特殊",
+            "阶位": "转职",
             "描述": "Cơ chế kỹ năng cốt lõi của Ma thuật sứ.",
             "特殊效果": {
               "1": "Cuối vòng bắt buộc cập nhật số tầng [Cộng hưởng] trong thanh trạng thái. Đây là kỹ năng bị động. Khi thi triển kỹ năng, tính trị tuyệt đối của chênh lệch giữa 【lượng MP thật đã tiêu hao】 và 【MP nền của kỹ năng】; mỗi chênh lệch 1 điểm nhận 1 tầng [Cộng hưởng]. Mỗi tầng khiến kiểm định liên quan tới Trí lực +1 (tối đa +6), sát thương cuối cùng +5%, sát thương bạo kích +5%, xuyên ma pháp +2%, giảm sát thương +2% (tối đa +90%). Kéo dài 5 vòng."
@@ -125,7 +125,7 @@
           },
           {
             "名称": "Pháp thuật · Sóng xung kích",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vung pháp trượng đánh ra xung kích ma lực hình quạt. Dùng để áp chế và giảm mạnh MP tiêu hao của pháp thuật kế tiếp.",
             "特殊效果": {
               "1": "Thi pháp tiêu hao 2MP. Sau khi trúng, khiến MP tiêu hao của kỹ năng kế tiếp của bạn giảm một nửa (làm tròn xuống).",
@@ -144,11 +144,11 @@
               "14": "Thi pháp tiêu hao 2MP. Sau khi trúng, khiến MP tiêu hao của kỹ năng kế tiếp của bạn giảm một nửa (làm tròn xuống). Sát thương cuối cùng của kỹ năng này +28%.",
               "15": "Thi pháp tiêu hao 2MP. Sau khi trúng, khiến MP tiêu hao của kỹ năng kế tiếp của bạn giảm một nửa (làm tròn xuống). Sát thương cuối cùng của kỹ năng này +35%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Pháp thuật · Tường chắn",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Trải tường chắn ma lực trên mặt đất; khi kích nổ sẽ hất văng toàn bộ kẻ địch trong phạm vi.",
             "特殊效果": {
               "1": "Thi pháp tiêu hao 2MP. Sau khi trúng, mục tiêu phải thực hiện miễn trừ Thể chất DC15; nếu thất bại thì bị hất văng và choáng 1 vòng.",
@@ -167,11 +167,11 @@
               "14": "Thi pháp tiêu hao 2MP. Sau khi trúng, mục tiêu phải thực hiện miễn trừ Thể chất DC15 (kẻ địch bất lợi khi kiểm định DC); nếu thất bại thì bị hất văng và choáng 1 vòng. Khi đang choáng, sát thương cuối cùng +28%.",
               "15": "Thi pháp tiêu hao 2MP. Sau khi trúng, mục tiêu phải thực hiện miễn trừ Thể chất DC15 (kẻ địch bất lợi khi kiểm định DC); nếu thất bại thì bị hất văng và choáng 2 vòng. Đây là hất văng cưỡng chế phạm vi lớn; kẻ địch trong trạng thái choáng này mất hoàn toàn kiểm định phòng ngự, sát thương cuối cùng lên chúng +40%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Pháp thuật · Kiếm phá ma",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Dùng ma lực dệt thành thanh kiếm dài sắc bén vô hình để xuyên thủng kẻ địch. Trước khi bắt đầu liên kích, áp hiệu ứng phá giáp.",
             "特殊效果": {
               "1": "Thi pháp tiêu hao 2MP. Sau khi trúng, kèm [Phá giáp] kéo dài 1 vòng (AC mục tiêu giảm 1).",
@@ -190,13 +190,13 @@
               "14": "Thi pháp tiêu hao 2MP. Sau khi trúng, kèm [Phá giáp] kéo dài 4 vòng (AC mục tiêu giảm 3).",
               "15": "Thi pháp tiêu hao 2MP. Sau khi trúng, kèm [Phá giáp] kéo dài 4 vòng (AC mục tiêu giảm 4). Đồng thời khi kỹ năng này đánh trúng mục tiêu đang có [Phá giáp], hồi cho bạn 1 điểm MP."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Quán nạp ma lực",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Dùng thời gian ngâm xướng cực ngắn để rút cạn ma lực tự do xung quanh.",
             "特殊效果": {
               "1": "Động tác tặng kèm. Thi pháp tiêu hao 3MP. Sau khi thi triển, hồi 10 điểm MP, đồng thời kiểm định tấn công trong vòng này nhận lợi thế.",
@@ -210,11 +210,11 @@
               "9": "Động tác tặng kèm. Thi pháp tiêu hao 3MP. Sau khi thi triển, hồi 18 điểm MP, đồng thời kiểm định tấn công trong vòng này nhận lợi thế.",
               "10": "Động tác tặng kèm. Thi pháp tiêu hao 3MP. Sau khi thi triển, hồi 19 điểm MP, đồng thời kiểm định tấn công trong vòng này nhận lợi thế."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Pháp thuật · Bạo năng",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Vụ nổ AOE hình quạt. Đây là bạo kích cưỡng chế bỏ qua phòng ngự, gây sụp đổ dễ tổn thương theo chuỗi trong tuyến khống chế.",
             "特殊效果": {
               "1": "Thi pháp tiêu hao 5MP. Nếu trúng thì nhất định bạo kích, đồng thời kèm [Dễ tổn thương]: khiến toàn bộ sát thương mục tiêu phải chịu tăng 3%, kéo dài 1 vòng.",
@@ -228,11 +228,11 @@
               "9": "Thi pháp tiêu hao 5MP. Nếu trúng thì nhất định bạo kích, đồng thời kèm [Dễ tổn thương]: khiến toàn bộ sát thương mục tiêu phải chịu tăng 12%, kéo dài 2 vòng. Sát thương bạo kích của kỹ năng này thêm +10%.",
               "10": "Thi pháp tiêu hao 5MP. Nếu trúng thì nhất định bạo kích, đồng thời kèm [Dễ tổn thương]: khiến toàn bộ sát thương mục tiêu phải chịu tăng 15%, kéo dài 3 vòng. Sát thương bạo kích của kỹ năng này thêm +15%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Pháp thuật · Pháo ma pháp",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Pháo xuyên thẳng tụ năng lượng mật độ cao, gây sát thương chân thực; khi kiểm định Trí lực thành công, có thể bắn liên tục để oanh sát. Bắn liên tục không kích hoạt [Cộng hưởng].",
             "特殊效果": {
               "1": "Thi pháp tiêu hao 5MP. Bắn ra sát thương chân thực theo đường thẳng. Sau khi thi triển, tiến hành kiểm định Trí lực (DC14+số lần bắn liên tiếp ×3); nếu thành công thì bắn tiếp không tiêu hao, mỗi lần bắn liên tiếp sát thương +10%.",
@@ -246,13 +246,13 @@
               "9": "Thi pháp tiêu hao 5MP. Bắn ra sát thương chân thực theo đường thẳng. Sau khi thi triển, tiến hành kiểm định Trí lực (DC14+số lần bắn liên tiếp ×3); nếu thành công thì bắn tiếp không tiêu hao, mỗi lần bắn liên tiếp sát thương +26%.",
               "10": "Thi pháp tiêu hao 5MP. Bắn ra sát thương chân thực theo đường thẳng. Sau khi thi triển, tiến hành kiểm định Trí lực (DC14+số lần bắn liên tiếp ×3); nếu thành công thì bắn tiếp không tiêu hao, mỗi lần bắn liên tiếp sát thương +30%."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Pháp thuật · Tường than thở",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "召唤物名称": "Linh bích · Than thở",
             "描述": "Triệu hồi bức tường kết giới cực rộng có thể chặn đứng mọi thứ.",
             "特殊效果": {
@@ -264,11 +264,11 @@
               "6": "Thi pháp tiêu hao 8MP. Triển khai Tường than thở, kéo dài 3 vòng; mỗi tầng [Cộng hưởng] khiến giới hạn HP của tường +12%, AC cơ sở của tường +1.",
               "7": "Thi pháp tiêu hao 8MP. Triển khai Tường than thở, kéo dài 3 vòng; mỗi tầng [Cộng hưởng] khiến giới hạn HP của tường +14%, AC cơ sở của tường +1."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Pháp thuật · Sao rơi",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Triệu hồi thiên thạch nện xuống mặt đất. Càng đối diện tuyệt cảnh và càng nhiều kẻ địch, sức phá hoại của Sao rơi càng kinh người.",
             "特殊效果": {
               "1": "Thi pháp tiêu hao 8MP. Triệu hồi thiên thạch gây sát thương phạm vi. Trong phạm vi trúng đòn, cứ thêm 1 kẻ địch thì sát thương cuối cùng tăng 30%.",
@@ -279,11 +279,11 @@
               "6": "Thi pháp tiêu hao 8MP. Triệu hồi thiên thạch gây sát thương phạm vi. Trong phạm vi trúng đòn, cứ thêm 1 kẻ địch thì sát thương cuối cùng tăng 58%. Đồng thời kèm hiệu ứng [Ngã xuống] kéo dài 1 vòng.",
               "7": "Thi pháp tiêu hao 8MP. Triệu hồi thiên thạch gây sát thương phạm vi. Trong phạm vi trúng đòn, cứ thêm 1 kẻ địch thì sát thương cuối cùng tăng 70%. Đồng thời kèm hiệu ứng [Ngã xuống] kéo dài 1 vòng."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Pháp thuật · Chung kết",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Ma pháp diện rộng, giáng cột sáng ma pháp xuống khu vực chỉ định. Đây là chiêu xử quyết tối thượng trút sạch năng lượng cộng hưởng.",
             "特殊效果": {
               "1": "Thi pháp tiêu hao 12MP. Khóa định phạm vi và gây sát thương pháp thuật khổng lồ. Mỗi 1 tầng [Cộng hưởng] trên người bạn đều khiến sát thương cuối cùng lần này tăng 3%.",
@@ -294,14 +294,14 @@
               "6": "Thi pháp tiêu hao 12MP. Khóa định phạm vi và gây sát thương pháp thuật khổng lồ. Mỗi 1 tầng [Cộng hưởng] trên người bạn đều khiến sát thương cuối cùng lần này tăng 9%.",
               "7": "Thi pháp tiêu hao 12MP. Khóa định phạm vi và gây sát thương pháp thuật khổng lồ. Mỗi 1 tầng [Cộng hưởng] trên người bạn đều khiến sát thương cuối cùng lần này tăng 10%."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Pháp thuật · Sụp đổ thời không",
-            "类型": "Chủ động",
-            "阶位": "Áo nghĩa",
+            "类型": "主动",
+            "阶位": "奥义",
             "描述": "Bẻ cong quy tắc trọng lực vật lý trong một khu vực cục bộ, tạo ra hố đen cỡ nhỏ để lôi kéo mọi thứ.",
             "特殊效果": {
               "1": "Thi pháp tiêu hao 12MP. Tạo trường sụp đổ kéo dài 2 vòng tại khu vực chỉ định; kẻ địch trong trường mỗi vòng chịu sát thương duy trì và bị cưỡng chế kéo về trung tâm 1 ô, kiểm định Nhanh nhẹn -3.",
@@ -313,8 +313,8 @@
           },
           {
             "名称": "Pháp thuật · Tia cực quang",
-            "类型": "Chủ động",
-            "阶位": "Áo nghĩa",
+            "类型": "主动",
+            "阶位": "奥义",
             "描述": "Bắn ra chùm sáng được nén tới cực hạn từ đầu ngón tay, gây xuyên phá hủy diệt lên một mục tiêu đơn lẻ.",
             "特殊效果": {
               "1": "Thi pháp tiêu hao 10MP. Gây sát thương cực cao lên một mục tiêu, bỏ qua 20% kháng ma pháp của mục tiêu; nếu mục tiêu đang có trạng thái [Phá giáp], xác suất bạo kích +10%.",
@@ -326,8 +326,8 @@
           },
           {
             "名称": "Pháp thuật · Ma lực sôi trào",
-            "类型": "Đặc biệt",
-            "阶位": "Áo nghĩa",
+            "类型": "特殊",
+            "阶位": "奥义",
             "描述": "Đốt cháy từng tia ma lực trong cơ thể để đổi lấy sự cường hóa tuyệt đối cho pháp thuật kế tiếp.",
             "特殊效果": {
               "1": "Động tác tặng kèm. Thi pháp tiêu hao 0MP. Khiến kỹ năng chủ động kế tiếp bạn thi triển có sát thương cuối cùng +20%, đồng thời phạm vi mở rộng 50%.",
@@ -341,8 +341,8 @@
         "觉醒一": [
           {
             "名称": "Cơn thịnh nộ tinh linh",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Kích phát bạo động nguyên tố tự do trong vực sâu, quét sạch chiến trường trên phạm vi lớn.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trong trận chiến này, sát thương cuối cùng của toàn bộ pháp thuật +25%; mỗi khi bạn tiêu hao MP, một vụ nổ nguyên tố phạm vi nhỏ sẽ kích hoạt dưới chân một kẻ địch ngẫu nhiên; thời lượng của [Cộng hưởng] chuyển thành vô hạn.",
@@ -354,8 +354,8 @@
         "觉醒二": [
           {
             "名称": "Tiếng thở dài của Cây Thế Giới",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Phóng chiếu huyễn ảnh của Cây Thế Giới cổ xưa, trấn áp ý chí phản kháng của kẻ địch từ căn nguyên.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, trong trận chiến này, sát thương cuối cùng của toàn bộ pháp thuật +40%; toàn bộ [Linh bích · Than thở] do bạn triển khai sẽ phản lại thêm 50% sát thương đã chịu dưới dạng sát thương chân thực; kháng ma pháp của toàn bộ kẻ địch trong tầm nhìn bị cưỡng chế về 0.",
@@ -366,8 +366,8 @@
         "觉醒三": [
           {
             "名称": "Muôn tượng đất trời · Vạn pháp quy nhất",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Thần vực vượt qua giới hạn của lục trọng thuật thức, tước đoạt quy tắc của hiện thực.",
             "特殊效果": {
               "1": "Sau khi thức tỉnh, lập tức đặt lại hồi chiêu của toàn bộ kỹ năng chủ động và miễn mọi tiêu hao MP trong vòng này. Trong trận chiến này, sát thương cuối cùng của pháp thuật của bạn +60%; hiệu quả nhân đôi của đặc tính 【Khuếch đại】 không còn cần tiêu hao thêm MP; lần đầu thi triển [Chung kết], bạn sẽ triệu hồi thêm ba luồng thiên thạch (Sao rơi) oanh kích khu vực mục tiêu không sai lệch, đồng thời tước đoạt toàn bộ tăng ích thuộc tính của mục tiêu."
@@ -382,7 +382,7 @@
       "customTeammate": null,
       "selectedTraits": [
         "Thần thợ",
-        "Quý duệ bẩm sinh"
+        "Quý Tộc Bẩm Sinh"
       ],
       "customTraits": [
         {

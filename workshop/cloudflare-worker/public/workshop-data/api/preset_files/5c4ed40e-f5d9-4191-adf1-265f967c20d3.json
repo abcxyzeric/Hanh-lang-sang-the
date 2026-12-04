@@ -1,0 +1,419 @@
+{
+  "exportedAt": "2026-07-12T01:36:55.735Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1783820208507",
+    "name": "Lộ Minh Phi",
+    "timestamp": 1783820208507,
+    "createdAt": 1783820208507,
+    "updatedAt": 1783820208507,
+    "data": {
+      "name": "Lộ Minh Phi",
+      "gender": "男性",
+      "age": 18,
+      "race": "__custom__",
+      "identity": "__custom__",
+      "avatar": "C:\\Users\\admin\\.qoderworkcn\\workspace\\mrgvc3ywr8qzil80\\outputs\\路明非_角色图.png",
+      "attributes": {
+        "strength": 8,
+        "dexterity": 12,
+        "constitution": 8,
+        "intelligence": 15,
+        "wisdom": 10,
+        "charisma": 10
+      },
+      "backstory": "Lộ Minh Phi, 18 tuổi, học viên cấp S duy nhất của Học viện Kassel.\n\n[Thiết lập nhân vật]\nBề ngoài là một nam sinh cấp ba tầm thường ở nhờ nhà chú thím, thành tích đội sổ, chẳng có sở trường, chẳng có cảm giác tồn tại, quanh năm tự giễu mình là thằng xui xẻo. Thực chất lại là huyết duệ trực hệ của Hắc Vương Nidhogg, sở hữu huyết thống cao cấp hơn cả Long Vương. Năm 18 tuổi, sự xuất hiện của cô gái tóc đỏ Nono đã phá vỡ cuộc sống bình phàm của cậu. Cậu nhận được thư mời từ Học viện Kassel và biết mình mang huyết thống Long Tộc. Sau khi nhập học, cậu trải qua hàng loạt sự kiện lớn như trận đồ long Tam Hiệp, trận chiến tàu điện ngầm Bắc Kinh, trận Hồng Tỉnh Tokyo... Để cứu bạn bè, cậu nhiều lần ký khế ước với tiểu ác ma Lộ Minh Trạch trong cơ thể, hiến tế một phần tư sinh mệnh để đổi lấy sức mạnh.\n\nCậu chỉ muốn sống một cuộc đời bình thường, nhưng vận mệnh hết lần này đến lần khác đẩy cậu lên đầu sóng ngọn gió. Cậu sợ hãi, do dự, giãy giụa, nhưng lần nào cũng chọn đứng ra bảo vệ những người mình trân trọng. Cậu là tồn tại mang tính căn nguyên — giống con người hơn cả Hỗn Huyết Chủng, lại giống Long Vương hơn cả con người.\n\nThường ngày có vô số độc thoại nội tâm và tự cà khịa, giọng điệu thoải mái hài hước, hay nói nhảm để giải tỏa áp lực. Khi căng thẳng thì lầm bầm liên hồi, tốc độ nói nhanh hơn, dùng mấy câu đùa game và anime để che giấu nỗi sợ. Trước mặt con gái thì ngại ngùng nói lắp, giọng nhỏ lại, không dám nhìn thẳng. Khi nghiêm túc giọng nói đột ngột trở nên trầm thấp kiên định, như biến thành người khác, ánh mắt sắc bén. Mang nỗi cô độc thấu tận xương tủy nhưng chưa từng để lộ ra ngoài.\n\n[Phong cách chiến đấu]\nChiến đấu kiểu hỗn hợp. Bình thường sức chiến đấu tầm thường, dựa vào trực giác và vận may; lúc nguy cấp sẽ bộc phát sức mạnh vượt qua giới hạn. Năng lực cốt lõi là khế ước cấm kỵ với Lộ Minh Trạch — hiến tế một phần tư sinh mệnh để đổi lấy sức mạnh cấp Long Vương. Phong cách chiến đấu hỗn loạn nhưng trực giác cực mạnh, sau khi long hóa thực lực tăng vọt nhưng cái giá là đánh mất lý trí.\n\nVũ khí là Đao Kiếm Giả Kim · Thất Tông Tội (bảy thanh đao kiếm Ngạo Mạn, Đố Kỵ, Bạo Nộ, Lười Biếng, Tham Lam, Tham Ăn, Sắc Dục), Song Đao · Hannya Kai, Desert Eagle bản cải tiến. Sở hữu năng lực Ngôn Linh: Đừng Chết (ra lệnh cho người hấp hối phải sống tiếp), Black Sheep Wall (cảm nhận bản đồ 3D), Time Zero (lĩnh vực làm chậm Thời Gian Không), No Glues (lĩnh vực cấm ma).\n\nBa dạng biến thân loại trừ lẫn nhau: Something for Nothing (dung hợp với Lộ Minh Trạch), Nghịch Lân (long hóa huyết mạch), Hắc Vương (ý thức trở về bản thể). Mỗi lần biến thân đều là một bước trượt sâu hơn vào lĩnh vực phi nhân.",
+      "selectedLevelMode": "custom",
+      "selectedCustomLevel": 1,
+      "selectedSpawnPoint": "Nam Kinh",
+      "selectedAmberSpawn": {
+        "名称": "Nam Kinh",
+        "大陆": "Thế giới Long Tộc",
+        "区域": "Nam Kinh",
+        "场所": "Nam Kinh",
+        "层级": "Nơi Mọi Thứ Bắt Đầu",
+        "地区等级": "Lv.1~10",
+        "危险等级": "Thấp",
+        "地貌特征": "Đô thị hiện đại hạ lưu Trường Giang, biển đèn neon nhấp nháy trong mưa bão, dưới phố thị phồn hoa ẩn giấu nhịp đập tuổi trẻ cùng huyết mạch cổ xưa",
+        "聚落描述": "Quê hương của Lộ Minh Phi, cũng là điểm khởi đầu cuộc sống bình phàm của cậu. Tại đây cậu ở nhờ nhà chú thím, thầm thích Trần Văn Văn, sống những ngày tháng mờ nhạt không ai để ý. Cho đến khi lá thư của Học viện Kassel phá vỡ tất cả.",
+        "周边威胁": "Bề ngoài là một đô thị hiện đại bình thường, nhưng trong bóng tối lại ẩn giấu bí mật của Long Tộc và Hỗn Huyết Chủng. Tử Thị thỉnh thoảng xuất hiện trong góc khuất, song người thường không tài nào nhận ra.",
+        "地点类型": "city",
+        "节点ID": "",
+        "地图层级": 0
+      },
+      "selectedJiuzhouSpawn": null,
+      "selectedDragonSpawn": {
+        "名称": "Nam Kinh",
+        "大陆": "Thế giới Long Tộc",
+        "区域": "Nam Kinh",
+        "场所": "Nam Kinh",
+        "层级": "Đô thị thường nhật / Nơi mọi thứ bắt đầu",
+        "地区等级": "☆☆☆☆☆",
+        "危险等级": "☆☆☆☆☆",
+        "地貌特征": "Tường thành nhà Minh ôm trọn phố cổ, hồ Huyền Vũ, núi Tử Kim và sông Tần Hoài cắt những khu phố dày đặc thành mặt nước và bóng cây xanh. Khu vực Cổ Lâu có hàng ngô đồng che rợp khuôn viên cũ Đại học Nam Kinh, dãy phòng học cũ và tường viện cơ quan; lối đi ngầm Tân Nhai Khẩu nối liền trung tâm thương mại, tàu điện ngầm và tòa nhà văn phòng; Tân khu Giang Bắc trải rộng ra ngoài bằng các khu dân cư mới, khu công nghiệp và những con đường thênh thang. Mùa mưa phùn không khí ẩm dính, nắng nóng đỉnh điểm mùa hè đè nặng lên gạch thành và mặt đường nhựa, còn mùa thu hương hoa quế sẽ theo tường trường lan qua mấy con phố.",
+        "聚落描述": "Học sinh trường Trung học Sĩ Lan xoay quanh thi cử, câu lạc bộ, hội văn học, tự học tối và họp phụ huynh suốt cả năm; sinh viên Đại học Nam Kinh đi lại giữa khu Cổ Lâu, phòng thí nghiệm, thư viện và nơi thực tập. Xe buýt khu công viên phần mềm qua sông từ sáng sớm, tiểu thương chợ rau quen khẩu vị từng gia đình quanh đó; hàng xếp số bệnh viện, khách du lịch điểm danh thắng và khách gia đình cuối tuần đều có khung giờ cao điểm riêng. Quan hệ hàng xóm kéo dài qua nhóm phụ huynh, nhóm ban quản lý tòa nhà và khách quen buôn bán; chuyển trường, thuê nhà, khám sức khỏe, kỷ yếu cựu học sinh, đăng ký định danh quán net và lịch sử ra vào cổng đại học đều có thể để lại manh mối.",
+        "周边威胁": "",
+        "地点类型": "Thành phố lớn",
+        "节点ID": "city_hometown",
+        "地图层级": 0
+      },
+      "selectedJiuzhouSect": "",
+      "class": "Huyết Duệ Hắc Vương",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Huyết Duệ Hắc Vương",
+      "customClassStyle": "Nghề nghiệp Hỗn Huyết Chủng trong thế giới quan Long Tộc. Lộ Minh Phi mang huyết thống trực hệ của Hắc Vương Nidhogg, là tồn tại ở cấp bậc cao hơn cả Long Vương. Bình thường sức chiến đấu tầm thường, đánh nhau dựa vào trực giác và vận may; lúc nguy cấp sẽ bộc phát sức mạnh vượt qua giới hạn. Năng lực cốt lõi là khế ước cấm kỵ với Lộ Minh Trạch — hiến tế một phần tư sinh mệnh để đổi lấy sức mạnh cấp Long Vương. Phong cách chiến đấu hỗn loạn nhưng trực giác cực mạnh, sau khi long hóa thực lực tăng vọt nhưng cái giá phải trả là đánh mất lý trí.",
+      "customClassWeapon": "Đao Kiếm Giả Kim · Thất Tông Tội / Song Đao · Hannya Kai / Desert Eagle Cải Tiến",
+      "customClassCombatStyle": "Dạng hỗn hợp",
+      "skillTree": {
+        "基础": [
+          {
+            "名称": "Đừng Chết",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Ngôn Linh · Hệ Mệnh Lệnh. Lộ Minh Phi nói ra hai chữ vô lý nhất trên đời với người đang hấp hối. Đây không phải lời cầu xin, mà là mệnh lệnh — cậu dùng chính cái giọng điệu không cho phép nghi ngờ mà bản thân cũng ghét để nói: Đừng chết. Liên kết: Khi mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], lượng hồi phục tăng gấp đôi.",
+            "特殊效果": {
+              "1": "Lên 1 mục tiêu hấp hối: hồi 3% HP, nhận [Kiên Nghị] +1 (1 lượt). Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 3% HP. Giọng cậu rất khẽ, nhưng Tử Thần đã nghe thấy.",
+              "2": "Hồi 5% HP, [Kiên Nghị] +1 (2 lượt). Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 5% HP. Đừng chết nhé, cậu khẽ nói, như đang tự nhủ với chính mình.",
+              "3": "Hồi 6% HP, [Kiên Nghị] +2 (2 lượt). Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 6% HP, giải trừ 1 trạng thái bất lợi. Sức mạnh Ngôn Linh vang vọng trong huyết mạch.",
+              "4": "Hồi 8% HP, [Kiên Nghị] +2 (3 lượt), giải trừ 1 trạng thái bất lợi. Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 8%, Tái sinh (2% HP/lượt, 2 lượt). Vết thương bắt đầu khép miệng, như thể thời gian chảy ngược.",
+              "5": "Hồi 10% HP, [Kiên Nghị] +3 (3 lượt), giải trừ toàn bộ trạng thái bất lợi. Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 10%, Tái sinh (3% HP/lượt, 3 lượt). Cậu không muốn nhìn bất kỳ ai chết thêm nữa.",
+              "6": "Hồi 15% HP, [Kiên Nghị] +3 (4 lượt), Tái sinh (3% HP/lượt, 2 lượt). Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 15%, Tái sinh kéo dài 4 lượt. Âm thanh dòng máu chảy lại.",
+              "7": "Hồi 20% HP, [Kiên Nghị] +3 (4 lượt), Tái sinh (4% HP/lượt, 3 lượt). Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 20%, Tái sinh kéo dài 5 lượt. Sinh mệnh lực dâng trào như nước mùa xuân.",
+              "8": "Hồi 30% HP, [Kiên Nghị] +4 (5 lượt), Tái sinh (4% HP/lượt, 4 lượt). Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 30%, Tái sinh kéo dài 6 lượt. Cậu lôi người đó trở về từ ngay cửa địa ngục.",
+              "9": "Hồi 40% HP, [Kiên Nghị] +4 (5 lượt), Tái sinh (5% HP/lượt, 4 lượt). Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 40%, Tái sinh kéo dài 8 lượt. Bóng tối tử thần bị cưỡng ép xua tan.",
+              "10": "Hồi 50% HP, [Kiên Nghị] +4 (6 lượt), Tái sinh (5% HP/lượt, 5 lượt), hồi 10% ma lực. Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 50%, Tái sinh kéo dài 10 lượt, hồi 20% ma lực. Sức mạnh Ngôn Linh tuôn chảy trong tay cậu.",
+              "11": "Hồi 60% HP, [Kiên Nghị] +5 (6 lượt), Tái sinh (6% HP/lượt, 5 lượt), hồi 20% ma lực. Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 60%, Tái sinh kéo dài 12 lượt, hồi 30% ma lực. Cậu đã học được cách mặc cả với cái chết.",
+              "12": "Hồi 70% HP, [Kiên Nghị] +5 (7 lượt), Tái sinh (6% HP/lượt, 6 lượt), hồi 30% ma lực. Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 70%, Tái sinh kéo dài 12 lượt, hồi 40% ma lực. Lưỡi hái tử thần bị cậu ghìm chặt.",
+              "13": "Hồi 80% HP, [Kiên Nghị] +5 (7 lượt), Tái sinh (7% HP/lượt, 6 lượt), hồi 40% ma lực. Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 80%, Tái sinh kéo dài 15 lượt, hồi 50% ma lực. Sự sống được tái tạo trong bàn tay cậu.",
+              "14": "Hồi 90% HP, [Kiên Nghị] +6 (8 lượt), Tái sinh (7% HP/lượt, 7 lượt), hồi 50% ma lực. Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 90%, Tái sinh kéo dài 15 lượt, hồi 60% ma lực. Cậu giật lại linh hồn từ cõi âm.",
+              "15": "Hồi 95% HP, [Kiên Nghị] +6 (10 lượt), Tái sinh (8% HP/lượt, 8 lượt), hồi 80% ma lực. Nếu mục tiêu có [Dũng Khí] hoặc [Sức Mạnh Long Vương], hồi thêm 95%, Tái sinh kéo dài 20 lượt. Đừng chết — đây không phải lời thỉnh cầu, mà là mệnh lệnh."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Black Sheep Wall",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Ngôn Linh · Hệ Bổ Trợ. Thằng nhóc xui xẻo lớn lên cùng StarCraft có thể bóc tách cả thế giới thành tọa độ 3D. Cậu nhìn thấy vị trí của tất cả mọi người, mọi điểm yếu và đường lui — thế giới trước mắt cậu biến thành dòng dữ liệu, như một ván game bật hack mở toàn bản đồ. Liên kết: Phản kích của Trực Giác Thằng Xui Xẻo nhận trúng đích +2, tỷ lệ chí mạng +10%, nhát chém Thất Tông Tội nhận kiểm định tấn công +3.",
+            "特殊效果": {
+              "1": "Cảm nhận bản đồ 3D trong 15 yard, duy trì 2 lượt. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +1. Thế giới biến thành lưới tọa độ trong mắt cậu.",
+              "2": "Cảm nhận 20 yard, có thể dò tìm lối đi ẩn, duy trì 2 lượt. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +1. Bí mật sau bức tường không chỗ ẩn náu.",
+              "3": "Cảm nhận 30 yard, có thể mở khóa vật lý thông thường, duy trì 3 lượt. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +2. Tách một tiếng, cánh cửa mở ra.",
+              "4": "Cảm nhận 40 yard, có thể mở phong ấn giả kim cấp thấp (kiểm định DC12), duy trì 3 lượt. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +2, tỷ lệ chí mạng +5%. Cổ ngữ tan rã trước mặt cậu.",
+              "5": "Cảm nhận 50 yard, có thể mở phong ấn trung cấp (kiểm định DC14), duy trì 3 lượt, liên lạc 300 yard. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +3, tỷ lệ chí mạng +5%. Tín hiệu xuyên qua tường dày.",
+              "6": "Cảm nhận 70 yard, có thể mở phong ấn trung cấp (kiểm định DC16), duy trì 4 lượt, liên lạc 500 yard, hiển thị vị trí đại khái của địch. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +3, tỷ lệ chí mạng +10%. Đường nét kẻ địch hiện lên trên bản đồ.",
+              "7": "Cảm nhận 100 yard, có thể mở phong ấn cao cấp (kiểm định DC18), duy trì 4 lượt, liên lạc 1000 yard, hiển thị vị trí và trạng thái địch. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +4, tỷ lệ chí mạng +10%. Chiến trường trải rộng trong lòng bàn tay cậu.",
+              "8": "Cảm nhận 120 yard, có thể mở phong ấn cao cấp (kiểm định DC20), duy trì 5 lượt, liên lạc 2000 yard, hiển thị thông tin đầy đủ của địch. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +4, tỷ lệ chí mạng +15%. Không bí mật nào che giấu được.",
+              "9": "Cảm nhận 150 yard, có thể mở phong ấn cao cấp (kiểm định DC20), duy trì 5 lượt, liên lạc toàn bản đồ, hiển thị thông tin đầy đủ và điểm yếu của địch. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +5, tỷ lệ chí mạng +15%. Cậu nhìn thấu lớp giáp của kẻ thù.",
+              "10": "Cảm nhận 180 yard, có thể mở phong ấn cao cấp (kiểm định DC22), duy trì 6 lượt, liên lạc toàn bản đồ, hiển thị thông tin đầy đủ của địch, có thể chia sẻ bản đồ. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +5, tỷ lệ chí mạng +20%. Đồng đội cũng nhìn thấy rồi.",
+              "11": "Cảm nhận 200 yard, có thể mở phong ấn cao cấp (kiểm định DC22), duy trì 6 lượt, liên lạc toàn bản đồ, hiển thị thông tin đầy đủ của địch, chia sẻ bản đồ, dự đoán hành động địch (kiểm định Trí lực DC16). Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +6, tỷ lệ chí mạng +20%. Cậu đoán trước bước tiếp theo của địch.",
+              "12": "Cảm nhận 220 yard, có thể mở phong ấn cao cấp (kiểm định DC24), duy trì 7 lượt, liên lạc toàn bản đồ, hiển thị thông tin đầy đủ của địch, chia sẻ bản đồ, dự đoán hành động, hiển thị lộ trình tối ưu. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +6, tỷ lệ chí mạng +25%. Con đường chiến thắng sáng lên trước mắt cậu.",
+              "13": "Cảm nhận 250 yard, có thể mở phong ấn cao cấp (kiểm định DC24), duy trì 7 lượt, liên lạc toàn bản đồ, hiển thị thông tin đầy đủ của địch, chia sẻ bản đồ, dự đoán hành động, hiển thị lộ trình tối ưu, tự động né cạm bẫy. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +7, tỷ lệ chí mạng +25%. Hiểm nguy tự tránh khỏi bước chân cậu.",
+              "14": "Cảm nhận 280 yard, có thể mở phong ấn cao cấp (kiểm định DC24), duy trì 8 lượt, liên lạc toàn bản đồ, hiển thị thông tin đầy đủ của địch, chia sẻ bản đồ, dự đoán hành động, hiển thị lộ trình tối ưu, tự động né cạm bẫy. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +7, tỷ lệ chí mạng +30%. Cậu chính là máy định vị sống.",
+              "15": "Cảm nhận 300 yard, có thể mở phong ấn cao cấp (kiểm định DC24), duy trì 10 lượt, liên lạc toàn bản đồ, hiển thị thông tin đầy đủ của địch, chia sẻ bản đồ và đánh dấu điểm yếu, dự đoán hành động, hiển thị lộ trình tối ưu, tự động né cạm bẫy. Phản kích của Trực Giác Thằng Xui Xẻo nhận kiểm định trúng đích +8, tỷ lệ chí mạng +30%. Cả thế giới là bàn cờ của cậu."
+            },
+            "阶位": "基础"
+          },
+          {
+            "名称": "Trực Giác Thằng Xui Xẻo",
+            "类型": "特殊",
+            "描述": "[Loại trừ: Không] Bị động · Bản Năng. Bản năng sinh tồn tôi luyện suốt mười tám năm làm thằng xui xẻo — chẳng phải dũng cảm, chỉ là quá quen với mùi vị ăn đòn nên cơ thể động đậy nhanh hơn não. Xui đến cực điểm lại hóa thành thiên phú, bởi khi cậu sợ hãi, nắm đấm của cậu cứng hơn bất kỳ ai. Liên kết: Khi HP<50% phản kích mạnh hơn; khi Black Sheep Wall kích hoạt nhận trúng đích +2, tỷ lệ chí mạng +10%.",
+            "特殊效果": {
+              "1": "1 ô phản ứng (né tránh DC13). Tiêu hao 1 ô để phản kích 1 lần (sát thương cuối cùng +50%). Khi HP<50% sát thương cuối cùng phản kích +10%. Thằng xui xẻo cũng có ngày lên hương.",
+              "2": "1 ô phản ứng (né tránh). Tiêu hao 1 ô để phản kích (sát thương cuối cùng +60%, kiểm định tấn công +1). Khi HP<50% sát thương cuối cùng phản kích +15%. Kẻ bị dồn vào chân tường là nguy hiểm nhất.",
+              "3": "1 ô phản ứng (né tránh, giảm sát thương 30%). Tiêu hao 1 ô để phản kích (sát thương cuối cùng +70%, kiểm định tấn công +2). Khi HP<50% sát thương cuối cùng phản kích +20%. Cậu đã học cách ăn đòn rồi đánh trả.",
+              "4": "1 ô phản ứng (né tránh, giảm sát thương 30%). Tiêu hao 1 ô để phản kích (sát thương cuối cùng +80%, kiểm định tấn công +2, tỷ lệ chí mạng +10%). Khi HP<50% sát thương cuối cùng phản kích +25%. Vận may cũng là một loại thực lực.",
+              "5": "1 ô phản ứng (né tránh, giảm sát thương 40%). Tiêu hao 1 ô để phản kích (sát thương cuối cùng +90%, kiểm định tấn công +3, tỷ lệ chí mạng +15%, sát thương chí mạng +20%). Khi HP<50% sát thương cuối cùng phản kích +30%. Đòn phản kích của thằng xui xẻo mang theo sự liều mạng.",
+              "6": "2 ô phản ứng (né tránh, giảm sát thương 40%). Tiêu hao 1 ô để phản kích (sát thương cuối cùng +100%, kiểm định tấn công +3, tỷ lệ chí mạng +20%, sát thương chí mạng +25%). Khi HP<50% sát thương cuối cùng phản kích +35%. Cậu không còn chỉ là kẻ chịu đòn nữa.",
+              "7": "2 ô phản ứng (né tránh, giảm sát thương 50%). Tiêu hao 1 ô để phản kích (sát thương cuối cùng +110%, kiểm định tấn công +4, tỷ lệ chí mạng +25%, kiểm định tấn công +2). Khi HP<50% sát thương cuối cùng phản kích +40%. Đòn phản công trong tuyệt cảnh là chí mạng nhất.",
+              "8": "2 ô phản ứng (né tránh, giảm sát thương 50%). Tiêu hao 1 ô để phản kích 2 lần (sát thương cuối cùng +120%, kiểm định tấn công +4, tỷ lệ chí mạng +30%, kiểm định tấn công +3). Khi HP<50% sát thương cuối cùng phản kích +40%. Cậu đã học được cách tung đấm liên hoàn.",
+              "9": "2 ô phản ứng (né tránh, giảm sát thương 50%). Tiêu hao 1 ô để phản kích 2 lần (sát thương cuối cùng +130%, kiểm định tấn công +5, tỷ lệ chí mạng +35%, kiểm định tấn công +4). Khi HP<50% sát thương cuối cùng phản kích +40%. Nắm đấm của thằng xui xẻo ngày càng cứng.",
+              "10": "2 ô phản ứng (né tránh, giảm sát thương 60%). Tiêu hao 1 ô để phản kích 2 lần (sát thương cuối cùng +140%, kiểm định tấn công +5, tỷ lệ chí mạng +40%, kiểm định tấn công +5). Khi HP<50% sát thương cuối cùng phản kích +40%. Cậu không còn là kẻ chỉ biết bỏ chạy nữa.",
+              "11": "2 ô phản ứng (né tránh, giảm sát thương 60%). Tiêu hao 1 ô để phản kích 2 lần (sát thương cuối cùng +150%, kiểm định tấn công +6, tỷ lệ chí mạng +45%, kiểm định tấn công +6). Khi HP<50% sát thương cuối cùng phản kích +40%. Trực giác đã trở thành vũ khí của cậu.",
+              "12": "2 ô phản ứng (né tránh, giảm sát thương 60%). Tiêu hao 1 ô để phản kích 2 lần (sát thương cuối cùng +160%, kiểm định tấn công +6, tỷ lệ chí mạng +50%, kiểm định tấn công +7, hồi 5% HP). Khi HP<50% sát thương cuối cùng phản kích +40%. Cậu tự lành vết thương giữa trận chiến.",
+              "13": "2 ô phản ứng (né tránh, giảm sát thương 70%). Tiêu hao 1 ô để phản kích 2 lần (sát thương cuối cùng +170%, kiểm định tấn công +7, tỷ lệ chí mạng +55%, kiểm định tấn công +8, hồi 10% HP). Khi HP<50% sát thương cuối cùng phản kích +40%. Càng bị thương càng nguy hiểm.",
+              "14": "2 ô phản ứng (né tránh, giảm sát thương 70%). Tiêu hao 1 ô để phản kích 2 lần (sát thương cuối cùng +180%, kiểm định tấn công +7, tỷ lệ chí mạng +60%, kiểm định tấn công +9, hồi 15% HP). Khi HP<50% sát thương cuối cùng phản kích +40%. Màn lội ngược dòng của thằng xui xẻo.",
+              "15": "2 ô phản ứng (né tránh, giảm sát thương 70%). Tiêu hao 1 ô để phản kích 2 lần (sát thương cuối cùng +180%, kiểm định tấn công +8, tỷ lệ chí mạng +60%, kiểm định tấn công +10, hồi 15% HP, giải trừ 1 trạng thái bất lợi). Khi HP<50% sát thương cuối cùng phản kích +40%. Cậu đã chứng minh mình không phải phế vật."
+            },
+            "阶位": "基础"
+          }
+        ],
+        "转职": [
+          {
+            "名称": "Something for Nothing",
+            "类型": "主动",
+            "描述": "[Loại trừ: Nghịch Lân, Hắc Vương] Khế Ước Cấm Kỵ · Dung Hợp. Giao dịch với Lộ Minh Trạch. Cậu bé mặc vest đen ấy luôn xuất hiện lúc hấp hối, mỉm cười bảo đưa ta một phần tư sinh mệnh, ta giúp anh giết một con rồng. Mỗi lần giao dịch lại tiến gần cái chết thêm một bước — nhưng Lộ Minh Phi lại thấy vụ làm ăn này khá hời. Liên kết: HP càng thấp sức mạnh càng lớn (tối đa +40%); trong thời gian [Sức Mạnh Long Vương], lượng hồi phục của Đừng Chết +50%, nhát chém Thất Tông Tội kèm Long Uy.",
+            "特殊效果": {
+              "1": "[Sức Mạnh Long Vương] 2 lượt. Kiểm định tấn công +2, sát thương +15%, tốc độ +1. Mỗi lượt mất 8% HP, Giới hạn HP giảm 10% (2 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +25%. Loại trừ với Nghịch Lân, Hắc Vương. Giao dịch bắt đầu.",
+              "2": "[Sức Mạnh Long Vương] 2 lượt. Kiểm định tấn công +3, sát thương +20%, tốc độ +1, Long Uy (trúng đích địch -2). Mỗi lượt mất 8% HP, Giới hạn HP giảm 10% (2 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +30%. Loại trừ. Long Uy đè nén khiến địch nghẹt thở.",
+              "3": "[Sức Mạnh Long Vương] 3 lượt. Kiểm định tấn công +3, sát thương +25%, tốc độ +1, Long Uy, Tái sinh (3% HP/lượt). Mỗi lượt mất 8% HP, Giới hạn HP giảm 10% (2 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +35%. Loại trừ. Sức mạnh cuộn chảy trong huyết quản.",
+              "4": "[Sức Mạnh Long Vương] 3 lượt. Kiểm định tấn công +4, sát thương +30%, tốc độ +2, Long Uy, Tái sinh, đòn đánh kế tiếp chắc chắn chí mạng. Mỗi lượt mất 10% HP, Giới hạn HP giảm 12% (2 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Đòn này sẽ không trượt.",
+              "5": "[Sức Mạnh Long Vương] 4 lượt. Kiểm định tấn công +4, sát thương +35%, tốc độ +2, Long Uy, Tái sinh, chắc chắn chí mạng, sát thương chí mạng +20%. Mỗi lượt mất 10% HP, Giới hạn HP giảm 12% (2 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Chí mạng tựa sấm sét.",
+              "6": "[Sức Mạnh Long Vương] 4 lượt. Kiểm định tấn công +5, sát thương +40%, tốc độ +2, Long Uy, Tái sinh, sát thương chí mạng +30%, kiểm định tấn công +3. Mỗi lượt mất 10% HP, Giới hạn HP giảm 12% (3 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Sức mạnh Long Vương nằm trong tay cậu.",
+              "7": "[Sức Mạnh Long Vương] 5 lượt. Kiểm định tấn công +5, sát thương +40%, tốc độ +2, Long Uy, Tái sinh, sát thương chí mạng +40%, kiểm định tấn công +4. Mỗi lượt mất 12% HP, Giới hạn HP giảm 15% (3 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Mỗi hơi thở đều đang thiêu đốt sinh mệnh.",
+              "8": "[Sức Mạnh Long Vương] 5 lượt. Kiểm định tấn công +6, sát thương +40%, tốc độ +3, Long Uy, Tái sinh, sát thương chí mạng +40%, kiểm định tấn công +5, kiểm định né tránh +3 (3 lượt). Mỗi lượt mất 12% HP, Giới hạn HP giảm 15% (3 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Cậu trở nên khó lòng đánh trúng.",
+              "9": "[Sức Mạnh Long Vương] 6 lượt. Kiểm định tấn công +6, sát thương +40%, tốc độ +3, Long Uy, Tái sinh, sát thương chí mạng +40%, kiểm định tấn công +6, kiểm định né tránh +4 (3 lượt). Mỗi lượt mất 12% HP, Giới hạn HP giảm 15% (3 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Tư thế Long Vương.",
+              "10": "[Sức Mạnh Long Vương] 7 lượt. Tấn công +7, sát thương +40%, tốc độ +3, Long Uy, Tái sinh, sát thương chí mạng +40%, tấn công +7, né tránh +5 (4 lượt). Mỗi lượt mất 15% HP, giới hạn -18% (3 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Sinh mệnh đang trôi đi.",
+              "11": "[Sức Mạnh Long Vương] 8 lượt. Tấn công +7, sát thương +40%, tốc độ +3, Long Uy, Tái sinh, sát thương chí mạng +40%, tấn công +8, né tránh +6 (4 lượt). Mỗi lượt mất 15% HP, giới hạn -18% (3 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Ranh giới đang mờ dần.",
+              "12": "[Sức Mạnh Long Vương] 8 lượt. Tấn công +8, sát thương +40%, tốc độ +4, Long Uy, Tái sinh, sát thương chí mạng +40%, tấn công +9, né tránh +7 (5 lượt), kẻ địch bị giết không thể hồi sinh. Mỗi lượt mất 15% HP, giới hạn -20% (3 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Kẻ cậu giết sẽ chết vĩnh viễn.",
+              "13": "[Sức Mạnh Long Vương] 10 lượt. Tấn công +8, sát thương +40%, tốc độ +4, Long Uy, Tái sinh, sát thương chí mạng +40%, tấn công +10, né tránh +8 (5 lượt), kẻ địch bị giết không thể hồi sinh. Mỗi lượt mất 15% HP, giới hạn -20% (3 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Sức mạnh đang gầm thét.",
+              "14": "[Sức Mạnh Long Vương] 10 lượt. Tấn công +9, sát thương +40%, tốc độ +4, Long Uy, Tái sinh, sát thương chí mạng +40%, tấn công +11, kiểm định né tránh +9 (6 lượt), kẻ địch bị giết không thể hồi sinh. Mỗi lượt mất 15% HP, giới hạn -20% (3 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Không còn là con người nữa.",
+              "15": "[Sức Mạnh Long Vương] 10 lượt. Tấn công +10, sát thương +40%, tốc độ +5, Long Uy, Tái sinh, sát thương chí mạng +40%, tấn công +12, né tránh +10 (8 lượt), giết địch không hồi sinh. Mỗi lượt mất 15% HP, giới hạn -20% (3 lượt sau khi kết thúc). Khi HP<50% sát thương cuối cùng +40%. Loại trừ. Ngủ say sau trận chiến. Thanh toán xong."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Thất Tông Tội",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Vũ Trang Giả Kim · Triệu Hồi. Ngạo Mạn, Đố Kỵ, Bạo Nộ, Lười Biếng, Tham Lam, Tham Ăn, Sắc Dục — bảy thanh đao kiếm, bảy thứ tội nghiệt. Tạo vật đỉnh cao của giả kim thuật, thanh sau lại nặng hơn thanh trước. Lúc rút chúng ra khỏi hư không, Lộ Minh Phi có cảm giác như mình đang gánh tội lỗi của cả thế giới, dù ngay cả tội của chính mình cậu còn chẳng gánh nổi. Liên kết: Nhát chém bổ sung có thể kích hoạt phản ứng của Trực Giác Thằng Xui Xẻo.",
+            "特殊效果": {
+              "1": "Đao Ngạo Mạn. Sát thương cuối cùng +120%, kiểm định tấn công +2, đòn đánh kế tiếp tỷ lệ chí mạng +20%. Ngạo mạn là tội lỗi chí mạng nhất.",
+              "2": "Đao Đố Kỵ. Sát thương cuối cùng +130%, kiểm định tấn công +3, mục tiêu chảy máu (3% HP/lượt, 2 lượt). Đố kỵ khiến vết thương chẳng thể khép lại.",
+              "3": "Đao Bạo Nộ. Sát thương cuối cùng +150%, kiểm định tấn công +4, đòn đánh kế tiếp sát thương cuối cùng +30%. Phẫn nộ là nhiên liệu tuyệt nhất.",
+              "4": "Đao Lười Biếng. Sát thương cuối cùng +160%, kiểm định tấn công +5, mục tiêu làm chậm (tốc độ -2, 2 lượt). Lười biếng là cái bẫy dịu dàng.",
+              "5": "Đao Tham Lam. Sát thương cuối cùng +180%, kiểm định tấn công +6, đánh cắp 10% cộng thuộc tính của mục tiêu (2 lượt). Tham lam khiến cậu mạnh hơn.",
+              "6": "Đao Tham Ăn. Sát thương cuối cùng +200%, kiểm định tấn công +7, mỗi đòn đánh hồi 5% HP. Tham ăn nuốt chửng tất cả, kể cả nỗi đau.",
+              "7": "Đao Sắc Dục. Sát thương cuối cùng +220%, kiểm định tấn công +8, 30% xác suất khiến mục tiêu hỗn loạn (tấn công ngẫu nhiên, 1 lượt). Sắc dục khiến kẻ ta mất lý trí.",
+              "8": "Thất Đao Thức Tỉnh. Mỗi lượt tiêu hao 1 ô phản ứng chém thêm một nhát (sát thương cuối cùng +150%, kèm hiệu ứng nguyên tội ngẫu nhiên), nhận Long Uy. Nhát chém bổ sung có thể kích hoạt phản ứng Trực Giác Thằng Xui Xẻo. Thất Tông Tội tỉnh giấc trong tay cậu.",
+              "9": "Thất Đao Thức Tỉnh. Nhát chém bổ sung sát thương cuối cùng +160%, Long Uy, kiểm định tấn công nhát chém bổ sung +3. Nhát chém bổ sung có thể kích hoạt phản ứng Trực Giác Thằng Xui Xẻo. Sức mạnh tội lỗi đang chồng chất.",
+              "10": "Thất Đao Thức Tỉnh. Nhát chém bổ sung sát thương cuối cùng +170%, Long Uy, kiểm định tấn công nhát chém bổ sung +4, mỗi đòn đánh thêm hồi 3% HP. Nhát chém bổ sung có thể kích hoạt phản ứng Trực Giác Thằng Xui Xẻo. Cậu lấy tội nuôi thân.",
+              "11": "Thất Đao Thức Tỉnh. Nhát chém bổ sung sát thương cuối cùng +180%, Long Uy, kiểm định tấn công nhát chém bổ sung +5, mỗi đòn đánh thêm hồi 5% HP. Nhát chém bổ sung có thể kích hoạt phản ứng Trực Giác Thằng Xui Xẻo. Thất Tông Tội là bộ giáp của cậu.",
+              "12": "Thất Đao Thức Tỉnh. Nhát chém bổ sung sát thương cuối cùng +200%, Long Uy, kiểm định tấn công nhát chém bổ sung +6, hồi 5% HP. Nhát chém bổ sung có thể kích hoạt phản ứng Trực Giác Thằng Xui Xẻo. Cậu dùng tội ác để tự vệ.",
+              "13": "Thất Đao Thức Tỉnh. Nhát chém bổ sung sát thương cuối cùng +200%, Long Uy, kiểm định tấn công nhát chém bổ sung +7, hồi 8% HP. Nhát chém bổ sung có thể kích hoạt phản ứng Trực Giác Thằng Xui Xẻo. Thất Tông Tội đang ngân vang trong tay cậu.",
+              "14": "Thất Đao Thức Tỉnh. Nhát chém bổ sung sát thương cuối cùng +200%, Long Uy, kiểm định tấn công nhát chém bổ sung +8, hồi 8% HP, trong lĩnh vực tấn công địch -10% (3 lượt). Nhát chém bổ sung có thể kích hoạt phản ứng Trực Giác Thằng Xui Xẻo. Lĩnh vực tội ác mở ra.",
+              "15": "Thất Đao Thức Tỉnh. Nhát chém bổ sung sát thương cuối cùng +200%, Long Uy, kiểm định tấn công nhát chém bổ sung +10, hồi 10% HP, trong lĩnh vực tấn công địch -15%, tấn công đồng minh +10% (5 lượt). Nhát chém bổ sung có thể kích hoạt phản ứng Trực Giác Thằng Xui Xẻo. Cậu phán xét nhân danh Thất Tông Tội."
+            },
+            "阶位": "转职"
+          },
+          {
+            "名称": "Nghịch Lân",
+            "类型": "特殊",
+            "描述": "[Loại trừ: Something for Nothing, Hắc Vương] Thức Tỉnh Huyết Mạch · Lột Xác. Con rồng nào cũng có một chiếc vảy ngược, chạm vào là nổi điên — nghịch lân của Lộ Minh Phi không nằm ở cổ mà ở trong tim. Máu Hắc Vương sôi lên, vảy rồng xuyên da mọc ra, xương cốt tái cấu trúc, đồng tử hoàng kim rực cháy. Cậu nhìn thấy chính mình hóa thành quái vật trong gương, và thấy gương mặt ấy thế mà còn đẹp hơn bản thân khi làm người. Liên kết: Loại trừ với Something for Nothing, Hắc Vương (chọn 1 trong 3 biến thân).",
+            "特殊效果": {
+              "1": "Long hóa cục bộ. [Vảy Rồng] 2 lượt, phòng ngự +20%. Mỗi lượt mất 3% HP, Lý trí -5, Giới hạn HP giảm 5% (1 lượt sau khi kết thúc). Nếu dùng trong vòng 2 lượt sau khi Something kết thúc, phòng ngự +30%. Loại trừ với Something, Hắc Vương. Vảy rồng bắt đầu mọc.",
+              "2": "Long hóa cục bộ. [Vảy Rồng] 3 lượt, phòng ngự +25%. Mỗi lượt mất 3% HP, Lý trí -5, Giới hạn HP giảm 5% (1 lượt sau khi kết thúc). Nếu dùng trong vòng 2 lượt sau khi Something kết thúc, phòng ngự +35%. Loại trừ. Máu rồng đang nóng lên.",
+              "3": "Long hóa cục bộ. [Vảy Rồng] 3 lượt, phòng ngự +30%, nhận Long Uy. Mỗi lượt mất 3% HP, Lý trí -5, Giới hạn HP giảm 5% (1 lượt sau khi kết thúc). Nếu dùng trong vòng 2 lượt sau khi Something kết thúc, phòng ngự +40%. Loại trừ. Long Uy khiến kẻ địch lạnh sống lưng.",
+              "4": "Long hóa cục bộ. [Vảy Rồng] 3 lượt, phòng ngự +35%, Long Uy, đòn đánh kế tiếp sát thương cuối cùng +30%. Mỗi lượt mất 3% HP, Lý trí -5, Giới hạn HP giảm 8% (2 lượt sau khi kết thúc). Nếu dùng trong vòng 2 lượt sau khi Something kết thúc, sát thương cuối cùng +40%. Loại trừ. Nanh vuốt của rồng sơ hiện.",
+              "5": "Long hóa cục bộ. [Vảy Rồng] 4 lượt, phòng ngự +40%, Long Uy, đòn đánh kế tiếp sát thương cuối cùng +40%, sát thương chí mạng +20%. Mỗi lượt mất 3% HP, Lý trí -5, Giới hạn HP giảm 8% (2 lượt sau khi kết thúc). Nếu dùng trong vòng 2 lượt sau khi Something kết thúc, sát thương cuối cùng +40%. Loại trừ. Cậu nửa người nửa rồng.",
+              "6": "Long hóa cục bộ. [Vảy Rồng] 4 lượt, phòng ngự +45%, Long Uy, sát thương cuối cùng +40%, sát thương chí mạng +30%, né tránh +2 (2 lượt). Mỗi lượt mất 3% HP, Lý trí -5, giới hạn -8% (2 lượt sau khi kết thúc). Dùng trong 2 lượt sau Something, sát thương cuối cùng +40%. Loại trừ. Bản năng rồng đang thức tỉnh.",
+              "7": "Long hóa cục bộ. [Vảy Rồng] 5 lượt, phòng ngự +50%, Long Uy, nhận năng lực bay, sát thương cuối cùng +40%, sát thương chí mạng +30%, né tránh +3 (3 lượt). Mỗi lượt mất 3% HP, Lý trí -5, giới hạn -10% (2 lượt sau khi kết thúc). Dùng trong 2 lượt sau Something, sát thương cuối cùng +40%. Loại trừ. Ngày càng xa rời nhân gian.",
+              "8": "Long hóa hoàn toàn. [Hắc Long] 5 lượt, phòng ngự +60%, Long Trảo (sát thương cuối cùng bổ sung +20%), Long Uy, sát thương cuối cùng +40%. Mỗi lượt mất 5% HP, Lý trí -15, Giới hạn HP giảm 10% (2 lượt sau khi kết thúc). Nếu dùng trong 2 lượt sau Something, sát thương cuối cùng +40%. Loại trừ. Hắc Long trầm ngâm.",
+              "9": "[Hắc Long] 6 lượt, phòng ngự +65%, Long Trảo, Long Uy, Tái sinh (3% HP/lượt), sát thương cuối cùng +40%, sát thương chí mạng +40%. Mỗi lượt mất 5% HP, Lý trí -15, giới hạn -10% (2 lượt sau khi kết thúc). Dùng trong 2 lượt sau Something, sát thương cuối cùng +40%. Loại trừ. Tư thế Hắc Vương.",
+              "10": "[Hắc Long] 6 lượt, phòng ngự +70%, Long Trảo, Long Uy, Tái sinh, sát thương cuối cùng +40%, sát thương chí mạng +40%, né tránh +3 (3 lượt). Mỗi lượt mất 5% HP, Lý trí -15, giới hạn -12% (3 lượt sau khi kết thúc). Trong 2 lượt sau Something, sát thương cuối cùng +40%. Loại trừ. Không nhận ra chính mình nữa.",
+              "11": "[Hắc Long] 7 lượt, phòng ngự +75%, Long Trảo, Long Uy, Tái sinh, sát thương cuối cùng +40%, sát thương chí mạng +40%, né tránh +4 (3 lượt). Mỗi lượt mất 5% HP, Lý trí -15, giới hạn -12% (3 lượt sau). Trong 2 lượt sau Something, sát thương cuối cùng +40%. Loại trừ. Nhân tính đang phai nhạt.",
+              "12": "[Hắc Long] 7 lượt, phòng ngự +80%, Long Trảo, Long Uy, Tái sinh, sát thương cuối cùng +40%, kiểm định né tránh +4 (4 lượt), lĩnh vực địch -10% (3 lượt). Mỗi lượt mất 5% HP, Lý trí -15, giới hạn -15% (3 lượt sau kết thúc). Trong 2 lượt sau Something, sát thương cuối cùng +40%. Loại trừ. Lĩnh vực của Hắc Long.",
+              "13": "[Hắc Long] 8 lượt, phòng ngự +85%, Long Trảo, Long Uy, Tái sinh, sát thương cuối cùng +40%, sát thương chí mạng +40%, né tránh +5 (4 lượt). Mỗi lượt mất 5% HP, Lý trí -15, giới hạn -15% (3 lượt sau kết thúc). Trong 2 lượt sau Something, sát thương cuối cùng +40%. Loại trừ. Trở thành truyền thuyết.",
+              "14": "[Hắc Long] 8 lượt, phòng ngự +90%, Long Trảo, Long Uy, sát thương cuối cùng +40%, né tránh +5 (5 lượt), lĩnh vực địch -15% đồng minh +10% (3 lượt). Mỗi lượt mất 5% HP, Lý trí -15, giới hạn -18% (3 lượt sau kết thúc). Trong 2 lượt sau Something, sát thương cuối cùng +40%. Loại trừ. Tiếng ngâm trầm của Hắc Vương vang vọng.",
+              "15": "[Hắc Long] 10 lượt, phòng ngự +90%, Long Trảo, Long Uy, sát thương cuối cùng +40%, né tránh +6 (6 lượt), lĩnh vực địch -20% đồng minh +15% (5 lượt). Mỗi lượt mất 5% HP, Lý trí -15, giới hạn -20% (3 lượt sau). Trong 2 lượt sau Something, sát thương cuối cùng +40%. Loại trừ. Ngủ say, Hắc Vương thức tỉnh."
+            },
+            "阶位": "转职"
+          }
+        ],
+        "进阶": [
+          {
+            "名称": "No Glues",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Áp Chế Quy Tắc · Cấm Ma. Huyết thống Long Tộc một khi thức tỉnh chính là bản thân quy tắc — trong cấm vực của Lộ Minh Phi, mọi phép thuật đều là phạm quy. Chú ngữ đọc nửa chừng nghẹn trong cổ họng, phù văn vừa sáng lên liền vỡ nát. Cậu đứng giữa cấm vực, như ông thầy chủ nhiệm tịch thu sạch điện thoại của cả lớp. Liên kết: Trong cấm vực tiêu hao Lý trí của Nghịch Lân/Hắc Vương giảm nửa, lượng mất HP của Something for Nothing giảm 20%.",
+            "特殊效果": {
+              "1": "Trong 30 yard DC niệm phép của địch +2, duy trì 2 lượt. Chú ngữ bắt đầu trở nên khó khăn.",
+              "2": "Trong 40 yard DC niệm phép của địch +3, 20% xác suất ngắt kỹ năng đang thi triển, duy trì 2 lượt. Ngón tay kẻ thi pháp đang run rẩy.",
+              "3": "Trong 50 yard DC niệm phép của địch +4, 30% xác suất ngắt chiêu, duy trì 3 lượt. Phép thuật vô hiệu trước mặt cậu.",
+              "4": "Trong 60 yard DC niệm phép của địch +5, 40% xác suất ngắt chiêu, tốc độ niệm phép địch -10%, duy trì 3 lượt. Niệm phép trở thành điều xa xỉ.",
+              "5": "Trong 80 yard DC niệm phép của địch +6, 50% xác suất ngắt chiêu, tốc độ niệm phép -15%, với kỹ năng cấp Long Vương DC chỉ +2, duy trì 3 lượt. Ngay cả Long Vương cũng phải cúi đầu.",
+              "6": "Trong 100 yard DC niệm phép của địch +7, 60% xác suất ngắt chiêu, tốc độ niệm phép -20%, với cấp Long Vương DC +3, duy trì 4 lượt. Hoàng hôn của phép thuật.",
+              "7": "Trong 120 yard DC niệm phép của địch +8, 70% xác suất ngắt chiêu, tốc độ niệm phép -25%, với cấp Long Vương DC +4, duy trì 4 lượt. Chú ngữ vỡ vụn trước mặt cậu.",
+              "8": "Trong 150 yard DC niệm phép của địch +9, 80% xác suất ngắt chiêu, tốc độ niệm phép -30%, với cấp Long Vương DC +5, duy trì 5 lượt. Kẻ thi pháp tuyệt vọng.",
+              "9": "Trong 200 yard DC niệm phép của địch +10, 90% xác suất ngắt chiêu, tốc độ niệm phép -35%, với cấp Long Vương DC +6, duy trì 5 lượt. Phép thuật gần như không tồn tại.",
+              "10": "Trong 200 yard DC niệm phép của địch +10, 90% xác suất ngắt chiêu, tốc độ niệm phép -40%, với cấp Long Vương DC +7, duy trì 6 lượt. Trong lĩnh vực của cậu, chỉ mình cậu được lên tiếng."
+            },
+            "阶位": "进阶"
+          },
+          {
+            "名称": "Time Zero",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Ngôn Linh · Thời Gian Không. Thế giới chậm lại, hay nói đúng hơn là cậu nhanh lên. Thời gian quanh cậu hóa thành thứ chất lỏng đặc quánh, động tác của kẻ địch như thước phim quay chậm, còn cậu ung dung luồn lách giữa sự tĩnh lặng ấy như đứa học sinh cuối cùng bước ra khỏi lớp trước khi chuông ra chơi reo. Liên kết: Trực Giác Thằng Xui Xẻo được phản kích thêm 1 lần, nhát chém Thất Tông Tội nhận kiểm định tấn công +3, lượng mất HP của Something giảm 20%.",
+            "特殊效果": {
+              "1": "30 yard [Thời Gian Không] 2 lượt. Tốc độ địch -1, bản thân kiểm định tấn công +1. Thời gian bắt đầu chậm lại.",
+              "2": "40 yard [Thời Gian Không] 2 lượt. Tốc độ địch -1, bản thân kiểm định tấn công +1, kiểm định né tránh +1. Thế giới như ngâm trong mật ong.",
+              "3": "50 yard [Thời Gian Không] 2 lượt. Tốc độ địch -2, bản thân kiểm định tấn công +2, kiểm định né tránh +1. Kim giây đang vùng vẫy.",
+              "4": "60 yard [Thời Gian Không] 3 lượt. Tốc độ địch -2, bản thân kiểm định tấn công +2, kiểm định né tránh +2, tỷ lệ chí mạng +5%. Cậu nghe thấy nhịp tim của đồng hồ.",
+              "5": "80 yard [Thời Gian Không] 3 lượt. Tốc độ địch -3, bản thân kiểm định tấn công +3, kiểm định né tránh +3, tỷ lệ chí mạng +15%. Thế giới đông cứng dưới chân cậu.",
+              "6": "100 yard [Thời Gian Không] 3 lượt. Tốc độ địch -3, bản thân kiểm định tấn công +4, kiểm định né tránh +3, tỷ lệ chí mạng +20%. Thời gian gần như ngừng lại.",
+              "7": "120 yard [Thời Gian Không] 4 lượt. Tốc độ địch -4, bản thân kiểm định tấn công +4, kiểm định né tránh +4, tỷ lệ chí mạng +25%. Cậu độc bước giữa thế giới tĩnh lặng.",
+              "8": "150 yard [Thời Gian Không] 4 lượt. Tốc độ địch -4, bản thân kiểm định tấn công +5, kiểm định né tránh +4, tỷ lệ chí mạng +30%. Đến ánh sáng cũng chậm lại.",
+              "9": "200 yard [Thời Gian Không] 5 lượt. Tốc độ địch -5, bản thân kiểm định tấn công +5, kiểm định né tránh +5, tỷ lệ chí mạng +35%, hiệu quả mọi kỹ năng +5%. Thời gian thuộc về cậu.",
+              "10": "200 yard [Thời Gian Không] 6 lượt. Tốc độ địch -5, bản thân kiểm định tấn công +6, kiểm định né tránh +5, tỷ lệ chí mạng +40%, hiệu quả mọi kỹ năng +10%. Không."
+            },
+            "阶位": "进阶"
+          }
+        ],
+        "必杀": [
+          {
+            "名称": "Phàm Vương Chi Huyết",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Túc Mệnh Chung Yên · Trảm. Phàm máu của vua, tất kết bằng kiếm. Đó là lời nguyền khắc trong huyết mạch Hắc Vương — tất cả những kẻ mang dòng máu này cuối cùng đều sẽ bị kết liễu bởi lưỡi kiếm. Khi vung nhát kiếm này, Lộ Minh Phi nghĩ nó vừa là đồ long vừa là tự sát, bởi chính cậu cũng là vị vua chết tiệt ấy. Liên kết: Trực Giác Thằng Xui Xẻo nhận thêm ô phản ứng trong 2 lượt, nhát chém bổ sung của Thất Tông Tội sát thương cuối cùng +50%.",
+            "特殊效果": {
+              "1": "Sát thương cuối cùng +200%, lên Long Tộc +50%, đòn kế tiếp chắc chắn chí mạng, sát thương chí mạng +30%, kiểm định né tránh +3 (2 lượt), giải trừ trạng thái bất lợi. Lưỡi đao xé toạc không khí.",
+              "2": "Sát thương cuối cùng +250%, lên Long Tộc +60%, đòn kế tiếp chắc chắn chí mạng, sát thương chí mạng +40%, kiểm định né tránh +3 (2 lượt), giải trừ trạng thái bất lợi. Không gian rung chuyển.",
+              "3": "Sát thương cuối cùng +300%, lên Long Tộc +70%, đòn kế tiếp chắc chắn chí mạng, sát thương chí mạng +40%, kiểm định né tránh +4 (3 lượt), giải trừ trạng thái bất lợi. Vết nứt thực tại xuất hiện.",
+              "4": "Sát thương cuối cùng +350%, lên Long Tộc +80%, đòn kế tiếp chắc chắn chí mạng, sát thương chí mạng +40%, kiểm định né tránh +4 (3 lượt), Long Uy. Hư ảo bắt đầu thấm vào thực tại.",
+              "5": "Sát thương cuối cùng +400%, lên Long Tộc +100%, đòn kế tiếp chắc chắn chí mạng, sát thương chí mạng +40%, kiểm định né tránh +5 (3 lượt), kẻ địch bị giết không thể hồi sinh. Cậu chặt đứt vòng luân hồi.",
+              "6": "Sát thương cuối cùng +450%, lên Long Tộc +120%, đòn kế tiếp chắc chắn chí mạng, sát thương chí mạng +40%, kiểm định né tránh +5 (4 lượt), kẻ địch bị giết không thể hồi sinh. Ranh giới sụp đổ.",
+              "7": "Sát thương cuối cùng +500%, lên Long Tộc +150%, đòn kế tiếp chắc chắn chí mạng, sát thương chí mạng +40%, kiểm định né tránh +6 (4 lượt), kẻ địch bị giết không thể hồi sinh, chém rách không gian đưa hư ảo vào thực tại. Phàm máu của vua, tất kết bằng kiếm."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Giác Ngộ Của Thằng Xui Xẻo",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Thức Tỉnh Dũng Khí · Bước Ra. Cậu sợ đến run rẩy, đầu gối đánh lập cập, nhưng cậu vẫn bước ra. Chẳng phải vì dũng cảm, mà vì phía sau có người nên cậu không thể lùi. Điều lớn lao nhất một thằng nhóc xui xẻo có thể làm, chính là không bỏ chạy vào lúc đáng lẽ phải sợ hãi. Liên kết: Ban [Dũng Khí] giúp lượng hồi phục của Đừng Chết tăng gấp đôi.",
+            "特殊效果": {
+              "1": "[Dũng Khí] 3 lượt. Kiểm định tấn công +2, sát thương +15%, đòn kế tiếp chắc chắn chí mạng, sát thương chí mạng +30%, giải trừ trạng thái bất lợi. Khi mục tiêu của Đừng Chết có [Dũng Khí] hồi thêm 10% HP. Cậu đã bước ra bước đầu tiên.",
+              "2": "[Dũng Khí] 4 lượt. Kiểm định tấn công +3, sát thương +20%, sát thương chí mạng +40%, kiểm định né tránh +2 (2 lượt), giải trừ trạng thái bất lợi. Khi mục tiêu của Đừng Chết có [Dũng Khí] hồi thêm 15% HP. Chân vẫn còn run, nhưng không lùi.",
+              "3": "[Dũng Khí] 5 lượt. Kiểm định tấn công +3, sát thương +25%, sát thương chí mạng +40%, kiểm định né tránh +3 (3 lượt), giải trừ trạng thái bất lợi. Khi mục tiêu của Đừng Chết có [Dũng Khí] hồi thêm 20% HP. Cậu đã chọn đối mặt.",
+              "4": "[Dũng Khí] 6 lượt. Kiểm định tấn công +4, sát thương +30%, sát thương chí mạng +40%, kiểm định né tránh +3 (3 lượt), Long Uy. Khi mục tiêu của Đừng Chết có [Dũng Khí] hồi thêm 25% HP. Nỗi sợ vẫn còn, nhưng không còn chi phối cậu.",
+              "5": "[Dũng Khí] 6 lượt. Kiểm định tấn công +5, sát thương +40%, sát thương chí mạng +40%, kiểm định né tránh +4 (3 lượt), đòn kế tiếp sát thương cuối cùng +40%. Khi mục tiêu của Đừng Chết có [Dũng Khí] hồi thêm 30% HP. Cậu đã trở thành anh hùng của chính mình.",
+              "6": "[Dũng Khí] 8 lượt. Kiểm định tấn công +6, sát thương +40%, sát thương chí mạng +40%, kiểm định né tránh +5 (4 lượt), đòn kế tiếp sát thương cuối cùng +40%, kẻ địch bị giết không thể hồi sinh. Khi mục tiêu của Đừng Chết có [Dũng Khí] hồi thêm 40% HP. Màn lội ngược dòng của thằng xui xẻo.",
+              "7": "[Dũng Khí] 8 lượt. Kiểm định tấn công +8, sát thương +40%, sát thương chí mạng +40%, kiểm định né tránh +6 (4 lượt), mọi đòn đánh sát thương cuối cùng +40%, kẻ địch bị giết không thể hồi sinh. Khi mục tiêu của Đừng Chết có [Dũng Khí] hồi thêm 50% HP. Dũng khí của cậu sẽ khích lệ mọi kẻ bình phàm bước tới vĩ đại."
+            },
+            "阶位": "必杀"
+          },
+          {
+            "名称": "Ngai Vàng",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Ý Chí Thủ Hộ · Cô Độc. Ngai vàng rất lạnh, kẻ ngồi lên phải chắn đao tên cho tất cả những người phía sau. Nhưng cậu vẫn ngồi lên, vì những người phía sau cần cậu ngồi ở đó. Vua rất cô độc, nhưng vua không lùi bước. Liên kết: Trong thời gian Ngai Vàng, ô phản ứng của Trực Giác Thằng Xui Xẻo +1.",
+            "特殊效果": {
+              "1": "[Ngai Vàng] 3 lượt. Đồng đội chịu sát thương -20%, bản thân kiểm định tấn công +2, sát thương +15%, đồng đội kiểm định né tránh +1. Cậu đứng ở phía trước.",
+              "2": "[Ngai Vàng] 4 lượt. Đồng đội chịu sát thương -25%, bản thân kiểm định tấn công +3, sát thương +20%, đồng đội kiểm định né tránh +2. Bóng lưng cậu chắn gió che mưa.",
+              "3": "[Ngai Vàng] 5 lượt. Đồng đội chịu sát thương -30%, bản thân kiểm định tấn công +3, sát thương +25%, đồng đội kiểm định né tránh +3, giải trừ trạng thái bất lợi cho đồng đội. Cậu gánh thay họ.",
+              "4": "[Ngai Vàng] 6 lượt. Đồng đội chịu sát thương -35%, bản thân kiểm định tấn công +4, sát thương +30%, đồng đội kiểm định né tránh +4, giải trừ trạng thái bất lợi. Ngai vàng là lựa chọn của cậu.",
+              "5": "[Ngai Vàng] 7 lượt. Đồng đội chịu sát thương -40%, bản thân kiểm định tấn công +5, sát thương +40%, đồng đội kiểm định né tránh +5, giải trừ trạng thái bất lợi, đồng đội Tái sinh (3% HP/lượt). Cậu đang chữa lành cho họ.",
+              "6": "[Ngai Vàng] 8 lượt. Đồng đội chịu sát thương -45%, bản thân kiểm định tấn công +6, sát thương +40%, đồng đội kiểm định né tránh +6, giải trừ trạng thái bất lợi, đồng đội Tái sinh. Cậu trở thành tấm khiên của họ.",
+              "7": "[Ngai Vàng] 10 lượt. Đồng đội chịu sát thương -50%, bản thân kiểm định tấn công +8, sát thương +40%, đồng đội kiểm định né tránh +7, giải trừ trạng thái bất lợi, đồng đội Tái sinh, kẻ địch bị giết không thể hồi sinh. Cậu sẽ không để ai chết trước mặt mình nữa."
+            },
+            "阶位": "必杀"
+          }
+        ],
+        "奥义": [
+          {
+            "名称": "Hắc Vương",
+            "类型": "主动",
+            "描述": "[Loại trừ: Something for Nothing, Nghịch Lân] Ý Thức Trở Về · Chân. Tồn tại từng chết một lần nay lại mở mắt trên ngai vàng băng giá. Đồng tử hoàng kim bùng cháy, thế giới run rẩy — đây không phải nhập xác, không phải biến thân, mà là trở về. Cậu vốn chính là Hắc Vương Nidhogg, chỉ là mượn lớp vỏ con người sống qua mấy năm. Liên kết: Hiệu quả mọi kỹ năng trong lĩnh vực tăng thêm +10%.",
+            "特殊效果": {
+              "1": "[Hắc Vương] 3 lượt. Kiểm định tấn công +3, sát thương +20%, sát thương chí mạng +30%, Long Uy, giải trừ trạng thái bất lợi. Hiệu quả mọi kỹ năng trong lĩnh vực +10%. Loại trừ với Something, Nghịch Lân. Hắc Vương mở mắt.",
+              "2": "[Hắc Vương] 4 lượt. Kiểm định tấn công +4, sát thương +25%, sát thương chí mạng +35%, Long Uy, giải trừ trạng thái bất lợi. Hiệu quả mọi kỹ năng trong lĩnh vực +15%. Loại trừ. Thần uy giáng lâm.",
+              "3": "[Hắc Vương] 5 lượt. Kiểm định tấn công +5, sát thương +30%, sát thương chí mạng +40%, Long Uy, giải trừ trạng thái bất lợi, kẻ địch bị giết không thể hồi sinh. Hiệu quả mọi kỹ năng trong lĩnh vực +20%. Loại trừ. Ngài chính là hồi kết.",
+              "4": "[Hắc Vương] 6 lượt. Kiểm định tấn công +6, sát thương +35%, sát thương chí mạng +40%, Long Uy, giải trừ trạng thái bất lợi, kẻ địch bị giết không thể hồi sinh. Hiệu quả mọi kỹ năng trong lĩnh vực +25%. Loại trừ. Thời đại cũ khép lại.",
+              "5": "[Hắc Vương] 8 lượt. Kiểm định tấn công +8, sát thương +40%, sát thương chí mạng +40%, Long Uy, giải trừ trạng thái bất lợi, kẻ địch bị giết không thể hồi sinh. Hiệu quả mọi kỹ năng trong lĩnh vực +30%. Loại trừ. Kỷ nguyên mới do ngài mở ra."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Ngôn Linh · Đừng Chết",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Ngôn Linh · Giải Phóng Hoàn Toàn. Hai chữ. Ngôn Linh ngắn nhất trên đời, cũng là mạnh nhất. Tiếng gào Lộ Minh Phi dồn hết toàn bộ ý chí xuyên thủng bức tường tử vong, đến cả Tử Thần cũng phải nhường đường — đây là mệnh lệnh của cậu, không chấp nhận từ chối. Liên kết: Thi triển hình thái tối thượng của Đừng Chết lên toàn bộ đồng đội.",
+            "特殊效果": {
+              "1": "Lên toàn bộ đồng đội: hồi đầy hoàn toàn HP, Tái sinh 5 lượt, giải trừ trạng thái bất lợi. Nếu đồng đội có [Dũng Khí] hoặc [Sức Mạnh Long Vương], Tái sinh kéo dài 8 lượt. Cậu không muốn mất thêm bất kỳ ai nữa.",
+              "2": "Lên toàn bộ đồng đội: hồi đầy hoàn toàn HP, Tái sinh 8 lượt, giải trừ trạng thái bất lợi. Nếu đồng đội có [Dũng Khí] hoặc [Sức Mạnh Long Vương], Tái sinh kéo dài 10 lượt. Sự sống tiếp nối trong tay cậu.",
+              "3": "Lên toàn bộ đồng đội: hồi đầy hoàn toàn HP, Tái sinh 10 lượt, giải trừ trạng thái bất lợi. Nếu đồng đội có [Dũng Khí] hoặc [Sức Mạnh Long Vương], Tái sinh kéo dài 12 lượt, kỹ năng kế tiếp của đồng đội đó tăng gấp đôi hiệu quả. Cậu đảo ngược vận mệnh.",
+              "4": "Lên toàn bộ đồng đội: hồi đầy hoàn toàn HP, Tái sinh 12 lượt, giải trừ trạng thái bất lợi. Nếu đồng đội có [Dũng Khí] hoặc [Sức Mạnh Long Vương], Tái sinh kéo dài 15 lượt, kỹ năng kế tiếp của đồng đội đó tăng gấp đôi hiệu quả. Cái chết bị cậu đẩy lùi.",
+              "5": "Lên toàn bộ đồng đội: hồi đầy hoàn toàn HP, Tái sinh 15 lượt, giải trừ trạng thái bất lợi. Nếu đồng đội có [Dũng Khí] hoặc [Sức Mạnh Long Vương], Tái sinh kéo dài 20 lượt, kỹ năng kế tiếp của đồng đội đó tăng gấp đôi hiệu quả. Đừng chết. Đây là mệnh lệnh."
+            },
+            "阶位": "奥义"
+          },
+          {
+            "名称": "Cô Vương",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Thức Tỉnh · Bất Khuất. Cậu rất sợ, đối diện là thứ không thể chiến thắng, sau lưng là thế giới, bên cạnh chẳng có ai. Vương miện lạnh lẽo, kẻ đội nó định sẵn phải cô độc — nhưng cậu vẫn đội lên, bởi luôn phải có người đội nó. Liên kết: HP càng thấp hiệu quả càng mạnh (tối đa +40%).",
+            "特殊效果": {
+              "1": "[Cô Vương] 3 lượt. Kiểm định tấn công +1, sát thương +10%, khi trúng đích hồi 5% HP, kiểm định né tránh +1. Khi HP<50% kiểm định tấn công +2, sát thương +20%. Cô Vương cũng có sức mạnh.",
+              "2": "[Cô Vương] 4 lượt. Kiểm định tấn công +2, sát thương +15%, khi trúng đích hồi 8% HP, kiểm định né tránh +2. Khi HP<50% kiểm định tấn công +3, sát thương +25%. Ngai vàng dẫu lạnh, cậu vẫn ngồi.",
+              "3": "[Cô Vương] 5 lượt. Kiểm định tấn công +2, sát thương +20%, khi trúng đích hồi 10% HP, kiểm định né tránh +3, đòn đánh kế tiếp sát thương cuối cùng +20%. Khi HP<50% kiểm định tấn công +4, sát thương +30%. Cậu không bỏ cuộc.",
+              "4": "[Cô Vương] 6 lượt. Kiểm định tấn công +3, sát thương +25%, khi trúng đích hồi 12% HP, kiểm định né tránh +4, mọi đòn đánh sát thương cuối cùng +30%. Khi HP<50% kiểm định tấn công +5, sát thương +35%. Con đường Cô Vương ngày càng dài.",
+              "5": "[Cô Vương] 8 lượt. Kiểm định tấn công +4, sát thương +30%, khi trúng đích hồi 15% HP, kiểm định né tránh +5, mọi đòn đánh sát thương cuối cùng +40%. Khi HP<50% kiểm định tấn công +6, sát thương +40%. Cậu chứng minh cô độc cũng là vương miện."
+            },
+            "阶位": "奥义"
+          }
+        ],
+        "觉醒一": [
+          {
+            "名称": "Trên Ngai Vàng",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Triển Khai Lĩnh Vực · Thống Trị. Cuối cùng cậu cũng ngồi lên vị trí ấy. Thế giới dưới chân, thần dân sau lưng, nhưng cậu không muốn làm vua, cậu chỉ không muốn những người phía sau chết đi. Ngai vàng rất lạnh, mà kẻ đã ngồi lên thì không thể đứng dậy nữa. Liên kết: Hiệu quả Hắc Vương +10%, phạm vi No Glues +50%, ô phản ứng của Trực Giác Thằng Xui Xẻo +1, nhát chém bổ sung của Thất Tông Tội không tốn ô phản ứng.",
+            "特殊效果": {
+              "1": "100 yard [Trên Ngai Vàng] 3 lượt. Kiểm định tấn công địch -1, DC niệm phép +2. Bản thân kiểm định tấn công +3, sát thương +15%. Đồng minh kiểm định tấn công +1. Hiệu quả mọi kỹ năng trong lĩnh vực +10%. Cậu đã ngồi lên ngai vàng.",
+              "2": "150 yard [Trên Ngai Vàng] 4 lượt. Kiểm định tấn công địch -2, DC niệm phép +3. Bản thân kiểm định tấn công +4, sát thương +20%. Đồng minh kiểm định tấn công +2, Tái sinh (3% HP/lượt). Hiệu quả mọi kỹ năng trong lĩnh vực +15%. Vương quyền mở rộng.",
+              "3": "200 yard [Trên Ngai Vàng] 5 lượt. Kiểm định tấn công địch -3, DC niệm phép +4. Bản thân kiểm định tấn công +5, sát thương +25%. Đồng minh kiểm định tấn công +3, Tái sinh. Hiệu quả mọi kỹ năng trong lĩnh vực +20%. Vạn vật thần phục."
+            },
+            "阶位": "觉醒一"
+          }
+        ],
+        "觉醒二": [
+          {
+            "名称": "Quái Vật Nhỏ",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Kháng Cự Vận Mệnh · Bất Khuất. Chúng ta đều là quái vật nhỏ, rồi sẽ có ngày bị Ultraman chính nghĩa tiêu diệt. Cậu biết kết cục, nhưng cậu vẫn tới. Liên kết: Khi HP<30% sức mạnh tăng gấp đôi; liên kết với Đừng Chết — càng gần chết lại càng mạnh nhất.",
+            "特殊效果": {
+              "1": "[Quái Vật Nhỏ] 5 lượt. Miễn nhiễm tức tử, kiểm định tấn công +2, sát thương +15%, sát thương chí mạng +30%. Khi HP<30% kiểm định tấn công +4, sát thương +30%, sát thương chí mạng +40%. Cậu không chấp nhận kết cục đã định sẵn.",
+              "2": "[Quái Vật Nhỏ] 8 lượt. Miễn nhiễm tức tử, kiểm định tấn công +4, sát thương +30%, sát thương chí mạng +40%. Khi HP<30% kiểm định tấn công +8, sát thương +40%, sát thương chí mạng +40%. Chúng ta đều là quái vật nhỏ, nhưng quái vật nhỏ cũng biết cắn người."
+            },
+            "阶位": "觉醒二"
+          }
+        ],
+        "觉醒三": [
+          {
+            "名称": "Ragnarok",
+            "类型": "主动",
+            "描述": "[Loại trừ: Không] Chung Yên Giáng Lâm · Tân Sinh. Chiến trường cuối cùng. Thế giới đang bốc cháy, chư thần đang ngã xuống, nhưng cậu vẫn đứng đó. Máu vẫn chảy, xương gãy hơn phân nửa, nhưng cậu vẫn sống — thế là đủ rồi. Kết thúc chính là khởi đầu.",
+            "特殊效果": {
+              "1": "[Hoàng Hôn Chư Thần] 3 lượt. Kẻ địch mỗi lượt mất 5% HP, kiểm định tấn công -1, DC niệm phép +3. Bản thân kiểm định tấn công +4, sát thương +20%. Đồng minh kiểm định tấn công +2, Tái sinh. Kết thúc thời đại cũ, mở ra kỷ nguyên mới."
+            },
+            "阶位": "觉醒三"
+          }
+        ]
+      },
+      "skillTreeForClass": "Huyết Duệ Hắc Vương",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "",
+      "teammates": [],
+      "customTeammate": null,
+      "selectedTraits": [],
+      "customTraits": [
+        {
+          "name": "Huyết Duệ Hắc Vương",
+          "effect": "Huyết thống trực hệ Hắc Vương Nidhogg, cao cấp hơn Long Vương. Sát thương lên Long Tộc +30%, Long Vương bị giết không thể hồi sinh. Đồng tử vàng nhạt, sau khi thức tỉnh hóa đỏ vàng. Giác quan vượt giới hạn, nghe hiểu cổ ngữ Tử Thị. Trực giác chiến đấu cực mạnh, bắt đầu chiến đấu nhận 2 ô phản ứng (chỉ dùng để né tránh). Bắn súng chuẩn xác, quân sự mười phát trăm điểm, kiểm định tấn công tầm xa +3, tỷ lệ chí mạng +15%. Trong xương tủy trọng tình cảm, khi HP đồng đội dưới 30% bản thân kiểm định tấn công +3, sát thương +30% và đòn đánh kế tiếp chắc chắn chí mạng. Gặp nguy hiểm thì chạy trước, nhưng bạn bè gặp nguy thì lao lên ngay."
+        },
+        {
+          "name": "Lời Nguyền Thằng Xui Xẻo",
+          "effect": "Ký khế ước linh hồn với Lộ Minh Trạch, lúc nguy cấp hô Something for nothing để giao dịch, hiến tế một phần tư sinh mệnh nhận sức mạnh cấp Long Vương (kiểm định tấn công +5, sát thương +50% trong 5 lượt). Sau bốn lần gọi hoặc khi thừa nhận nỗi cô độc khế ước sẽ chấm dứt, thân tâm thuộc về ác ma. Bình thường sức chiến đấu cực thấp, thể lực kém, cận chiến bằng không, chỉ có thể bộc phát trong cảm xúc cực đoan. Từ nhỏ ở nhờ nhà chú thím, nội tâm cô độc thấu xương. Miệng hay lải nhải cà khịa MAX, đậm chất otaku, áp lực lớn thì chơi game trốn tránh, vụng về trong chuyện tình cảm. Lộ Minh Trạch: Anh trai lại muốn giao dịch sao? Anh không thấy buồn là vì em đã buồn thay anh rồi, thật tàn nhẫn đúng không?"
+        }
+      ],
+      "customExpertise": [],
+      "customIdentity": {
+        "enabled": true,
+        "name": "Huyết Duệ Hắc Vương · Thằng Xui Xẻo",
+        "desc": "Lộ Minh Phi, 18 tuổi, học viên cấp S duy nhất của Học viện Kassel. Bề ngoài là nam sinh cấp ba bình thường ở nhờ nhà chú thím, thành tích đội sổ, không có sở trường, không có cảm giác tồn tại, quanh năm tự giễu mình là thằng xui xẻo. Thực chất là huyết duệ trực hệ của Hắc Vương Nidhogg, mang huyết thống cao cấp hơn cả Long Vương.\n\nNăm 18 tuổi, sự xuất hiện của cô gái tóc đỏ Nono đã phá vỡ cuộc sống bình phàm của cậu. Cậu nhận được thư mời của Học viện Kassel và biết mình mang huyết thống Long Tộc. Sau khi vào học viện, cậu trải qua các sự kiện lớn như trận đồ long Tam Hiệp, trận tàu điện ngầm Bắc Kinh, trận Hồng Tỉnh Tokyo. Để cứu bạn bè, cậu nhiều lần ký khế ước với tiểu ác ma Lộ Minh Trạch trong cơ thể, hiến tế một phần tư sinh mệnh để đổi lấy sức mạnh.\n\nCậu chỉ muốn sống cuộc đời người bình thường, nhưng số phận hết lần này tới lần khác đẩy cậu lên đầu sóng ngọn gió. Cậu sợ hãi, do dự, giãy giụa, song lần nào cũng chọn đứng ra bảo vệ người mình quan tâm. Cậu là tồn tại mang tính căn nguyên — giống con người hơn Hỗn Huyết Chủng, lại giống Long Vương hơn con người.\n\n[Cách nói chuyện]\n- Thường ngày: Rất nhiều độc thoại nội tâm và tự cà khịa, giọng điệu thoải mái hài hước, hay nói nhảm giảm áp lực\n- Khi căng thẳng: Lầm bầm liên hồi, nói nhanh hơn, dùng mấy câu đùa game và anime che giấu nỗi sợ\n- Trước mặt con gái: Ngại ngùng nói lắp, giọng nhỏ lại, không dám nhìn thẳng, vành tai đỏ bừng\n- Khi nghiêm túc: Giọng đột ngột trở nên trầm thấp kiên định, khác hẳn thường ngày, ánh mắt sắc bén\n- Với Lộ Minh Trạch: Cảm xúc phức tạp, vừa mắng tiểu ác ma vừa buộc phải tin cậy cậu ta\n\n[Câu cửa miệng]\n- Đù má! / Phi khoa học quá! / Tôi chỉ là một thằng xui xẻo thôi mà!\n- Đừng mà——! / Xong đời rồi xong đời rồi / Đùa tôi chắc?\n- Something for nothing (lúc giao dịch)\n- Đừng chết (Ngôn Linh, cũng là niềm tin)\n\n[Thói quen hành vi]\n- Áp lực lớn thì chơi game trốn tránh, nằm được tuyệt đối không ngồi\n- Thấy gì cũng phải cà khịa vài câu, nội tâm diễn cực sâu\n- Chi tiêu tính toán chi li (tiền tiêu vặt ít), hồi huấn luyện quân sự bắn mười phát đạt trăm điểm\n- Cực kỳ vụng về khi đối diện chuyện tình cảm, ở một mình hay ngẩn người nhìn ra ngoài cửa sổ\n- Cảm nhận nỗi cô độc thấu tận xương tủy nhưng không bao giờ biểu lộ ra ngoài",
+        "cardExpanded": true,
+        "tierIndex": 0
+      },
+      "starterShopSelection": [],
+      "selectedWorldview": "dragon",
+      "selectedOpening": "dragon_city_daily",
+      "customOpeningText": "Biển đèn neon nhấp nháy trong mưa bão, dưới phố thị phồn hoa ẩn giấu nhịp đập tuổi trẻ cùng huyết mạch cổ xưa. Lộ Minh Phi đẩy cửa bước ra khỏi cửa hàng tiện lợi lúc nửa đêm, tay xách túi mì gói và lon cola. Cậu vừa chơi game xong, tâm trạng khá tốt — dù lại thua thông năm trận liền. Thằng xui xẻo cũng có mùa xuân mà. Cậu khẽ lẩm bẩm, khóe miệng nhếch lên. Bỗng điện thoại cậu rung lên một cái. Là tin nhắn Sở Tử Hàng gửi tới: Có nhiệm vụ, về học viện gấp. Lộ Minh Phi thở dài, đặt túi mì lên quầy. Biết ngay mà, cậu nói, mùa xuân của thằng xui xẻo bao giờ cũng ngắn ngủi thế đấy. Nhưng cậu vẫn xoay người bước ra khỏi cửa hàng tiện lợi, đi vào màn mưa tầm tã. Bởi cậu biết, có những trách nhiệm, dù có sợ đến mấy cũng không thể trốn tránh.",
+      "selectedCombatValueMode": "classic",
+      "selectedDifficulty": "nightmare",
+      "customRace": {
+        "enabled": true,
+        "name": "Hỗn Huyết Chủng (Huyết Duệ Hắc Vương)",
+        "trait1": {
+          "name": "Trực Hệ Hắc Vương",
+          "detail": "Huyết thống trực hệ Hắc Vương Nidhogg, cao cấp hơn Long Vương. Sát thương lên Long Tộc +30%, Long Vương bị giết không thể hồi sinh. Đồng tử vàng nhạt, thức tỉnh hóa đỏ vàng. Giác quan vượt giới hạn, nghe hiểu cổ ngữ Tử Thị. Bình thường là học sinh cấp ba tầm thường, khi cộng hưởng huyết long khí chất biến đổi dữ dội. Nhưng huyết thống cũng là lời nguyền — khi cộng hưởng lý trí bị ăn mòn, mỗi lần long hóa lại gần sa đọa thêm một bước. Gặp nguy thì chạy trước, bạn bè gặp nguy liền lao lên.",
+          "negative": false
+        },
+        "trait2": {
+          "name": "Khế Ước Cấm Kỵ",
+          "detail": "Ký khế ước linh hồn với Lộ Minh Trạch, mỗi lần giao dịch hiến tế một phần tư sinh mệnh đổi lấy sức mạnh cấp Long Vương. Bốn lần gọi hoặc thừa nhận nỗi cô độc khế ước sẽ chấm dứt, thân tâm thuộc về ác ma. Nhưng Lộ Minh Phi chưa từng hối hận — lần nào cũng vì bảo vệ người mình trân trọng. Lộ Minh Trạch trông như em trai, kỳ thực là tồn tại cổ xưa hơn nhiều. Mỗi lần giao dịch đều là rút cạn sinh mệnh.",
+          "negative": true
+        }
+      }
+    }
+  }
+}

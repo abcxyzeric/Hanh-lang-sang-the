@@ -9,7 +9,7 @@
     "updatedAt": 1779140080272,
     "data": {
       "name": "",
-      "gender": "Nam",
+      "gender": "男性",
       "age": 18,
       "race": "__custom__",
       "identity": "__custom__",
@@ -28,7 +28,7 @@
       "selectedSpawnPoint": "Đảo nổi trung tâm · hẻm sau thành bang Bạch Thạch",
       "selectedAmberSpawn": null,
       "class": "Vũ Giả Hoa Anh Đào",
-      "selectedBaseClass": "Nghề tùy chỉnh",
+      "selectedBaseClass": "Nghề tự định nghĩa",
       "customClassName": "Vũ Giả Hoa Anh Đào",
       "customClassStyle": "Ở tư thái thái đao, sở hữu tốc độ di chuyển cực nhanh và khả năng truy kích liên tục rất nhiều đoạn. Ở tư thái đại thái đao, sở hữu năng lực một đòn sát thương cao và chém giết. Có thể nhanh chóng đổi chế độ trong chiến đấu.",
       "customClassWeapon": "Thái đao / đại thái đao",
@@ -37,7 +37,7 @@
         "基础": [
           {
             "名称": "Phi Anh Thiểm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giới hạn ở tư thái thái đao. Hóa thành tia chớp màu hồng đột tiến cực nhanh về phía trước, chém kẻ địch trên đường đi và dùng làm thủ đoạn mở đầu.",
             "特殊效果": {
               "1": "Đột tiến 10 yard về phía trước, tiến hành đối kháng kiểm định Nhanh nhẹn với kẻ địch trên đường đi; sau khi trúng, sát thương cuối cùng +5%.",
@@ -56,11 +56,11 @@
               "14": "Đột tiến 17 yard về phía trước, tiến hành đối kháng kiểm định Nhanh nhẹn với kẻ địch trên đường đi; sau khi trúng, sát thương cuối cùng +24%; ngưỡng bạo kích giảm 4.",
               "15": "Đột tiến 18 yard về phía trước, tiến hành đối kháng kiểm định Nhanh nhẹn với kẻ địch trên đường đi; sau khi trúng, sát thương cuối cùng +26%; ngưỡng bạo kích giảm 5."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Chấn Anh Rơi",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giới hạn ở tư thái đại thái đao. Giơ cao đại thái đao rồi đập mạnh xuống đất, tạo sóng chấn động kéo kẻ địch xung quanh về trung tâm, dùng để gom quái mở đầu.",
             "特殊效果": {
               "1": "Chấn kích khu vực 4 yard xung quanh, ép kẻ địch trong phạm vi tiến hành miễn trừ Sức mạnh; thất bại thì bị kéo về trung tâm 2 yard, sát thương cuối cùng +3%.",
@@ -79,11 +79,11 @@
               "14": "Chấn kích khu vực 8 yard xung quanh, ép kẻ địch trong phạm vi tiến hành miễn trừ Sức mạnh; thất bại thì bị kéo về trung tâm 5 yard, sát thương cuối cùng +29%; DC miễn trừ Sức mạnh +4.",
               "15": "Chấn kích khu vực 9 yard xung quanh, ép kẻ địch trong phạm vi tiến hành miễn trừ Sức mạnh; thất bại thì bị kéo về trung tâm 6 yard, sát thương cuối cùng +32%; DC miễn trừ Sức mạnh +5."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           },
           {
             "名称": "Trảm Hoa Anh Đào Rơi",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Tư thái thông dụng. Vung ra ba luồng kiếm khí cánh hoa về phía trước, một thủ đoạn tấn công thường quy ổn định.",
             "特殊效果": {
               "1": "Kiểm định trúng đòn +1; mỗi lần tấn công trúng, sát thương cuối cùng +2%.",
@@ -102,22 +102,22 @@
               "14": "Kiểm định trúng đòn +7; mỗi lần tấn công trúng, sát thương cuối cùng +28%.",
               "15": "Kiểm định trúng đòn +8; mỗi lần tấn công trúng, sát thương cuối cùng +30%."
             },
-            "阶位": "Cơ bản"
+            "阶位": "基础"
           }
         ],
         "转职": [
           {
             "名称": "Song Cực Lưu · Anh Vũ",
-            "类型": "Đặc biệt nghề nghiệp",
+            "类型": "职业特殊",
             "描述": "Cơ chế lưu phái cốt lõi của Vũ Giả Hoa Anh Đào. Cho phép tức khắc chuyển đổi giữa [tư thái thái đao] và [tư thái đại thái đao] trong chiến đấu.",
             "特殊效果": {
               "1": "Dùng hành động tự do để chuyển hình thái vũ khí. Khi ở [tư thái thái đao], khoảng cách di chuyển +10 yard, kiểm định miễn trừ Nhanh nhẹn nhận lợi thế, phán định trúng đòn cận chiến +2. Khi ở [tư thái đại thái đao], khoảng cách di chuyển -5 yard, ngưỡng bạo kích của tấn công cận chiến giảm 2, mỗi lần trúng cưỡng chế DC miễn trừ Thể chất của mục tiêu -2. Mỗi hiệp chỉ được chuyển tư thái 1 lần."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Loạn Anh Trảm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giới hạn ở tư thái thái đao. Liên tục chém kẻ địch bằng tốc độ mắt thường khó thấy; mỗi lần trúng cộng dồn dấu ấn [anh hoa].",
             "特殊效果": {
               "1": "Liên tục tiến hành 5 lần phán định; mỗi lần trúng gắn 1 tầng dấu ấn [anh hoa] (tối đa 10 tầng), sát thương cuối cùng lên kẻ địch mang [anh hoa] +4%.",
@@ -136,11 +136,11 @@
               "14": "Liên tục tiến hành 11 lần phán định; mỗi lần trúng gắn 1 tầng dấu ấn [anh hoa] (tối đa 15 tầng), sát thương cuối cùng lên kẻ địch mang [anh hoa] +30%.",
               "15": "Liên tục tiến hành 12 lần phán định; mỗi lần trúng gắn 1 tầng dấu ấn [anh hoa] (tối đa 15 tầng), sát thương cuối cùng lên kẻ địch mang [anh hoa] +35%."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           },
           {
             "名称": "Trọng phách Toái Anh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giới hạn ở tư thái đại thái đao. Sau khi tụ lực, bổ mạnh về phía trước, phá hủy giáp của kẻ địch và tạo điều kiện cho truy kích sau đó.",
             "特殊效果": {
               "1": "Sau khi trúng, mục tiêu rơi vào trạng thái [phá giáp] (AC giảm 1) kéo dài 1 hiệp, sát thương cuối cùng của đòn tấn công lần này +10%.",
@@ -159,13 +159,13 @@
               "14": "Sau khi trúng, mục tiêu rơi vào trạng thái [phá giáp] (AC giảm 5) kéo dài 5 hiệp, sát thương cuối cùng của đòn tấn công lần này +46%.",
               "15": "Sau khi trúng, mục tiêu rơi vào trạng thái [phá giáp] (AC giảm 5) kéo dài 5 hiệp, sát thương cuối cùng của đòn tấn công lần này +50%, đồng thời khi tấn công kẻ địch đang ở trạng thái [phá giáp], ngưỡng bạo kích giảm 1."
             },
-            "阶位": "Chuyển nghề"
+            "阶位": "转职"
           }
         ],
         "进阶": [
           {
             "名称": "Đoạn Nguyệt Nhất Thiểm",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giới hạn ở tư thái đại thái đao. Tiêu hao toàn bộ dấu ấn [anh hoa] trên người mục tiêu, rút đao chém ra một luồng kiếm khí trăng khuyết để hoàn thành hành quyết tàn nhẫn.",
             "特殊效果": {
               "1": "Tấn công đơn mục tiêu trong phạm vi 8 yard, kích nổ [anh hoa]; mỗi tầng tiêu hao khiến sát thương cuối cùng thêm +3%, sát thương cuối cùng cơ bản +10%.",
@@ -179,11 +179,11 @@
               "9": "Tấn công đơn mục tiêu trong phạm vi 12 yard, kích nổ [anh hoa]; mỗi tầng tiêu hao khiến sát thương cuối cùng thêm +7%, sát thương cuối cùng cơ bản +36%.",
               "10": "Tấn công đơn mục tiêu trong phạm vi 12 yard, kích nổ [anh hoa]; mỗi tầng tiêu hao khiến sát thương cuối cùng thêm +8%, sát thương cuối cùng cơ bản +40%; khi kích nổ hơn 10 tầng, khiến mục tiêu choáng 1 hiệp."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Kết giới hoa anh đào rơi",
-            "类型": "Đặc biệt",
+            "类型": "特殊",
             "描述": "Tư thái thông dụng. Mở địa hình hoa anh đào bay múa quanh bản thân; khi đứng trong đó, cường hóa tấn công và né tránh của bản thân.",
             "特殊效果": {
               "1": "Mở địa hình [hoa anh đào rơi] bán kính 10 yard, kéo dài 3 hiệp. Trong địa hình này, AC bản thân +1, kiểm định trúng đòn cận chiến +1.",
@@ -197,11 +197,11 @@
               "9": "Mở địa hình [hoa anh đào rơi] bán kính 18 yard, kéo dài 6 hiệp. Trong địa hình này, AC bản thân +5, kiểm định trúng đòn cận chiến +5.",
               "10": "Mở địa hình [hoa anh đào rơi] bán kính 20 yard, kéo dài 6 hiệp. Trong địa hình này, AC bản thân +5, kiểm định trúng đòn cận chiến +6, đồng thời khi kích nổ [anh hoa] trong địa hình này, ngưỡng bạo kích giảm thêm 2."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           },
           {
             "名称": "Loạn Vũ Ngàn Anh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giới hạn ở tư thái thái đao. Lợi dụng sơ hở [phá giáp] của kẻ địch, hóa thành tàn ảnh thực hiện cắt chém nhiều đoạn vô tình, nối tiếp hiệu quả phá phòng của đại thái đao.",
             "特殊效果": {
               "1": "Phát động loạn vũ lên kẻ địch trong nửa vòng tròn 6 yard phía trước; nếu mục tiêu đang ở trạng thái [phá giáp], truy kích thêm 1 lần, sát thương cuối cùng của kỹ năng lần này +10%.",
@@ -215,13 +215,13 @@
               "9": "Phát động loạn vũ lên kẻ địch trong nửa vòng tròn 10 yard phía trước; nếu mục tiêu đang ở trạng thái [phá giáp], truy kích thêm 5 lần, sát thương cuối cùng của kỹ năng lần này +37%.",
               "10": "Phát động loạn vũ lên kẻ địch trong nửa vòng tròn 10 yard phía trước; nếu mục tiêu đang ở trạng thái [phá giáp], truy kích thêm 5 lần, sát thương cuối cùng của kỹ năng lần này +42%; mọi truy kích nhận lợi thế kiểm định trúng đòn."
             },
-            "阶位": "Nâng cao"
+            "阶位": "进阶"
           }
         ],
         "必杀": [
           {
             "名称": "Tuyệt Ảnh Ngàn Anh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giới hạn ở tư thái thái đao. Di chuyển chém tốc độ cao trên phạm vi lớn, áp đặt dấu ấn [anh hoa] lên toàn bộ kẻ địch trong khu vực.",
             "特殊效果": {
               "1": "Tiến hành 3 lần chém không phân biệt lên toàn bộ kẻ địch trong bán kính 12 yard; mỗi lần trúng gắn 1 tầng dấu ấn [anh hoa], sát thương cuối cùng +15%.",
@@ -232,11 +232,11 @@
               "6": "Tiến hành 5 lần chém không phân biệt lên toàn bộ kẻ địch trong bán kính 16 yard; mỗi lần trúng gắn 1 tầng dấu ấn [anh hoa], sát thương cuối cùng +40%.",
               "7": "Tiến hành 6 lần chém không phân biệt lên toàn bộ kẻ địch trong bán kính 18 yard; mỗi lần trúng gắn 1 tầng dấu ấn [anh hoa], sát thương cuối cùng +45%; trong thời gian chém, bản thân miễn dịch đánh mượn cơ hội."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Nhất Đao · Liệt Không",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giới hạn ở tư thái đại thái đao. Dồn toàn lực vào một đòn; nếu đang ở trong địa hình [hoa anh đào rơi], hấp thu sức mạnh kết giới sân bãi để chém ra đòn hủy thiên diệt địa.",
             "特殊效果": {
               "1": "Gây trọng trảm hủy diệt lên kẻ địch trong đường thẳng 15 yard phía trước; nếu đang ở trong kết giới [hoa anh đào rơi], tiêu hao kết giới để khiến sát thương cuối cùng của đòn này thêm +30%, sát thương cuối cùng cơ bản +20%.",
@@ -247,11 +247,11 @@
               "6": "Gây trọng trảm hủy diệt lên kẻ địch trong đường thẳng 20 yard phía trước; nếu đang ở trong kết giới [hoa anh đào rơi], tiêu hao kết giới để khiến sát thương cuối cùng của đòn này thêm +55%, sát thương cuối cùng cơ bản +45%.",
               "7": "Gây trọng trảm hủy diệt lên kẻ địch trong đường thẳng 22 yard phía trước; nếu đang ở trong kết giới [hoa anh đào rơi], tiêu hao kết giới để khiến sát thương cuối cùng của đòn này thêm +60%, sát thương cuối cùng cơ bản +55%; khi hấp thu kết giới, đòn tấn công bỏ qua một nửa trị giáp của mục tiêu."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           },
           {
             "名称": "Long Quyển Bão Anh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giới hạn ở tư thái đại thái đao. Vung đại thái đao tạo lốc xoáy dữ dội, cuốn kẻ địch lên không trung và khiến chúng rơi vào trạng thái lơ lửng không thể di chuyển.",
             "特殊效果": {
               "1": "Sinh lốc xoáy bán kính 6 yard tại khu vực mục tiêu, kéo dài 2 hiệp; kẻ địch trong khu vực có DC miễn trừ Nhanh nhẹn -1, thất bại sẽ rơi vào [lơ lửng], sát thương cuối cùng +10%.",
@@ -262,13 +262,13 @@
               "6": "Sinh lốc xoáy bán kính 9 yard tại khu vực mục tiêu, kéo dài 3 hiệp; kẻ địch trong khu vực có DC miễn trừ Nhanh nhẹn -4, thất bại sẽ rơi vào [lơ lửng], sát thương cuối cùng +35%.",
               "7": "Sinh lốc xoáy bán kính 10 yard tại khu vực mục tiêu, kéo dài 4 hiệp; kẻ địch trong khu vực có DC miễn trừ Nhanh nhẹn -5, thất bại sẽ rơi vào [lơ lửng], sát thương cuối cùng +40%; mọi đòn tấn công của bản thân lên mục tiêu [lơ lửng] đều nhận lợi thế."
             },
-            "阶位": "Tất sát"
+            "阶位": "必杀"
           }
         ],
         "奥义": [
           {
             "名称": "Thần Minh · Iai",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giới hạn ở tư thái thái đao. Thuật rút đao cực nhanh, trong khoảnh khắc vượt qua không gian để chém giết kẻ địch; nếu mục tiêu mang [phá giáp] hoặc [anh hoa], sẽ gây thêm sát thương xé rách không gian.",
             "特殊效果": {
               "1": "Dịch chuyển tức thời tới bên cạnh mục tiêu trong phạm vi 20 yard để tiến hành phán định; mỗi tầng [anh hoa] mục tiêu mang hoặc nếu mục tiêu đang ở trạng thái [phá giáp], sát thương cuối cùng thêm +5%, sát thương cuối cùng cơ bản +30%.",
@@ -277,11 +277,11 @@
               "4": "Dịch chuyển tức thời tới bên cạnh mục tiêu trong phạm vi 26 yard để tiến hành phán định; mỗi tầng [anh hoa] mục tiêu mang hoặc nếu mục tiêu đang ở trạng thái [phá giáp], sát thương cuối cùng thêm +8%, sát thương cuối cùng cơ bản +45%.",
               "5": "Dịch chuyển tức thời tới bên cạnh mục tiêu trong phạm vi 28 yard để tiến hành phán định; mỗi tầng [anh hoa] mục tiêu mang hoặc nếu mục tiêu đang ở trạng thái [phá giáp], sát thương cuối cùng thêm +10%, sát thương cuối cùng cơ bản +50%; khi tổng cộng thêm sát thương đạt 50%, phạm vi phán định trọng kích mở rộng thành 18-20."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Đại Bất Hủy · Thiên Anh",
-            "类型": "Chủ động",
+            "类型": "主动",
             "描述": "Giới hạn ở tư thái đại thái đao. Hóa đại thái đao thành hư ảnh khổng lồ, đập mạnh xuống khu vực rộng phía trước, nghiền nát mọi vật cản.",
             "特殊效果": {
               "1": "Tiến hành phán định lên khu vực hình quạt 15 yard phía trước; mục tiêu tiến hành miễn trừ Sức mạnh, thất bại thì ngã xuống; sát thương cuối cùng cơ bản +40%.",
@@ -290,11 +290,11 @@
               "4": "Tiến hành phán định lên khu vực hình quạt 21 yard phía trước; mục tiêu tiến hành miễn trừ Sức mạnh, thất bại thì ngã xuống; sát thương cuối cùng cơ bản +55%, đồng thời kẻ thất bại miễn trừ bị choáng thêm 1 hiệp.",
               "5": "Tiến hành phán định lên khu vực hình quạt 25 yard phía trước; mục tiêu tiến hành miễn trừ Sức mạnh, thất bại thì ngã xuống; sát thương cuối cùng cơ bản +65%, đồng thời kẻ thất bại miễn trừ bị choáng thêm 1 hiệp; khi tấn công cưỡng chế nghiền nát chướng ngại phi ma pháp trong khu vực."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           },
           {
             "名称": "Bóng hoa anh đào",
-            "类型": "Triệu hồi",
+            "类型": "召唤",
             "描述": "Tư thái thông dụng. Triệu hồi phân thân thuần túy do kiếm khí và hoa anh đào cấu thành để hiệp đồng tác chiến.",
             "召唤物名称": "Ảo ảnh anh hoa",
             "特殊效果": {
@@ -304,14 +304,14 @@
               "4": "Triệu hồi ảo ảnh kéo dài 4 hiệp; khi bạn thi triển kỹ năng thái đao, ảo ảnh sao chép 85% phạm vi, hiệp đồng gây thêm đòn đánh có sát thương cuối cùng +25%.",
               "5": "Triệu hồi ảo ảnh kéo dài 5 hiệp; khi bạn thi triển kỹ năng thái đao, ảo ảnh sao chép 100% phạm vi, hiệp đồng gây thêm đòn đánh có sát thương cuối cùng +30%; khi chuyển sang tư thái đại thái đao, ảo ảnh sẽ nổ tung, gây sóng xung kích có sát thương cuối cùng +40% trong phạm vi 5 yard xung quanh."
             },
-            "阶位": "Áo nghĩa"
+            "阶位": "奥义"
           }
         ],
         "觉醒一": [
           {
             "名称": "Áo nghĩa Phi Anh · Vạn Hoa Kính",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh một",
+            "类型": "主动",
+            "阶位": "觉醒一",
             "描述": "Nâng tốc độ của thái đao tới cực hạn, hóa thành vô số tàn ảnh xuyên qua lại trong phạm vi cực lớn để cắt chém, khiến toàn trường bị cánh hoa anh đào vô tận bao phủ.",
             "特殊效果": {
               "1": "Toàn bộ kẻ địch trong phạm vi toàn trường tiến hành miễn trừ Thể chất; thất bại thì bị cưỡng chế áp đặt 10 tầng dấu ấn [anh hoa]. Trong thời gian này bản thân vô địch; mọi kẻ địch bị cắt chém có sát thương cuối cùng +50%.",
@@ -323,8 +323,8 @@
         "觉醒二": [
           {
             "名称": "Thần Anh Lưu · Một Đao Diệt Tuyệt",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh hai",
+            "类型": "主动",
+            "阶位": "觉醒二",
             "描述": "Rút hư ảnh đại thái đao trong truyền thuyết, chia đôi toàn bộ không gian trong tầm nhìn, kích nổ mọi dấu ấn và tài nguyên địa hình, thi hành chém giết tuyệt đối.",
             "特殊效果": {
               "1": "Cưỡng chế hấp thu toàn bộ địa hình [hoa anh đào rơi], dấu ấn [anh hoa] và [Ảo ảnh anh hoa] phe ta trên sân; mỗi tài nguyên / điểm dấu ấn được hấp thu khiến DC miễn trừ của lần phán định này +1; gây một nhát chém có sát thương cuối cùng +80% lên kẻ địch toàn màn.",
@@ -335,8 +335,8 @@
         "觉醒三": [
           {
             "名称": "Chân Lý · Lễ Anh Vô Tận",
-            "类型": "Chủ động",
-            "阶位": "Thức tỉnh ba",
+            "类型": "主动",
+            "阶位": "觉醒三",
             "描述": "Sự dung hợp tối hậu của lưu phái song cực của Vũ Giả Hoa Anh Đào. Tốc độ cực hạn của thái đao và sức phá diệt của đại thái đao chồng lên nhau trong khoảnh khắc, mở ra lễ hội tuyệt mệnh chỉ thuộc về Vũ Giả Hoa Anh Đào.",
             "特殊效果": {
               "1": "Khóa 1 mục tiêu chính và phạm vi cực lớn xung quanh; trước tiên dùng tư thái thái đao thực hiện 100 nhát chém hư ảnh liên tiếp (tự động gắn đủ tầng dấu ấn và cộng dồn đủ phá giáp), sau đó liền mạch chuyển sang tư thái đại thái đao để bổ nhát cuối. Đòn tấn công lần này bỏ qua mọi kháng tính và miễn dịch của mục tiêu, sát thương cuối cùng +150%; sau khi chém, khu vực nơi mục tiêu đứng biến thành địa hình khô héo vĩnh viễn, mọi kiểm định toàn thuộc tính bên trong đều chịu bất lợi."

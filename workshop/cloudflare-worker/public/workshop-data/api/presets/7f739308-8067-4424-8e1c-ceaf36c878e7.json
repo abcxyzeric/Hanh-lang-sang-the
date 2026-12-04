@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "7f739308-8067-4424-8e1c-ceaf36c878e7",
+    "ownerId": "1295974284782469182",
+    "ownerName": "季安",
+    "author": "季安",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1295974284782469182/484cd7a731f0dddbdb9fa70d75531a37.png?size=128",
+    "name": "Gojo Satoru",
+    "title": "Gojo Satoru",
+    "intro": "\"Thiên thượng thiên hạ, duy ngã độc tôn\"\nGojo-Sukuna, Gojo-Sukuna, trong Workshop đã có Sukuna rồi mà lại thiếu thầy thì sao được? Cộng thêm lòng yêu thích của bản thân dành cho thầy, nên tôi đã viết bản build này.\nKhi viết, tôi đã thử đưa vào hệ thống Chú Lực (thanh mana) tự sáng tạo, cố gắng vừa giảm bớt cơ chế của thầy để giữ cân bằng vừa tái hiện hiệu ứng của Thuật Thức Vô Hạ Hạn cùng các liên kết kỹ năng (kèm thêm vài ý tưởng nhỏ, như tụ Hư Thức · Tử 200%, phán định của Toàn Công Suất · Hách, cách xử lý Hắc Thiểm). Về mặt chỉ số có thể hơi quá mạnh, cộng thêm nhiều phán định nên đôi lúc phải cự nự với Hachimi, thao tác có thể hơi nhiều, chỉ số Chú Lực có lẽ chưa được cân nhắc đủ sâu, v.v. Ngoài ra bản build này khuyến nghị đánh đơn để tránh đồng đội chiếm mất sự chú ý.\nPhần đặc chất và chủng tộc tôi không thiết lập quá nhiều, kẻo thành nhập vai thầy Gojo thật luôn, sau này có thể sẽ bổ sung thêm. (Nhớ đổi ảnh đại diện và điền tên nhé)\n\n - 8.4: Sửa lỗi chỉ số và mô tả của Đòn Đánh Chú Lực và Cường Hóa Chú Lực\n - 8.9: Chỉnh sửa cơ chế Vô Hạ Hạn giúp điều kiện kích hoạt đơn giản hơn. Tối ưu kỹ năng Thuật Thức Thuận Chuyển · Thương để có thể gây sát thương bình thường và tối ưu hóa kiểm định.",
+    "coverUrl": "/api/presets/7f739308-8067-4424-8e1c-ceaf36c878e7/cover",
+    "className": "Chú thuật sư",
+    "race": "Nhân Loại Chủng",
+    "tags": [
+      "Sinh tồn",
+      "Khống chế",
+      "Dọn quái",
+      "Tái hiện cơ chế (tạm gọi là vậy)",
+      "Bộc phát"
+    ],
+    "likes": 15,
+    "liked": false,
+    "downloads": 408,
+    "status": "published",
+    "createdAt": "2026-08-02 12:41:44",
+    "updatedAt": "2026-08-09 03:03:15",
+    "lastLikedAt": "2026-11-22 10:43:52",
+    "lastDownloadedAt": "2026-11-30 13:29:32",
+    "activityAt": "2026-11-30 13:29:32",
+    "presetData": {
+      "name": "",
+      "class": "Chú thuật sư",
+      "customClassName": "Chú thuật sư",
+      "race": "Nhân Loại Chủng",
+      "customRace": null,
+      "customClassStyle": "Cây kỹ năng được thiết kế lấy nhân vật Gojo Satoru trong Jujutsu Kaisen làm cốt lõi.",
+      "backstory": "",
+      "selectedCustomLevel": null
+    },
+    "downloadUrl": "/api/presets/7f739308-8067-4424-8e1c-ceaf36c878e7/file"
+  }
+}

@@ -18,11 +18,11 @@
     ],
     "likes": 8,
     "liked": false,
-    "downloads": 12,
+    "downloads": 17,
     "status": "published",
     "createdAt": "2026-03-15 15:31:01",
-    "updatedAt": "2026-05-18 13:12:11",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 09:08:32",
+    "lastLikedAt": "2026-04-07 13:15:44",
     "presetData": {
       "name": "",
       "class": "Cảm xúc dị giới",
@@ -32,6 +32,8 @@
       "backstory": "",
       "selectedCustomLevel": 1
     },
-    "downloadUrl": "/api/presets/0af11952-60b1-4619-b3d8-ae247f1f0708/file"
+    "downloadUrl": "/api/presets/0af11952-60b1-4619-b3d8-ae247f1f0708/file",
+    "lastDownloadedAt": "2026-09-07 13:48:10",
+    "activityAt": "2026-09-07 13:48:10"
   }
 }

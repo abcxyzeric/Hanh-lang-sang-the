@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "fad42e0a-62ff-4667-8d6b-c4414c41752a",
+    "ownerId": "1461746799025979472",
+    "ownerName": "リロード",
+    "author": "リロード",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/1461746799025979472/d4ffec3daecccd5c844ce6d3ed981250.png?size=128",
+    "name": "Yuki Makoto",
+    "title": "Yuki Makoto",
+    "intro": "Vào chơi Persona thôi nào. Về cơ bản đã tái hiện cơ chế, hiện vẫn chưa test, có điểm cần cải thiện cứ tìm tôi nhé.",
+    "coverUrl": "/api/presets/fad42e0a-62ff-4667-8d6b-c4414c41752a/cover",
+    "className": "Người Sử Dụng Persona",
+    "race": "Tâm Tượng Cụ Hiện",
+    "tags": [
+      "Nhớ cậu quá Makoto ơi"
+    ],
+    "likes": 8,
+    "liked": false,
+    "downloads": 49,
+    "status": "published",
+    "createdAt": "2026-07-12 02:12:03",
+    "updatedAt": "2026-07-12 02:12:03",
+    "lastLikedAt": "2026-11-09 16:30:01",
+    "lastDownloadedAt": "2026-11-29 08:30:02",
+    "activityAt": "2026-11-29 08:30:02",
+    "presetData": {
+      "name": "Yuki Makoto",
+      "class": "Người Sử Dụng Persona",
+      "customClassName": "Người Sử Dụng Persona",
+      "race": "Tâm Tượng Cụ Hiện",
+      "customRace": null,
+      "customClassStyle": "Phong cách chiến đấu dùng Súng Triệu Hồi để gọi Persona, cận chiến dùng kiếm một tay, đồng thời vũ khí sử dụng cũng có thể cường hóa sức mạnh của Persona. Yuki Makoto sở hữu Sức Mạnh Bất Khả Trói Buộc, có thể luân chuyển nhiều Persona, thậm chí sử dụng sát chiêu triệu hồi đồng thời hai Persona là \"Thần Thông Pháp\".",
+      "backstory": "",
+      "selectedCustomLevel": 1
+    },
+    "downloadUrl": "/api/presets/fad42e0a-62ff-4667-8d6b-c4414c41752a/file"
+  }
+}

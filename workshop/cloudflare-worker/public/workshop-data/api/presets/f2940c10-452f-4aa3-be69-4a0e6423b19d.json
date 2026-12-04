@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "preset": {
+    "id": "f2940c10-452f-4aa3-be69-4a0e6423b19d",
+    "ownerId": "947614326624223262",
+    "ownerName": "Eleven🌟",
+    "author": "Eleven🌟",
+    "authorAvatar": "https://cdn.discordapp.com/avatars/947614326624223262/e45d623bbeabc4a7a000fa392b0ea5c1.png?size=128",
+    "name": "Hiệp Sĩ Hợp Nhất Eugeo",
+    "title": "Hiệp Sĩ Hợp Nhất Eugeo",
+    "intro": "Kỹ năng do Gemini tạo ra, thật ra cũng tạm ổn, bản thân mình chưa thử qua.",
+    "coverUrl": "/api/presets/f2940c10-452f-4aa3-be69-4a0e6423b19d/cover",
+    "className": "Hiệp Sĩ Hợp Nhất",
+    "race": "Nhân Loại Chủng",
+    "tags": [],
+    "likes": 1,
+    "liked": false,
+    "downloads": 11,
+    "status": "published",
+    "createdAt": "2026-07-03 07:53:25",
+    "updatedAt": "2026-07-03 07:53:25",
+    "lastLikedAt": "2026-07-05 04:55:23",
+    "lastDownloadedAt": "2026-11-05 08:10:40",
+    "activityAt": "2026-11-05 08:10:40",
+    "presetData": {
+      "name": "Eugeo",
+      "class": "Hiệp Sĩ Hợp Nhất",
+      "customClassName": "Hiệp Sĩ Hợp Nhất",
+      "race": "Nhân Loại Chủng",
+      "customRace": null,
+      "customClassStyle": "Dựa theo thiết lập underworld của Sword Art Online, thiết kế bộ kỹ năng kiếm kỹ cho Eugeo",
+      "backstory": "",
+      "selectedCustomLevel": null
+    },
+    "downloadUrl": "/api/presets/f2940c10-452f-4aa3-be69-4a0e6423b19d/file"
+  }
+}

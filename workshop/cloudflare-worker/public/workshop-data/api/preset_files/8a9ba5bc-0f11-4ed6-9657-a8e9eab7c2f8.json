@@ -1,0 +1,352 @@
+{
+  "exportedAt": "2026-07-20T13:38:44.781Z",
+  "version": "1.0",
+  "preset": {
+    "id": "1784554724781",
+    "name": "Nhà Mạo Hiểm - Chung Sản Giả",
+    "timestamp": 1784554724781,
+    "createdAt": 1784554724781,
+    "updatedAt": 1784554724781,
+    "data": {
+      "name": "Nhà Mạo Hiểm",
+      "race": "人类种",
+      "identity": null,
+      "attributes": {
+        "strength": 15,
+        "dexterity": 15,
+        "constitution": 15,
+        "intelligence": 8,
+        "wisdom": 8,
+        "charisma": 8
+      },
+      "backstory": "Đội trưởng tiểu đội \"Tro Tàn\". Vừa nhận ủy thác cấp C tìm tín vật của trinh sát mất tích.",
+      "class": "Chung Sản Giả",
+      "selectedBaseClass": "Nghề tự định nghĩa",
+      "customClassName": "Chung Sản Giả",
+      "customClassStyle": "",
+      "customClassWeapon": "",
+      "customClassCombatStyle": "",
+      "skillTree": {
+        "Tier1": [
+          {
+            "名称": "Khế Ước Lao Động Giá Rẻ",
+            "类型": "召唤",
+            "描述": "Ký phát khế ước tiêu chuẩn tối thiểu, triệu hồi một nhóm lao động giá rẻ từ các hành tinh vùng ven tới chiến đấu cho bạn.",
+            "召唤物名称": "Lao Công Giá Rẻ",
+            "特殊效果": {
+              "1": "Triệu hồi 2 Lao Công Giá Rẻ, duy trì 3 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +5 thước.",
+              "2": "Triệu hồi 2 Lao Công Giá Rẻ, duy trì 4 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +5 thước.",
+              "3": "Triệu hồi 2 Lao Công Giá Rẻ, duy trì 4 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +10 thước.",
+              "4": "Triệu hồi 2 Lao Công Giá Rẻ, duy trì 5 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +10 thước.",
+              "5": "Triệu hồi 3 Lao Công Giá Rẻ, duy trì 5 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +10 thước.",
+              "6": "Triệu hồi 3 Lao Công Giá Rẻ, duy trì 6 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +10 thước.",
+              "7": "Triệu hồi 3 Lao Công Giá Rẻ, duy trì 6 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +15 thước.",
+              "8": "Triệu hồi 3 Lao Công Giá Rẻ, duy trì 7 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +15 thước.",
+              "9": "Triệu hồi 4 Lao Công Giá Rẻ, duy trì 7 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +15 thước.",
+              "10": "Triệu hồi 4 Lao Công Giá Rẻ, duy trì 8 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +15 thước.",
+              "11": "Triệu hồi 4 Lao Công Giá Rẻ, duy trì 8 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +20 thước.",
+              "12": "Triệu hồi 4 Lao Công Giá Rẻ, duy trì 9 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +20 thước.",
+              "13": "Triệu hồi 5 Lao Công Giá Rẻ, duy trì 9 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +20 thước.",
+              "14": "Triệu hồi 5 Lao Công Giá Rẻ, duy trì 10 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, đồng thời tốc độ di chuyển +20 thước.",
+              "15": "Triệu hồi 5 Lao Công Giá Rẻ, duy trì 10 lượt. Khi ở trạng thái [Đủ Lương], chúng rơi vào cuồng bạo toàn thuộc tính: mọi kiểm định thuộc tính và miễn trừ nhận lợi thế, tốc độ di chuyển +25 thước và kiểm định trúng đích +2."
+            }
+          },
+          {
+            "名称": "Khích Lệ Hiệu Suất",
+            "类型": "主动",
+            "描述": "Ném đồng tiền năng lượng nổ mạnh tấn công đơn mục tiêu; của cải văng ra từ vụ nổ sẽ chuyển hóa trực tiếp thành tiền lương, gắn trạng thái làm việc cuồng nhiệt cho vật triệu hồi xung quanh.",
+            "特殊效果": {
+              "1": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 1 vật triệu hồi phe ta gần nhất trong 10 thước bước vào trạng thái [Đủ Lương] trong 1 lượt.",
+              "2": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 1 vật triệu hồi phe ta gần nhất trong 15 thước bước vào trạng thái [Đủ Lương] trong 1 lượt.",
+              "3": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 1 vật triệu hồi phe ta gần nhất trong 15 thước bước vào trạng thái [Đủ Lương] trong 1 lượt, tốc độ di chuyển +5 thước khi Đủ Lương.",
+              "4": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 2 vật triệu hồi phe ta gần nhất trong 20 thước bước vào trạng thái [Đủ Lương] trong 1 lượt, tốc độ di chuyển +5 thước khi Đủ Lương.",
+              "5": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 2 vật triệu hồi phe ta gần nhất trong 20 thước bước vào trạng thái [Đủ Lương] trong 1 lượt, tốc độ di chuyển +10 thước khi Đủ Lương.",
+              "6": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 2 vật triệu hồi phe ta gần nhất trong 25 thước bước vào trạng thái [Đủ Lương] trong 1 lượt, tốc độ di chuyển +10 thước khi Đủ Lương.",
+              "7": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 2 vật triệu hồi phe ta gần nhất trong 25 thước bước vào trạng thái [Đủ Lương] trong 2 lượt, tốc độ di chuyển +10 thước khi Đủ Lương.",
+              "8": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 3 vật triệu hồi phe ta gần nhất trong 30 thước bước vào trạng thái [Đủ Lương] trong 2 lượt, tốc độ di chuyển +10 thước khi Đủ Lương.",
+              "9": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 3 vật triệu hồi phe ta gần nhất trong 30 thước bước vào trạng thái [Đủ Lương] trong 2 lượt, tốc độ di chuyển +15 thước khi Đủ Lương.",
+              "10": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 3 vật triệu hồi phe ta gần nhất trong 35 thước bước vào trạng thái [Đủ Lương] trong 2 lượt, tốc độ di chuyển +15 thước khi Đủ Lương.",
+              "11": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 3 vật triệu hồi phe ta gần nhất trong 35 thước bước vào trạng thái [Đủ Lương] trong 2 lượt, tốc độ di chuyển +15 thước và kiểm định trúng đích +1 khi Đủ Lương.",
+              "12": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 4 vật triệu hồi phe ta gần nhất trong 40 thước bước vào trạng thái [Đủ Lương] trong 2 lượt, tốc độ di chuyển +15 thước và kiểm định trúng đích +1 khi Đủ Lương.",
+              "13": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 4 vật triệu hồi phe ta gần nhất trong 40 thước bước vào trạng thái [Đủ Lương] trong 3 lượt, tốc độ di chuyển +15 thước và kiểm định trúng đích +1 khi Đủ Lương.",
+              "14": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 4 vật triệu hồi phe ta gần nhất trong 40 thước bước vào trạng thái [Đủ Lương] trong 3 lượt, tốc độ di chuyển +20 thước và kiểm định trúng đích +1 khi Đủ Lương.",
+              "15": "Gây sát thương Lôi lên đơn mục tiêu. Sau khi đánh trúng khiến 4 vật triệu hồi phe ta gần nhất trong 40 thước bước vào trạng thái [Đủ Lương] trong 3 lượt, tốc độ di chuyển +20 thước và kiểm định trúng đích +2 khi Đủ Lương."
+            }
+          },
+          {
+            "名称": "Ép Giảm Chi Phí",
+            "类型": "主动",
+            "描述": "Vận dụng sóng hấp dẫn vô hình cưỡng chế đóng dấu nợ lên mục tiêu, khiến nhân viên hưởng lương của bạn càng thêm chí mạng khi thanh toán chúng.",
+            "特殊效果": {
+              "1": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 1 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +1.",
+              "2": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 1 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +1 và cộng thêm 2% sát thương cuối cùng.",
+              "3": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 2 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +1 và cộng thêm 2% sát thương cuối cùng.",
+              "4": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 2 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +2 và cộng thêm 2% sát thương cuối cùng.",
+              "5": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 3 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +2 và cộng thêm 2% sát thương cuối cùng.",
+              "6": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 3 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +2 và cộng thêm 4% sát thương cuối cùng.",
+              "7": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 3 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +3 và cộng thêm 4% sát thương cuối cùng.",
+              "8": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 4 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +3 và cộng thêm 4% sát thương cuối cùng.",
+              "9": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 4 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +3 và cộng thêm 6% sát thương cuối cùng.",
+              "10": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 4 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +4 và cộng thêm 6% sát thương cuối cùng.",
+              "11": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 5 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +4 và cộng thêm 6% sát thương cuối cùng.",
+              "12": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 5 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +4 và cộng thêm 8% sát thương cuối cùng.",
+              "13": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 5 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +5 và cộng thêm 8% sát thương cuối cùng.",
+              "14": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 6 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +5 và cộng thêm 8% sát thương cuối cùng.",
+              "15": "Đánh trúng mục tiêu gắn dấu ấn [Nợ Nần] 6 lượt; vật triệu hồi phe ta đang ở trạng thái [Đủ Lương] khi tấn công mục tiêu mang [Nợ Nần] nhận kiểm định trúng đích +5, cộng thêm 10% sát thương cuối cùng và khi bị vật triệu hồi hạ gục sẽ lập tức hồi cho bạn 1 điểm [Điểm Tín Dụng]."
+            }
+          }
+        ],
+        "Tier2": [
+          {
+            "名称": "Quyền Hạn Chung Sản Giả",
+            "类型": "职业特殊",
+            "描述": "Xác lập kiến trúc tư bản cốt lõi, mở khóa tài nguyên độc quyền, nắm giữ quyền định giá vạn vật và quyền phát lương.",
+            "特殊效果": {
+              "1": "Mở khóa tài nguyên độc quyền [Điểm Tín Dụng], giới hạn 5 điểm. Bắt đầu chiến đấu nhận 2 điểm; mỗi khi kỹ năng chủ động của bản thân hạ gục hoặc đánh trúng kẻ địch mang [Nợ Nần] sẽ sinh ra 1 điểm (tối đa 1 lần mỗi lượt). Có thể tiêu hao 1 điểm [Điểm Tín Dụng] không tốn hành động để đưa 1 vật triệu hồi phe ta vào trạng thái [Đủ Lương] trong 2 lượt; vật triệu hồi ở trạng thái [Đủ Lương] nhận lợi thế mọi kiểm định thuộc tính và miễn trừ, cấp giáp (AC) +2, sát thương cuối cùng mọi đòn đánh tăng 15% và miễn nhiễm hiệu ứng Sợ Hãi cùng Mê Hoặc."
+            }
+          },
+          {
+            "名称": "Đội Thuê Ngoài Cơ Giới",
+            "类型": "召唤",
+            "描述": "Mua dịch vụ an ninh hỏa lực hạng nặng, triển khai tổ tác chiến cơ giới trang bị đạn nổ yểm trợ trận địa.",
+            "召唤物名称": "Cơ Giáp An Ninh Thuê Ngoài",
+            "特殊效果": {
+              "1": "Triển khai 1 Cơ Giáp An Ninh Thuê Ngoài, duy trì 3 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 5 thước.",
+              "2": "Triển khai 1 Cơ Giáp An Ninh Thuê Ngoài, duy trì 4 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 5 thước.",
+              "3": "Triển khai 1 Cơ Giáp An Ninh Thuê Ngoài, duy trì 4 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 10 thước.",
+              "4": "Triển khai 1 Cơ Giáp An Ninh Thuê Ngoài, duy trì 5 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 10 thước.",
+              "5": "Triển khai 2 Cơ Giáp An Ninh Thuê Ngoài, duy trì 5 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 10 thước.",
+              "6": "Triển khai 2 Cơ Giáp An Ninh Thuê Ngoài, duy trì 6 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 10 thước.",
+              "7": "Triển khai 2 Cơ Giáp An Ninh Thuê Ngoài, duy trì 6 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 15 thước.",
+              "8": "Triển khai 2 Cơ Giáp An Ninh Thuê Ngoài, duy trì 7 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 15 thước.",
+              "9": "Triển khai 3 Cơ Giáp An Ninh Thuê Ngoài, duy trì 7 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 15 thước.",
+              "10": "Triển khai 3 Cơ Giáp An Ninh Thuê Ngoài, duy trì 8 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 15 thước.",
+              "11": "Triển khai 3 Cơ Giáp An Ninh Thuê Ngoài, duy trì 8 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 20 thước.",
+              "12": "Triển khai 3 Cơ Giáp An Ninh Thuê Ngoài, duy trì 9 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 20 thước.",
+              "13": "Triển khai 4 Cơ Giáp An Ninh Thuê Ngoài, duy trì 9 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 20 thước.",
+              "14": "Triển khai 4 Cơ Giáp An Ninh Thuê Ngoài, duy trì 10 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 20 thước.",
+              "15": "Triển khai 4 Cơ Giáp An Ninh Thuê Ngoài, duy trì 10 lượt. Khi ở trạng thái [Đủ Lương], tầm đánh tăng 25 thước và đánh trúng làm giảm 10 thước tốc độ di chuyển của mục tiêu trong 1 lượt."
+            }
+          },
+          {
+            "名称": "Bán Phá Giá Tư Bản",
+            "类型": "主动",
+            "描述": "Đổ tràn phế phẩm công nghiệp từ khoang thả không trung, dùng hàng hóa thực thể đập nát phòng tuyến địch và làm ô nhiễm mặt đất.",
+            "特殊效果": {
+              "1": "Thả phế phẩm công nghiệp trong phạm vi 10 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 5 thước duy trì 2 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -1.",
+              "2": "Thả phế phẩm công nghiệp trong phạm vi 10 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 5 thước duy trì 3 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -1.",
+              "3": "Thả phế phẩm công nghiệp trong phạm vi 10 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 10 thước duy trì 3 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -1.",
+              "4": "Thả phế phẩm công nghiệp trong phạm vi 15 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 10 thước duy trì 3 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -1.",
+              "5": "Thả phế phẩm công nghiệp trong phạm vi 15 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 10 thước duy trì 4 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -2.",
+              "6": "Thả phế phẩm công nghiệp trong phạm vi 15 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 15 thước duy trì 4 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -2.",
+              "7": "Thả phế phẩm công nghiệp trong phạm vi 20 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 15 thước duy trì 4 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -2.",
+              "8": "Thả phế phẩm công nghiệp trong phạm vi 20 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 15 thước duy trì 5 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -2.",
+              "9": "Thả phế phẩm công nghiệp trong phạm vi 20 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 20 thước duy trì 5 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -2.",
+              "10": "Thả phế phẩm công nghiệp trong phạm vi 25 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 20 thước duy trì 5 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -3.",
+              "11": "Thả phế phẩm công nghiệp trong phạm vi 25 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 20 thước duy trì 6 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -3.",
+              "12": "Thả phế phẩm công nghiệp trong phạm vi 25 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 25 thước duy trì 6 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -3.",
+              "13": "Thả phế phẩm công nghiệp trong phạm vi 30 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 25 thước duy trì 6 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -3.",
+              "14": "Thả phế phẩm công nghiệp trong phạm vi 30 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 25 thước duy trì 7 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -4.",
+              "15": "Thả phế phẩm công nghiệp trong phạm vi 30 thước, tạo ra [Khu Đất Ô Nhiễm] bán kính 30 thước duy trì 7 lượt; kẻ địch đứng bên trong chịu miễn trừ Nhanh nhẹn -4 và không thể thực hiện hành động nước rút."
+            }
+          }
+        ],
+        "Tier3": [
+          {
+            "名称": "Chấp Hành Quan Pháp Lý",
+            "类型": "召唤",
+            "描述": "Triệu hồi thực thể chấp hành cao cấp do AI điều khiển với nhiệm vụ cưỡng chế thu hồi tài sản của địch.",
+            "召唤物名称": "Chấp Hành Quan Bạo Phong",
+            "特殊效果": {
+              "1": "Triệu hồi 1 Chấp Hành Quan Bạo Phong, duy trì 3 lượt. Khi ở trạng thái [Đủ Lương], mỗi lần đánh trúng kẻ địch có xác suất d20≥19 thu hồi cho bạn 1 điểm [Điểm Tín Dụng].",
+              "2": "Triệu hồi 1 Chấp Hành Quan Bạo Phong, duy trì 4 lượt. Khi ở trạng thái [Đủ Lương], mỗi lần đánh trúng kẻ địch có xác suất d20≥19 thu hồi cho bạn 1 điểm [Điểm Tín Dụng].",
+              "3": "Triệu hồi 1 Chấp Hành Quan Bạo Phong, duy trì 4 lượt. Khi ở trạng thái [Đủ Lương], mỗi lần đánh trúng kẻ địch có xác suất d20≥18 thu hồi cho bạn 1 điểm [Điểm Tín Dụng].",
+              "4": "Triệu hồi 1 Chấp Hành Quan Bạo Phong, duy trì 5 lượt. Khi ở trạng thái [Đủ Lương], mỗi lần đánh trúng kẻ địch có xác suất d20≥18 thu hồi cho bạn 1 điểm [Điểm Tín Dụng].",
+              "5": "Triệu hồi 2 Chấp Hành Quan Bạo Phong, duy trì 5 lượt. Khi ở trạng thái [Đủ Lương], mỗi lần đánh trúng kẻ địch có xác suất d20≥18 thu hồi cho bạn 1 điểm [Điểm Tín Dụng].",
+              "6": "Triệu hồi 2 Chấp Hành Quan Bạo Phong, duy trì 6 lượt. Khi ở trạng thái [Đủ Lương], mỗi lần đánh trúng kẻ địch có xác suất d20≥18 thu hồi cho bạn 1 điểm [Điểm Tín Dụng].",
+              "7": "Triệu hồi 2 Chấp Hành Quan Bạo Phong, duy trì 6 lượt. Khi ở trạng thái [Đủ Lương], mỗi lần đánh trúng kẻ địch có xác suất d20≥17 thu hồi cho bạn 1 điểm [Điểm Tín Dụng].",
+              "8": "Triệu hồi 2 Chấp Hành Quan Bạo Phong, duy trì 7 lượt. Khi ở trạng thái [Đủ Lương], mỗi lần đánh trúng kẻ địch có xác suất d20≥17 thu hồi cho bạn 1 điểm [Điểm Tín Dụng].",
+              "9": "Triệu hồi 3 Chấp Hành Quan Bạo Phong, duy trì 7 lượt. Khi ở trạng thái [Đủ Lương], mỗi lần đánh trúng kẻ địch có xác suất d20≥17 thu hồi cho bạn 1 điểm [Điểm Tín Dụng].",
+              "10": "Triệu hồi 3 Chấp Hành Quan Bạo Phong, duy trì 8 lượt. Khi ở trạng thái [Đủ Lương], mỗi lần đánh trúng kẻ địch có xác suất d20≥16 thu hồi cho bạn 1 điểm [Điểm Tín Dụng]."
+            }
+          },
+          {
+            "名称": "Thanh Lý Tài Sản",
+            "类型": "主动",
+            "描述": "Bắn ra một chùm tia hủy diệt, thực thi tước đoạt kép cả tài sản lẫn sinh mạng lên kẻ địch bị đánh dấu.",
+            "特殊效果": {
+              "1": "Khi đánh trúng kẻ địch mang dấu ấn [Nợ Nần], khiến cấp giáp (AC) của chúng -1 trong 1 lượt.",
+              "2": "Khi đánh trúng kẻ địch mang dấu ấn [Nợ Nần], khiến cấp giáp (AC) của chúng -1 trong 2 lượt.",
+              "3": "Khi đánh trúng kẻ địch mang dấu ấn [Nợ Nần], khiến cấp giáp (AC) của chúng -2 trong 2 lượt.",
+              "4": "Khi đánh trúng kẻ địch mang dấu ấn [Nợ Nần], khiến cấp giáp (AC) của chúng -2 trong 3 lượt.",
+              "5": "Khi đánh trúng kẻ địch mang dấu ấn [Nợ Nần], khiến cấp giáp (AC) của chúng -2 và khi đánh trúng tăng 5% sát thương cuối cùng trong 3 lượt.",
+              "6": "Khi đánh trúng kẻ địch mang dấu ấn [Nợ Nần], khiến cấp giáp (AC) của chúng -3 và khi đánh trúng tăng 5% sát thương cuối cùng gánh chịu trong 3 lượt.",
+              "7": "Khi đánh trúng kẻ địch mang dấu ấn [Nợ Nần], khiến cấp giáp (AC) của chúng -3 và khi đánh trúng tăng 10% sát thương cuối cùng gánh chịu trong 3 lượt.",
+              "8": "Khi đánh trúng kẻ địch mang dấu ấn [Nợ Nần], khiến cấp giáp (AC) của chúng -3 và khi đánh trúng tăng 10% sát thương cuối cùng gánh chịu trong 4 lượt.",
+              "9": "Khi đánh trúng kẻ địch mang dấu ấn [Nợ Nần], khiến cấp giáp (AC) của chúng -4 và khi đánh trúng tăng 10% sát thương cuối cùng gánh chịu trong 4 lượt.",
+              "10": "Khi đánh trúng kẻ địch mang dấu ấn [Nợ Nần], khiến cấp giáp (AC) của chúng -4, khi đánh trúng tăng 15% sát thương cuối cùng gánh chịu trong 4 lượt, đồng thời buộc mục tiêu miễn trừ Sức mạnh, thất bại bị cưỡng chế kéo dịch chuyển 10 thước (về phía bạn)."
+            }
+          },
+          {
+            "名称": "Hiệp Ước Độc Quyền Khu Vực",
+            "类型": "特殊",
+            "描述": "Triển khai trường lực cách ly tại khu vực chỉ định, cắt đứt can thiệp bên ngoài của địch và độc chiếm tài nguyên sinh tồn bên trong.",
+            "特殊效果": {
+              "1": "Tạo trường lực cách ly bán kính 15 thước tại địa điểm chỉ định duy trì 2 lượt. Mọi mục tiêu địch trong khu vực khi nhận hiệu quả trị liệu phải miễn trừ Thể chất, thất bại giảm một nửa lượng trị liệu.",
+              "2": "Tạo trường lực cách ly bán kính 20 thước tại địa điểm chỉ định duy trì 2 lượt. Mọi mục tiêu địch trong khu vực khi nhận hiệu quả trị liệu phải miễn trừ Thể chất, thất bại giảm một nửa lượng trị liệu.",
+              "3": "Tạo trường lực cách ly bán kính 20 thước tại địa điểm chỉ định duy trì 3 lượt. Mọi mục tiêu địch trong khu vực khi nhận hiệu quả trị liệu phải miễn trừ Thể chất, thất bại giảm một nửa lượng trị liệu.",
+              "4": "Tạo trường lực cách ly bán kính 25 thước tại địa điểm chỉ định duy trì 3 lượt. Mọi mục tiêu địch trong khu vực khi nhận hiệu quả trị liệu phải miễn trừ Thể chất, thất bại giảm một nửa lượng trị liệu.",
+              "5": "Tạo trường lực cách ly bán kính 25 thước tại địa điểm chỉ định duy trì 3 lượt. Mọi mục tiêu địch trong khu vực khi nhận hiệu quả trị liệu phải miễn trừ Cảm nhận, thất bại vô hiệu hóa lượng trị liệu.",
+              "6": "Tạo trường lực cách ly bán kính 30 thước tại địa điểm chỉ định duy trì 3 lượt. Mọi mục tiêu địch trong khu vực khi nhận hiệu quả trị liệu phải miễn trừ Cảm nhận, thất bại vô hiệu hóa lượng trị liệu.",
+              "7": "Tạo trường lực cách ly bán kính 30 thước tại địa điểm chỉ định duy trì 4 lượt. Mọi mục tiêu địch trong khu vực khi nhận hiệu quả trị liệu phải miễn trừ Cảm nhận, thất bại vô hiệu hóa lượng trị liệu.",
+              "8": "Tạo trường lực cách ly bán kính 35 thước tại địa điểm chỉ định duy trì 4 lượt. Mọi mục tiêu địch trong khu vực khi nhận hiệu quả trị liệu phải miễn trừ Cảm nhận, thất bại vô hiệu hóa lượng trị liệu.",
+              "9": "Tạo trường lực cách ly bán kính 35 thước tại địa điểm chỉ định duy trì 5 lượt. Mọi mục tiêu địch trong khu vực khi nhận hiệu quả trị liệu phải miễn trừ Cảm nhận, thất bại vô hiệu hóa lượng trị liệu.",
+              "10": "Tạo trường lực cách ly bán kính 40 thước tại địa điểm chỉ định duy trì 5 lượt. Mọi mục tiêu địch trong khu vực khi nhận hiệu quả trị liệu phải miễn trừ Thể chất (DC = 8 + cộng thêm Độ thuần thục của bạn + giá trị điều chỉnh Mị lực của bạn), thất bại không những không nhận được bất kỳ trị liệu nào mà đầu mỗi lượt còn mất lượng Sinh lực bằng giá trị điều chỉnh Mị lực của bạn."
+            }
+          }
+        ],
+        "Tier4": [
+          {
+            "名称": "Đội Đổ Bộ Quỹ Đạo",
+            "类型": "召唤",
+            "描述": "Điều động khoang quỹ đạo bậc cao thả xuống đội trấn áp hạng nặng tinh nhuệ, tiếp đất lập tức gây xung kích diện rộng.",
+            "召唤物名称": "Chiến Binh Trấn Áp Hạng Nặng",
+            "特殊效果": {
+              "1": "Triệu hồi 2 Chiến Binh Trấn Áp Hạng Nặng; khi tiếp đất buộc kẻ địch trong 10 thước đối kháng miễn trừ Thể chất, thất bại chịu [Đẩy Lùi] 5 thước. Duy trì 3 lượt.",
+              "2": "Triệu hồi 2 Chiến Binh Trấn Áp Hạng Nặng; khi tiếp đất buộc kẻ địch trong 15 thước đối kháng miễn trừ Thể chất, thất bại chịu [Đẩy Lùi] 5 thước. Duy trì 3 lượt.",
+              "3": "Triệu hồi 3 Chiến Binh Trấn Áp Hạng Nặng; khi tiếp đất buộc kẻ địch trong 15 thước đối kháng miễn trừ Thể chất, thất bại chịu [Đẩy Lùi] 10 thước. Duy trì 4 lượt.",
+              "4": "Triệu hồi 3 Chiến Binh Trấn Áp Hạng Nặng; khi tiếp đất buộc kẻ địch trong 20 thước đối kháng miễn trừ Thể chất, thất bại chịu [Đẩy Lùi] 10 thước và kèm [Ngã Gục]. Duy trì 4 lượt.",
+              "5": "Triệu hồi 4 Chiến Binh Trấn Áp Hạng Nặng; khi tiếp đất buộc kẻ địch trong 20 thước đối kháng miễn trừ Thể chất, thất bại chịu [Đẩy Lùi] 15 thước và kèm [Ngã Gục]. Duy trì 5 lượt.",
+              "6": "Triệu hồi 4 Chiến Binh Trấn Áp Hạng Nặng; khi tiếp đất buộc kẻ địch trong 25 thước đối kháng miễn trừ Thể chất, thất bại chịu [Đẩy Lùi] 15 thước và kèm [Ngã Gục]. Khi ở trạng thái [Đủ Lương], sát thương cuối cùng lên mục tiêu [Ngã Gục] +15%. Duy trì 5 lượt.",
+              "7": "Triệu hồi 5 Chiến Binh Trấn Áp Hạng Nặng; khi tiếp đất buộc kẻ địch trong 30 thước đối kháng miễn trừ Thể chất, thất bại chịu [Đẩy Lùi] 20 thước và kèm [Ngã Gục]. Khi ở trạng thái [Đủ Lương], sát thương cuối cùng lên mục tiêu [Ngã Gục] +20%. Duy trì 6 lượt."
+            }
+          },
+          {
+            "名称": "Cháy Tài Khoản Đòn Bẩy",
+            "类型": "主动",
+            "描述": "Kích nổ giá trị ảo trong cơ thể kẻ địch, gây nội nổ hủy diệt có quy mô phụ thuộc vào các dấu ấn nợ nần trên sân.",
+            "特殊效果": {
+              "1": "Sau khi đánh trúng mục tiêu, mỗi 1 kẻ địch mang dấu ấn [Nợ Nần] trên sân giúp kiểm định trúng đích đòn này +1 (tối đa +3).",
+              "2": "Sau khi đánh trúng mục tiêu, mỗi 1 kẻ địch mang dấu ấn [Nợ Nần] trên sân giúp kiểm định trúng đích đòn này +1 (tối đa +4).",
+              "3": "Sau khi đánh trúng mục tiêu, mỗi 1 kẻ địch mang dấu ấn [Nợ Nần] trên sân giúp kiểm định trúng đích đòn này +2 (tối đa +4), sát thương cuối cùng +5% (tối đa +15%).",
+              "4": "Sau khi đánh trúng mục tiêu, mỗi 1 kẻ địch mang dấu ấn [Nợ Nần] trên sân giúp kiểm định trúng đích đòn này +2 (tối đa +5), sát thương cuối cùng +5% (tối đa +20%).",
+              "5": "Sau khi đánh trúng mục tiêu, mỗi 1 kẻ địch mang dấu ấn [Nợ Nần] trên sân giúp kiểm định trúng đích đòn này +2 (tối đa +6), sát thương cuối cùng +8% (tối đa +24%).",
+              "6": "Sau khi đánh trúng mục tiêu, mỗi 1 kẻ địch mang dấu ấn [Nợ Nần] trên sân giúp kiểm định trúng đích đòn này +3 (tối đa +6), sát thương cuối cùng +10% (tối đa +30%).",
+              "7": "Sau khi đánh trúng mục tiêu, kích nổ toàn bộ dấu ấn [Nợ Nần] trên sân; mỗi 1 dấu ấn tiêu hao giúp sát thương cuối cùng đòn này +12% (tối đa +36%) và phạm vi chí mạng mở rộng thành 19-20."
+            }
+          },
+          {
+            "名称": "Cứu Trợ Thị Trường Vô Hạn",
+            "类型": "特殊",
+            "描述": "Điều động kho dự trữ khẩn cấp, cưỡng chế cứu vãn các vật triệu hồi nguy kịch trên sân và cấp khoản tăng lương ngắn hạn cực kỳ xa hoa.",
+            "特殊效果": {
+              "1": "Lập tức tiêu hao toàn bộ [Điểm Tín Dụng] trên sân; mỗi 1 điểm tiêu hao giúp 1 vật triệu hồi có Sinh lực dưới 50% hồi 10% Giới hạn sinh lực và nhận trạng thái [Đủ Lương] trong 1 lượt.",
+              "2": "Lập tức tiêu hao toàn bộ [Điểm Tín Dụng] trên sân; mỗi 1 điểm tiêu hao giúp 1 vật triệu hồi có Sinh lực dưới 50% hồi 15% Giới hạn sinh lực và nhận trạng thái [Đủ Lương] trong 1 lượt.",
+              "3": "Lập tức tiêu hao toàn bộ [Điểm Tín Dụng] trên sân; mỗi 1 điểm tiêu hao giúp 1 vật triệu hồi có Sinh lực dưới 50% hồi 15% Giới hạn sinh lực và nhận trạng thái [Đủ Lương] trong 2 lượt.",
+              "4": "Lập tức tiêu hao toàn bộ [Điểm Tín Dụng] trên sân; mỗi 1 điểm tiêu hao giúp 1 vật triệu hồi có Sinh lực dưới 50% hồi 20% Giới hạn sinh lực và nhận trạng thái [Đủ Lương] trong 2 lượt.",
+              "5": "Lập tức tiêu hao toàn bộ [Điểm Tín Dụng] trên sân; mỗi 1 điểm tiêu hao giúp 1 vật triệu hồi có Sinh lực dưới 50% hồi 20% Giới hạn sinh lực, nhận trạng thái [Đủ Lương] trong 2 lượt và nhận kháng mọi sát thương (giảm 20%) trong thời gian trạng thái.",
+              "6": "Lập tức tiêu hao toàn bộ [Điểm Tín Dụng] trên sân; mỗi 1 điểm tiêu hao giúp 1 vật triệu hồi có Sinh lực dưới 50% hồi 25% Giới hạn sinh lực, nhận trạng thái [Đủ Lương] trong 3 lượt và nhận kháng mọi sát thương (giảm 20%) trong thời gian trạng thái.",
+              "7": "Lập tức tiêu hao toàn bộ [Điểm Tín Dụng] trên sân; mỗi 1 điểm tiêu hao giúp 1 vật triệu hồi (bất kể mức Sinh lực) hồi 30% Giới hạn sinh lực và nhận trạng thái [Đủ Lương] trong 3 lượt. Trong thời gian này, toàn bộ vật triệu hồi tương ứng của bạn mỗi lần đánh trúng nhận sát thương cuối cùng +25%."
+            }
+          }
+        ],
+        "Tier5": [
+          {
+            "名称": "Chấp Chính Quan Tinh Khu",
+            "类型": "召唤",
+            "描述": "Dùng đặc quyền cấp cao trưng dụng cỗ máy chiến tranh thực thụ — Chấp Sự Chấp Chính Vũ Trang cấp tinh khu, tiếp quản chỉ huy chiến trường khu vực.",
+            "召唤物名称": "Chấp Chính Quan Vũ Trang",
+            "特殊效果": {
+              "1": "Triệu hồi 1 Chấp Chính Quan Vũ Trang, duy trì 3 lượt. Khi có mặt trên sân, cung cấp hiệu chỉnh liên lạc và chỉ huy diện rộng: bạn cùng toàn bộ đơn vị phe ta nhận lợi thế kiểm định miễn trừ Mị lực.",
+              "2": "Triệu hồi 1 Chấp Chính Quan Vũ Trang, duy trì 4 lượt. Khi có mặt trên sân, cung cấp hiệu chỉnh liên lạc và chỉ huy diện rộng: bạn cùng toàn bộ đơn vị phe ta nhận lợi thế kiểm định miễn trừ Mị lực và +1 mọi kiểm định trúng đích.",
+              "3": "Triệu hồi 1 Chấp Chính Quan Vũ Trang, duy trì 4 lượt. Khi có mặt trên sân, cung cấp hiệu chỉnh liên lạc và chỉ huy diện rộng: bạn cùng toàn bộ đơn vị phe ta nhận lợi thế kiểm định miễn trừ Mị lực và +2 mọi kiểm định trúng đích. Khi nó vào trạng thái [Đủ Lương], đòn đánh của bản thân nó chắc chắn kích hoạt chí mạng (tối đa 1 lần mỗi lượt).",
+              "4": "Triệu hồi 1 Chấp Chính Quan Vũ Trang, duy trì 5 lượt. Khi có mặt trên sân, cung cấp hiệu chỉnh liên lạc và chỉ huy diện rộng: bạn cùng toàn bộ đơn vị phe ta nhận lợi thế kiểm định miễn trừ Mị lực và +2 mọi kiểm định trúng đích. Khi nó vào trạng thái [Đủ Lương], đòn đánh của nó kèm sát thương cuối cùng +15% và chắc chắn kích hoạt chí mạng (tối đa 1 lần mỗi lượt).",
+              "5": "Triệu hồi 1 Chấp Chính Quan Vũ Trang, duy trì 6 lượt. Khi có mặt trên sân, cung cấp hiệu chỉnh liên lạc và chỉ huy diện rộng: bạn cùng toàn bộ đơn vị phe ta nhận lợi thế toàn bộ kiểm định miễn trừ. Khi nó vào trạng thái [Đủ Lương], đòn đánh của nó kèm sát thương cuối cùng +25%, chắc chắn kích hoạt chí mạng (tối đa 1 lần mỗi lượt), đồng thời hồi cho toàn bộ đồng minh trong 30 thước lượng Sinh lực tạm thời bằng 15% Giới hạn sinh lực của họ."
+            }
+          },
+          {
+            "名称": "Sóng Thần Tài Chính",
+            "类型": "主动",
+            "描述": "Khuấy động cơn bão dòng dữ liệu càn quét toàn sân, dùng làn sóng plasma bậc cao hủy diệt cấu trúc vật chất của địch và tước đoạt giá trị cuối cùng của chúng.",
+            "特殊效果": {
+              "1": "Gây sát thương lên vùng hình nón 30 thước phía trước. Mỗi một vật triệu hồi đang ở trạng thái [Đủ Lương] trong phạm vi giúp sát thương cuối cùng kỹ năng này tăng 5% (tối đa 15%).",
+              "2": "Gây sát thương lên vùng hình nón 40 thước phía trước. Mỗi một vật triệu hồi đang ở trạng thái [Đủ Lương] trong phạm vi giúp sát thương cuối cùng kỹ năng này tăng 5% (tối đa 20%).",
+              "3": "Gây sát thương lên vùng hình nón 40 thước phía trước. Mỗi một vật triệu hồi đang ở trạng thái [Đủ Lương] trong phạm vi giúp sát thương cuối cùng kỹ năng này tăng 8% (tối đa 24%). Mục tiêu trúng đòn bị miễn trừ Nhanh nhẹn -2 trong 1 lượt.",
+              "4": "Gây sát thương lên vùng hình nón 50 thước phía trước. Mỗi một vật triệu hồi đang ở trạng thái [Đủ Lương] trong phạm vi giúp sát thương cuối cùng kỹ năng này tăng 10% (tối đa 30%). Mục tiêu trúng đòn bị miễn trừ Nhanh nhẹn -3 trong 2 lượt.",
+              "5": "Gây sát thương lên vùng hình nón 60 thước phía trước. Mỗi một vật triệu hồi đang ở trạng thái [Đủ Lương] trong phạm vi giúp sát thương cuối cùng kỹ năng này tăng 10% (tối đa 40%). Mục tiêu trúng đòn rơi vào trạng thái [Mù] và [Điếc], đồng thời bị tước bỏ trực tiếp mọi trạng thái tăng ích."
+            }
+          },
+          {
+            "名称": "Thâu Tóm Cưỡng Chế",
+            "类型": "主动",
+            "描述": "Chi bạo lượng lớn Điểm Tín Dụng tung đòn chí tử lên một kẻ địch mạnh; nếu nó sống sót sẽ buộc phải phục vụ cho bạn trong thời gian ngắn.",
+            "特殊效果": {
+              "1": "Bắt buộc tiêu hao 2 điểm [Điểm Tín Dụng] để phát động. Sau khi đánh trúng đơn mục tiêu buộc nó miễn trừ Cảm nhận, thất bại thì hành động ở 1 lượt kế tiếp bắt buộc phải nhắm vào đơn vị thù địch với bạn.",
+              "2": "Bắt buộc tiêu hao 2 điểm [Điểm Tín Dụng] để phát động. Sau khi đánh trúng đơn mục tiêu buộc nó miễn trừ Cảm nhận, thất bại thì hành động ở 1 lượt kế tiếp bắt buộc phải nhắm vào đơn vị thù địch với bạn, trong thời gian đó sát thương cuối cùng nó gây ra -10%.",
+              "3": "Bắt buộc tiêu hao 3 điểm [Điểm Tín Dụng] để phát động. Sau khi đánh trúng đơn mục tiêu thực hiện đối kháng miễn trừ Thể chất. Thất bại chịu một đòn chí mạng sát thương cuối cùng +25%; nếu chưa chết sẽ phục vụ bạn trong 1 lượt kế tiếp.",
+              "4": "Bắt buộc tiêu hao 3 điểm [Điểm Tín Dụng] để phát động. Sau khi đánh trúng đơn mục tiêu buộc miễn trừ Thể chất, thất bại chịu chí mạng sát thương cuối cùng +30%; nếu chưa chết sẽ bị cưỡng chế coi bạn là đồng minh và phục vụ bạn trong 2 lượt, đồng thời đòn đánh của nó tự động kèm cường hóa thuộc tính cơ bản [Đủ Lương].",
+              "5": "Bắt buộc tiêu hao 3 điểm [Điểm Tín Dụng] để phát động. Sau khi đánh trúng đơn mục tiêu, nếu mục tiêu là sinh vật không phải Thủ lĩnh có cấp thử thách (CR) không vượt quá một nửa cấp độ của bạn và Sinh lực dưới 20%, buộc nó miễn trừ Cảm nhận, thất bại sẽ chuyển hóa trực tiếp thành [Lao Công Giá Rẻ] vĩnh viễn (vận hành như vật triệu hồi); nếu không sẽ gây sát thương Quang Diệu có sát thương cuối cùng +40%, kẻ sống sót phải miễn trừ Cảm nhận, thất bại bị cưỡng chế phục vụ bạn trong 3 lượt."
+            }
+          }
+        ],
+        "觉醒": [
+          {
+            "名称": "Sa Bàn Giáng Chiều",
+            "类型": "主动",
+            "描述": "Rút cạn chiều kích tài nguyên của không gian hiện tại, biến chiến trường thành sa bàn tinh thể hoàn toàn do bạn định nghĩa để nghiền nát kẻ phản kháng.",
+            "特殊效果": {
+              "1": "Triển khai [Lĩnh Vực Sa Bàn] bán kính 50 thước duy trì 3 lượt. Trong lĩnh vực, mọi đơn vị địch bị coi là đang ở địa hình hiểm trở. Mỗi lượt bạn có thể bất chấp khoảng cách dịch chuyển tức thời tới cạnh một vật triệu hồi đồng minh bất kỳ trong lĩnh vực một lần.",
+              "2": "Triển khai [Lĩnh Vực Sa Bàn] bán kính 60 thước duy trì 4 lượt. Trong lĩnh vực, tốc độ di chuyển của đơn vị địch giảm một nửa. Mỗi lượt bạn có thể dịch chuyển tức thời tới cạnh mục tiêu, và đòn tấn công đầu tiên sau khi dịch chuyển gây sát thương cuối cùng +20%.",
+              "3": "Triển khai [Lĩnh Vực Sa Bàn] bán kính 80 thước duy trì 5 lượt. Trong lĩnh vực, đơn vị địch cưỡng chế mất khả năng bay và dịch chuyển. Bạn cùng mọi vật triệu hồi phe ta nhận một lần lợi thế miễn trừ tử vong trong lĩnh vực, và đòn tấn công của bạn sau khi dịch chuyển gây sát thương cuối cùng +30%."
+            },
+            "阶位": "觉醒一"
+          },
+          {
+            "名称": "Tàu Công Nghiệp Hằng Tinh",
+            "类型": "召唤",
+            "描述": "Xé rách không gian quỹ đạo, triệu hồi hình chiếu một mẫu hạm công nghiệp lấy hằng tinh thu nhỏ làm lò phản ứng, thống trị bầu trời và cung cấp ngân sách nhiệm vụ vô tận.",
+            "召唤物名称": "Hình Chiếu Mẫu Hạm Công Nghiệp",
+            "特殊效果": {
+              "1": "Chiếu xuống chiến trường Hình Chiếu Mẫu Hạm Công Nghiệp duy trì 3 lượt. Trong thời gian này, hiệu suất thu nhận [Điểm Tín Dụng] của bạn tăng gấp đôi. Mỗi lượt kích hoạt hiệu ứng hồi khiên diện rộng cho toàn bộ đồng minh (lượng hồi bằng 50% tổng giá trị điều chỉnh Trí lực và Mị lực của bạn).",
+              "2": "Chiếu xuống chiến trường Hình Chiếu Mẫu Hạm Công Nghiệp duy trì 5 lượt. Trong thời gian này, [Điểm Tín Dụng] của bạn luôn ở trạng thái đầy tối đa (rút dùng vô hạn). Toàn bộ vật triệu hồi phe ta mặc định ở trạng thái [Đủ Lương] vĩnh viễn và miễn nhiễm hiệu ứng khống chế, đầu mỗi lượt toàn đội nhận giá trị khiên bằng 15% Giới hạn sinh lực của bản thân."
+            },
+            "阶位": "觉醒二"
+          },
+          {
+            "名称": "Dự Thảo Tư Hữu Hóa Vũ Trụ",
+            "类型": "主动",
+            "描述": "Tuyên bố ranh giới sở hữu tối hậu của vũ trụ; mọi thực thể sẽ đồng thời bị xóa sổ trên cả bình diện pháp lý lẫn vật lý để hóa thành con số tiền tệ của bạn.",
+            "特殊效果": {
+              "1": "Phát đi tuyên ngôn thanh lý toàn sân: mọi đơn vị mang dấu ấn [Nợ Nần] phải đối kháng miễn trừ kép Trí lực và Mị lực (DC = 8 + cộng thêm Độ thuần thục của bạn + giá trị điều chỉnh Mị lực của bạn). Thất bại bất kỳ mục nào sẽ chịu sát thương Quang Diệu cực lớn dựa trên giá trị điều chỉnh Mị lực và cấp độ của bạn, đồng thời trong 1 lượt mọi sát thương cuối cùng gánh chịu tăng cố định 30%; nếu thất bại cả hai, khái niệm tồn tại của chúng bị \"tư hữu hóa\" hấp thụ cưỡng chế, tạo ra vụ sụp đổ hấp dẫn cực kỳ dữ dội, giáng xung kích hành quyết toàn màn hình kèm sát thương cuối cùng +40% lên mọi mục tiêu trong 100 thước và lập tức đặt lại hồi chiêu toàn bộ kỹ năng không phải Thức tỉnh cho bạn."
+            },
+            "阶位": "觉醒三"
+          }
+        ]
+      },
+      "skillTreeForClass": "Chung Sản Giả",
+      "lockedSkillMap": {},
+      "skillFlavorInput": "",
+      "teammates": [],
+      "selectedTraits": [],
+      "customTraits": [
+        {
+          "name": "Cỏ Ba Lá May Mắn",
+          "effect": "Khi tiến hành kiểm định D20, nếu xúc xắc tự nhiên từ 6 trở xuống thì kết quả kiểm định cuối cùng +3; ra 1 tự nhiên vẫn là đại thất bại. Hiệu ứng này không thay đổi kết quả xúc xắc tự nhiên, cũng không thay đổi phạm vi phán định đại thành công hay đại thất bại."
+        },
+        {
+          "name": "Miệng Lưỡi Ngọt Ngào",
+          "effect": "Mỗi lần nghỉ ngắn 1 lần, khi kiểm định lừa gạt của bạn thất bại, có thể gieo lại một lần và bắt buộc dùng kết quả mới; nếu gieo lại vẫn thất bại, mục tiêu lập tức nhận ra bạn đang nói dối và thái độ với bạn giảm một bậc."
+        },
+        {
+          "name": "Quý Tộc Bẩm Sinh",
+          "effect": "Khi giao thiệp với quý tộc/quan chức nhận +3 kiểm định Mị lực, có thể ra vào một số địa điểm dành riêng cho quý tộc. Danh vọng của bạn trong mạng lưới quan hệ của giới quý tộc/quan chức vốn có thiện cảm ban đầu sẽ dễ tăng hơn."
+        }
+      ],
+      "customExpertise": [],
+      "starterShopSelection": [],
+      "selectedWorldview": "corridor",
+      "selectedOpening": "",
+      "customOpeningText": ""
+    }
+  }
+}

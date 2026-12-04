@@ -20,11 +20,11 @@
     ],
     "likes": 6,
     "liked": false,
-    "downloads": 35,
+    "downloads": 50,
     "status": "published",
     "createdAt": "2026-03-20 09:21:30",
-    "updatedAt": "2026-05-22 09:39:50",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-14 14:02:48",
+    "lastLikedAt": "2026-05-08 13:56:34",
     "presetData": {
       "name": "Vô Danh",
       "class": "Kẻ Nhiễu Động Meme",
@@ -37,6 +37,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/d5fdddc4-9eef-428b-ac0b-f0540807b684/file"
+    "downloadUrl": "/api/presets/d5fdddc4-9eef-428b-ac0b-f0540807b684/file",
+    "lastDownloadedAt": "2026-11-24 08:08:32",
+    "activityAt": "2026-11-24 08:08:32"
   }
 }

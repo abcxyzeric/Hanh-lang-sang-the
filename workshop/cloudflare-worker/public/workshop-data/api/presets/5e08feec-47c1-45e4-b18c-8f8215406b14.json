@@ -19,13 +19,13 @@
       "Dọn quái",
       "Sinh tồn"
     ],
-    "likes": 26,
+    "likes": 43,
     "liked": false,
-    "downloads": 330,
+    "downloads": 764,
     "status": "published",
     "createdAt": "2026-03-16 17:00:16",
-    "updatedAt": "2026-05-24 18:35:00",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-15 08:39:22",
+    "lastLikedAt": "2026-12-02 07:39:55",
     "presetData": {
       "name": "Nguyên Thấm",
       "class": "“Con Đường Bình Phàm”",
@@ -38,6 +38,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/5e08feec-47c1-45e4-b18c-8f8215406b14/file"
+    "downloadUrl": "/api/presets/5e08feec-47c1-45e4-b18c-8f8215406b14/file",
+    "lastDownloadedAt": "2026-11-24 02:27:59",
+    "activityAt": "2026-12-02 07:39:55"
   }
 }

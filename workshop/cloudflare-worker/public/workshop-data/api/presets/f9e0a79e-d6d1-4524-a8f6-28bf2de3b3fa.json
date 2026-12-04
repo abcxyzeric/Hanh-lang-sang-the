@@ -16,13 +16,13 @@
       "Triệu hồi",
       "Yu-Gi-Oh!, thẻ bài, triệu hồi"
     ],
-    "likes": 2,
+    "likes": 3,
     "liked": false,
-    "downloads": 25,
+    "downloads": 37,
     "status": "published",
     "createdAt": "2026-03-20 03:25:44",
-    "updatedAt": "2026-05-22 18:29:56",
-    "lastLikedAt": "",
+    "updatedAt": "2026-06-04 02:14:54",
+    "lastLikedAt": "2026-08-22 07:40:01",
     "presetData": {
       "name": "Atum",
       "class": "Duelist",
@@ -35,6 +35,8 @@
       "backstory": "",
       "selectedCustomLevel": null
     },
-    "downloadUrl": "/api/presets/f9e0a79e-d6d1-4524-a8f6-28bf2de3b3fa/file"
+    "downloadUrl": "/api/presets/f9e0a79e-d6d1-4524-a8f6-28bf2de3b3fa/file",
+    "lastDownloadedAt": "2026-08-25 13:31:52",
+    "activityAt": "2026-08-25 13:31:52"
   }
 }
