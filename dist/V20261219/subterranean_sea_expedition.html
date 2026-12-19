@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#080f13">
+<base href="https://tangquanghuy.github.io/subterranean-sea-map/">
+<title>Quỷ Bí Địa Hải · Bản Đồ Viễn Chinh Hố Khổng Lồ</title>
+<style>*{box-sizing:border-box}:root{color-scheme:dark;--gold:#c4ac77;--muted:#9bafa9;--ink:#080f13}html,body{width:100%;height:100%;margin:0;overflow:hidden}body{background:#060b0e;color:#e3dbc4;font-family:"Microsoft YaHei","PingFang SC",sans-serif}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit}button:focus-visible,a:focus-visible,.viewport:focus-visible{outline:2px solid #dfc588;outline-offset:5px}.atlas{position:relative;width:100%;height:100%;height:100dvh;overflow:hidden;background:#080f13;isolation:isolate}.ambient{position:absolute;inset:-45px;background:#080f13;filter:blur(28px) brightness(.36) saturate(.6);opacity:.65}.viewport{position:absolute;inset:14px;overflow:hidden;touch-action:none;cursor:grab;border-radius:5px;outline-offset:-5px!important}.viewport.dragging{cursor:grabbing}.map-image{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;user-select:none;-webkit-user-drag:none;opacity:0;will-change:transform}.map-image.ready{opacity:1;transition:opacity .7s}.edge-shade{position:absolute;inset:14px;pointer-events:none;box-shadow:inset 0 0 55px 16px #04090d5e;background:linear-gradient(180deg,#030b1070 0,transparent 25%,transparent 77%,#030b107d 100%)}.frame{position:absolute;inset:13px;border:1px solid #b39d6b70;border-radius:6px;pointer-events:none;box-shadow:0 0 0 4px #050a0d,inset 0 0 0 3px #03080a55}.frame:after{content:"";position:absolute;inset:5px;border:1px solid #b39d6b1f;border-radius:2px}.frame i{position:absolute;width:21px;height:21px;border-color:#c4ac77b0;border-style:solid;border-width:0}.frame i:nth-child(1){top:4px;left:4px;border-top-width:1px;border-left-width:1px}.frame i:nth-child(2){top:4px;right:4px;border-top-width:1px;border-right-width:1px}.frame i:nth-child(3){bottom:4px;left:4px;border-bottom-width:1px;border-left-width:1px}.frame i:nth-child(4){bottom:4px;right:4px;border-bottom-width:1px;border-right-width:1px}.masthead{position:absolute;top:47px;left:53px;pointer-events:none;text-shadow:0 2px 12px #000,0 0 30px #000}.masthead:before{content:"";position:absolute;inset:-25px -65px -22px -30px;background:radial-gradient(ellipse at 25% 40%,#061018b0,transparent 72%);z-index:-1}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font:10px Georgia,serif;letter-spacing:3px}.small-rule{width:24px;height:1px;background:var(--gold)}h1{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",SimSun,serif;font-weight:500;font-size:39px;letter-spacing:10px;margin:14px 0 13px}.subtitle{display:flex;align-items:center;gap:13px;font-size:11px;letter-spacing:3px;color:#c5cdc6}.divider{height:10px;width:1px;background:#b39d6b77}.edition{position:absolute;top:49px;right:114px;display:flex;align-items:center;gap:14px;font-size:10px;letter-spacing:3px;color:#d1c7ad;text-shadow:0 2px 8px #000}.edition b{font:25px Georgia,serif;font-weight:normal;letter-spacing:0}.edition-line{width:30px;height:1px;background:#b39d6b80}.icon-button{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border:0;background:transparent;color:#d3c19a;text-decoration:none;cursor:pointer;transition:color .2s,background .2s}.icon-button:hover{color:#ffe5a9;background:#c4ac7717}.icon-button:disabled{opacity:.3;cursor:default}.icon-button svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}.visibility{position:absolute;right:43px;top:39px;border:1px solid #b39d6b50;background:#0812179e;border-radius:3px;z-index:3}.tools{position:absolute;right:40px;top:50%;transform:translateY(-50%);padding:4px;border:1px solid #b39d6b55;background:#081217de;backdrop-filter:blur(14px);box-shadow:0 8px 28px #0005;border-radius:4px;display:flex;align-items:center;flex-direction:column}.zoom-readout{font:10px Georgia,serif;letter-spacing:1px;color:#b4b9ab;line-height:19px}.tool-rule{height:1px;width:24px;background:#b39d6b40;margin:5px 0}.compass{position:absolute;left:46px;bottom:39px;width:86px;height:86px;font:9px Georgia,serif;color:#d9c599;filter:drop-shadow(0 2px 4px #000)}.compass-ring{position:absolute;inset:13px;border:1px solid #bca77775;border-radius:50%;background:#07131c4a}.compass-ring:after{content:"";position:absolute;inset:5px;border:1px solid #bca77733;border-radius:50%}.compass span{position:absolute}.north{top:0;left:40px}.south{bottom:0;left:40px}.west{top:38px;left:0}.east{top:38px;right:0}.needle{position:absolute;left:37px;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent}.north-needle{top:17px;border-bottom:26px solid #d9c18e}.south-needle{top:43px;border-top:26px solid #675a50}.compass-center{position:absolute;left:40px;top:40px;width:6px;height:6px;background:#ebd6a6;border-radius:50%}.folio{position:absolute;bottom:48px;left:154px;text-shadow:0 1px 8px #000}.folio-title{display:flex;align-items:center;gap:11px;font-size:12px;letter-spacing:2px}.status-dot{height:4px;width:4px;transform:rotate(45deg);background:#c4ac77;box-shadow:0 0 9px #c4ac7755}.folio-separator{color:#c4ac776b}.version{font:9px Georgia,serif;color:#b2b4a7;letter-spacing:2px;margin-left:5px}.folio-meta{display:flex;gap:10px;font-size:10px;letter-spacing:1px;margin-top:12px;color:#9daea9}.meta-dot{color:#c4ac77}.gestures{position:absolute;right:45px;bottom:49px;color:#afbab1;font-size:10px;letter-spacing:1px;text-shadow:0 1px 8px #000}.gestures i{font-style:normal;margin:0 9px;color:#c4ac7780}.mobile-hint{display:none}.chrome{transition:opacity .25s,visibility .25s}.pure .chrome{opacity:0;visibility:hidden;pointer-events:none}.pure .edge-shade{opacity:0}.pure .visibility{opacity:.18}.pure .visibility:hover,.pure .visibility:focus-visible{opacity:1}.loading{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#091217;z-index:5;pointer-events:none;text-align:center}.loading[hidden]{display:none}.loading-ornament{font-size:42px;color:#c4ac77;animation:pulse 2s ease-in-out infinite}.loading p{font-family:SimSun,serif;font-size:20px;letter-spacing:6px}.loading small{font:9px Georgia,serif;letter-spacing:4px;color:#9bafa9}.notice{position:absolute;bottom:105px;left:50%;transform:translateX(-50%);padding:12px 20px;border:1px solid #b39d6b55;background:#081217ec;border-radius:4px;font-size:12px;z-index:6;max-width:85vw}.notice[hidden]{display:none}@keyframes pulse{50%{opacity:.35}}@media(max-width:700px){.viewport{inset:8px}.frame{inset:7px}.edge-shade{inset:8px}.masthead{top:30px;left:29px}h1{font-size:29px;letter-spacing:7px;margin:12px 0}.eyebrow{font-size:8px;letter-spacing:2px;gap:8px}.small-rule{width:14px}.subtitle{font-size:9px;letter-spacing:2px;gap:9px}.edition{display:none}.visibility{top:27px;right:23px;width:36px;height:36px}.tools{right:21px;padding:2px}.tools .icon-button{width:35px;height:37px}.compass{left:23px;bottom:36px;transform:scale(.78);transform-origin:left bottom}.folio{left:103px;bottom:49px}.folio-title{font-size:10px;letter-spacing:1px;gap:7px}.version{display:none}.folio-meta{font-size:9px;letter-spacing:0;gap:6px;margin-top:9px}.gestures{left:29px;right:auto;bottom:22px;font-size:9px}.desktop-hint{display:none}.mobile-hint{display:inline}}@media(max-height:520px){.masthead{top:28px;left:32px}h1{font-size:27px;margin:8px 0}.subtitle{font-size:9px}.eyebrow{font-size:8px}.compass{bottom:22px;transform:scale(.7);transform-origin:left bottom}.folio{bottom:33px;left:125px}.gestures{bottom:30px}.tools .icon-button{height:32px}.tools{right:28px}.visibility{right:28px;top:25px}.edition{top:33px;right:90px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* V2: clean chart edges; no fog-like blur, ambient image or vignette. */
+.ambient{inset:0;background:#080f13;filter:none;opacity:1}.edge-shade{display:none}.compass{display:none}.folio{left:53px}@media(max-width:700px){.folio{left:29px}}@media(max-height:520px){.folio{left:32px}}
+
+
+
+.chart-overlay{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none;will-change:transform}
+.sea-lines{display:block;width:100%;height:100%;overflow:visible;pointer-events:none}
+.sea-lines path{fill:none;stroke:#afc1b7;stroke-width:calc(.415px * var(--inverse-scale,1));opacity:.42;stroke-linecap:round;stroke-linejoin:round}
+.sea-lines path.local{stroke:#b8c7bb;stroke-width:calc(.44px * var(--inverse-scale,1));opacity:.50}.sea-lines path.vessel{stroke:#9fb5b5;stroke-dasharray:7 6;opacity:.43}.sea-lines path.portal{stroke:#a9aab8;stroke-dasharray:3 10;opacity:.34}.sea-lines path.explore{stroke:#99b9b6;stroke-dasharray:10 8;opacity:.53}
+.sea-lines path.inferred{stroke:#c7b1a0;stroke-dasharray:3 9;opacity:.4}
+.sea-lines path.selected{stroke:#f3d99c;stroke-width:calc(.977px * var(--inverse-scale,1));stroke-dasharray:none;opacity:1}
+#map-pins{position:absolute;inset:0;pointer-events:none}
+.map-pin{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-100%) scale(var(--inverse-scale));transform-origin:bottom center;pointer-events:auto;border:0;background:transparent;color:#fff5dc;cursor:pointer;padding:0;width:120px;display:flex;flex-direction:column;align-items:center;gap:0;text-align:center;z-index:2;filter:drop-shadow(0 3px 5px #000)}
+.map-pin:hover,.map-pin:focus-visible,.map-pin.active{z-index:5;filter:drop-shadow(0 0 11px #f0bd55)}
+.map-pin img{display:block;width:50px;height:50px;object-fit:contain;filter:drop-shadow(0 0 1px #e9d3a6) drop-shadow(0 2px 4px #000e)}
+.map-pin span{max-width:116px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:2px 3px;background:transparent;border:0;color:#efdfbb;font:600 12px/1.35 'Noto Serif SC','Songti SC','Microsoft YaHei',sans-serif;letter-spacing:.3px;text-shadow:0 1px 2px #000,1px 0 2px #000,-1px 0 2px #000,0 0 7px #000,0 0 13px #000}
+.map-pin.secondary img{width:40px;height:40px}.map-pin.secondary span{font-size:10px}
+.map-pin.rumor{opacity:.85}.map-pin.rumor img{filter:grayscale(.4)}.map-pin.ship span{color:#c4d6d6}.map-pin.ship{width:104px}.map-pin.ship img{width:38px;height:38px}.map-pin.ship span{font-size:10px}
+.map-pin.minimal span{display:block}.map-pin.ship.minimal span{display:none}.map-pin.ship.minimal img{width:34px;height:34px}.map-pin.ship.minimal{width:44px}.map-pin.minimal img{width:43px;height:43px}.map-pin.minimal.secondary img{width:35px;height:35px}
+.map-pin.ship.featured img{width:44px;height:44px}.map-pin.ship.featured span{font-size:12px;color:#f3e1b3}
+.map-pin.region img{filter:drop-shadow(0 0 1px #a6d8df) drop-shadow(0 2px 4px #000e)}
+.map-pin[hidden],.card-actions[hidden]{display:none!important}
+.pure .chart-overlay{visibility:hidden;pointer-events:none}
+.chart-controls{position:absolute;top:182px;left:50px;z-index:6;display:flex;gap:6px}
+.chart-controls button,.card-actions button{border:1px solid #bca97980;color:#e1d0a9;background:#07151bf0;padding:9px 12px;cursor:pointer;font-size:11px;letter-spacing:1px;border-radius:2px}
+.chart-controls button[aria-pressed=true],.chart-controls button:hover,.card-actions button:hover{background:#8e7652;color:#fff}
+.chart-legend{position:absolute;top:226px;left:53px;z-index:6;padding:9px 13px;border:1px solid #c4ac7760;background:#07151be9;font-size:11px;color:#e3c992;line-height:1.65}.chart-legend[hidden]{display:none}.chart-legend small{display:block;color:#a9b8af;font-size:10px}.legend-explore{color:#83c9cb}.legend-inferred{color:#bca99f}
+.node-card,.trip-panel{position:absolute;z-index:7;border:1px solid #bca97999;background:linear-gradient(155deg,#12252aef,#09161bf2 68%);box-shadow:0 16px 70px #000b;color:#e1d9c9;backdrop-filter:blur(14px)}
+.node-card[hidden],.trip-panel[hidden]{display:none}
+.node-card{top:50%;right:98px;transform:translateY(-50%);width:min(440px,calc(100vw - 35px));max-height:min(80vh,780px);display:flex;flex-direction:column;border-radius:4px}
+.card-head{display:flex;align-items:center;gap:12px;padding:13px 17px;border-bottom:1px solid #bca97945}.card-head img{width:62px;height:62px;object-fit:contain}.card-head>div{flex:1;min-width:0}.card-head small{font-size:10px;color:#b3bbaf}.card-head h2{margin:4px 0 0;font:23px/1.35 'Songti SC',SimSun,serif;font-weight:normal;letter-spacing:2px}.card-head button,.trip-title button{border:0;background:none;color:#e3d6bd;font-size:24px;cursor:pointer}
+.card-scroll{overflow-y:auto;padding:17px 21px 24px;overscroll-behavior:contain;scrollbar-color:#a98d5c #102124}.card-scroll h3{font-size:13px;color:#e0c58a;font-weight:500;letter-spacing:2px;margin:20px 0 8px}.card-scroll h3:first-child{margin-top:0}.card-scroll p{font-size:12px;line-height:1.85;margin:0;white-space:pre-line}.card-scroll ul{list-style:none;padding:0;margin:0}.card-scroll li{padding:6px 0;border-bottom:1px solid #bca97923;font-size:12px;line-height:1.65}.card-scroll li b{font-weight:500;color:#dbc895}.card-actions{display:flex;gap:8px;padding:12px 17px;border-top:1px solid #bca97945}.card-actions button{flex:1}.card-actions button:disabled{opacity:.45;cursor:default}
+.trip-panel{left:52px;bottom:112px;width:min(355px,calc(100vw - 96px));padding:13px 17px;border-radius:3px;font-size:12px}.trip-title{font:18px 'Songti SC',serif;border-bottom:1px solid #bca97940;padding-bottom:8px;display:flex;justify-content:space-between}.trip-panel p{line-height:1.6}.trip-panel ol{padding-left:18px;max-height:220px;overflow:auto;line-height:1.65}.trip-panel ol li{margin:0 0 8px}.trip-panel ol li small{display:block;color:#aeb9b2;font-size:11px;line-height:1.6}.trip-panel label{display:flex;align-items:center;gap:8px;font-size:11px;color:#c5c1b5}.trip-panel input{accent-color:#c4ac77}
+.directory-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.directory-item{display:flex;align-items:center;gap:7px;border:1px solid #bca97940;background:#0e2225;color:#e3d8c6;text-align:left;padding:5px;cursor:pointer;min-width:0}.directory-item:hover{border-color:#e1c480;background:#234142}.directory-item img{width:30px;height:30px;object-fit:contain;flex:none}.directory-item span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px}
+@media(max-width:700px){.chart-controls{top:127px;left:26px;right:65px;flex-wrap:wrap}.chart-controls button{padding:7px 8px;font-size:10px}.chart-legend{left:27px;top:203px;max-width:calc(100vw - 90px)}.node-card{top:auto;bottom:12px;right:12px;left:12px;transform:none;width:auto;max-height:65dvh}.card-head{padding:8px 14px}.card-head img{width:46px;height:46px}.card-head h2{font-size:19px}.card-scroll{padding:10px 16px}.trip-panel{left:12px;bottom:12px;max-width:calc(100vw - 24px);width:340px}.atlas:has(.node-card:not([hidden])) .trip-panel{display:none}}
+@media(max-height:540px){.chart-controls{top:105px}.node-card{max-height:90vh;right:75px}.chart-legend{top:151px}}
+/* At phone-sized overview, avoid nameplates covering neighboring islands; the tapped card still shows the place name. */
+@media(max-width:700px){.map-pin.minimal:not(.active) span{display:none}.map-pin.minimal img{width:40px;height:40px}.map-pin.minimal{width:72px}}
+
+
+
+
+/* Editor is a temporary working mode; no bases or permanent visual decorations. */
+.editor-actions{display:inline-flex;gap:6px}.editor-actions[hidden]{display:none!important}
+.chart-controls.editor-on button#toggle-editor{border-color:#e2c17d;background:#695534;color:#fff2c9}
+.atlas.editor-mode .map-pin{cursor:grab}.atlas.editor-mode .map-pin.moving{cursor:grabbing;z-index:8;filter:drop-shadow(0 0 12px #e9c27b)}
+
+
+
+
+
+.directory-item.uncharted{color:#b9b0a1;border-style:dashed;background:#122123}.directory-item.uncharted i{font-style:normal;font-size:24px;line-height:30px;width:30px;text-align:center;color:#9f967b;flex:none}.directory-item.uncharted:hover{background:#263432}
+/* The fog belongs to undiscovered sites, not to the painted map border. */
+.discovery-fog{position:absolute;left:0;top:0;pointer-events:none;z-index:0;opacity:1}
+#map-pins{position:absolute;inset:0;pointer-events:none;z-index:2}
+.chart-overlay .sea-lines{position:absolute;inset:0;z-index:1}
+.map-pin.locked img,.directory-item.uncharted img{filter:drop-shadow(0 2px 5px #03090b)}
+
+.map-pin.locked:not(.active):hover img,.map-pin.locked:focus-visible img{filter:drop-shadow(0 0 7px #bdac86)}
+.atlas.editor-mode .discovery-fog{display:none}
+#card-icon.uncharted{filter:none}
+
+
+/* Handheld presentation: the map is the screen, the chrome floats over it.
+   The source plate stays square; mobile opens on a centered full-height crop
+   with drag/pinch navigation, while Fit returns to a full-map overview. */
+@media(max-width:700px) and (orientation:portrait){
+  .atlas{background:#091216}
+  .viewport{inset:0;border-radius:0}
+  .frame{inset:6px;pointer-events:none}
+  .masthead{top:max(18px,env(safe-area-inset-top));left:18px;right:55px;pointer-events:none;text-shadow:0 2px 10px #041013,0 2px 25px #041013}
+  .masthead .eyebrow,.masthead .subtitle{display:none}
+  .masthead h1{font-size:24px;letter-spacing:4px;margin:0;line-height:1.4}
+  .visibility{right:15px;top:max(15px,env(safe-area-inset-top));z-index:8}
+  .chart-controls{position:absolute;top:auto;bottom:max(13px,env(safe-area-inset-bottom));left:12px;right:12px;display:flex;flex-wrap:nowrap;gap:5px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:5px;z-index:6;border:1px solid #bca97955;background:#07151bed;box-shadow:0 5px 22px #000a;border-radius:5px}
+  .chart-controls::-webkit-scrollbar{display:none}
+  .chart-controls button{flex:none;padding:9px 10px;min-height:37px;font-size:11px;white-space:nowrap}
+  .chart-controls .editor-actions{flex:none}
+  .tools{right:12px;top:auto;bottom:calc(max(13px,env(safe-area-inset-bottom)) + 65px);transform:none;display:grid;grid-template-columns:repeat(4,36px);gap:2px;padding:4px;box-shadow:0 5px 22px #000a;background:#07151bed}
+  .tools .icon-button{width:36px;height:36px}
+  .tools .zoom-readout{font-size:9px;text-align:center;line-height:36px}
+  .tools .tool-rule{display:none}
+  .chart-legend{top:auto;bottom:calc(max(13px,env(safe-area-inset-bottom)) + 154px);left:12px;max-width:calc(100vw - 24px)}
+  .folio,.gestures{display:none}
+  .node-card{bottom:0;left:0;right:0;width:100%;max-height:min(73dvh,680px);border-radius:14px 14px 0 0;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -16px 55px #000c}
+  .trip-panel{left:10px;bottom:calc(max(13px,env(safe-area-inset-bottom)) + 62px);max-width:calc(100vw - 20px)}
+  .atlas:has(.node-card:not([hidden])) .tools,.atlas:has(.node-card:not([hidden])) .chart-controls{visibility:hidden;pointer-events:none}
+  .map-pin.minimal:not(.active) span{display:none}
+}
+
+/* Compact layer navigation, shared by all three map pages. */
+.layer-switch{display:flex;gap:6px;margin-top:12px;align-items:center;width:max-content;max-width:calc(100vw - 32px);pointer-events:auto}
+.layer-switch a{display:block;padding:7px 11px;border:1px solid #b9a57677;background:#08151bd9;color:#e3d4b3;text-decoration:none;font-size:11px;letter-spacing:.6px;white-space:nowrap;box-shadow:0 2px 8px #0008;border-radius:3px}
+.layer-switch a:hover,.layer-switch a:focus-visible{border-color:#edcb85;color:#fff0c7}
+.layer-switch a[aria-current="page"]{border-color:#d1b57d;background:#453d31e8;color:#ffebc4}
+@media(max-width:700px){
+  .masthead .layer-switch{margin-top:9px}
+  .layer-switch a{padding:8px 8px;font-size:10px}
+  .atlas .tools,.atlas .visibility,.atlas .gestures,.atlas .folio,.atlas .edition{display:none!important}
+  .atlas .chart-controls{top:117px;bottom:auto;left:16px;right:auto;width:auto;max-width:calc(100vw - 32px);padding:0;overflow:visible;background:transparent;border:0;box-shadow:none}
+  .chart-controls button:not(#toggle-routes),.chart-controls .editor-actions{display:none!important}
+  .chart-controls #toggle-routes{padding:8px 11px;min-height:34px;font-size:11px;background:#08151be8}
+  .chart-legend{top:154px;bottom:auto;left:16px;right:auto}
+  .map-pin:not(.active) span{display:none!important}
+  .atlas:has(.node-card:not([hidden])) .chart-controls{visibility:hidden;pointer-events:none}
+}
+
+/* Reader-facing controls: keep navigation and routes, not editing/viewer chrome. */
+.atlas .tools,.atlas .visibility,.atlas .gestures,.atlas .folio,.atlas .edition{display:none!important}
+.atlas .chart-controls button:not(#toggle-routes),.atlas .chart-controls .editor-actions{display:none!important}
+.atlas .chart-controls{left:53px;top:196px;right:auto;bottom:auto}
+.atlas .chart-legend{left:53px;top:240px}
+@media(max-width:700px){
+  .atlas .masthead{z-index:7}
+  .atlas .chart-controls{left:16px;top:117px;right:auto;bottom:auto}
+  .atlas .chart-legend{left:16px;top:157px}
+}
+
+/* MVU position and departure overlay */
+.player-position{position:absolute;z-index:18;left:clamp(12px,3vw,42px);bottom:clamp(18px,4vw,45px);max-width:min(78vw,460px);padding:10px 16px;border:1px solid rgba(193,162,104,.4);border-radius:12px;background:rgba(11,22,30,.85);color:#e9dbc1;font-size:13px;cursor:pointer}.map-pin.player-current,.world-pin.player-current,.expedition-pin.player-current{z-index:9}.map-pin.player-current::after,.world-pin.player-current::after,.expedition-pin.player-current::after{content:"";position:absolute;left:50%;top:-43px;width:38px;height:48px;transform:translateX(-50%);background:url("assets/current-location-arrow.svg") center/contain no-repeat;pointer-events:none}.trip-panel #trip-go{display:block;width:100%;margin-top:10px;padding:9px 15px;background:#9b8151;color:#081416;border:0;border-radius:7px;font-weight:700;cursor:pointer}.trip-panel #trip-go:disabled{opacity:.45;cursor:not-allowed}
+
+/* Let bottom sheets own the touch area; the position pill is a shortcut only while browsing. */
+.atlas:has(.node-card:not([hidden]),.trip-panel:not([hidden]),.world-card:not([hidden]),.expedition-card:not([hidden])) .player-position{visibility:hidden;pointer-events:none}
+
+/* Marine-chart risk scale: etched type and six fine graduation marks, never a circular seal. */
+.danger-title-line{display:flex;align-items:baseline;gap:12px;min-width:0;flex-wrap:wrap}
+.danger-title-line h2{min-width:0;overflow-wrap:anywhere}
+.danger-badge{--risk:#aea99b;display:inline-grid;grid-template-columns:auto auto;grid-template-rows:15px 9px;align-items:center;column-gap:11px;flex:none;white-space:nowrap;padding:3px 9px 4px 11px;border-left:2px solid color-mix(in srgb,var(--risk) 70%,transparent);border-bottom:1px solid color-mix(in srgb,var(--risk) 22%,transparent);background:linear-gradient(100deg,color-mix(in srgb,var(--risk) 10%,#101b1d) 0%,#101b1d66 65%,transparent 100%);color:var(--risk);font:normal 11px/1.25 'Microsoft YaHei',sans-serif;text-shadow:0 1px 1px #000b}
+.danger-badge[hidden]{display:none}
+.danger-badge small{grid-column:1;grid-row:1;font:normal 10px/1.25 'Microsoft YaHei',sans-serif;letter-spacing:.06em;opacity:.9}
+.danger-badge strong{grid-column:2;grid-row:1/3;font:normal 21px/1 Georgia,'Times New Roman',serif;letter-spacing:.025em}
+.danger-badge[data-danger=unrated] strong{grid-column:2;grid-row:1/3;font:normal 11px/1.25 'Microsoft YaHei',sans-serif;letter-spacing:0;opacity:.82}
+.danger-badge i{grid-column:1;grid-row:2;display:block;width:41px;height:6px;flex:none;background:linear-gradient(to right,var(--risk) 0 calc(var(--rank)*16.6667%),#78827c55 calc(var(--rank)*16.6667%) 100%);mask:repeating-linear-gradient(to right,#000 0 4px,transparent 4px 7px);-webkit-mask:repeating-linear-gradient(to right,#000 0 4px,transparent 4px 7px);opacity:.86}
+.danger-badge[data-danger=low]{--risk:#91bfa5}
+.danger-badge[data-danger=medium]{--risk:#d6bc84}
+.danger-badge[data-danger=high]{--risk:#d98f7d}
+.danger-badge[data-danger=extreme]{--risk:#bb7276}
+.danger-badge[data-danger=unrated]{--risk:#b4b4a8}
+#card-title[data-danger=low],#world-card-title[data-danger=low],#expedition-card-title[data-danger=low]{color:#aacbb6}
+#card-title[data-danger=medium],#world-card-title[data-danger=medium],#expedition-card-title[data-danger=medium]{color:#e0c891}
+#card-title[data-danger=high],#world-card-title[data-danger=high],#expedition-card-title[data-danger=high]{color:#dfa293}
+#card-title[data-danger=extreme],#world-card-title[data-danger=extreme],#expedition-card-title[data-danger=extreme]{color:#c68885;text-shadow:0 1px 2px #03090b,0 0 17px #651b2333}
+/* Hand-drawn skull silhouette: consistent across fonts and operating systems. */
+.danger-skull{display:inline-block;width:19px;height:19px;margin-left:9px;vertical-align:-2px;background:currentColor;mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJibGFjayIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTIgMi4yNWMtNS4xNiAwLTguNiAzLjI3LTguNiA4LjA0IDAgMy4wOCAxLjI3IDUuMzggMy4zMSA2LjU4djIuNjJjMCAuOTkuNzIgMS43NyAxLjcgMS43N2g3LjE4Yy45OCAwIDEuNy0uNzggMS43LTEuNzd2LTIuNjJjMi4wNC0xLjIgMy4zMS0zLjUgMy4zMS02LjU4IDAtNC43Ny0zLjQ0LTguMDQtOC42LTguMDRaTTguMSAxMC43YTEuNzYgMS43NiAwIDEgMCAzLjUyIDAgMS43NiAxLjc2IDAgMCAwLTMuNTIgMFptNC4yOCAwYTEuNzYgMS43NiAwIDEgMCAzLjUyIDAgMS43NiAxLjc2IDAgMCAwLTMuNTIgMFptLS4zOCAyLjEzLTEuMjUgMi4xMWgyLjVMMTIgMTIuODNaIi8+PHBhdGggZmlsbD0iYmxhY2siIGQ9Ik04LjYgMThoMXYzLjFoLTF6bTIuNDUgMGgxdjMuMWgtMXptMi40NSAwaDF2My4xaC0xeiIvPjwvc3ZnPg==") center/contain no-repeat;-webkit-mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJibGFjayIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTIgMi4yNWMtNS4xNiAwLTguNiAzLjI3LTguNiA4LjA0IDAgMy4wOCAxLjI3IDUuMzggMy4zMSA2LjU4djIuNjJjMCAuOTkuNzIgMS43NyAxLjcgMS43N2g3LjE4Yy45OCAwIDEuNy0uNzggMS43LTEuNzd2LTIuNjJjMi4wNC0xLjIgMy4zMS0zLjUgMy4zMS02LjU4IDAtNC43Ny0zLjQ0LTguMDQtOC42LTguMDRaTTguMSAxMC43YTEuNzYgMS43NiAwIDEgMCAzLjUyIDAgMS43NiAxLjc2IDAgMCAwLTMuNTIgMFptNC4yOCAwYTEuNzYgMS43NiAwIDEgMCAzLjUyIDAgMS43NiAxLjc2IDAgMCAwLTMuNTIgMFptLS4zOCAyLjEzLTEuMjUgMi4xMWgyLjVMMTIgMTIuODNaIi8+PHBhdGggZmlsbD0iYmxhY2siIGQ9Ik04LjYgMThoMXYzLjFoLTF6bTIuNDUgMGgxdjMuMWgtMXptMi40NSAwaDF2My4xaC0xeiIvPjwvc3ZnPg==") center/contain no-repeat}
+.map-pin[data-danger=low] span,.world-pin[data-danger=low] .pin-label,.expedition-pin[data-danger=low] .expedition-pin-label{color:#a5c8b0}
+.map-pin[data-danger=medium] span,.world-pin[data-danger=medium] .pin-label,.expedition-pin[data-danger=medium] .expedition-pin-label{color:#dfc48c}
+.map-pin[data-danger=high] span,.world-pin[data-danger=high] .pin-label,.expedition-pin[data-danger=high] .expedition-pin-label{color:#e0a095}
+.map-pin[data-danger=extreme] span,.world-pin[data-danger=extreme] .pin-label,.expedition-pin[data-danger=extreme] .expedition-pin-label{color:#c88182;text-shadow:0 1px 2px #030203,0 0 8px #5b1a22}
+.map-pin[data-danger=extreme] span::after,.world-pin[data-danger=extreme] .pin-label::after,.expedition-pin[data-danger=extreme] .expedition-pin-label::after{content:'';display:inline-block;width:12px;height:12px;margin-left:5px;vertical-align:-1px;background:currentColor;mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJibGFjayIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTIgMi4yNWMtNS4xNiAwLTguNiAzLjI3LTguNiA4LjA0IDAgMy4wOCAxLjI3IDUuMzggMy4zMSA2LjU4djIuNjJjMCAuOTkuNzIgMS43NyAxLjcgMS43N2g3LjE4Yy45OCAwIDEuNy0uNzggMS43LTEuNzd2LTIuNjJjMi4wNC0xLjIgMy4zMS0zLjUgMy4zMS02LjU4IDAtNC43Ny0zLjQ0LTguMDQtOC42LTguMDRaTTguMSAxMC43YTEuNzYgMS43NiAwIDEgMCAzLjUyIDAgMS43NiAxLjc2IDAgMCAwLTMuNTIgMFptNC4yOCAwYTEuNzYgMS43NiAwIDEgMCAzLjUyIDAgMS43NiAxLjc2IDAgMCAwLTMuNTIgMFptLS4zOCAyLjEzLTEuMjUgMi4xMWgyLjVMMTIgMTIuODNaIi8+PHBhdGggZmlsbD0iYmxhY2siIGQ9Ik04LjYgMThoMXYzLjFoLTF6bTIuNDUgMGgxdjMuMWgtMXptMi40NSAwaDF2My4xaC0xeiIvPjwvc3ZnPg==") center/contain no-repeat;-webkit-mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJibGFjayIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTIgMi4yNWMtNS4xNiAwLTguNiAzLjI3LTguNiA4LjA0IDAgMy4wOCAxLjI3IDUuMzggMy4zMSA2LjU4djIuNjJjMCAuOTkuNzIgMS43NyAxLjcgMS43N2g3LjE4Yy45OCAwIDEuNy0uNzggMS43LTEuNzd2LTIuNjJjMi4wNC0xLjIgMy4zMS0zLjUgMy4zMS02LjU4IDAtNC43Ny0zLjQ0LTguMDQtOC42LTguMDRaTTguMSAxMC43YTEuNzYgMS43NiAwIDEgMCAzLjUyIDAgMS43NiAxLjc2IDAgMCAwLTMuNTIgMFptNC4yOCAwYTEuNzYgMS43NiAwIDEgMCAzLjUyIDAgMS43NiAxLjc2IDAgMCAwLTMuNTIgMFptLS4zOCAyLjEzLTEuMjUgMi4xMWgyLjVMMTIgMTIuODNaIi8+PHBhdGggZmlsbD0iYmxhY2siIGQ9Ik04LjYgMThoMXYzLjFoLTF6bTIuNDUgMGgxdjMuMWgtMXptMi40NSAwaDF2My4xaC0xeiIvPjwvc3ZnPg==") center/contain no-repeat}
+@media(max-width:700px){.danger-title-line{gap:8px}.danger-badge{column-gap:8px;padding-left:8px}.danger-badge small{font-size:9px}.danger-badge strong{font-size:18px}.danger-badge i{width:30px;height:6px;mask:repeating-linear-gradient(to right,#000 0 3px,transparent 3px 5px);-webkit-mask:repeating-linear-gradient(to right,#000 0 3px,transparent 3px 5px)}}
+
+/* Uncharted names retain their charted risk color beneath the discovery fog. */
+#world-directory-list .entry.uncharted[data-danger]{opacity:1}
+.directory-item.uncharted[data-danger=low] span,#world-directory-list .entry.uncharted[data-danger=low] span,.expedition-entry.locked[data-danger=low] span{color:#a5c8b0}
+.directory-item.uncharted[data-danger=medium] span,#world-directory-list .entry.uncharted[data-danger=medium] span,.expedition-entry.locked[data-danger=medium] span{color:#dfc48c}
+.directory-item.uncharted[data-danger=high] span,#world-directory-list .entry.uncharted[data-danger=high] span,.expedition-entry.locked[data-danger=high] span{color:#e0a095}
+.directory-item.uncharted[data-danger=extreme] span,#world-directory-list .entry.uncharted[data-danger=extreme] span,.expedition-entry.locked[data-danger=extreme] span{color:#c88182}
+
+/* Embedded status-bar map: compact chrome and readable location labels. */
+.atlas.embed-mode .masthead,.atlas.embed-mode .edition,.atlas.embed-mode .visibility,.atlas.embed-mode .tools,
+.atlas.embed-mode .folio,.atlas.embed-mode .gestures,.atlas.embed-mode .compass{display:none!important}
+.atlas.embed-mode .viewport{inset:8px;border-radius:8px}
+.atlas.embed-mode .frame{inset:7px;border-radius:8px}
+.atlas.embed-mode .chart-controls{left:14px;top:14px;right:auto;bottom:auto;z-index:6}
+.atlas.embed-mode .chart-legend{left:14px;top:56px;right:auto;bottom:auto}
+.atlas.embed-mode .player-position{display:none!important}
+.atlas.embed-mode .masthead{display:block!important;top:10px;left:10px;right:10px;z-index:7;pointer-events:none;text-shadow:none}
+.atlas.embed-mode .masthead:before{display:none}
+.atlas.embed-mode .masthead> :not(.layer-switch){display:none!important}
+.atlas.embed-mode .masthead .layer-switch{display:flex!important;justify-content:flex-end;width:auto;max-width:none;margin:0 0 0 auto;pointer-events:auto}
+.atlas.embed-mode .masthead .layer-switch a{padding:7px 11px;font-size:11px;background:#07151be8;box-shadow:0 2px 8px #0009}
+.atlas.embed-mode .map-pin:not(.active) span,.atlas.embed-mode .map-pin.ship.minimal span{display:block!important}
+.atlas.embed-mode .map-pin span{max-width:150px;font-size:clamp(10px,1.45vw,13px);padding:2px 4px;background:#071419c9;border:1px solid #c4ac7740;border-radius:3px;line-height:1.25}
+.atlas.embed-mode .map-pin.secondary span{font-size:clamp(9px,1.25vw,11px)}
+.atlas.embed-mode .node-card{top:50%;right:12px;left:auto;transform:translateY(-50%);width:min(680px,calc(100% - 24px));max-height:88%;border-radius:8px}
+.atlas.embed-mode .card-head{padding:10px 14px;gap:10px}.atlas.embed-mode .card-head img{width:50px;height:50px}
+.atlas.embed-mode .card-head h2{font-size:clamp(18px,2.6vw,25px)}
+.atlas.embed-mode .card-scroll{padding:12px 16px 18px}.atlas.embed-mode .card-scroll p{font-size:clamp(11px,1.45vw,13px);line-height:1.7}
+.atlas.embed-mode .card-actions{padding:9px 12px}
+@media(max-width:700px){
+  .atlas.embed-mode .viewport{inset:4px}.atlas.embed-mode .frame{inset:3px}
+  .atlas.embed-mode .chart-controls{left:10px;top:54px}
+  .atlas.embed-mode .chart-legend{left:10px;top:94px}
+  .atlas.embed-mode .masthead .layer-switch{justify-content:flex-start;margin:0;gap:4px}
+  .atlas.embed-mode .masthead .layer-switch a{padding:7px 7px;font-size:10px}
+  .atlas.embed-mode .node-card{top:auto;bottom:6px;left:6px;right:6px;transform:none;width:auto;max-height:88%;border-radius:12px}
+}
+.atlas.embed-mode .world-pin .pin-label,.atlas.embed-mode .expedition-pin .expedition-pin-label{display:block!important}
+
+.surface .ambient{background:#080d0f}
+.surface-back{position:absolute;left:53px;bottom:49px;z-index:3;padding:9px 13px;border:1px solid #b39d6b85;border-radius:3px;background:#081217d9;color:#e6d1a1;text-decoration:none;font-size:12px;letter-spacing:2px;text-shadow:0 1px 6px #000}
+.surface-back:hover,.surface-back:focus-visible{background:#29332f;color:#fff0c8}
+.surface.pure .chrome{opacity:0;pointer-events:none}
+@media(max-width:700px){.surface-back{left:29px;bottom:55px;font-size:10px;padding:8px 10px}}
+
+.expedition-overlay{position:absolute;left:0;top:0;width:4096px;height:4096px;transform-origin:0 0;pointer-events:none;will-change:transform}
+.expedition-routes{position:absolute;inset:0;overflow:visible;pointer-events:none;transition:opacity .2s}
+.expedition-routes.off{opacity:0}
+.expedition-line{fill:none;stroke:#d8caab;stroke-width:5;stroke-opacity:.53;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;filter:drop-shadow(0 1px 1px #000)}
+.expedition-line.rail{stroke:#d4b99a;stroke-width:6;stroke-opacity:.75}
+.expedition-line.flight{stroke:#98b6ae;stroke-dasharray:8 9;stroke-opacity:.7}
+.expedition-line.dimmed{stroke-opacity:.16}
+.expedition-line.selected{stroke:#fff0c3;stroke-width:9;stroke-opacity:.95;stroke-dasharray:none}
+.expedition-pin{position:absolute;transform:translate(-50%,-100%) scale(var(--invscale,1));transform-origin:center bottom;z-index:2;pointer-events:auto;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;padding:0;border:0;background:none;color:#f4e6c9;filter:drop-shadow(0 2px 4px #000)}
+.expedition-pin img{width:40px;height:40px;object-fit:contain;filter:drop-shadow(0 0 2px #ffe6bb) drop-shadow(0 3px 4px #000)}
+.expedition-pin-label{white-space:nowrap;font:600 11px/1.35 'Songti SC','Microsoft YaHei',sans-serif;padding:3px 6px;border-radius:3px;border:1px solid #c9b38988;background:#071117df;box-shadow:0 2px 8px #000a}
+.expedition-pin.flight .expedition-pin-label{border-color:#a1b8ae9c}
+.expedition-pin.unlocated .expedition-pin-label{border-style:dashed;border-color:#b0a8a379}
+.expedition-pin.realm .expedition-pin-label{border-color:#a79bc3a0;background:#171724e8}
+.expedition-pin:hover,.expedition-pin:focus-visible,.expedition-pin.active,.expedition-pin.route-selected{z-index:7;filter:drop-shadow(0 0 10px #edcc82)}
+.expedition-pin.route-selected .expedition-pin-label{border-color:#fff2bf;background:#4b3924}
+.expedition-actions{position:absolute;z-index:4;bottom:49px;left:205px;display:flex;gap:7px}
+.expedition-actions button,.expedition-routing button{padding:9px 11px;border:1px solid #b39d6b9e;border-radius:3px;color:#f2dfbb;background:#081217ed;cursor:pointer;font-size:11px;letter-spacing:1px}
+.expedition-actions button:hover,.expedition-actions button.on{background:#344146}
+.expedition-routing{position:absolute;z-index:5;left:53px;bottom:103px;display:flex;align-items:center;gap:12px;max-width:min(830px,calc(100% - 106px));padding:8px 10px 8px 15px;border:1px solid #ad986e;background:#091419f2;box-shadow:0 10px 26px #0009;color:#eedfc5;font-size:12px}
+.expedition-routing span{overflow:auto;max-height:90px;line-height:1.5}
+.expedition-routing[hidden]{display:none}
+.expedition-card,.expedition-directory{position:absolute;z-index:6;top:50%;right:53px;transform:translateY(-50%);width:min(460px,calc(100vw - 30px));max-height:min(78dvh,790px);overflow-y:auto;overscroll-behavior:contain;padding:20px 22px;background:linear-gradient(145deg,#15272aef,#091115f7);border:1px solid #c7a975a0;box-shadow:0 18px 48px #000c, inset 0 0 35px #b69d4413}
+.expedition-card[hidden],.expedition-directory[hidden]{display:none}
+.expedition-card header{display:flex;gap:13px;align-items:center;padding:4px 32px 16px 0;border-bottom:1px solid #ab987566}
+.expedition-card header img{width:58px;height:58px;object-fit:contain}
+.expedition-card header small{color:#c9b58a;font-size:11px;letter-spacing:2px}
+.expedition-card h2,.expedition-directory h2{margin:3px 0;font:normal 23px/1.4 'Songti SC',SimSun,serif;color:#f6e7cc}
+.expedition-card h3,.expedition-directory h3{font-size:12px;font-weight:500;letter-spacing:2px;color:#dfbe88;margin:19px 0 6px}
+.expedition-card p{margin:0;white-space:pre-line;font-size:12px;line-height:1.85;color:#e4dfd1}
+.expedition-close{position:absolute;top:10px;right:14px;border:0;background:transparent;color:#f1d8a6;font-size:26px;cursor:pointer}
+.expedition-directory header{position:relative;border-bottom:1px solid #b39d6b66}
+.expedition-directory{left:53px;right:auto}
+.expedition-entry{display:flex;align-items:center;gap:11px;padding:6px 9px;margin:4px 0;width:100%;text-align:left;border:1px solid #a48d634c;background:#172427;color:#f0e5d2;cursor:pointer;font-size:12px}
+.expedition-entry:hover{background:#344146}.expedition-entry img{width:34px;height:34px;object-fit:contain}
+.surface.pure .expedition-overlay,.surface.pure .expedition-card,.surface.pure .expedition-directory,.surface.pure .expedition-routing{opacity:0;pointer-events:none}
+@media(max-width:700px){.expedition-actions{left:12px;bottom:52px;gap:4px}.surface .surface-back{bottom:98px;left:12px}.expedition-actions button{font-size:10px;padding:7px 6px}.expedition-card,.expedition-directory{top:auto;bottom:12px;left:12px;right:12px;transform:none;width:auto;max-height:62dvh;padding:17px}.expedition-routing{left:12px;bottom:137px;max-width:calc(100% - 24px)}.expedition-pin img{width:30px;height:30px}.expedition-pin-label{font-size:9px;max-width:97px;overflow:hidden;text-overflow:ellipsis}.surface .gestures{display:none}}
+@media(max-width:700px){
+  .expedition-pin .expedition-pin-label{display:none}
+  .expedition-pin:focus-visible .expedition-pin-label,.expedition-pin.active .expedition-pin-label,.expedition-pin.route-selected .expedition-pin-label{display:block}
+  .surface .tools{top:164px;right:20px;transform:none;flex-direction:row;padding:2px 5px}
+  .surface .tools .icon-button{width:35px;height:35px}
+  .surface .tools .zoom-readout{width:35px;text-align:center}
+  .surface .tools .tool-rule{width:1px;height:21px;margin:0 3px}
+}
+
+.expedition-overlay .discovery-fog{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:1}
+.expedition-pin.locked img,.expedition-entry.locked img{filter:drop-shadow(0 2px 4px #03090b)}
+
+.expedition-line.locked{display:none}
+
+
+
+@media(max-width:700px){
+  .surface .tools,.surface .visibility,.surface .surface-back,.surface .gestures{display:none!important}
+  .surface .expedition-actions{top:117px;bottom:auto;left:16px;right:auto}
+  .surface .expedition-actions button:not(#expedition-lines){display:none!important}
+  .surface .expedition-actions #expedition-lines{font-size:11px;padding:8px 11px;background:#08151be8}
+  .expedition-card,.expedition-directory{bottom:0;left:0;right:0;width:100%;max-height:73dvh;border-radius:14px 14px 0 0;padding-bottom:max(18px,env(safe-area-inset-bottom))}
+  .surface:has(.expedition-card:not([hidden])) .expedition-actions{visibility:hidden;pointer-events:none}
+}
+
+/* Same one-button layout as the sea chart. */
+.surface .surface-back,.surface .expedition-actions button:not(#expedition-lines){display:none!important}
+.surface .expedition-actions{top:196px;left:53px;right:auto;bottom:auto}
+@media(max-width:700px){.surface .expedition-actions{top:117px;left:16px;right:auto;bottom:auto}}
+
+.expedition-trip{border-top:1px solid rgba(212,193,144,.3);margin-top:12px;padding-top:10px}.expedition-trip p{white-space:pre-line;line-height:1.7}.expedition-trip button{background:#ae905b;color:#092027;border:0;border-radius:8px;padding:9px 24px;font-weight:bold}.expedition-trip button:disabled{opacity:.45}
+</style>
+</head>
+<body>
+<main class="atlas surface" id="atlas" aria-label="Bản đồ Mặt Đất">
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="viewport" id="viewport" tabindex="0" role="region" aria-label="Khung bản đồ Mặt Đất, có thể kéo thả, phóng to thu nhỏ bằng con lăn hoặc hai ngón tay, phím Home để đặt lại">
+    <img class="map-image" id="map-image" src="assets/surface-v1-4k.webp" alt="Mặt Đất Quỷ Bí Địa Hải: Bức Tường Đen, Thần Hài, Đường Sắt Viễn Chinh và Hố Khổng Lồ" draggable="false">
+    <div class="expedition-overlay" id="expedition-overlay" aria-label="Địa điểm viễn chinh và nút dị không gian"><svg class="expedition-routes" id="expedition-routes" width="4096" height="4096" viewBox="0 0 4096 4096" aria-hidden="true"></svg></div>
+  </div>
+  <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <header class="masthead chrome">
+    <span class="eyebrow"><span class="small-rule"></span> THE SURFACE</span>
+    <h1>Quỷ Bí Địa Hải</h1>
+    <div class="subtitle"><span>Mặt Đất</span><span class="divider"></span><span>Khu Viễn Chinh Hố Khổng Lồ</span></div>
+    <nav class="layer-switch" aria-label="Tầng bản đồ"><a href="index.html">Biển Địa Hải</a><a href="surface-expedition.html" aria-current="page">Viễn Chinh Hố Khổng Lồ</a><a href="surface.html">Địa Cầu Bề Mặt</a></nav>
+  </header>
+  <button type="button" class="visibility icon-button" id="toggle-ui" title="Ẩn giao diện (H)" aria-label="Ẩn giao diện" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 8V4h4M17 4h4v4M21 16v4h-4M7 20H3v-4M8 12h8"/></svg></button>
+  <nav class="tools chrome" aria-label="Công cụ góc nhìn bản đồ">
+    <button class="icon-button" id="zoom-in" type="button" title="Phóng to (+)" aria-label="Phóng to bản đồ"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+    <span class="zoom-readout" id="zoom-readout" aria-label="Tỷ lệ thu phóng hiện tại">100%</span>
+    <button class="icon-button" id="zoom-out" type="button" title="Thu nhỏ (−)" aria-label="Thu nhỏ bản đồ"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+    <span class="tool-rule"></span>
+    <button class="icon-button" id="fit" type="button" title="Toàn bản đồ (Home)" aria-label="Vừa khung nhìn, hiện toàn bộ bản đồ"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 3H3v6M15 3h6v6M21 15v6h-6M9 21H3v-6M3 3l6 6m12-6-6 6m6 12-6-6M3 21l6-6"/></svg></button>
+    <button class="icon-button" id="fullscreen" type="button" title="Toàn màn hình (F)" aria-label="Vào toàn màn hình"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg></button>
+    <a class="icon-button" href="assets/surface-v1-4k.webp" download="Quy-Bi-Dia-Hai-Vien-Chinh-4K.webp" title="Tải bản đồ Mặt Đất" aria-label="Tải bản đồ Mặt Đất"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
+  </nav>
+  <div class="expedition-actions chrome"><button type="button" id="expedition-lines" aria-pressed="false">Hiện tuyến đường</button><button type="button" id="expedition-route">Tìm lộ trình</button><button type="button" id="expedition-list">Mục lục địa điểm</button></div>
+  <div class="expedition-routing chrome" id="expedition-routing" hidden><span id="expedition-routing-text">Chọn điểm đến từ vị trí hiện tại</span><button type="button" id="expedition-route-clear">Kết thúc</button></div>
+  <section class="expedition-card chrome" id="expedition-card" hidden aria-label="Chi tiết địa điểm"><button type="button" class="expedition-close" id="expedition-card-close" aria-label="Đóng chi tiết địa điểm">×</button><header><img id="expedition-card-icon" alt=""><div><small id="expedition-card-category"></small><div class="danger-title-line"><h2 id="expedition-card-title"></h2><span class="danger-badge" id="expedition-card-danger" hidden></span></div></div></header><div id="expedition-card-body"></div><div class="expedition-trip" id="expedition-trip" hidden><p id="expedition-trip-summary"></p><button type="button" id="expedition-trip-go" disabled>Xuất phát</button></div></section>
+  <section class="expedition-directory chrome" id="expedition-directory" hidden aria-label="Mục lục địa điểm"><header><h2>Mục lục địa điểm</h2><button type="button" class="expedition-close" id="expedition-directory-close" aria-label="Đóng mục lục địa điểm">×</button></header><div id="expedition-directory-body"></div></section>
+  <a class="surface-back chrome" href="surface.html" aria-label="Quay về bản đồ Địa Cầu Bề Mặt">‹ Địa Cầu Bề Mặt</a>
+  <div class="player-position chrome" id="player-position" aria-live="polite">Vị trí hiện tại: Chưa tải vị trí</div>
+  <div class="loading" id="loading" role="status"><span class="loading-ornament">✧</span><p>Đang mở bản đồ Mặt Đất</p><small>THE SURFACE</small></div>
+  <div class="notice" id="notice" role="status" hidden></div>
+</main>
+<script>
+window.EARTHSEA_DISCOVERY = {"01-03":{"source":"Đảo San Hô","clue":"Hiệp Hội Thám Hiểm Đảo San Hô có sẵn hải đồ phương Bắc; gia nhập hội sẽ nhận được bản đồ, hải tuyến tới Đảo Chuột cũng nằm trên đó.","item":"Hải đồ phương Bắc Hiệp Hội Thám Hiểm","itemCn":"\u63a2\u7d22\u8005\u534f\u4f1a\u5317\u65b9\u6d77\u56fe"},"01-04":{"source":"Đảo Chuột","clue":"Cơ sở bỏ hoang của Đảo Chuột giấu sau vách đá; đứng ngoài bãi không thấy cửa sắt, phải lên đảo men theo vách đá mà tìm.","item":"Hồ sơ lối vào phòng thí nghiệm Đảo Chuột","itemCn":"\u8001\u9f20\u5c9b\u5b9e\u9a8c\u5ba4\u5165\u53e3\u8bb0\u5f55"},"01-08":{"source":"Đảo San Hô","clue":"Hiệp Hội Thám Hiểm Đảo San Hô có sẵn hải đồ phương Bắc; gia nhập hội có thể tra cứu phương vị Đảo Ám Tinh.","item":"Hải đồ phương Bắc Hiệp Hội Thám Hiểm","itemCn":"\u63a2\u7d22\u8005\u534f\u4f1a\u5317\u65b9\u6d77\u56fe"},"01-10":{"source":"Đảo Thủ Phương Nam","clue":"Dưới lòng đất Đảo Thủ Phương Nam có phòng máy cũ, lối vào không nằm trên bờ; hồ sơ điều tra trên đảo có lẽ sẽ chỉ rõ vị trí.","item":"Hồ sơ lối vào phòng máy Đảo Thủ Phương Nam","itemCn":"\u5357\u65b9\u9996\u5c9b\u673a\u623f\u5165\u53e3\u8bb0\u5f55"},"01-11":{"source":"Sodom","clue":"Trên Tàu Của Vua ở Sodom lưu giữ một bản hải đồ phương Nam; mượn bản gốc hoặc mang bản sao tin cậy đi mới có thể tìm Đảo Mê Cung.","item":"Hải đồ phương Nam Tàu Của Vua","itemCn":"\u738b\u8239\u5357\u65b9\u6d77\u56fe"},"01-12":{"source":"Sodom","clue":"Trên hải đồ phương Nam của Tàu Của Vua có ghi hướng đi tới đảo của Mihe; Sodom là nơi dò hỏi bản đồ này.","item":"Hải đồ phương Nam Tàu Của Vua","itemCn":"\u738b\u8239\u5357\u65b9\u6d77\u56fe"},"02-02":{"source":"Thành Phố Giả Dối","clue":"Hiệp Hội Thám Hiểm Đảo San Hô không mặn mà bàn chuyện Vùng Đất Ánh Sáng. Trong Thành Phố Giả Dối của Mihe, Salin giữ một tấm bản đồ da; bản hải đồ chép lại trong thành cũng vẽ Vùng Đất Ánh Sáng và đảo tiếp tế.","item":"Hải đồ hải trình Đảo Hy Vọng","itemCn":"\u5e0c\u671b\u5c9b\u822a\u8def\u6d77\u56fe"},"02-03":{"source":"Đảo Tim Vỡ","clue":"Tiên Tri ở Đảo Tim Vỡ từng đưa người tới hòn đảo đó nhưng nhất quyết không nói hướng đi. Phải tới Đảo Tim Vỡ cầu cứu để đích thân Tiên Tri dẫn đường.","item":"Hồ sơ tọa độ Đảo Mộng Cảnh 041","itemCn":"041\u68a6\u5883\u5c9b\u5750\u6807\u8bb0\u5f55"},"02-04":{"source":"Biển Sương Mù","clue":"Hạm đội tộc Hake và tàu hài cốt ở Biển Sương Mù thường qua lại Đảo Tim Vỡ; hãy tìm họ dò hỏi hải trình.","item":"Tình báo hải trình tộc Hake","itemCn":"\u4ea5\u514b\u65cf\u822a\u8def\u60c5\u62a5"},"02-06":{"source":"Đảo Thiên Thủy","clue":"Tin hàng hải quanh Đảo Thiên Thủy từng nhắc tới một hòn đảo tròn vô danh; hồ sơ kính ảnh DE1344 có thể dùng để đối chiếu phương vị của nó.","item":"Hồ sơ tọa độ DE1344","itemCn":"DE1344\u5750\u6807\u8bb0\u5f55"},"02-10":{"source":"Đảo Tim Vỡ","clue":"Gần Đảo Tim Vỡ có người từng trông thấy Tàu Mai Rùa; trước hết hãy hỏi tàu thuyền gần bờ về thời gian cập bến và phương vị gần nhất.","item":"Hồ sơ mục kích Tàu Mai Rùa","itemCn":"\u9f9f\u58f3\u8239\u76ee\u51fb\u8bb0\u5f55"},"02-11":{"source":"Bắc Hải Vực","clue":"Tàu đi lên phương Bắc từng gặp con tàu vận tải ma hỏi đường. Đợi khi đảo phương Bắc có người định cư, hãy hỏi thuyền viên địa phương về số hiệu xác tàu đắm và lần mục kích cuối cùng.","item":"Hồ sơ định vị Tàu Ma Đắm D134","itemCn":"D134\u5e7d\u7075\u6c89\u8239\u5b9a\u4f4d\u8bb0\u5f55","event":"Đảo Hy Vọng thành lập","eventCn":"\u5e0c\u671b\u5c9b\u5efa\u7acb","clueBeforeEvent":"Trên tàu đi phương Bắc có người kể về con tàu vận tải ma hỏi đường. Muốn đối chiếu số hiệu tàu, trước hết hãy tìm thuyền viên chứng kiến gần đây nhất."},"03-04":{"source":"Vùng Biển Vùng Đất Ánh Sáng","clue":"Thủy thủ tàu bắc tiến của Giáo Hội ở vùng biển Vùng Đất Ánh Sáng có giữ một hành trình tìm Cánh Cổng; hòn đảo hình hồ lô nằm trên hành trình đó, còn tọa độ Cổng Đông phải tìm riêng.","item":"Hải đồ bắc tiến Đảo Hy Vọng","itemCn":"\u5e0c\u671b\u5c9b\u5317\u822a\u6d77\u56fe"},"03-05":{"source":"Đảo Mộng Cảnh 041","clue":"Báo cáo 003 trong tay Aaron liên quan tới tọa độ Đảo Chính Quỹ Hội; tới Đảo Mộng Cảnh 041 rồi có thể dò hỏi.","item":"Hồ sơ tọa độ Đảo Chính Quỹ Hội","itemCn":"\u57fa\u91d1\u4f1a\u4e3b\u5c9b\u5750\u6807\u8bb0\u5f55"},"03-06":{"source":"Di Chỉ Đảo Chính Quỹ Hội","clue":"Trong di chỉ Đảo Chính Quỹ Hội có lẽ vẫn còn lưu lối vào và sơ đồ mặt bằng của Vườn Sinh Thái Số 4.","item":"Hồ sơ lối vào Vườn Sinh Thái Quả Cầu Tím Đảo Chính","itemCn":"\u4e3b\u5c9b\u7d2b\u7403\u751f\u6001\u56ed\u5165\u53e3\u8bb0\u5f55"},"03-07":{"source":"Biển Sương Mù","clue":"Kẻ Lặn Sâu ở Biển Sương Mù biết đường tới thành phố dưới nước; không có người dẫn lối thì chỉ dựa vào phương vị mặt biển không thể vào thành.","item":"Hồ sơ dẫn đường Ihasli","itemCn":"\u4f0a\u54c8\u65af\u91cc\u9886\u822a\u8bb0\u5f55"},"03-08":{"source":"Đảo Anh Luân","clue":"Quanh Đảo Anh Luân từng có người trông thấy Thành Phố Nhện Cơ Khí đang di chuyển. Muốn tìm nó phải hỏi rõ thời gian mục kích gần nhất và hướng hành tiến.","item":"Hồ sơ mục kích Thành Phố Nhện Cơ Khí","itemCn":"\u673a\u68b0\u8718\u86db\u57ce\u76ee\u51fb\u8bb0\u5f55"},"03-09":{"source":"Đảo Anh Luân","clue":"Sau chiến sự tại Đảo Anh Luân, hãy dò hỏi về Tàu Chuối từ hạm đội thu nhận công tượng; bến đỗ gần đây cần tra bản tin cảng lúc đó.","item":"Hồ sơ mục kích Tàu Chuối","itemCn":"\u9999\u8549\u53f7\u76ee\u51fb\u8bb0\u5f55","event":"Đảo Anh Luân hủy diệt","eventCn":"\u82f1\u4f26\u5c9b\u6bc1\u706d","requiresEvents":[["Đảo Hy Vọng thành lập","\u5e0c\u671b\u5c9b\u5efa\u7acb"]],"clueBeforeEvent":"Xưởng đóng tàu Đảo Anh Luân vẫn có công tượng ra vào; nếu nổ ra chiến sự, hãy để ý xem các công tượng sau đó được đưa lên con tàu nào."},"04-01":{"source":"Đảo Hồ Lô","clue":"Linda ở Đảo Hồ Lô từng tìm thấy hải đồ lối ra Cổng Đông; vị trí đánh dấu trên đồ có thể dùng để tìm Đảo Bong Bóng.","item":"Hải đồ lối ra Cổng Đông Mặt Đất","itemCn":"\u5730\u8868\u4e1c\u95e8\u51fa\u53e3\u6d77\u56fe"},"04-02":{"source":"Đảo Bong Bóng","clue":"Dưới gốc cây trên Đảo Bong Bóng có lối vào Điểm Thu Dung V4; vào đảo rồi vẫn phải dò rõ đường dưới tán cây.","item":"Hồ sơ lối vào Điểm Thu Dung V4","itemCn":"V4\u6536\u5bb9\u70b9\u5165\u53e3\u8bb0\u5f55","clueBeforeEvent":"Hải đồ Cổng Đông ở Đảo Hồ Lô chỉ vẽ Cánh Cổng; tìm thấy đảo rồi vẫn phải lục tìm lối xuống ngầm trong rừng.","clueBeforeParent":"Hải đồ Cổng Đông ở Đảo Hồ Lô chỉ vẽ Cánh Cổng; tìm thấy đảo rồi vẫn phải lục tìm lối xuống ngầm trong rừng.","parentId":"04-01"},"04-03":{"source":"Đảo Bong Bóng","clue":"Cánh Cổng trên Đảo Bong Bóng, Điểm Thu Dung V4 và cuộc điều tra ổ khóa Cổng Khổng Lồ của Giáo hoàng đều chỉ về một chuỗi đảo khác.","item":"Manh mối quần đảo chìa khóa Cổng","itemCn":"\u95e8\u94a5\u5319\u7fa4\u5c9b\u7ebf\u7d22","clueBeforeEvent":"Trước hết hãy men theo hải đồ Cổng Đông từ Đảo Hồ Lô tìm ra đảo; sau đó dò hỏi Giáo Hội về chuỗi đảo dẫn tới Biển Rái Cá.","clueBeforeParent":"Trước hết hãy men theo hải đồ Cổng Đông từ Đảo Hồ Lô tìm ra đảo; sau đó dò hỏi Giáo Hội về chuỗi đảo dẫn tới Biển Rái Cá.","parentId":"04-01"},"04-04":{"source":"Biển Rái Cá","clue":"Biển Rái Cá từng xuất hiện lối vào khúc xạ góc độ; tìm thấy nó và ghi lại phương vị mới có thể trở lại Thành Phố Lộn Ngược.","item":"Hồ sơ mục kích lối vào Góc Độ","itemCn":"\u89d2\u5ea6\u5165\u53e3\u76ee\u51fb\u8bb0\u5f55"},"04-05":{"source":"Góc Độ · Thành Phố Lộn Ngược","clue":"Trong Thành Phố Lộn Ngược còn lưu giữ ký ức hàng không mẫu hạm vận chuyển chìa khóa; điểm đến cuối chuỗi đảo giấu trong chặng hải trình đó.","item":"Manh mối điểm cuối vận chuyển chìa khóa","itemCn":"\u94a5\u5319\u8fd0\u9001\u7ec8\u70b9\u7ebf\u7d22"},"04-06":{"source":"Đảo Di Động Số 68","clue":"Gần tọa độ cũ của Đảo Di Động Số 68 còn có một rãnh biển; mối quan hệ vị trí giữa hai nơi phải tới vùng biển đó mới làm rõ được.","item":"Tọa độ rãnh biển Đảo Di Động Số 68","itemCn":"68\u53f7\u79fb\u52a8\u5c9b\u5c7f\u6d77\u6c9f\u5750\u6807"},"05-01":{"source":"Vùng Đất Ánh Sáng","clue":"Khe nứt Vòm Trời vùng biển Vùng Đất Ánh Sáng cùng hồ sơ 010 cũ có thể dùng để tìm phương vị đảo vòng; khi bong bóng còn tồn tại, hải đồ ghi là Đảo Vòng 010.","item":"Hồ sơ định vị Đảo Vòng 010","itemCn":"010\u73af\u5c9b\u5b9a\u4f4d\u8bb0\u5f55"},"05-02":{"source":"Đảo Vòng 010","clue":"Chỉ sau khi bong bóng thời gian Đảo Vòng 010 biến mất và bến cảng xây xong mới có thể thăng không từ tuyến khí cầu nơi đó.","item":"Hồ sơ tuyến thăng không Đảo An Tra","itemCn":"\u5b89\u67e5\u5c9b\u5347\u7a7a\u822a\u8def\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e","requiresEvents":[["Bong bóng 010 biến mất","010\u6ce1\u6ce1\u6d88\u5931"],["Đảo An Tra xây cảng","\u5b89\u67e5\u5c9b\u5efa\u6e2f"]],"clueBeforeEvent":"Bong bóng trên Đảo Vòng 010 vẫn chưa tan; đợi trên đảo xây cảng và mở tuyến thăng không rồi hãy tìm Pháo Đài Hố Khổng Lồ."},"05-03":{"source":"Đảo Vòng 010","clue":"Chỉ sau khi bong bóng thời gian Đảo Vòng 010 biến mất và bến cảng xây xong, khí cầu mới bay tới được Vùng Viễn Chinh Mặt Đất.","item":"Hồ sơ tuyến thăng không Đảo An Tra","itemCn":"\u5b89\u67e5\u5c9b\u5347\u7a7a\u822a\u8def\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e","requiresEvents":[["Bong bóng 010 biến mất","010\u6ce1\u6ce1\u6d88\u5931"],["Đảo An Tra xây cảng","\u5b89\u67e5\u5c9b\u5efa\u6e2f"]],"clueBeforeEvent":"Bong bóng trên Đảo Vòng 010 vẫn chưa tan; đợi trên đảo xây cảng và mở tuyến thăng không rồi hãy tra Vùng Viễn Chinh Mặt Đất."},"05-04":{"source":"Vùng Viễn Chinh Mặt Đất","clue":"Bên cạnh tuyến viễn chinh Mặt Đất có di tích công nghiệp Nhà Máy Site 4; tìm được cột mốc cũ mới dễ nhận đường quay về.","item":"Hồ sơ định vị Nhà Máy Site 4","itemCn":"site4\u5de5\u5382\u5b9a\u4f4d\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"05-06":{"source":"Đảo San Hô","clue":"Tín đồ Giáo Hội Futan ở Đảo San Hô có lẽ biết hướng dẫn đường tới Nơi Thần Giáng; người dẫn lộ từng tới đó sẽ đáng tin hơn.","item":"Hồ sơ định vị Nơi Thần Giáng","itemCn":"\u795e\u964d\u5730\u5b9a\u4f4d\u8bb0\u5f55"},"05-07":{"source":"Ranh Giới Bóng Tối","clue":"Phía trên Bức Tường Đen Mặt Đất có đảo bay; con đường thăng không phải tìm quanh khu vực Bức Tường Đen.","item":"Hồ sơ định vị Đảo Bay Thứ Nhất","itemCn":"\u7b2c\u4e00\u5ea7\u6d6e\u7a7a\u5c9b\u5b9a\u4f4d\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"05-08":{"source":"Đảo Bay · Đảo Thứ Nhất","clue":"Sau khi đặt chân lên Đảo Bay Thứ Nhất mới nhìn rõ hướng bay tới đảo thứ hai và phương vị Rừng Nằm Ngang.","item":"Hồ sơ định vị Rừng Nằm Ngang Đảo Bay","itemCn":"\u6d6e\u7a7a\u5c9b\u6a2a\u653e\u68ee\u6797\u5b9a\u4f4d\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"05-09":{"source":"Đảo Bay Thứ Hai và Rừng Nằm Ngang","clue":"Phía bên kia Rừng Nằm Ngang của Đảo Bay Thứ Hai từng có người trông thấy hòn đảo bay thứ ba.","item":"Hồ sơ định vị Đảo Bay Thứ Ba","itemCn":"\u7b2c\u4e09\u5ea7\u6d6e\u7a7a\u5c9b\u5b9a\u4f4d\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"05-11":{"source":"Đảo San Hô","clue":"Sau khi các đảo công khai thông cáo triệu tập Đại Hội Chia Sẻ Toàn Hải mới tra được địa điểm ghi trên thông cáo; hội nghị khai mạc rồi mới có đại biểu tham dự.","item":"Thông cáo Hội Trường Chia Sẻ Toàn Hải","itemCn":"\u5168\u6d77\u5171\u4eab\u4f1a\u573a\u901a\u544a","event":"Hội nghị Chia Sẻ Toàn Hải khai mạc","eventCn":"\u5168\u6d77\u5171\u4eab\u53ec\u5f00"},"05-12":{"source":"Đảo Hy Vọng","clue":"Sau khi hạm đội viễn chinh lập biên đội khí cầu, hãy hỏi hạm đội về lịch bay và bãi đậu của kỳ hạm Tàu Thắng Lợi.","item":"Hồ sơ mục kích Tàu Thắng Lợi","itemCn":"\u80dc\u5229\u53f7\u76ee\u51fb\u8bb0\u5f55","event":"Đảo Hy Vọng thành lập","eventCn":"\u5e0c\u671b\u5c9b\u5efa\u7acb","clueBeforeEvent":"Phải đợi trên đảo lập biên đội khí cầu mới tiện hỏi hạm đội về chuyến bay của kỳ hạm Tàu Thắng Lợi."},"06-01":{"source":"Vùng Viễn Chinh Mặt Đất","clue":"Đội viễn chinh Mặt Đất sau khi tiến tới vòng ngoài Bức Tường Đen mới để lại địa tiêu giúp nhận diện Trạm Số 1.","item":"Tọa độ Bức Tường Đen Trạm Số 1","itemCn":"\u4e00\u53f7\u7ad9\u70b9\u9ed1\u5899\u5750\u6807","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"06-02":{"source":"Ranh Giới Bóng Tối","clue":"Gần cứ điểm Bức Tường Đen có thể quan sát thấy Đảo Bay Thiên Thạch; nó di chuyển liên tục, thời cơ tiếp cận tùy quỹ đạo lúc đó.","item":"Hồ sơ mục kích Đảo Bay Thiên Thạch","itemCn":"\u9668\u77f3\u6d6e\u7a7a\u5c9b\u76ee\u51fb\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"06-03":{"source":"Ranh Giới Bóng Tối","clue":"Quanh Bức Tường Đen ở Ranh Giới Bóng Tối thỉnh thoảng có mục kích dị thường; muốn tìm 005-3 phải tận mắt thấy trong chuyến viễn chinh Mặt Đất và ghi lại vị trí nó xuất hiện.","item":"Hồ sơ tiếp xúc dị vực 005-3","itemCn":"005-3\u5f02\u57df\u63a5\u89e6\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"06-04":{"source":"Đảo Vòng 010","clue":"Sau khi bong bóng Đảo Vòng 010 tan biến và bến cảng xây xong, khí cầu thăng không mới mở được tuyến tới doanh trại tộc Hake.","item":"Hồ sơ tuyến thăng không Đảo An Tra","itemCn":"\u5b89\u67e5\u5c9b\u5347\u7a7a\u822a\u8def\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e","requiresEvents":[["Bong bóng 010 biến mất","010\u6ce1\u6ce1\u6d88\u5931"],["Đảo An Tra xây cảng","\u5b89\u67e5\u5c9b\u5efa\u6e2f"]],"clueBeforeEvent":"Tuyến thăng không chưa thông; trước hết hãy kiểm tra tình trạng bong bóng thời gian và việc xây cảng tại Đảo Vòng 010."},"06-05":{"source":"Đảo Hy Vọng","clue":"Hạm đội Giáo Hội trên Đảo Hy Vọng nắm rõ tung tích của Leige; hãy đối chiếu lần mục kích không phận gần nhất của phi thuyền.","item":"Hồ sơ mục kích Phi Thuyền Giáo Hoàng","itemCn":"\u6559\u7687\u98de\u8239\u76ee\u51fb\u8bb0\u5f55","event":"Đảo Hy Vọng thành lập","eventCn":"\u5e0c\u671b\u5c9b\u5efa\u7acb","clueBeforeEvent":"Trước hết hãy dò hỏi tung tích Leige từ hạm đội Giáo Hội Quang Minh; đợi trên đảo xây cảng rồi tra tin bay của phi thuyền."},"06-06":{"source":"Ranh Giới Bóng Tối","clue":"Nghe đồn gần Bức Tường Đen có lối vào SITE6; người viễn chinh vẫn phải tìm ra cơ chế cửa vào và đường rút lui.","item":"Tình báo lối vào SITE6","itemCn":"SITE6\u5165\u53e3\u60c5\u62a5","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"06-07":{"source":"Trạm SITE6","clue":"Bên trong SITE6 có thể thông xuống Thành Giếng; lối xuống phải vào trong trạm rồi mới tìm được.","item":"Tình báo lối vào SITE2 Thành Giếng","itemCn":"SITE2\u4e95\u57ce\u5165\u53e3\u60c5\u62a5","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"07-01":{"source":"Đảo Hy Vọng","clue":"Qua khe nứt Vòm Trời Vùng Đất Ánh Sáng có thể trông thấy ánh đèn phương khác; tìm được lối vào rồi vẫn phải đợi thông đạo mở ra.","item":"Hồ sơ lối vào Thành Phố Tân Giới","itemCn":"\u65b0\u754c\u5e02\u5165\u53e3\u8bb0\u5f55","event":"Thành phố Tân Giới mở cửa","eventCn":"\u65b0\u754c\u5e02\u5f00\u653e"},"07-02":{"source":"Rãnh Biển Thâm Uyên","clue":"Tại Rãnh Biển Thâm Uyên từng có người truy tung Khối 38 Mặt; hành tung của nó biến đổi từng lúc, chỉ có thể phán đoán theo lần mục kích gần nhất.","item":"Hồ sơ truy tung Khối 38 Mặt","itemCn":"\u4e09\u516b\u9762\u4f53\u8ffd\u8e2a\u8bb0\u5f55"},"07-03":{"source":"Ranh Giới Bóng Tối","clue":"Xuất phát từ cứ điểm Bức Tường Đen, người viễn chinh Mặt Đất từng ghi lại địa tiêu quanh SITE5 và lộ trình khứ hồi.","item":"Hồ sơ định vị Trạm SITE5","itemCn":"SITE5\u7ad9\u70b9\u5b9a\u4f4d\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"07-07":{"source":"Biển Băng","clue":"Trong ghi chép mục kích ở Biển Băng có một hòn đảo máu thịt; phải tận mắt thấy nó trên biển mới đo được phương vị tương đối.","item":"Hồ sơ định vị Đảo Máu","itemCn":"\u8840\u5c9b\u5b9a\u4f4d\u8bb0\u5f55"},"07-08":{"source":"Vùng Viễn Chinh Mặt Đất","clue":"Dọc tuyến viễn chinh Mặt Đất có phế tích nhà máy thép liên quan đến Thần Vỡ Vụn; lối vào phải dò theo biển chỉ đường cũ.","item":"Manh mối Nhà Máy Thép Thần Vỡ Vụn","itemCn":"\u7834\u788e\u4e4b\u795e\u94a2\u94c1\u5382\u7ebf\u7d22","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"08-01":{"source":"Đảo San Hô","clue":"Trên Đảo San Hô lưu truyền địa danh London Ngầm; địa tiêu nhận diện lối vào vẫn phải dò hỏi người từng tận mắt trải qua.","item":"Hồ sơ lối vào London Ngầm","itemCn":"\u5730\u4e0b\u4f26\u6566\u5165\u53e3\u8bb0\u5f55"},"08-02":{"source":"Biển Băng","clue":"Ở Biển Băng có người nhắc đến Đảo Thần Minh Đản Sinh; địa tiêu đáng tin và hải tích khứ hồi vẫn phải tìm dọc tuyến phương Bắc.","item":"Tọa độ Đảo Thần Minh Đản Sinh","itemCn":"\u795e\u660e\u8bde\u751f\u5c9b\u5750\u6807"},"08-03":{"source":"Vùng Viễn Chinh Mặt Đất","clue":"Trên đường viễn chinh Mặt Đất có biển báo lối vào Trạm Số 66; ký hiệu dọc đường cũ có thể giúp tìm lối quay lại.","item":"Hồ sơ định vị Trạm Số 66","itemCn":"66\u53f7\u7ad9\u70b9\u5b9a\u4f4d\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"08-04":{"source":"Vùng Viễn Chinh Mặt Đất","clue":"Địa chỉ Khu Dân Cư Long Tường nằm rải rác trong tư liệu viễn chinh Mặt Đất; địa chỉ cũ chưa chắc vẫn là lối vào ngày hôm nay.","item":"Manh mối địa chỉ Khu Dân Cư Long Tường","itemCn":"\u9f99\u7965\u5c0f\u533a\u4f4f\u5740\u7ebf\u7d22","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"08-05":{"source":"Vùng Viễn Chinh Mặt Đất","clue":"Phương vị Trạm Thu Dung Số 24 Nam Cực phải đối chiếu từ hồ sơ viễn chinh Mặt Đất, còn phải tính cả đường đi lẫn đường về.","item":"Tọa độ Trạm Thu Dung Số 24 Nam Cực","itemCn":"\u5357\u678124\u53f7\u6536\u5bb9\u7ad9\u5750\u6807","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"08-06":{"source":"Vùng Viễn Chinh Mặt Đất","clue":"Chuyến hải trình của tàu khách viễn dương vẫn tra được trên bản tin tàu Mặt Đất; vị trí của nó tùy lần mục kích gần nhất.","item":"Manh mối hải trình Tàu Dịch Bệnh Nhân Cách","itemCn":"\u4eba\u683c\u761f\u75ab\u8239\u822a\u6b21\u7ebf\u7d22","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"08-07":{"source":"Vùng Viễn Chinh Mặt Đất","clue":"Ghi chép viễn chinh Mặt Đất có nhắc đến Vực K; muốn nắm rõ ranh giới đó phải tự tìm điểm tiếp xúc có thể nhận diện lặp lại và làm rõ điều kiện ra vào.","item":"Hồ sơ tiếp xúc Vực Hư Vô K","itemCn":"\u865a\u65e0k\u57df\u63a5\u89e6\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"08-08":{"source":"Vùng Viễn Chinh Mặt Đất","clue":"Lời đồn về Thành Phố Hai Mặt xuất hiện dọc tuyến viễn chinh Mặt Đất; muốn tìm lối vào phải dựa vào địa tiêu có thể nhận diện.","item":"Tình báo Thành Phố Hai Mặt IMF","itemCn":"IMF\u53cc\u9762\u57ce\u5e02\u60c5\u62a5","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"08-09":{"source":"Vùng Viễn Chinh Mặt Đất","clue":"Trong tư liệu viễn chinh Mặt Đất có ghi chép rời rạc về thuyền gỗ, tàu khách và phòng thí nghiệm cũ; chỉ khi tự trải qua dị thường giữa chúng mới có thể nắm bắt thời điểm tái hiện.","item":"Hồ sơ tọa độ Điểm Vòng Lặp Thời Gian","itemCn":"\u65f6\u95f4\u95ed\u73af\u5750\u6807\u8bb0\u5f55","event":"Lối lên Mặt Đất mở ra","eventCn":"\u5730\u8868\u901a\u9053\u5f00\u653e"},"08-11":{"source":"Biển Băng","clue":"Dấu Ấn Cổ để lại manh mối về gia tộc Inster, sổ sách hàng hải phương Bắc cũng nhắc tới Đảo Mùa Đông. Charles từng đi tìm không thấy; hải tích trên Biển Băng vẫn phải kiểm chứng lại.","item":"Hải tích tin cậy Đảo Mùa Đông","itemCn":"\u5bd2\u51ac\u5c9b\u53ef\u9760\u822a\u8ff9"},"01-02":{"source":"Đảo San Hô","clue":"Giáo Hội Futan ở Đảo San Hô đang treo thưởng tìm tượng; thuyền của Giáo Hội ra khơi nắm giữ hải tuyến tới Đảo Tượng Vàng.","item":"Hải tuyến tìm tượng Giáo Hội Futan","itemCn":"\u5f17\u5766\u6559\u5bfb\u50cf\u822a\u7ebf"},"01-09":{"source":"Đảo San Hô","clue":"Tàu chạy phương Nam từ Đảo San Hô biết hướng đi tới Đảo Sống; trước hết hãy tìm thuyền trưởng xin một bản hải đồ phân biệt được luồng lạch.","item":"Hải đồ Đảo Thủ Phương Nam","itemCn":"\u5357\u65b9\u9996\u5c9b\u6d77\u56fe"},"02-05":{"source":"Cảng Nam Hải Vực","clue":"Hải đồ Hiệp Hội không vẽ vùng biển này. Tại cảng Nam Hải Vực có người bán hải đồ vẽ hải lưu ngoại vi, tàu hài cốt cũng có thể dẫn đường.","item":"Hải đồ ngoại vi Biển Sương Mù","itemCn":"\u8ff7\u96fe\u5916\u56f4\u6d77\u56fe"},"07-05":{"source":"Sodom","clue":"Phía Bắc Sodom vẫn còn vùng biển có tàu đi qua. Muốn vào Biển Băng, trước hết hãy tìm thuyền trưởng chạy tuyến Bắc dò hỏi hải đạo.","item":"Báo cáo hải trình bắc tiến Biển Băng","itemCn":"\u51b0\u6d77\u5317\u4e0a\u822a\u62a5"},"03-02":{"source":"Đảo Thủ Phương Nam","clue":"Tên gọi và chủ nhân của Đảo Thủ Phương Nam vẫn phải xem bản tin hàng hải đợt này.","event":"Đảo Sống đổi chủ","eventCn":"\u6d3b\u5c9b\u6613\u4e3b","variantOnly":true},"03-03":{"source":"Đảo Anh Luân","clue":"Hải đồ cũ của Đảo Anh Luân vẫn trỏ về vị trí cũ; dị trạng quanh đó phải đợi bản tin hàng hải mới.","event":"Đảo Anh Luân hủy diệt","eventCn":"\u82f1\u4f26\u5c9b\u6bc1\u706d","variantOnly":true}};
+// A textured map-wide fog, following match-3's canvas mask: uncovered sites
+// open clear windows through the cloud. Pins live above this layer and keep their colors.
+(() => {
+  'use strict';
+  window.EARTHSEA_FOG = function (container, size=4096) {
+    const canvas=document.createElement('canvas');
+    canvas.className='discovery-fog';
+    canvas.setAttribute('aria-hidden','true');
+    canvas.width=canvas.height=Math.round(size/4);
+    canvas.style.width=canvas.style.height=size+'px';
+    container.prepend(canvas);
+    const ctx=canvas.getContext('2d');
+    const texture=new Image();
+    let openings=[];
+    function render() {
+      if (!ctx) return;
+      const w=canvas.width,h=canvas.height,k=w/size;
+      ctx.globalCompositeOperation='source-over';
+      ctx.clearRect(0,0,w,h);
+      if (openings === null) return;
+      if (texture.complete && texture.naturalWidth) {
+        // One cover-sized image, not repeated tiles: no seams when panning.
+        const cover=Math.max(w/texture.naturalWidth,h/texture.naturalHeight);
+        const tw=texture.naturalWidth*cover,th=texture.naturalHeight*cover;
+        ctx.drawImage(texture,(w-tw)/2,(h-th)/2,tw,th);
+      } else {
+        ctx.fillStyle='#859399';ctx.fillRect(0,0,w,h);
+      }
+      ctx.fillStyle='rgba(10,19,26,.48)';
+      ctx.fillRect(0,0,w,h);
+      ctx.globalCompositeOperation='destination-out';
+      for(const {x,y,radius=425} of openings){
+        const cx=x*k,cy=y*k,r=radius*k;
+        const hole=ctx.createRadialGradient(cx,cy,0,cx,cy,r);
+        hole.addColorStop(0,'rgba(0,0,0,1)');
+        hole.addColorStop(.53,'rgba(0,0,0,1)');
+        hole.addColorStop(1,'rgba(0,0,0,0)');
+        ctx.fillStyle=hole;
+        ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.fill();
+      }
+      ctx.globalCompositeOperation='source-over';
+    }
+    texture.onload=render;
+    texture.src='assets/map-fog.webp';
+    return {canvas,paint(points){openings=points;render()}};
+  };
+})();
+
+window.EXPEDITION_NODES = [{"id":"05-02","name":"Pháo Đài Hố Khổng Lồ","aliases":["Pháo Đài Hố Khổng Lồ","\u5de8\u5751\u8981\u585e"],"icon":"assets/crests-v3/05-02.webp","sections":{"Tổng quan":"Tổng căn cứ Mặt Đất bên cạnh Hố Khổng Lồ — lều trại, bồn dầu, những dãy ô tô mới tinh chạy bằng dầu cá voi (phương tiện di chuyển) và khu chợ tự phát của giới thám hiểm xếp thành vòng tròn; ánh sáng tím trên đỉnh đầu chưa từng tắt. Đây là bộ chỉ huy, bàn thống kê và mặt đồng hồ xuất phát: các đội thám hiểm lấy Hố Khổng Lồ làm tâm trên bản đồ, dùng hướng kim đồng hồ để đánh dấu phương vị.","Hàng hải và tiếp cận":"","Cấp độ nguy hiểm":"Căn cứ: Cấp 1. Bên ngoài tường bao tính riêng.","Tài nguyên khả dụng":"","Cảnh điểm trọng yếu":"","Thế lực và nhân vật":"","Manh mối công khai":""}},{"id":"05-03","name":"Vùng Viễn Chinh Mặt Đất","aliases":["Vùng Viễn Chinh Mặt Đất","\u5730\u8868\u8fdc\u5f81\u5730"],"icon":"assets/crests-v3/05-03.webp","sections":{"Tổng quan":"Sa mạc Gobi đất mặn dưới ánh trời màu tím — không mặt trời trăng sao, tuyết xám vừa dứt, không nước ngọt, tĩnh mịch đến mức chẳng có cả tiếng côn trùng; nơi đường chân trời có một gã khổng lồ tuyệt vọng to như ngọn núi đang quỳ ngồi (xác vỏ do Thần Quang Minh nặn từ tàu hơi nước), lớp \"tuyết đọng\" kéo dài suốt ba ngày đường thực chất là tro cốt người. Cuối sa mạc Gobi là bãi cát hoang, xa hơn nữa là Đầm Lầy Sương Đen.","Hàng hải và tiếp cận":"","Cấp độ nguy hiểm":"Đội viễn chinh có phòng hộ: Cấp 4; chưa chuẩn bị: Cấp 6.","Tài nguyên khả dụng":"","Cảnh điểm trọng yếu":"","Thế lực và nhân vật":"","Manh mối công khai":""}},{"id":"05-04","name":"Nhà Máy Site 4","aliases":["Nhà Máy Site 4","site4\u5de5\u5382"],"icon":"assets/crests-v3/05-04.webp","sections":{"Tổng quan":"Khối vỏ kim loại khổng lồ phun ra tro cốt nằm sâu trong sa mạc Gobi (hình dạng như chiếc hộp giày) — sau cánh cửa hàn chết là một nhà máy công nghiệp nặng lớn bằng cả thị trấn: lò hỏa táng, những dãy thang máy trong suốt (treo lơ lửng trên hố sâu đen ngòm, nghi thông thẳng xuống Địa Hải), hệ thống loa phát thanh và từng lớp phương án dự phòng mất kiểm soát. \"Quy trình nghỉ hưu\" ở đây chỉ có một lối: thiêu thành tro cốt, rải về sa mạc hoang.","Hàng hải và tiếp cận":"","Cấp độ nguy hiểm":"Cấp 5. Nhà máy có lính canh vũ trang và thiết bị tự hủy.","Tài nguyên khả dụng":"","Cảnh điểm trọng yếu":"","Thế lực và nhân vật":"","Manh mối công khai":""}},{"id":"05-07","name":"Đảo Bay · Tòa Thứ Nhất","aliases":["Đảo Bay · Tòa Thứ Nhất","\u6d6e\u7a7a\u5c9b·\u7b2c\u4e00\u5ea7"],"icon":"assets/crests-v3/05-07.webp","sections":{"Tổng quan":"Tòa đảo bay đầu tiên phía trên Bức Tường Bóng Tối Khổng Lồ — một bên thân đảo sáng đèn hàn trắng (người của Quỹ Hội vẫn chưa chết hết), mép đảo kẹt xác chiến hạm Quỹ Hội dài hàng trăm mét đang bị hòn đảo từ từ nuốt chửng hòa tan. Càng tiến lên cao, vật chết càng nhanh \"di vật hóa\": đồ hộp trở nên ngon kỳ lạ, nhãn cầu xác cá tự xoay đảo, vải áo và da thịt dính chặt khó tách rời.","Hàng hải và tiếp cận":"","Cấp độ nguy hiểm":"Cấp 6. Vật dụng trên đảo có thể bị hoạt hóa, trên không còn có dị thường cỡ lớn.","Tài nguyên khả dụng":"","Cảnh điểm trọng yếu":"","Thế lực và nhân vật":"","Manh mối công khai":""}},{"id":"05-08","name":"Đảo Bay Thứ Hai Và Rừng Nằm Ngang","aliases":["Đảo Bay Thứ Hai Và Rừng Nằm Ngang","\u7b2c\u4e8c\u5ea7\u6d6e\u7a7a\u5c9b\u4e0e\u6a2a\u653e\u68ee\u6797"],"icon":"assets/crests-v3/05-08.webp","sections":{"Tổng quan":"Không phận bắt buộc phải đi qua để tới Đảo Bay Thứ Ba — giữa đảo hai và đảo ba vắt ngang một cánh rừng xoay nghiêng 90°, giữa rừng lơ lửng những con \"cá\" rỗng ruột màu lam, lớp rêu bảy màu bọc lấy hộp sọ nhân loại có niên đại ít nhất mười năm. Ở đây không có mặt đất, chỉ có bay lượn, né tránh và rơi xuống.","Hàng hải và tiếp cận":"","Cấp độ nguy hiểm":"Cấp 5. Trong Rừng Nằm Ngang có đàn chim và đàn côn trùng có thể tấn công khí cầu.","Tài nguyên khả dụng":"","Cảnh điểm trọng yếu":"","Thế lực và nhân vật":"","Manh mối công khai":""}},{"id":"05-09","name":"Đảo Bay Thứ Ba","aliases":["Đảo Bay Thứ Ba","\u7b2c\u4e09\u5ea7\u6d6e\u7a7a\u5c9b"],"icon":"assets/crests-v3/05-09.webp","sections":{"Tổng quan":"Đảo bay hình bầu dục trông như \"quả táo mốc\" — bề mặt phủ lớp bông trắng giống bồ công anh dày ngập ngang hông, dưới lớp bông là một thế giới khác: hang động ngầm rộng bằng sân bóng đá, đường hầm dạng tổ ong, còn tâm hòn đảo lại rỗng tuếch — trong khoảng không hình cầu lơ lửng một tòa thành thuộc về 1189-1, \"nhìn bề ngoài giống như một chiếc khí cầu lơ lửng\".","Hàng hải và tiếp cận":"","Cấp độ nguy hiểm":"Cấp 6. Sinh vật trong đảo có thể tấn công và xâm nhập vào đội thám hiểm.","Tài nguyên khả dụng":"","Cảnh điểm trọng yếu":"","Thế lực và nhân vật":"","Manh mối công khai":""}},{"id":"06-01","name":"Ranh Giới Bóng Tối","aliases":["Ranh Giới Bóng Tối","\u9ed1\u6697\u8fb9\u754c"],"icon":"assets/crests-v3/06-01.webp","sections":{"Tổng quan":"Vành đai công nghiệp quân sự ngay dưới Bức Tường Bóng Tối Khổng Lồ — Trạm Số 1 (tháp điện báo, nhà máy điện, tháp canh) là sở chỉ huy tiền phương, tàu hỏa chở vật tư từ Pháo Đài Hố Khổng Lồ tới, đường ray thứ hai đang được rải; tổng chỉ huy dự định kéo đường sắt xuyên tiếp xuống \"bên dưới bóng tối\". Cứ điểm mới dưới bức tường đen là căn cứ tiền tiêu của hạm đội thăng không.","Hàng hải và tiếp cận":"","Cấp độ nguy hiểm":"Cấp 1 (cứ điểm). Ngoài cứ điểm phải đánh giá riêng.","Tài nguyên khả dụng":"","Cảnh điểm trọng yếu":"","Thế lực và nhân vật":"","Manh mối công khai":""}},{"id":"06-02","name":"Đảo Bay Thiên Thạch","aliases":["Đảo Bay Thiên Thạch","\u9668\u77f3\u6d6e\u7a7a\u5c9b"],"icon":"assets/crests-v3/06-02.webp","sections":{"Tổng quan":"Hòn đảo nhỏ hình thiên thạch trong chuỗi đảo bay — càng lên cao trọng lực càng giảm nhưng oxy không loãng; trên đảo chỉ có một chiếc bàn sắt, trên bàn đặt một máy tính bảng trắng lớn bằng hai bàn tay: điểm hẹn nơi Quỹ Hội truyền lời toàn bộ qua màn hình, khách được mời lên đảo chỉ thấy máy tính bảng mà không thấy người Quỹ Hội đâu.","Hàng hải và tiếp cận":"","Cấp độ nguy hiểm":"Cấp 5. Từng có hạm đội bị tập kích ban đêm tại đây.","Tài nguyên khả dụng":"","Cảnh điểm trọng yếu":"","Thế lực và nhân vật":"","Manh mối công khai":""}},{"id":"06-04","name":"Đền Thờ Tộc Hake","aliases":["Đền Thờ Tộc Hake","\u4ea5\u514b\u65cf\u795e\u5e99"],"icon":"assets/crests-v3/06-04.webp","sections":{"Tổng quan":"Doanh trại tộc Hake bên cạnh Pháo Đài Hố Khổng Lồ — lều da cá voi vây quanh ngôi đền mái vòm dựng tạm, vị thần mang dáng chó già lơ lửng cao sáu mét \"Bogro Trí Tuệ\" án ngữ bên trong, cuống mắt tím, dưới da nổi bọc mủ phát sáng xanh lục; trên tường đền bám đầy các Thần Sứ hình thằn lằn.","Hàng hải và tiếp cận":"","Cấp độ nguy hiểm":"Cấp 3. Đền thờ không tiếp đón khách chưa được phép.","Tài nguyên khả dụng":"","Cảnh điểm trọng yếu":"","Thế lực và nhân vật":"","Manh mối công khai":""}},{"id":"08-03","name":"Trạm Số 66","aliases":["Trạm Số 66","66\u53f7\u7ad9\u70b9"],"icon":"assets/crests-v3/08-03.webp","sections":{"Tổng quan":"Trạm thu dung của IMF nằm trong sa mạc Mặt Đất — tầng trên lấy \"máy bay khách tư nhân + doanh trại sa mạc\" làm vỏ bọc, các tầng ngầm giam giữ dị thường và vật thí nghiệm; Anna từng giải cứu Vương Thánh cùng đồng bào tại đây (trong đó có tín đồ Thần Vỡ Vụn), về sau có người được cứu đã chủ động liên lạc với Anna.","Hàng hải và tiếp cận":"","Cấp độ nguy hiểm":"Cấp 5. Trạm có cơ sở thu dung và hệ thống cảnh giới.","Tài nguyên khả dụng":"","Cảnh điểm trọng yếu":"","Thế lực và nhân vật":"","Manh mối công khai":""}}];
+(() => {
+  'use strict';
+  const CURRENT_LAYER_FILE = "surface-expedition.html";
+  let injected = null, locationOnly = null, lastSignature = '';
+  let hostState = false;
+  const listeners = new Set();
+  const direct = () => {
+    try { return typeof window.getMessageVar === 'function' ? window.getMessageVar('stat_data', { defaults: {} }) || {} : {}; }
+    catch (_) { return {}; }
+  };
+  const data = () => injected || direct();
+  const worldInfo = (src = data()) => src?.['\u4e16\u754c\u4fe1\u606f'] || src?.['Thông tin thế giới'] || {};
+  const rawLocation = (src = data()) => locationOnly || worldInfo(src)?.['\u4f4d\u7f6e'] || worldInfo(src)?.['Vị trí'] || {};
+  const location = () => {
+    const loc = rawLocation();
+    return {
+      '\u5927\u9646': loc['\u5927\u9646'] ?? loc['Đại lục'] ?? '',
+      '\u533a\u57df': loc['\u533a\u57df'] ?? loc['Khu vực'] ?? '',
+      '\u573a\u6240': loc['\u573a\u6240'] ?? loc['Địa điểm'] ?? loc['Nơi chốn'] ?? ''
+    };
+  };
+  const label = () => {
+    const loc = location();
+    return [loc['\u533a\u57df'], loc['\u573a\u6240']].filter(Boolean).join(' · ') || loc['\u5927\u9646'] || 'Chưa tải vị trí';
+  };
+  const eventsOf = (src = data()) => Object.assign({},
+    src?.['\u4e16\u754c\u4fe1\u606f']?.['\u5927\u4e8b\u4ef6'] || {},
+    src?.['Thông tin thế giới']?.['Sự kiện lớn'] || {}
+  );
+  const bagItemsOf = (src = data()) => Object.assign({},
+    src?.['\u4eba\u7269']?.['\u80cc\u5305']?.['\u9053\u5177'] || {},
+    src?.['Nhân vật']?.['Túi đồ']?.['Đạo cụ'] || {},
+    src?.['Nhân vật']?.['Túi đồ']?.['Vật phẩm'] || {}
+  );
+  const hasEvent = (evVi, evCn, src = data()) => {
+    const evs = eventsOf(src);
+    return (evVi && evs[evVi] === true) || (evCn && evs[evCn] === true);
+  };
+  const hasItem = (itemVi, itemCn, src = data()) => {
+    const bag = bagItemsOf(src);
+    return (itemVi && bag[itemVi] != null) || (itemCn && bag[itemCn] != null);
+  };
+  const norm = s => String(s || '').toLowerCase()
+    .replace(/[\s·・—–_\-（）()【】]/g, '')
+    .replace(/(?:\u7bc7|\u6e2f\u53e3|\u7801\u5934|\u5916\u6863)$/g, '');
+  function resolve(entries) {
+    const loc = location();
+    const parts = [loc['\u573a\u6240'], loc['\u533a\u57df']].flatMap(value => String(value || '').split(/[·・›>／/|]/).reverse());
+    const ranked = [];
+    for (const [id, name, aliases = []] of entries) {
+      for (const term of [name, ...aliases]) {
+        const needle = norm(term); if (!needle || needle.length < 2) continue;
+        parts.forEach((piece, index) => {
+          const value = norm(piece);
+          if (!value) return;
+          if (value === needle) ranked.push({ id, score: 1000 + needle.length * 4 - index * 100 });
+          else if (value.includes(needle) && needle.length >= 3) ranked.push({ id, score: needle.length * 4 - index * 100 });
+        });
+      }
+    }
+    ranked.sort((a, b) => b.score - a.score);
+    return ranked[0]?.id || null;
+  }
+  function notify() { for (const fn of listeners) fn(); }
+  function setState(value) {
+    if (!value || typeof value !== 'object') return;
+    injected = value.stat_data || value;
+    hostState = true; locationOnly = null; notify();
+  }
+  function onChange(fn) { listeners.add(fn); fn(); return () => listeners.delete(fn); }
+  window.addEventListener('message', event => {
+    if (event.source !== window.parent || !event.data) return;
+    if (event.data.type === 'earthsea_state') setState(event.data.stat_data);
+    else if (event.data.type === 'mvu_location' && (event.data['\u4f4d\u7f6e'] || event.data['Vị trí']) && !hostState) {
+      locationOnly = event.data['\u4f4d\u7f6e'] || event.data['Vị trí']; notify();
+    }
+  });
+  setInterval(() => {
+    if (hostState || document.hidden) return;
+    const current = direct();
+    const signature = JSON.stringify([rawLocation(current), eventsOf(current), bagItemsOf(current)]);
+    if (signature !== lastSignature) { lastSignature = signature; notify(); }
+  }, 1000);
+  function travelDays(legs, dailyMiles = 75) {
+    return legs.reduce((total, leg) => {
+      const measure = leg.measure || {};
+      const days = Number(measure.days);
+      if (days > 0) return total + days;
+      const duration = String(measure.duration || '');
+      const annotated = duration.match(/(\d+)\s*(?:ngày|\u5929|\u65e5)/i);
+      if (annotated) return total + Number(annotated[1]);
+      if (/hơn một tháng|\u6708\u4f59/i.test(duration)) return total + 35;
+      if (/vài ngày|\u6570\u65e5/i.test(duration)) return total + 4;
+      return total + (leg.kind === 'portal' ? 0.1 : (Number(measure.nauticalMiles) || 0) / dailyMiles);
+    }, 0);
+  }
+  function depart(detail) {
+    if (window.parent !== window) window.parent.postMessage({ type: 'earthsea_depart', originLocation: location(), ...detail }, '*');
+    else window.dispatchEvent(new CustomEvent('earthsea:depart', { detail }));
+  }
+  window.EARTHSEA_RUNTIME = { data, location, label, eventsOf, bagItemsOf, hasEvent, hasItem, norm, resolve, onChange, setState, travelDays, depart };
+  if (window.parent !== window) {
+    let attempts = 0;
+    const ready = () => window.parent.postMessage({ type: 'map_ready', map: 'earthsea', layer: CURRENT_LAYER_FILE }, '*');
+    ready();
+    const retry = setInterval(() => { if (hostState || ++attempts > 12) { clearInterval(retry); return; } ready(); }, 500);
+  }
+})();
+(() => {
+  'use strict';
+  const roman = ['0', 'I', 'II', 'III', 'IV', 'V', 'VI'];
+  const level = text => {
+    const match = String(text || '').match(/(?:cấp\s*([0-6])|([0-6])\s*\u7ea7)/i);
+    return match ? Number(match[1] ?? match[2]) : null;
+  };
+  const tone = n => n == null ? 'unrated' : n === 6 ? 'extreme' : n >= 4 ? 'high' : n >= 2 ? 'medium' : 'low';
+  function label(name) { return name; }
+  function pin(element, name, text, locked = false) {
+    const n = level(text);
+    element.dataset.danger = tone(n);
+    const nameElement = element.querySelector('.pin-label,.expedition-pin-label,span');
+    if (nameElement) nameElement.textContent = label(name, n);
+  }
+  function card(title, badge, name, text, locked = false) {
+    const n = level(text);
+    title.dataset.danger = tone(n);
+    title.textContent = name;
+    if (n === 6) {
+      const skull = document.createElement('span');
+      skull.className = 'danger-skull';
+      skull.setAttribute('role', 'img'); skull.setAttribute('aria-label', 'Nguy hiểm Cấp 6');
+      title.append(skull);
+    }
+    badge.hidden = !name || name === 'Mục lục địa điểm Địa Hải';
+    badge.dataset.danger = tone(n);
+    badge.innerHTML = n == null ? '<small>Cấp nguy hiểm</small><strong>Chưa xếp</strong>' : `<small>Cấp nguy hiểm</small><strong>${roman[n]}</strong><i aria-hidden="true"></i>`;
+    badge.style.setProperty('--rank', String(n ?? 0));
+    badge.title = n == null ? 'Chưa ghi nhận cấp độ nguy hiểm' : `Cấp độ nguy hiểm Cấp ${n}`;
+  }
+  window.EARTHSEA_DANGER = { level, tone, label, pin, card };
+})();
+(() => {
+  'use strict';
+  const records = window.EXPEDITION_NODES;
+  const byId = new Map(records.map(n => [n.id, n]));
+  const overlay = document.getElementById('expedition-overlay');
+  const fog = window.EARTHSEA_FOG(overlay);
+  const discovery = window.EARTHSEA_DISCOVERY || {};
+  const runtime = window.EARTHSEA_RUNTIME;
+  let supplied = null, previous = '';
+  function getData() {
+    return supplied ?? (typeof window.getMessageVar === 'function' ? window.getMessageVar('stat_data', { defaults: {} }) : {}) ?? {};
+  }
+  function unlocked(id) {
+    const need = discovery[id]; if (!need) return true;
+    const d = getData();
+    const itemOk = !need.item || runtime.hasItem(need.item, need.itemCn, d);
+    const evOk = !need.event || runtime.hasEvent(need.event, need.eventCn, d);
+    const reqOk = !need.requiresEvents || need.requiresEvents.every(([vi, cn]) => runtime.hasEvent(vi, cn, d));
+    return itemOk && evOk && reqOk;
+  }
+  const svg = document.getElementById('expedition-routes');
+  const card = document.getElementById('expedition-card');
+  const body = document.getElementById('expedition-card-body');
+  const directory = document.getElementById('expedition-directory');
+  const routing = document.getElementById('expedition-routing');
+  const routingText = document.getElementById('expedition-routing-text');
+  const positions = {
+    '05-02':[3130,2500,'ground'],'05-03':[2260,1480,'ground'],'05-04':[1220,420,'ground'],
+    '05-07':[330,1060,'flight'],'05-08':[335,1530,'flight'],'05-09':[340,2240,'flight'],
+    '06-01':[995,1840,'ground'],'06-02':[175,2810,'flight'],'06-04':[3710,2470,'ground']
+  };
+  const edges = [
+    ['05-02','06-01','rail',[[3130,2500],[2710,2630],[2150,2580],[1550,2340],[1080,2030],[995,1840]]],
+    ['05-02','05-03','ground',[[3130,2500],[2750,2690],[2320,2670],[1910,2390],[1930,2040],[2260,1480]]],
+    ['05-03','05-04','ground',[[2260,1480],[1940,1160],[1600,860],[1220,420]]],
+    ['06-01','05-03','ground',[[995,1840],[1420,1600],[1850,1330],[2260,1480]]],
+    ['05-02','06-04','ground',[[3130,2500],[3450,2450],[3710,2470]]],
+    ['06-01','05-07','flight',[[995,1840],[720,1650],[480,1260],[330,1060]]],
+    ['05-07','05-08','flight',[[330,1060],[275,1280],[335,1530]]],
+    ['05-08','05-09','flight',[[335,1530],[280,1900],[340,2240]]],
+    ['05-09','06-02','flight',[[340,2240],[240,2500],[175,2810]]]
+  ];
+  const tags = { ground: 'Viễn chinh Mặt Đất', flight: 'Không phận Mặt Đất', unlocated: 'Sa mạc Mặt Đất · Chưa ghi phương vị' };
+  const mk = (tag, klass, text) => { const el = document.createElement(tag); if (klass) el.className = klass; if (text !== undefined) el.textContent = text; return el; };
+  const pins = new Map(); let routeMode = false, start = null, end = null;
+  const playerEntries = records.map(n => [n.id, n.name, n.aliases || []]);
+  const playerId = () => runtime.resolve(playerEntries);
+  const locationReadout = document.getElementById('player-position');
+  locationReadout.tabIndex = 0; locationReadout.setAttribute('role', 'button'); locationReadout.title = 'Định vị tới vị trí hiện tại';
+  function focusPlayer() { const point = positions[playerId()]; if (point) window.EARTHSEA_VIEW?.center(point[0], point[1]); }
+  locationReadout.addEventListener('click', focusPlayer);
+  locationReadout.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); focusPlayer(); } });
+
+  const legBudget = {
+    '05-02|06-01':[130,450],'05-02|05-03':[95,30],'05-03|05-04':[115,30],
+    '05-03|06-01':[90,30],'05-02|06-04':[55,30],'05-07|06-01':[70,190],
+    '05-07|05-08':[55,190],'05-08|05-09':[80,190],'05-09|06-02':[85,190]
+  };
+  const budget = (a, b) => legBudget[[a, b].sort().join('|')];
+  for (const n of records) {
+    if (!positions[n.id]) continue;
+    const [x, y, kind] = positions[n.id];
+    const pin = mk('button', `expedition-pin ${kind}`);
+    pin.type = 'button'; pin.dataset.node = n.id; pin.setAttribute('aria-label', `${n.name}, xem địa điểm`);
+    pin.style.left = `${x}px`; pin.style.top = `${y}px`;
+    const icon = mk('img'); icon.src = n.icon; icon.alt = ''; pin.append(icon, mk('span', 'expedition-pin-label', n.name));
+    pin.addEventListener('click', e => { e.stopPropagation(); if (routeMode && unlocked(n.id)) choose(n.id); open(n.id); });
+    overlay.append(pin); pins.set(n.id, pin);
+  }
+  const pathFor = points => 'M ' + points.map(p => p.join(' ')).join(' L ');
+  const paths = [];
+  for (const [a, b, kind, points] of edges) {
+    const el = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    el.setAttribute('d', pathFor(points)); el.setAttribute('class', `expedition-line ${kind}`);
+    svg.append(el); paths.push({ a, b, kind, el });
+  }
+  function open(id) {
+    const n = byId.get(id); directory.hidden = true; card.hidden = false; card.dataset.node = id;
+    document.getElementById('expedition-trip').hidden = true; document.getElementById('expedition-trip-go').disabled = true;
+    document.getElementById('expedition-card-icon').src = n.icon;
+    window.EARTHSEA_DANGER.card(document.getElementById('expedition-card-title'), document.getElementById('expedition-card-danger'), n.name, n.sections?.['Cấp độ nguy hiểm'], !unlocked(id));
+    document.getElementById('expedition-card-category').textContent = tags[positions[id]?.[2] || 'unlocated'];
+    body.replaceChildren();
+    if (!unlocked(id)) {
+      document.getElementById('expedition-card-category').textContent = 'Chưa rõ phương vị · Manh mối tìm kiếm';
+      const need = discovery[id]; const d = getData();
+      const gated = (need?.event && !runtime.hasEvent(need.event, need.eventCn, d)) || need?.requiresEvents?.some(([vi, cn]) => !runtime.hasEvent(vi, cn, d));
+      const clue = gated ? (need?.clueBeforeEvent || need?.clue) : need?.clue;
+      body.append(mk('h3', '', 'Manh mối tìm kiếm'), mk('p', '', clue || 'Trước hết hãy tìm hải tích tin cậy dẫn tới địa tiêu này.'));
+      return;
+    }
+    for (const [title, text] of Object.entries(n.sections)) {
+      if (!text) continue;
+      body.append(mk('h3', '', title), mk('p', '', text));
+    }
+    for (const [key, pin] of pins) pin.classList.toggle('active', key === id);
+    planFromPlayer(id);
+  }
+  function close() { card.hidden = true; document.getElementById('expedition-trip').hidden = true; for (const pin of pins.values()) pin.classList.remove('active'); }
+  function shortest(a, b) {
+    if (!byId.has(a) || !byId.has(b) || !unlocked(a) || !unlocked(b)) return null;
+    const dist = new Map([[a, 0]]), prev = new Map([[a, null]]), visited = new Set();
+    while (true) {
+      const here = [...dist.keys()].filter(id => !visited.has(id)).sort((x, y) => dist.get(x) - dist.get(y))[0];
+      if (!here || here === b) break; visited.add(here);
+      for (const edge of paths) {
+        if (!unlocked(edge.a) || !unlocked(edge.b)) continue;
+        const next = edge.a === here ? edge.b : edge.b === here ? edge.a : null;
+        if (!next) continue; const measure = budget(here, next); if (!measure) continue;
+        const candidate = dist.get(here) + measure[0] / measure[1];
+        if (candidate < (dist.get(next) ?? Infinity)) { dist.set(next, candidate); prev.set(next, { id: here, edge }); }
+      }
+    }
+    if (!prev.has(b)) return null;
+    const result = []; let at = b;
+    while (at !== a) { const step = prev.get(at); result.unshift({ from: step.id, to: at, edge: step.edge }); at = step.id; }
+    return result;
+  }
+  function updateRoute() {
+    for (const { el } of paths) el.classList.remove('selected', 'dimmed');
+    for (const pin of pins.values()) pin.classList.remove('route-selected');
+    if (start && pins.has(start)) pins.get(start).classList.add('route-selected');
+    if (end && pins.has(end)) pins.get(end).classList.add('route-selected');
+    if (!start) { routingText.textContent = 'Vị trí hiện tại chưa định vị trong khu viễn chinh'; return; }
+    if (!end) { routingText.textContent = `Chọn điểm đến từ ${byId.get(start).name}`; return; }
+    const route = shortest(start, end);
+    if (!route) { routingText.textContent = `${byId.get(start).name} → ${byId.get(end).name} · Chưa có tuyến đường đã biết`; return; }
+    for (const { el } of paths) el.classList.add('dimmed');
+    for (const step of route) { step.edge.el.classList.add('selected'); step.edge.el.classList.remove('dimmed'); pins.get(step.to).classList.add('route-selected'); }
+    const pathNames = [byId.get(start).name, ...route.map(step => byId.get(step.to).name)];
+    routingText.textContent = pathNames.join(' → ') + (route.length ? ' · ' + route.map(step => ({ ground: 'Đường bộ', rail: 'Đường sắt', flight: 'Viễn chinh trên không' }[step.edge.kind])).join(' / ') : '');
+  }
+  function choose(id) { start = playerId(); end = id; updateRoute(); }
+  const seaGateway = () => !playerId() && runtime.resolve([['05-01', 'Đảo An Tra', ['Đảo Vòng 010', '\u5b89\u67e5\u5c9b', '010\u73af\u5c9b']]]) === '05-01' && unlocked('05-02');
+  function planFromPlayer(id) {
+    const seaOrigin = seaGateway(), from = seaOrigin ? '05-02' : playerId();
+    const summary = document.getElementById('expedition-trip-summary');
+    const trip = document.getElementById('expedition-trip'), go = document.getElementById('expedition-trip-go');
+    trip.hidden = false; go.disabled = true; trip.dataset.to = ''; start = from; end = id;
+    if (!from || !unlocked(from)) { summary.textContent = 'Vị trí hiện tại chưa định vị trong khu viễn chinh, tạm chưa thể lập lộ trình.'; return; }
+    if (from === id && !seaOrigin && from === '05-02') {
+      summary.textContent = 'Pháo Đài Hố Khổng Lồ → Đảo An Tra · Khí cầu khoảng 6 giờ';
+      trip.dataset.from = from; trip.dataset.to = '05-01'; trip.dataset.km = '0'; trip.dataset.days = '0.25';
+      go.disabled = false; return;
+    }
+    if (from === id && !seaOrigin) { summary.textContent = 'Bạn đang ở tại nơi này.'; return; }
+    const legs = from === id ? [] : shortest(from, id);
+    if (!legs) { summary.textContent = 'Chưa có tuyến đường đã biết.'; return; }
+    const measures = legs.map(({ from, to }) => budget(from, to));
+    if (measures.some(value => !value)) { summary.textContent = 'Tuyến đường đã định vị, cự ly chưa được kiểm chứng.'; return; }
+    const km = measures.reduce((sum, [distance]) => sum + distance, 0);
+    const days = measures.reduce((sum, [distance, perDay]) => sum + distance / perDay, 0) + (seaOrigin ? .25 : 0);
+    summary.textContent = seaOrigin && id === from
+      ? 'Đảo An Tra → Pháo Đài Hố Khổng Lồ · Thăng không khoảng 6 giờ'
+      : `${seaOrigin ? 'Đảo An Tra' : byId.get(from).name} → ${byId.get(id).name} · ${seaOrigin ? 'Đoạn Mặt Đất khoảng ' : 'Cự ly tham khảo khoảng '}${km} km · Dự kiến khoảng ${days.toFixed(1)} ngày${seaOrigin ? ' (gồm 6 giờ thăng không)' : ''}` +
+        (legs.length > 1 ? '\nQua: ' + legs.map(leg => byId.get(leg.to).name).join(' → ') : '');
+    trip.dataset.from = seaOrigin ? '05-01' : from; trip.dataset.to = id; trip.dataset.km = km; trip.dataset.days = days.toFixed(2);
+    go.disabled = false; updateRoute(); svg.classList.remove('off');
+    const toggle = document.getElementById('expedition-lines'); toggle.textContent = 'Ẩn tuyến đường'; toggle.setAttribute('aria-pressed', 'true');
+  }
+  document.getElementById('expedition-trip-go').addEventListener('click', () => {
+    const trip = document.getElementById('expedition-trip');
+    const seaOrigin = seaGateway(), from = seaOrigin ? '05-02' : playerId(), to = trip.dataset.to;
+    if (!seaOrigin && from === '05-02' && to === '05-01' && trip.dataset.from === '05-02' && unlocked(from)) {
+      runtime.depart({ layer: 'expedition', from: 'Pháo Đài Hố Khổng Lồ', to: 'Đảo An Tra', distance: 0, distanceUnit: 'km', days: 0.25, legs: ['Pháo Đài Hố Khổng Lồ → Đảo An Tra (khí cầu hồi trình)'] }); return;
+    }
+    if (!from || !to || trip.dataset.from !== (seaOrigin ? '05-01' : from) || !unlocked(to) || !unlocked(from) || (!seaOrigin && from === to)) return;
+    const legs = from === to ? [] : shortest(from, to);
+    if (!legs) return;
+    const measures = legs.map(({ from, to }) => budget(from, to)); if (measures.some(value => !value)) return;
+    const km = measures.reduce((sum, [distance]) => sum + distance, 0);
+    const days = measures.reduce((sum, [distance, speed]) => sum + distance / speed, seaOrigin ? .25 : 0);
+    runtime.depart({
+      layer: 'expedition', from: seaOrigin ? 'Đảo An Tra' : byId.get(from).name, to: byId.get(to).name,
+      distance: km, distanceUnit: 'km', days: Number(days.toFixed(2)),
+      legs: [...(seaOrigin ? ['Đảo An Tra → Pháo Đài Hố Khổng Lồ (khí cầu 6 giờ)'] : []), ...legs.map(leg => byId.get(leg.from).name + ' → ' + byId.get(leg.to).name)]
+    });
+  });
+  document.getElementById('expedition-route').addEventListener('click', () => {
+    routeMode = !routeMode; routing.hidden = !routeMode;
+    document.getElementById('expedition-route').classList.toggle('on', routeMode);
+    if (!routeMode) { start = end = null; updateRoute(); } else { start = playerId(); end = null; updateRoute(); directory.hidden = true; close(); }
+  });
+  document.getElementById('expedition-route-clear').addEventListener('click', () => document.getElementById('expedition-route').click());
+  svg.classList.add('off'); document.getElementById('expedition-lines').textContent = 'Hiện tuyến đường'; document.getElementById('expedition-lines').setAttribute('aria-pressed', 'false');
+  document.getElementById('expedition-lines').addEventListener('click', e => {
+    const off = svg.classList.toggle('off'); e.currentTarget.textContent = off ? 'Hiện tuyến đường' : 'Ẩn tuyến đường'; e.currentTarget.setAttribute('aria-pressed', String(!off));
+  });
+  document.getElementById('expedition-card-close').addEventListener('click', close);
+  document.getElementById('expedition-directory-close').addEventListener('click', () => { directory.hidden = true; });
+  const groups = { ground: 'Hố Khổng Lồ & Bức Tường Đen', flight: 'Viễn Chinh Đảo Bay', unlocated: 'Sa Mạc Mặt Đất · Chưa ghi phương vị' };
+  const list = document.getElementById('expedition-directory-body');
+  for (const [kind, title] of Object.entries(groups)) {
+    list.append(mk('h3', '', title));
+    for (const n of records.filter(n => (positions[n.id]?.[2] || 'unlocated') === kind)) {
+      const entry = mk('button', 'expedition-entry'); entry.type = 'button';
+      const icon = mk('img'); icon.src = n.icon; icon.alt = ''; entry.append(icon, mk('span', '', n.name));
+      entry.dataset.node = n.id; window.EARTHSEA_DANGER.pin(entry, n.name, n.sections?.['Cấp độ nguy hiểm'], !unlocked(n.id));
+      entry.addEventListener('click', () => { if (routeMode && unlocked(n.id)) choose(n.id); open(n.id); directory.hidden = true; });
+      list.append(entry);
+    }
+  }
+  document.getElementById('expedition-list').addEventListener('click', () => { directory.hidden = !directory.hidden; if (!directory.hidden) close(); });
+  window.addEventListener('sea:render', e => {
+    const { x, y, scale } = e.detail; overlay.style.transform = `translate(${x}px,${y}px) scale(${scale})`;
+    overlay.style.setProperty('--invscale', String(1 / scale));
+  });
+  window.addEventListener('keydown', e => { if (e.key === 'Escape') { close(); directory.hidden = true; } });
+  function refreshDiscovery() {
+    const patches = Object.entries(positions).filter(([id]) => unlocked(id)).map(([, p]) => ({ x: p[0], y: p[1], radius: 520 }));
+    const signature = JSON.stringify(patches);
+    if (signature !== previous) { fog.paint(patches.length === Object.keys(positions).length ? null : patches); previous = signature; }
+    for (const [id, pin] of pins) { pin.classList.toggle('locked', !unlocked(id)); const n = byId.get(id); window.EARTHSEA_DANGER.pin(pin, n.name, n.sections?.['Cấp độ nguy hiểm'], !unlocked(id)); }
+    for (const entry of document.querySelectorAll('.expedition-entry')) { const n = byId.get(entry.dataset.node); entry.classList.toggle('locked', !unlocked(n.id)); window.EARTHSEA_DANGER.pin(entry, n.name, n.sections?.['Cấp độ nguy hiểm'], !unlocked(n.id)); }
+    for (const { a, b, el } of paths) el.classList.toggle('locked', !unlocked(a) || !unlocked(b));
+    if (start && !unlocked(start)) start = null;
+    if (end && !unlocked(end)) end = null;
+    if (!card.hidden && card.dataset.node) open(card.dataset.node);
+    updateRoute();
+  }
+  window.EXPEDITION_MAP = { positions, edges, shortest, setState(data) { supplied = data; refreshDiscovery(); } };
+  runtime.onChange(() => {
+    supplied = runtime.data(); refreshDiscovery();
+    const id = playerId(); if (routeMode && start !== id) { start = id; end = null; updateRoute(); }
+    document.getElementById('player-position').textContent = 'Vị trí hiện tại: ' + runtime.label() + (id ? '' : ' · Chưa định vị trong khu viễn chinh');
+    for (const [key, pin] of pins) pin.classList.toggle('player-current', key === id);
+    if (!card.hidden && card.dataset.node && unlocked(card.dataset.node)) planFromPlayer(card.dataset.node);
+  });
+  refreshDiscovery();
+  setInterval(() => { if (!supplied && !document.hidden) refreshDiscovery(); }, 1200);
+})();
+(() => {
+  'use strict';
+  const atlas = document.getElementById('atlas');
+  const viewport = document.getElementById('viewport');
+  const image = document.getElementById('map-image');
+  const readout = document.getElementById('zoom-readout');
+  const loading = document.getElementById('loading');
+  const notice = document.getElementById('notice');
+  const pointers = new Map();
+  // The status bar embeds the map in a shallow iframe. Keep the reader chrome
+  // compact there and let the chart use the full frame.
+  const embedded = new URLSearchParams(location.search).get('embed') === '1' || window.parent !== window;
+  if (embedded) atlas.classList.add('embed-mode');
+  let scale = 1, fitScale = 1, x = 0, y = 0, ready = false, noticeTimer;
+  const box = () => ({w: viewport.clientWidth, h: viewport.clientHeight});
+  const local = event => {
+    const rect = viewport.getBoundingClientRect();
+    return {x: event.clientX - rect.left, y: event.clientY - rect.top};
+  };
+  function render() {
+    if (!ready) return;
+    const {w, h} = box();
+    const iw = image.naturalWidth * scale, ih = image.naturalHeight * scale;
+    x = iw <= w ? (w - iw) / 2 : Math.min(0, Math.max(w - iw, x));
+    y = ih <= h ? (h - ih) / 2 : Math.min(0, Math.max(h - ih, y));
+    image.style.transform = `translate(${x}px, ${y}px) scale(${scale})`;
+    const zoom = Math.round(scale / fitScale * 100);
+    readout.textContent = `${zoom}%`;
+    document.getElementById('zoom-out').disabled = zoom <= 100;
+    document.getElementById('zoom-in').disabled = zoom >= 800;
+    viewport.dataset.zoom = String(zoom);
+    window.dispatchEvent(new CustomEvent("sea:render", {detail:{scale, fitScale, zoom, x, y}}));
+  }
+  function fit(overview = false) {
+    if (!ready) return;
+    const {w, h} = box();
+    // The iframe is a wide reading window. Cover it there so the chart does
+    // not become a narrow square with dark side bands; the full-map button
+    // still restores the contain view.
+    fitScale = embedded && !overview
+      ? Math.max(w / image.naturalWidth, h / image.naturalHeight)
+      : Math.min(w / image.naturalWidth, h / image.naturalHeight);
+    // Phone maps open as an explorable, full-height canvas rather than a
+    // tiny square with empty bands. The Fit button still shows the whole chart.
+    scale = !overview && matchMedia("(max-width: 700px) and (orientation: portrait)").matches
+      ? Math.min(fitScale * 8, Math.max(w, h) / Math.min(image.naturalWidth, image.naturalHeight))
+      : fitScale;
+    x = (w - image.naturalWidth * scale) / 2;
+    y = (h - image.naturalHeight * scale) / 2;
+    render();
+  }
+  function zoom(factor, at) {
+    if (!ready) return;
+    const {w, h} = box();
+    at = at || {x: w / 2, y: h / 2};
+    const next = Math.max(fitScale, Math.min(fitScale * 8, scale * factor));
+    x = at.x - (at.x - x) * next / scale;
+    y = at.y - (at.y - y) * next / scale;
+    scale = next;
+    render();
+  }
+  // Recenter without adding another panel to the map UI.
+  window.EARTHSEA_VIEW = {
+    getState: () => ready ? {scale, fitScale, zoom: Math.round(scale / fitScale * 100), x, y} : null,
+    center(px,py) {
+      if (!ready || !Number.isFinite(px) || !Number.isFinite(py)) return false;
+      x = box().w / 2 - px * scale;
+      y = box().h / 2 - py * scale;
+      render();
+      return true;
+    },
+    fit: () => fit(true)
+  };  function flash(text) {
+    notice.textContent = text;
+    notice.hidden = false;
+    clearTimeout(noticeTimer);
+    noticeTimer = setTimeout(() => { notice.hidden = true; }, 3000);
+  }
+  function toggleUI() {
+    const hidden = atlas.classList.toggle('pure');
+    const button = document.getElementById('toggle-ui');
+    button.setAttribute('aria-pressed', String(hidden));
+    button.setAttribute('aria-label', hidden ? 'Hiện giao diện' : 'Ẩn giao diện');
+    button.title = hidden ? 'Hiện giao diện (H)' : 'Ẩn giao diện (H)';
+  }
+  async function fullscreen() {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else if (atlas.requestFullscreen) await atlas.requestFullscreen();
+      else flash('Có thể dùng menu trình duyệt để vào toàn màn hình');
+    } catch { flash('Có thể dùng menu trình duyệt để vào toàn màn hình'); }
+  }
+  function loaded() {
+    if (ready || !image.naturalWidth) return;
+    ready = true;
+    image.style.width = `${image.naturalWidth}px`;
+    image.style.height = `${image.naturalHeight}px`;
+    fit();
+    image.classList.add('ready');
+    loading.hidden = true;
+    window.dispatchEvent(new CustomEvent("sea:ready", {detail:{width:image.naturalWidth,height:image.naturalHeight}}));
+  }
+  image.addEventListener('load', loaded);
+  image.addEventListener('error', () => {
+    loading.querySelector('p').textContent = 'Tài nguyên hải đồ chưa sẵn sàng';
+    loading.querySelector('small').textContent = 'Vui lòng kiểm tra kết nối mạng rồi tải lại trang';
+  });
+  if (image.complete) loaded();
+  new ResizeObserver(() => fit()).observe(viewport);
+  viewport.addEventListener('wheel', event => {
+    event.preventDefault();
+    const delta = event.deltaY * (event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? viewport.clientHeight : 1);
+    zoom(Math.exp(-Math.max(-180, Math.min(180, delta)) * .0025), local(event));
+  }, {passive: false});
+  viewport.addEventListener('pointerdown', event => {
+    if (!ready || (event.pointerType === 'mouse' && event.button !== 0)) return;
+    pointers.set(event.pointerId, local(event));
+    if (!event.target.closest('.map-pin, .world-pin, .expedition-pin')) viewport.setPointerCapture(event.pointerId);
+    viewport.classList.add('dragging');
+  });
+  viewport.addEventListener('pointermove', event => {
+    if (!pointers.has(event.pointerId)) return;
+    const old = [...pointers.values()];
+    const previous = pointers.get(event.pointerId);
+    const current = local(event);
+    pointers.set(event.pointerId, current);
+    if (pointers.size === 1) {
+      x += current.x - previous.x;
+      y += current.y - previous.y;
+    } else if (pointers.size === 2) {
+      const now = [...pointers.values()];
+      const midpoint = pair => ({x: (pair[0].x + pair[1].x) / 2, y: (pair[0].y + pair[1].y) / 2});
+      const distance = pair => Math.hypot(pair[0].x - pair[1].x, pair[0].y - pair[1].y);
+      const a = midpoint(old), b = midpoint(now);
+      const next = Math.max(fitScale, Math.min(fitScale * 8, scale * distance(now) / Math.max(1, distance(old))));
+      x = b.x - (a.x - x) * next / scale;
+      y = b.y - (a.y - y) * next / scale;
+      scale = next;
+    }
+    render();
+  });
+  function release(event) {
+    pointers.delete(event.pointerId);
+    if (!pointers.size) viewport.classList.remove('dragging');
+  }
+  for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) viewport.addEventListener(type, release);
+  window.addEventListener('blur', () => { pointers.clear(); viewport.classList.remove('dragging'); });
+  viewport.addEventListener('dblclick', event => zoom(scale / fitScale > 3.9 ? fitScale / scale : 2, local(event)));
+  document.getElementById('zoom-in').addEventListener('click', () => zoom(1.25));
+  document.getElementById('zoom-out').addEventListener('click', () => zoom(.8));
+  document.getElementById('fit').addEventListener('click', () => fit(true));
+  document.getElementById('toggle-ui').addEventListener('click', toggleUI);
+  document.getElementById('fullscreen').addEventListener('click', fullscreen);
+  document.addEventListener('fullscreenchange', () => {
+    document.getElementById('fullscreen').setAttribute('aria-label', document.fullscreenElement ? 'Thoát toàn màn hình' : 'Vào toàn màn hình');
+  });
+  window.addEventListener('keydown', event => {
+    if (event.ctrlKey || event.metaKey || event.altKey || /INPUT|TEXTAREA|SELECT/.test(event.target.tagName)) return;
+    let handled = true;
+    switch (event.key.toLowerCase()) {
+      case '+': case '=': zoom(1.25); break;
+      case '-': case '_': zoom(.8); break;
+      case 'home': case '0': fit(true); break;
+      case 'h': toggleUI(); break;
+      case 'f': fullscreen(); break;
+      case 'escape': if (atlas.classList.contains('pure')) toggleUI(); else handled = false; break;
+      case 'arrowleft': x += 80; render(); break;
+      case 'arrowright': x -= 80; render(); break;
+      case 'arrowup': y += 80; render(); break;
+      case 'arrowdown': y -= 80; render(); break;
+      default: handled = false;
+    }
+    if (handled) event.preventDefault();
+  });
+})();
+
+
+
+
+
+
+(() => {
+  'use strict';
+  const LAYER_FILES = new Set(['index.html', 'surface-expedition.html', 'surface.html', 'crests.html']);
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href]');
+    if (!a) return;
+    const rawHref = (a.getAttribute('href') || '').trim();
+    const targetFile = rawHref.split('?')[0].split('#')[0].split('/').pop();
+    if (!LAYER_FILES.has(targetFile)) return;
+    if (window.parent && window.parent !== window) {
+      e.preventDefault();
+      window.parent.postMessage({ type: 'earthsea_switch_layer', layer: targetFile }, '*');
+    }
+  });
+})();
+</script>
+</body>
+</html>
