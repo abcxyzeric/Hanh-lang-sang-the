@@ -13026,7 +13026,7 @@ if (typeof window !== 'undefined') {
                     try { if (window.parent.document.body) doc = window.parent.document; } catch { /* Dùng document hiện tại khi khác nguồn gốc */ }
                   }
                   if (doc.getElementById('dnf-wild-frame')) return;
-                  const origin = 'https://cards.rown.dpdns.org';
+                  const origin = 'https://abcxyzeric.github.io';
                   const token = Array.from(crypto.getRandomValues(new Uint32Array(4))).join('-');
                   const dialog = doc.createElement('dialog');
                   dialog.id = 'dnf-wild-frame';
@@ -13093,7 +13093,7 @@ if (typeof window !== 'undefined') {
                     };
                     frame.contentWindow.postMessage({ type: 'wild-cards/init-1', token, ...session }, origin, [channel.port2]);
                   };
-                  frame.src = origin + '/?bridge=1';
+                  frame.src = origin + '/Hanh-lang-sang-the/?bridge=1';
                   doc.body.appendChild(dialog);
                   dialog.showModal();
                   doc.head.appendChild(scrollLock);
@@ -13244,8 +13244,8 @@ if (typeof window !== 'undefined') {
                 const CARD36_INLINE_OPENING_WORLD_MAPS = /*__CARD36_INLINE_OPENING_WORLD_MAPS__*/ {};
                 const CARD36_INLINE_JIUZHOU_MAP_DATA = /*__CARD36_INLINE_JIUZHOU_MAP_DATA__*/ null;
                 const CARD36_INLINE_STARTER_SHOP = /*__CARD36_INLINE_STARTER_SHOP__*/ null;
-                const OPENING_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@c2c486f/dist/V20261219/';
-                const OPENING_MAP_ASSET_VERSION = '20261219-v62-1';
+                const OPENING_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@49deec5/dist/V20261219/';
+                const OPENING_MAP_ASSET_VERSION = '20261219-v62-2';
                 const openingAssetUrl = (fileName, version = OPENING_MAP_ASSET_VERSION) => `${OPENING_CDN_BASE_URL}${fileName}?v=${version}`;
                 const amberMapDebugUrl = openingAssetUrl('amber_sword_worldmap.html');
                 const dragonSpawnMapFrame = ref(null);
@@ -19268,8 +19268,8 @@ if (typeof window !== 'undefined') {
                     };
                 });
                 const STARTER_SHOP_REMOTE_URLS = Object.freeze([
-                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@c2c486f/dist/V20261219/start_equipment_shop.json?v=20261219-v62-1',
-                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@c2c486f/dist/V20261219/start_equipment_shop_v1_3.json?v=20261219-v62-1'
+                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@49deec5/dist/V20261219/start_equipment_shop.json?v=20261219-v62-2',
+                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@49deec5/dist/V20261219/start_equipment_shop_v1_3.json?v=20261219-v62-2'
                 ]);
                 const STARTER_SHOP_DEFAULT_PRICE_MAP = Object.freeze({
                     \u666E\u901A: 0,
@@ -21682,7 +21682,12 @@ Phó Huy Ninh chớp mắt với bạn, chờ hồi đáp của bạn.
                     'Sự kiện lớn': '\u5927\u4E8B\u4EF6',
                     'Chỉnh sửa cốt truyện': '\u5267\u60C5\u4FEE\u6B63',
                     'Giải đọc thần thoại': '\u795E\u8BDD\u89E3\u8BFB',
-                    'Xuất thân': '\u51FA\u8EAB'
+                    'Xuất thân': '\u51FA\u8EAB',
+                    'Cơ bản': '\u57FA\u7840',
+                    'Chuyển chức': '\u8F6C\u804C',
+                    'Nâng cao': '\u8FDB\u9636',
+                    'Tuyệt sát': '\u5FC5\u6740',
+                    'Áo nghĩa': '\u5965\u4E49'
                 });
                 Object.assign(OPENING_ZH_TO_VI_KEY_MAP, {
                     '\u707E\u5384': 'Tai ương',
@@ -21704,12 +21709,18 @@ Phó Huy Ninh chớp mắt với bạn, chờ hồi đáp của bạn.
                     '\u5927\u4E8B\u4EF6': 'Sự kiện lớn',
                     '\u5267\u60C5\u4FEE\u6B63': 'Chỉnh sửa cốt truyện',
                     '\u795E\u8BDD\u89E3\u8BFB': 'Giải đọc thần thoại',
-                    '\u51FA\u8EAB': 'Xuất thân'
+                    '\u51FA\u8EAB': 'Xuất thân',
+                    '\u57FA\u7840': 'Cơ bản',
+                    '\u8F6C\u804C': 'Chuyển chức',
+                    '\u8FDB\u9636': 'Nâng cao',
+                    '\u5FC5\u6740': 'Tuyệt sát',
+                    '\u5965\u4E49': 'Áo nghĩa'
                 });
                 Object.assign(OPENING_VI_TO_ZH_VALUE_MAP, {
                     'Cư dân Đảo San Hô': '\u73CA\u745A\u5C9B\u5C45\u6C11',
                     'Chó Hoang': '\u91CE\u72D7',
                     'Bộ bài Chó Hoang': '\u91CE\u72D7\u5361\u7EC4',
+                    'Tai ương': '\u707E\u5384',
                     'Tích cực': '\u6B63\u9762',
                     'Tiêu cực': '\u8D1F\u9762',
                     'Hỗn hợp': '\u6DF7\u5408',
@@ -21749,6 +21760,7 @@ Phó Huy Ninh chớp mắt với bạn, chờ hồi đáp của bạn.
                     '\u73CA\u745A\u5C9B\u5C45\u6C11': 'Cư dân Đảo San Hô',
                     '\u91CE\u72D7': 'Chó Hoang',
                     '\u91CE\u72D7\u5361\u7EC4': 'Bộ bài Chó Hoang',
+                    '\u707E\u5384': 'Tai ương',
                     '\u65E0': 'Không',
                     '\u6B63\u9762': 'Tích cực',
                     '\u8D1F\u9762': 'Tiêu cực',

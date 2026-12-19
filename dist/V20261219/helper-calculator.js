@@ -747,7 +747,10 @@
   "Đã tạm dừng": "\u5DF2\u6682\u505C",
   "Chờ mở": "\u5F85\u5F00\u542F",
   "Giáng lâm toàn thể": "\u5B8C\u6574\u4F53\u964D\u4E34",
-  "Giáng lâm chưa hoàn chỉnh": "\u4E0D\u5B8C\u6574\u4F53\u964D\u4E34"
+  "Giáng lâm chưa hoàn chỉnh": "\u4E0D\u5B8C\u6574\u4F53\u964D\u4E34",
+  "Bộ bài Chó Hoang": "\u91CE\u72D7\u5361\u7EC4",
+  "Tai ương": "\u707E\u5384",
+  "Hành Lang Sáng Thế 6.2": "\u521B\u4E16\u56DE\u5ECA"
 };
     const CALC_ZH_TO_VI_VALUE_MAP = {
   "\u662F": "Có",
@@ -858,7 +861,10 @@
   "\u5DF2\u6682\u505C": "Đã tạm dừng",
   "\u5F85\u5F00\u542F": "Chờ mở",
   "\u5B8C\u6574\u4F53\u964D\u4E34": "Giáng lâm toàn thể",
-  "\u4E0D\u5B8C\u6574\u4F53\u964D\u4E34": "Giáng lâm chưa hoàn chỉnh"
+  "\u4E0D\u5B8C\u6574\u4F53\u964D\u4E34": "Giáng lâm chưa hoàn chỉnh",
+  "\u91CE\u72D7\u5361\u7EC4": "Bộ bài Chó Hoang",
+  "\u707E\u5384": "Tai ương",
+  "\u521B\u4E16\u56DE\u5ECA6.2": "Hành lang Sáng thế"
 };
     // Các path z.record có key do người chơi/AI/mod đặt. Chỉ field schema bên
     // trong từng record được đổi sang key nội bộ; bản thân tên kỹ năng, trang
