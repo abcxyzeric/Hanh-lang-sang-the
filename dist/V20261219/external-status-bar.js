@@ -6990,7 +6990,7 @@ ${lockedSkillsJson}
       try { if (window.parent.document.body) doc = window.parent.document; } catch { /* Dùng document hiện tại nếu cross-origin */ }
     }
     if (doc.getElementById('dnf-wild-frame')) return;
-    const origin = 'https://cards.rown.dpdns.org';
+    const origin = 'https://abcxyzeric.github.io';
     const token = Array.from(crypto.getRandomValues(new Uint32Array(4))).join('-');
     const dialog = doc.createElement('dialog');
     dialog.id = 'dnf-wild-frame';
@@ -7056,7 +7056,7 @@ ${lockedSkillsJson}
       };
       frame.contentWindow.postMessage({ type: 'wild-cards/init-1', token, ...session }, origin, [channel.port2]);
     };
-    frame.src = origin + '/?bridge=1';
+    frame.src = origin + '/Hanh-lang-sang-the/?bridge=1';
     doc.body.appendChild(dialog);
     dialog.showModal();
     doc.head.appendChild(scrollLock);
