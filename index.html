@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5eee1">
+<meta name="description" content="Sổ Bài Định Mệnh · Mở gói bài, chọn tai ương và đặc chất, tự do phối hợp kỹ năng cùng trang bị.">
+<meta name="color-scheme" content="light">
+<title>Sổ Bài Định Mệnh · Rút bài xếp bộ</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./assets/01b8172578c2a6c6528e929d.css">
+</head>
+<body>
+<div class="frame" id="frame">
+  <header class="topbar">
+    <span class="topbar-rp" title="RP còn lại: mua gói trừ ngay, phần dư mang vào đầu game"><i class="rp-mark">RP</i><b id="rpCount">0</b></span>
+    <div class="topbar-tools">
+      <button type="button" class="archive-btn" id="archiveButton">Lưu trữ</button>
+      <button type="button" class="icon-btn sound-btn" id="soundButton" aria-label="Tắt âm thanh"><span class="sound-icon" aria-hidden="true"></span></button>
+    </div>
+  </header>
+  <main>
+    <section id="homeView" aria-label="Mở gói"></section>
+    <section id="marketView" class="market" hidden aria-label="Chợ"></section>
+    <section id="binderView" class="binder" hidden aria-label="Thư viện"></section>
+    <section id="deckView" class="deck" hidden aria-label="Bộ bài"></section>
+  </main>
+  <footer class="shared-dock">
+    <nav class="home-entries" aria-label="Điều hướng">
+      <button type="button" class="entry" data-view="home"><span class="entry-icon" data-entry="home"></span><span>Trang chủ</span><i class="entry-badge" id="homeBadge" hidden></i></button>
+      <button type="button" class="entry" data-view="binder"><span class="entry-icon" data-entry="binder"></span><span>Thư viện</span><i class="entry-badge" id="binderBadge" hidden></i></button>
+      <button type="button" class="entry" data-view="deck"><span class="entry-icon" data-entry="deck"></span><span>Bộ bài</span><i class="entry-badge soft" id="deckBadge" hidden></i></button>
+      <button type="button" class="entry" data-view="market"><span class="entry-icon" data-entry="market"></span><span>Chợ</span><i class="entry-badge" id="marketBadge" hidden></i></button>
+    </nav>
+  </footer>
+</div>
+<div class="open-stage" id="openStage" hidden></div>
+<div class="flash" id="flash" aria-hidden="true"></div>
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<script type="module" src="./assets/3dc50818e92a1d6628a9f88b.js"></script>
+</body>
+</html>
