@@ -353,7 +353,21 @@
   "Hạt giống cơ chế": "\u673A\u5236\u79CD\u5B50",
   "Chế độ khắc nghiệt": "\u786C\u6838\u6A21\u5F0F",
   "Sổ bài Chó Hoang": "\u91CE\u72D7\u5361\u518C",
-  "Cấp độ chuẩn đồng hành": "\u540C\u884C\u57FA\u51C6\u7B49\u7EA7"
+  "Cấp độ chuẩn đồng hành": "\u540C\u884C\u57FA\u51C6\u7B49\u7EA7",
+  "Cơ bản": "\u57FA\u7840",
+  "Nền tảng": "\u57FA\u7840",
+  "Chuyển chức": "\u8F6C\u804C",
+  "Chuyển nghề": "\u8F6C\u804C",
+  "Nâng cao": "\u8FDB\u9636",
+  "Tiến giai": "\u8FDB\u9636",
+  "Tuyệt sát": "\u5FC5\u6740",
+  "Tất sát": "\u5FC5\u6740",
+  "Áo nghĩa": "\u5965\u4E49",
+  "Toàn kỹ năng": "\u5168\u6280\u80FD",
+  "Thức tỉnh I": "\u89C9\u9192\u4E00",
+  "Thức tỉnh II": "\u89C9\u9192\u4E8C",
+  "Thức tỉnh III": "\u89C9\u9192\u4E09",
+  "Tỉ lệ chí mạng": "\u66B4\u51FB\u7387"
 };
     const CALC_ZH_TO_VI_KEY_MAP = {
   "\u4E16\u754C\u4FE1\u606F": "Thông tin thế giới",
@@ -632,7 +646,16 @@
   "\u673A\u5236\u79CD\u5B50": "Hạt giống cơ chế",
   "\u786C\u6838\u6A21\u5F0F": "Chế độ khắc nghiệt",
   "\u91CE\u72D7\u5361\u518C": "Sổ bài Chó Hoang",
-  "\u540C\u884C\u57FA\u51C6\u7B49\u7EA7": "Cấp độ chuẩn đồng hành"
+  "\u540C\u884C\u57FA\u51C6\u7B49\u7EA7": "Cấp độ chuẩn đồng hành",
+  "\u57FA\u7840": "Cơ bản",
+  "\u8F6C\u804C": "Chuyển chức",
+  "\u8FDB\u9636": "Nâng cao",
+  "\u5FC5\u6740": "Tuyệt sát",
+  "\u5965\u4E49": "Áo nghĩa",
+  "\u5168\u6280\u80FD": "Toàn kỹ năng",
+  "\u89C9\u9192\u4E00": "Thức tỉnh I",
+  "\u89C9\u9192\u4E8C": "Thức tỉnh II",
+  "\u89C9\u9192\u4E09": "Thức tỉnh III"
 };
     const CALC_VI_TO_ZH_VALUE_MAP = {
   "Có": "\u662F",
@@ -750,7 +773,12 @@
   "Giáng lâm chưa hoàn chỉnh": "\u4E0D\u5B8C\u6574\u4F53\u964D\u4E34",
   "Bộ bài Chó Hoang": "\u91CE\u72D7\u5361\u7EC4",
   "Tai ương": "\u707E\u5384",
-  "Hành Lang Sáng Thế 6.2": "\u521B\u4E16\u56DE\u5ECA"
+  "Hành Lang Sáng Thế 6.2": "\u521B\u4E16\u56DE\u5ECA",
+  "Chó Hoang": "\u91CE\u72D7",
+  "Tích cực": "\u6B63\u9762",
+  "Tiêu cực": "\u8D1F\u9762",
+  "Hỗn hợp": "\u6DF7\u5408",
+  "Kỹ năng sống": "\u751F\u6D3B\u6280\u80FD"
 };
     const CALC_ZH_TO_VI_VALUE_MAP = {
   "\u662F": "Có",
@@ -864,7 +892,12 @@
   "\u4E0D\u5B8C\u6574\u4F53\u964D\u4E34": "Giáng lâm chưa hoàn chỉnh",
   "\u91CE\u72D7\u5361\u7EC4": "Bộ bài Chó Hoang",
   "\u707E\u5384": "Tai ương",
-  "\u521B\u4E16\u56DE\u5ECA6.2": "Hành lang Sáng thế"
+  "\u521B\u4E16\u56DE\u5ECA6.2": "Hành lang Sáng thế",
+  "\u91CE\u72D7": "Chó Hoang",
+  "\u6B63\u9762": "Tích cực",
+  "\u8D1F\u9762": "Tiêu cực",
+  "\u6DF7\u5408": "Hỗn hợp",
+  "\u751F\u6D3B\u6280\u80FD": "Kỹ năng sống"
 };
     // Các path z.record có key do người chơi/AI/mod đặt. Chỉ field schema bên
     // trong từng record được đổi sang key nội bộ; bản thân tên kỹ năng, trang
@@ -1464,8 +1497,8 @@
     const CRIT_TO_SKILL_FALLBACK_TIERS = ['\u57FA\u7840', '\u8F6C\u804C', '\u8FDB\u9636', '\u5FC5\u6740', '\u5965\u4E49'];
     const SPECIAL_EQUIP_SLOT = '\u7279\u6B8A\u88C5\u5907';
     const STANDARD_EQUIP_SLOTS = new Set(['\u4E3B\u624B', '\u526F\u624B', '\u62A4\u80A9', '\u4E0A\u8863', '\u8170\u5E26', '\u4E0B\u88C5', '\u978B\u5B50', '\u9879\u94FE', '\u624B\u956F', '\u6212\u6307']);
-    const TITAN_GRIP_TRAIT_NAME = '\u6CF0\u5766\u4E4B\u63E1';
-    const DUAL_ARMAMENT_TRAIT_NAME = '\u53CC\u6781\u6B66\u88C5';
+    const TITAN_GRIP_TRAIT_NAMES = new Set(['\u6CF0\u5766\u4E4B\u63E1', 'Cú nắm Titan', 'Nắm giữ Titan', 'Nắm Giữ Titan', 'Cầm Nắm Titan']);
+    const DUAL_ARMAMENT_TRAIT_NAMES = new Set(['\u53CC\u6781\u6B66\u88C5', 'Song Cực Vũ Trang', 'Song cực vũ trang', 'Vũ trang song cực']);
 
     function getEquipStoredSlot(equipData) {
         return String(equipData?.\u90E8\u4F4D || '').trim();
@@ -1511,8 +1544,10 @@
 
     function getOffhandRuleState(player) {
         const traitSet = getTraitNameSet(player);
-        const hasTitanGrip = String(player?.\u79CD\u65CF || '').trim() === '\u5DE8\u4EBA\u79CD' || traitSet.has(TITAN_GRIP_TRAIT_NAME);
-        const hasDualArmament = traitSet.has(DUAL_ARMAMENT_TRAIT_NAME);
+        const lowerTraits = new Set([...traitSet].map(n => n.toLowerCase()));
+        const hasAny = (names) => [...names].some(n => traitSet.has(n) || lowerTraits.has(n.toLowerCase()));
+        const hasTitanGrip = String(player?.\u79CD\u65CF || '').trim() === '\u5DE8\u4EBA\u79CD' || hasAny(TITAN_GRIP_TRAIT_NAMES);
+        const hasDualArmament = hasAny(DUAL_ARMAMENT_TRAIT_NAMES);
         return {
             hasTitanGrip,
             hasDualArmament,

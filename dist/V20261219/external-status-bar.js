@@ -6079,8 +6079,8 @@ ${lockedSkillsJson}
 
   const SPECIAL_EQUIP_SLOT = '\u7279\u6B8A\u88C5\u5907';
   const STANDARD_EQUIP_SLOTS = new Set(['\u4E3B\u624B', '\u526F\u624B', '\u62A4\u80A9', '\u4E0A\u8863', '\u8170\u5E26', '\u4E0B\u88C5', '\u978B\u5B50', '\u9879\u94FE', '\u624B\u956F', '\u6212\u6307']);
-  const TITAN_GRIP_TRAIT_NAMES = new Set(['Nắm giữ Titan', '\u6CF0\u5766\u4E4B\u63E1']);
-  const DUAL_ARMAMENT_TRAIT_NAMES = new Set(['Song cực vũ trang', '\u53CC\u6781\u6B66\u88C5']);
+  const TITAN_GRIP_TRAIT_NAMES = new Set(['Nắm giữ Titan', 'Cú nắm Titan', 'Nắm Giữ Titan', 'Cầm Nắm Titan', '\u6CF0\u5766\u4E4B\u63E1']);
+  const DUAL_ARMAMENT_TRAIT_NAMES = new Set(['Song Cực Vũ Trang', 'Song cực vũ trang', 'Vũ trang song cực', '\u53CC\u6781\u6B66\u88C5']);
 
   const getEquipStoredSlot = (equipData) => String(equipData?.\u90E8\u4F4D || '').trim();
   const getEquipOriginSlot = (equipData) => String(equipData?.\u539F\u59CB\u90E8\u4F4D || equipData?.\u90E8\u4F4D || '').trim();
@@ -6106,8 +6106,10 @@ ${lockedSkillsJson}
   const getTraitNameSet = (\u4EBA\u7269) => new Set(Object.keys(\u4EBA\u7269?.\u7279\u8D28 || {}).map(name => String(name || '').trim()));
   const getOffhandRuleState = (\u4EBA\u7269) => {
     const traitSet = getTraitNameSet(\u4EBA\u7269);
-    const hasTitanGrip = String(\u4EBA\u7269?.\u79CD\u65CF || '').trim() === '\u5DE8\u4EBA\u79CD' || [...TITAN_GRIP_TRAIT_NAMES].some(name => traitSet.has(name));
-    const hasDualArmament = [...DUAL_ARMAMENT_TRAIT_NAMES].some(name => traitSet.has(name));
+    const lowerTraits = new Set([...traitSet].map(n => n.toLowerCase()));
+    const hasAny = (names) => [...names].some(name => traitSet.has(name) || lowerTraits.has(name.toLowerCase()));
+    const hasTitanGrip = String(\u4EBA\u7269?.\u79CD\u65CF || '').trim() === '\u5DE8\u4EBA\u79CD' || hasAny(TITAN_GRIP_TRAIT_NAMES);
+    const hasDualArmament = hasAny(DUAL_ARMAMENT_TRAIT_NAMES);
     return {
       hasTitanGrip,
       hasDualArmament,
@@ -6647,10 +6649,10 @@ ${lockedSkillsJson}
 
   // ==================== Popup cửa hàng đặc chất ====================
   const EQUIP_SHOP_SOURCE_URLS = Object.freeze([
-    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@49deec5/dist/V20261219/start_equipment_shop_v1_3.json',
-    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@49deec5/dist/V20261219/start_equipment_shop_v1_3.json',
-    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@49deec5/dist/V20261219/start_equipment_shop.json',
-    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@49deec5/dist/V20261219/start_equipment_shop.json',
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6e93cde/dist/V20261219/start_equipment_shop_v1_3.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6e93cde/dist/V20261219/start_equipment_shop_v1_3.json',
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6e93cde/dist/V20261219/start_equipment_shop.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6e93cde/dist/V20261219/start_equipment_shop.json',
     './start_equipment_shop_v1_3.json',
     './start_equipment_shop.json'
   ]);
