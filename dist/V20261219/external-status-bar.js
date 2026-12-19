@@ -6647,10 +6647,10 @@ ${lockedSkillsJson}
 
   // ==================== Popup cửa hàng đặc chất ====================
   const EQUIP_SHOP_SOURCE_URLS = Object.freeze([
-    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@c2c486f/dist/V20261219/start_equipment_shop_v1_3.json',
-    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@c2c486f/dist/V20261219/start_equipment_shop_v1_3.json',
-    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@c2c486f/dist/V20261219/start_equipment_shop.json',
-    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@c2c486f/dist/V20261219/start_equipment_shop.json',
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@49deec5/dist/V20261219/start_equipment_shop_v1_3.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@49deec5/dist/V20261219/start_equipment_shop_v1_3.json',
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@49deec5/dist/V20261219/start_equipment_shop.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@49deec5/dist/V20261219/start_equipment_shop.json',
     './start_equipment_shop_v1_3.json',
     './start_equipment_shop.json'
   ]);
