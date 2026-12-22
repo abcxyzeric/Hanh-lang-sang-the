@@ -6654,10 +6654,10 @@ ${lockedSkillsJson}
 
   // ==================== Popup cửa hàng đặc chất ====================
   const EQUIP_SHOP_SOURCE_URLS = Object.freeze([
-    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop_v1_3.json',
-    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop_v1_3.json',
-    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop.json',
-    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop.json',
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@719f7bb/dist/V20261219/start_equipment_shop_v1_3.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@719f7bb/dist/V20261219/start_equipment_shop_v1_3.json',
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@719f7bb/dist/V20261219/start_equipment_shop.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@719f7bb/dist/V20261219/start_equipment_shop.json',
     './start_equipment_shop_v1_3.json',
     './start_equipment_shop.json'
   ]);
@@ -6811,7 +6811,7 @@ ${lockedSkillsJson}
       if (levelDiff !== 0) return levelDiff;
       const priceDiff = (parseInt(a.\u552E\u4EF7RP, 10) || 0) - (parseInt(b.\u552E\u4EF7RP, 10) || 0);
       if (priceDiff !== 0) return priceDiff;
-      return String(a.\u540D\u79F0 || '').localeCompare(String(b.\u540D\u79F0 || ''), 'zh-Hans-CN');
+      return String(a.\u540D\u79F0 || '').localeCompare(String(b.\u540D\u79F0 || ''), 'vi');
     });
   };
 

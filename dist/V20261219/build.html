@@ -13244,8 +13244,8 @@ if (typeof window !== 'undefined') {
                 const CARD36_INLINE_OPENING_WORLD_MAPS = /*__CARD36_INLINE_OPENING_WORLD_MAPS__*/ {};
                 const CARD36_INLINE_JIUZHOU_MAP_DATA = /*__CARD36_INLINE_JIUZHOU_MAP_DATA__*/ null;
                 const CARD36_INLINE_STARTER_SHOP = /*__CARD36_INLINE_STARTER_SHOP__*/ null;
-                const OPENING_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/';
-                const OPENING_MAP_ASSET_VERSION = '20261222-v621-2';
+                const OPENING_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@719f7bb/dist/V20261219/';
+                const OPENING_MAP_ASSET_VERSION = '20261222-v621-3';
                 const openingAssetUrl = (fileName, version = OPENING_MAP_ASSET_VERSION) => `${OPENING_CDN_BASE_URL}${fileName}?v=${version}`;
                 const amberMapDebugUrl = openingAssetUrl('amber_sword_worldmap.html');
                 const dragonSpawnMapFrame = ref(null);
@@ -19268,8 +19268,8 @@ if (typeof window !== 'undefined') {
                     };
                 });
                 const STARTER_SHOP_REMOTE_URLS = Object.freeze([
-                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop.json?v=20261222-v621-2',
-                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop_v1_3.json?v=20261222-v621-2'
+                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@719f7bb/dist/V20261219/start_equipment_shop.json?v=20261222-v621-3',
+                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@719f7bb/dist/V20261219/start_equipment_shop_v1_3.json?v=20261222-v621-3'
                 ]);
                 const STARTER_SHOP_DEFAULT_PRICE_MAP = Object.freeze({
                     \u666E\u901A: 0,
@@ -19459,7 +19459,7 @@ if (typeof window !== 'undefined') {
                         if (qualityDiff !== 0) return qualityDiff;
                         const priceDiff = (Number(a.\u552E\u4EF7RP) || 0) - (Number(b.\u552E\u4EF7RP) || 0);
                         if (priceDiff !== 0) return priceDiff;
-                        return String(a.\u540d\u79f0 || '').localeCompare(String(b.\u540d\u79f0 || ''), 'zh-Hans-CN');
+                        return String(a.\u540d\u79f0 || '').localeCompare(String(b.\u540d\u79f0 || ''), 'vi');
                     });
                 };
 
@@ -19629,7 +19629,7 @@ if (typeof window !== 'undefined') {
                         if (slotDiff !== 0) return slotDiff;
                         const priceDiff = (Number(a?.\u552E\u4EF7RP) || 0) - (Number(b?.\u552E\u4EF7RP) || 0);
                         if (priceDiff !== 0) return priceDiff;
-                        return String(a.\u540d\u79f0 || '').localeCompare(String(b.\u540d\u79f0 || ''), 'zh-Hans-CN');
+                        return String(a.\u540d\u79f0 || '').localeCompare(String(b.\u540d\u79f0 || ''), 'vi');
                     });
                 });
                 function isStarterShopItemExpanded(itemId) {
@@ -26501,7 +26501,7 @@ Thước điểm cuối đã tính điểm trừ bổ sung: 60 đến 69 đạt 
                         const bNum = Number(b[0]);
                         const bothNumeric = Number.isFinite(aNum) && Number.isFinite(bNum);
                         if (bothNumeric) return aNum - bNum;
-                        return String(a[0]).localeCompare(String(b[0]), 'zh-Hans-CN');
+                        return String(a[0]).localeCompare(String(b[0]), 'vi');
                     });
                     return Object.fromEntries(entries);
                 };
