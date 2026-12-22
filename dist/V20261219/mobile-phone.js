@@ -2767,21 +2767,42 @@ const PHONE_CHARACTER_NAME_ALIASES = {
     'Nhu Mễ Thiên Sư': '\u7cef\u7c73\u5929\u5e08'
 };
 
+const PHONE_FUZZY_EXCLUDED_ALIASES = new Set(['hi', 'phi', 'fil', 'feel']);
+const PHONE_CJK_CHAR_RE = /[\u4e00-\u9fff]/;
+
+function escapePhoneAliasRegExp(str) {
+    return String(str).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function matchesPhoneAliasWithBoundary(text, alias) {
+    const hay = String(text || '').normalize('NFC');
+    const needle = String(alias || '').trim().normalize('NFC');
+    if (!hay || !needle) return false;
+    if (PHONE_CJK_CHAR_RE.test(needle)) {
+        return needle.length >= 2 && hay.includes(needle);
+    }
+    const lowerNeedle = needle.toLowerCase();
+    if (needle.length < 3 || PHONE_FUZZY_EXCLUDED_ALIASES.has(lowerNeedle)) return false;
+    const flags = needle.length === 3 ? 'u' : 'iu';
+    const pattern = new RegExp(`(?:^|[^\\p{L}\\p{N}])${escapePhoneAliasRegExp(needle)}(?=$|[^\\p{L}\\p{N}])`, flags);
+    return pattern.test(hay);
+}
+
 function normalizePhoneCharacterKey(name) {
     if (!name) return '';
-    const rawName = String(name).trim();
+    const rawName = String(name).trim().normalize('NFC');
     if (!rawName) return '';
     if (CHARACTER_AVATAR_CONFIG[rawName]) return rawName;
     if (PHONE_CHARACTER_NAME_ALIASES[rawName]) return PHONE_CHARACTER_NAME_ALIASES[rawName];
     const lowerName = rawName.toLowerCase();
     for (const [alias, canonicalName] of Object.entries(PHONE_CHARACTER_NAME_ALIASES)) {
-        if (alias.toLowerCase() === lowerName) return canonicalName;
+        if (alias.normalize('NFC').toLowerCase() === lowerName) return canonicalName;
     }
     return rawName;
 }
 
 function getPhoneCharacterAliasCandidates(name) {
-    const rawName = name ? String(name).trim() : '';
+    const rawName = name ? String(name).trim().normalize('NFC') : '';
     const canonicalName = normalizePhoneCharacterKey(rawName);
     const candidates = new Set([rawName, canonicalName].filter(Boolean));
     if (canonicalName) {
@@ -2799,7 +2820,8 @@ function getPhoneCharacterAliasCandidates(name) {
  */
 function getCharacterAvatar(name) {
     if (!name) return null;
-    const rawName = String(name).trim();
+    const rawName = String(name).trim().normalize('NFC');
+    if (!rawName) return null;
     const canonicalName = normalizePhoneCharacterKey(rawName);
     if (CHARACTER_AVATAR_CONFIG[canonicalName]) {
         return CHARACTER_AVATAR_CONFIG[canonicalName];
@@ -2812,21 +2834,28 @@ function getCharacterAvatar(name) {
         }
     }
 
-    const lowerName = rawName.toLowerCase();
+    let bestAvatarUrl = null;
+    let bestMatchLen = 0;
+
     for (const [aliasName, aliasCanonicalName] of Object.entries(PHONE_CHARACTER_NAME_ALIASES)) {
-        const lowerAliasName = aliasName.toLowerCase();
-        if (lowerName.includes(lowerAliasName) || lowerAliasName.includes(lowerName)) {
+        if (matchesPhoneAliasWithBoundary(rawName, aliasName)) {
             const avatarUrl = CHARACTER_AVATAR_CONFIG[aliasCanonicalName];
-            if (avatarUrl) return avatarUrl;
+            if (avatarUrl && aliasName.length > bestMatchLen) {
+                bestMatchLen = aliasName.length;
+                bestAvatarUrl = avatarUrl;
+            }
         }
     }
 
     for (const [charName, avatarUrl] of Object.entries(CHARACTER_AVATAR_CONFIG)) {
-        if (rawName.includes(charName) || charName.includes(rawName)) {
-            return avatarUrl;
+        if (matchesPhoneAliasWithBoundary(rawName, charName)) {
+            if (avatarUrl && charName.length > bestMatchLen) {
+                bestMatchLen = charName.length;
+                bestAvatarUrl = avatarUrl;
+            }
         }
     }
-    return null;
+    return bestAvatarUrl;
 }
 
 //  实时刷新相关变量
@@ -7577,14 +7606,18 @@ function getCharacterAffection(characterName, relationshipSource = null) {
         }
     }
 
-    // 尝试模糊匹配（角色名可能是部分匹配）
+    // 尝试模糊匹配（仅对已知内置角色按词边界匹配带后缀的联系人键名，且不误串到其他内置角色）
+    const isKnownBuiltinCharacter = Boolean(CHARACTER_AVATAR_CONFIG[canonicalName]);
     for (const [key, contact] of Object.entries(contactSource)) {
         const normalizedKey = normalizePhoneCharacterKey(key);
+        if (normalizedKey === canonicalName) {
+            return contact?.['\u597D\u611F\u5EA6'] ?? 0;
+        }
+        if (!isKnownBuiltinCharacter) continue;
+        if (CHARACTER_AVATAR_CONFIG[normalizedKey] && normalizedKey !== canonicalName) continue;
         if (
-            normalizedKey === canonicalName ||
-            key.includes(characterName) ||
-            String(characterName).includes(key) ||
-            candidateNames.some(candidateName => key.includes(candidateName) || candidateName.includes(key))
+            matchesPhoneAliasWithBoundary(key, characterName) ||
+            candidateNames.some(candidateName => matchesPhoneAliasWithBoundary(key, candidateName))
         ) {
             return contact?.['\u597D\u611F\u5EA6'] ?? 0;
         }
