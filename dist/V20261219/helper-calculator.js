@@ -6167,7 +6167,10 @@
             ? `${String(chatArr[0]?.send_date || '')}|${String(chatArr[0]?.mes || '').slice(0, 48)}`
             : '';
 
-        if (meta) {
+        // Chế độ khắc nghiệt (Chó Hoang) tái dùng hạt giống phiên để khóa tầng; chế độ thường mỗi lần tạo mới gieo lại xúc xắc.
+        if (!isWildCardChat(chatArr)) {
+            chatSalt = `roll::${Date.now()}::${Math.random()}`;
+        } else if (meta) {
             if (typeof meta.__dnf_dice_seed === 'string' && meta.__dnf_dice_seed.trim()) {
                 chatSalt = meta.__dnf_dice_seed.trim();
             } else {
@@ -6281,7 +6284,7 @@
     mountDicePoolApi();
 
     // Chặn giao diện Trình quản lý biến khi ở Chế độ Chó Hoang (Chế độ khắc nghiệt)
-    function isWildCardChat() {
+    function isWildCardChat(chat = getStHostContext()?.chat) {
         const readFlag = data => {
             const sd = data?.stat_data;
             const cfg = sd?.['Cấu hình hệ thống'] || sd?.['\u7CFB\u7EDF\u914D\u7F6E'];
@@ -6290,8 +6293,6 @@
             if (typeof cfg['\u786C\u6838\u6A21\u5F0F'] === 'boolean') return cfg['\u786C\u6838\u6A21\u5F0F'];
             return undefined;
         };
-        const ctx = getStHostContext();
-        const chat = ctx?.chat;
         for (let i = (chat?.length || 0) - 1; i >= 0; i--) {
             const msg = chat[i];
             if (!msg || msg.is_system) continue;

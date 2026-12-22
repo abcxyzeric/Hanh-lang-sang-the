@@ -6649,10 +6649,10 @@ ${lockedSkillsJson}
 
   // ==================== Popup cửa hàng đặc chất ====================
   const EQUIP_SHOP_SOURCE_URLS = Object.freeze([
-    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@2a94c52/dist/V20261219/start_equipment_shop_v1_3.json',
-    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@2a94c52/dist/V20261219/start_equipment_shop_v1_3.json',
-    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@2a94c52/dist/V20261219/start_equipment_shop.json',
-    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@2a94c52/dist/V20261219/start_equipment_shop.json',
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6923797/dist/V20261219/start_equipment_shop_v1_3.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6923797/dist/V20261219/start_equipment_shop_v1_3.json',
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6923797/dist/V20261219/start_equipment_shop.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6923797/dist/V20261219/start_equipment_shop.json',
     './start_equipment_shop_v1_3.json',
     './start_equipment_shop.json'
   ]);
@@ -6937,8 +6937,7 @@ ${lockedSkillsJson}
     return String(item[effectKey] ?? item.\u6548\u679C ?? '').trim();
   };
 
-  const buildEquipShopPurchaseRecord = (item) => {
-    const currentData = fetchLatestMvuData();
+  const buildEquipShopPurchaseRecord = (item, currentData = fetchLatestMvuData()) => {
     const equip = {
       \u7C7B\u578B: item.\u7C7B\u578B,
       \u90E8\u4F4D: item.\u90E8\u4F4D,
@@ -7154,7 +7153,8 @@ ${lockedSkillsJson}
     }
     const list = person.\u88C5\u5907\u5217\u8868 ||= {};
     for (const item of Object.values(bd['MVU\u7247\u6BB5']['\u4EBA\u7269.\u88C5\u5907\u5217\u8868'] || {})) {
-      list[buildEquipShopPurchaseKey(list, item)] = buildEquipShopPurchaseRecord(item);
+      // Sổ bài xuất mặc định cấp 1; tính sát thương và phòng thủ trang bị mới theo đúng cấp nhân vật lúc kết toán.
+      list[buildEquipShopPurchaseKey(list, item)] = buildEquipShopPurchaseRecord({ ...item, \u7B49\u7EA7: person.\u7B49\u7EA7 }, data);
     }
     person.RP = rp;
     data.\u7CFB\u7EDF\u914D\u7F6E.\u91CE\u72D7\u5361\u518C = archive;
