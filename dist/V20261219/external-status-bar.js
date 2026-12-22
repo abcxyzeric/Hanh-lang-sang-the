@@ -420,7 +420,12 @@ import './helper-calculator.js';
     { path: ['\u6838\u5FC3\u8D44\u4EA7'] },
     { path: ['\u6838\u5FC3\u8D44\u4EA7', '*', '\u5EFA\u8BBE\u5E8F\u5217'] },
     { path: ['\u5F53\u524D\u4E8B\u4EF6', '\u60CA\u609A\u4E50\u56ED\u526F\u672C'] },
-    { path: ['\u5F53\u524D\u4E8B\u4EF6', '\u9F99\u65CF\u526F\u672C'] }
+    { path: ['\u5F53\u524D\u4E8B\u4EF6', '\u60CA\u609A\u4E50\u56ED\u526F\u672C\u8BC4\u4EF7'] },
+    { path: ['\u5F53\u524D\u4E8B\u4EF6', '\u9F99\u65CF\u526F\u672C'] },
+    { path: ['\u5F53\u524D\u4E8B\u4EF6', '\u8BE1\u79D8\u5730\u6D77\u526F\u672C'] },
+    { path: ['\u5F53\u524D\u4E8B\u4EF6', '\u7425\u73C0\u4E4B\u5251\u526F\u672C'] },
+    { path: ['\u4E16\u754C\u4FE1\u606F', '\u5927\u4E8B\u4EF6'] },
+    { path: ['\u4E16\u754C\u4FE1\u606F', '\u5267\u60C5\u4FEE\u6B63'] }
   ];
 
   const doesStatusBarDynamicContainerMatch = (parts, pattern) => (
@@ -6649,10 +6654,10 @@ ${lockedSkillsJson}
 
   // ==================== Popup cửa hàng đặc chất ====================
   const EQUIP_SHOP_SOURCE_URLS = Object.freeze([
-    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6923797/dist/V20261219/start_equipment_shop_v1_3.json',
-    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6923797/dist/V20261219/start_equipment_shop_v1_3.json',
-    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6923797/dist/V20261219/start_equipment_shop.json',
-    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6923797/dist/V20261219/start_equipment_shop.json',
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop_v1_3.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop_v1_3.json',
+    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop.json',
+    'https://testingcf.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop.json',
     './start_equipment_shop_v1_3.json',
     './start_equipment_shop.json'
   ]);

@@ -23,7 +23,7 @@
                     name: '\u4EBA\u7C7B', startLevel: 1, type: 'material',
                     tierName: 'Phàm tục', tierColor: '#b2bec3',
                     desc: 'Một chủng tộc bình thường với tuổi thọ ngắn ngủi, nhưng tốc độ học hỏi và khả năng thích ứng vượt xa các chủng tộc khác.',
-                    lore: 'Tuổi thọ ngắn, chênh lệch cá thể rất lớn. Một số ít thiên tài có thể thức tỉnh yếu tố, thậm chí đạt tới cấp Thánh Hiền; đây là nền móng để tái thiết văn minh thế giới Vaunde.',
+                    lore: 'Tuổi thọ ngắn, chênh lệch cá thể rất lớn. Một số ít thiên tài có thể thức tỉnh yếu tố, thậm chí đạt tới cấp Thánh Hiền; đây là nền móng để tái thiết văn minh thế giới Vound.',
                     bonuses: { strength: 0, dexterity: 0, constitution: 0, intelligence: 0, wisdom: 0, charisma: 1 },
                     buffs: [
                         { name: 'Khả năng của nhân loại', summary: 'Kinh nghiệm nhận được +20%', detail: 'Kinh nghiệm nhận được +20%' },
@@ -13244,8 +13244,8 @@ if (typeof window !== 'undefined') {
                 const CARD36_INLINE_OPENING_WORLD_MAPS = /*__CARD36_INLINE_OPENING_WORLD_MAPS__*/ {};
                 const CARD36_INLINE_JIUZHOU_MAP_DATA = /*__CARD36_INLINE_JIUZHOU_MAP_DATA__*/ null;
                 const CARD36_INLINE_STARTER_SHOP = /*__CARD36_INLINE_STARTER_SHOP__*/ null;
-                const OPENING_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6923797/dist/V20261219/';
-                const OPENING_MAP_ASSET_VERSION = '20261222-v621-1';
+                const OPENING_CDN_BASE_URL = 'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/';
+                const OPENING_MAP_ASSET_VERSION = '20261222-v621-2';
                 const openingAssetUrl = (fileName, version = OPENING_MAP_ASSET_VERSION) => `${OPENING_CDN_BASE_URL}${fileName}?v=${version}`;
                 const amberMapDebugUrl = openingAssetUrl('amber_sword_worldmap.html');
                 const dragonSpawnMapFrame = ref(null);
@@ -17395,14 +17395,14 @@ if (typeof window !== 'undefined') {
                 const earthseaQuickLevels = Object.freeze([1, 5, 10, 15, 20, 30, 40, 45]);
                 const DEFAULT_AMBER_SPAWN = Object.freeze({
                     \u540d\u79f0: 'Buchi',
-                    \u5927\u9646: 'Đại lục Vaunde',
+                    \u5927\u9646: 'Đại lục Vound',
                     \u533A\u57DF: 'Buchi',
                     \u573A\u6240: 'Buchi',
-                    \u5C42\u7EA7: 'Trung bộ Eluin',
+                    \u5C42\u7EA7: 'Trung bộ Eruin',
                     \u5730\u533A\u7B49\u7EA7: 'Lv.1~8',
                     \u5371\u9669\u7B49\u7EA7: 'Thấp',
                     \u5730\u8C8C\u7279\u5F81: 'Thôn trong thung lũng bên bờ tây thượng du sông Weiss, độ che phủ rừng cao; xung quanh có nhiều suối, sườn rừng thoải và bồn địa núi nhỏ',
-                    \u805A\u843D\u63cf\u8ff0: 'Điểm khởi đầu cốt lõi đầu cốt truyện Đông cảnh Eluin: một thôn biên cảnh nhỏ dựa núi kề nước, cũng là quê nhà của Brando, Romain và Freya.',
+                    \u805A\u843D\u63cf\u8ff0: 'Điểm khởi đầu cốt lõi đầu cốt truyện Đông cảnh Eruin: một thôn biên cảnh nhỏ dựa núi kề nước, cũng là quê nhà của Brando, Romain và Freya.',
                     \u5468\u8FB9\u5A01\u80C1: 'Ma vật cấp thấp, dã thú, đạo tặc ven Hắc Sâm Lâm',
                     \u5730\u70B9\u7c7b\u578b: 'village',
                     \u8282\u70B9ID: 'village_buqi',
@@ -17410,10 +17410,10 @@ if (typeof window !== 'undefined') {
                 });
                 const DEFAULT_AMBER_BAIMA_SPAWN = Object.freeze({
                     \u540d\u79f0: 'Ngoài thành Bạch Mã · Trấn Móng Ngựa',
-                    \u5927\u9646: 'Đại lục Vaunde',
+                    \u5927\u9646: 'Đại lục Vound',
                     \u533A\u57DF: 'Thành Bạch Mã',
                     \u573A\u6240: 'Trấn Móng Ngựa · Quán rượu trạm dịch',
-                    \u5C42\u7EA7: 'Đông cảnh Eluin',
+                    \u5C42\u7EA7: 'Đông cảnh Eruin',
                     \u5730\u533A\u7B49\u7EA7: 'Lv.1~10',
                     \u5371\u9669\u7B49\u7EA7: 'Thấp',
                     \u5730\u8C8C\u7279\u5F81: 'Thị trấn cách cổng thành Bạch Mã nửa ngày đường, là điểm tiếp tế cuối cùng trước khi tới lâu đài. Quán rượu trạm dịch, lò rèn và nhà nguyện nhỏ chen cùng thương lữ qua lại và nông dân bản địa. Đường nét lâu đài thấp thoáng trên sườn đồi phía bắc',
@@ -18000,7 +18000,7 @@ if (typeof window !== 'undefined') {
                 const jiuzhouSectOptions = computed(() => jiuzhouSectNodes.value
                     .map(normalizeJiuzhouSect)
                     .filter(Boolean)
-                    .sort((a, b) => a.name.localeCompare(b.name, 'zh-Hans-CN')));
+                    .sort((a, b) => a.name.localeCompare(b.name, 'vi')));
 
                 const selectedJiuzhouSectInfo = computed(() => (
                     jiuzhouSectOptions.value.find(sect => sect.id === selectedJiuzhouSect.value) || null
@@ -19268,8 +19268,8 @@ if (typeof window !== 'undefined') {
                     };
                 });
                 const STARTER_SHOP_REMOTE_URLS = Object.freeze([
-                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6923797/dist/V20261219/start_equipment_shop.json?v=20261222-v621-1',
-                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@6923797/dist/V20261219/start_equipment_shop_v1_3.json?v=20261222-v621-1'
+                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop.json?v=20261222-v621-2',
+                    'https://cdn.jsdelivr.net/gh/abcxyzeric/Hanh-lang-sang-the@0c1be35/dist/V20261219/start_equipment_shop_v1_3.json?v=20261222-v621-2'
                 ]);
                 const STARTER_SHOP_DEFAULT_PRICE_MAP = Object.freeze({
                     \u666E\u901A: 0,
@@ -19620,7 +19620,7 @@ if (typeof window !== 'undefined') {
                         const typeDiff = safeRankA - safeRankB;
                         if (typeDiff !== 0) return typeDiff;
                         if (safeRankA === 999 && safeRankB === 999) {
-                            const typeNameDiff = typeA.localeCompare(typeB, 'zh-Hans-CN');
+                            const typeNameDiff = typeA.localeCompare(typeB, 'vi');
                             if (typeNameDiff !== 0) return typeNameDiff;
                         }
                         const qualityDiff = (STARTER_SHOP_QUALITY_RANK[a.\u54C1\u8D28] ?? 999) - (STARTER_SHOP_QUALITY_RANK[b.\u54C1\u8D28] ?? 999);
@@ -20491,7 +20491,7 @@ if (typeof window !== 'undefined') {
                     }
                     return [
                         { id: 'amber_arrival', worldviewId: WORLDVIEW_AMBER_ID, name: 'Lời tựa máu và lửa', icon: 'ri-map-pin-line', desc: 'Tỉnh dậy tại trấn biên thùy Buchi của vương quốc Eruin; lẽ ra lại là một ngày bình thường trong làng, cho đến khi tử linh kéo tới.\n(Điểm sinh cố định là Buchi)', isCustom: false },
-                        { id: 'amber_native_story', worldviewId: WORLDVIEW_AMBER_ID, name: 'Khởi đầu của định mệnh', icon: 'ri-book-open-line', desc: 'Dựa trên nơi sinh và xuất thân để mở ra một đoạn truyện tự nhiên, làm chương tựa phiêu lưu khi bước vào thế giới Vaunte.', isCustom: false },
+                        { id: 'amber_native_story', worldviewId: WORLDVIEW_AMBER_ID, name: 'Khởi đầu của định mệnh', icon: 'ri-book-open-line', desc: 'Dựa trên nơi sinh và xuất thân để mở ra một đoạn truyện tự nhiên, làm chương tựa phiêu lưu khi bước vào thế giới Vound.', isCustom: false },
                         { id: 'amber_nightmare', worldviewId: WORLDVIEW_AMBER_ID, name: 'Minh diễm và ác mộng', icon: 'ri-ghost-line', desc: 'Nhận lời ủy thác của lãnh chúa miền Đông, đến thành Bạch Mã điều tra sự sa đọa của con trai út ông ta; từng bước tiến vào vực sâu của gia tộc kỵ sĩ này và chứng kiến hồi kết của hai kỵ sĩ.\n(Điểm sinh cố định là trấn Móng Ngựa ngoài thành Bạch Mã, đồng thời mở chuỗi nhiệm vụ Ác Mộng)', isCustom: false },
                         { id: 'amber_small_lord', worldviewId: WORLDVIEW_AMBER_ID, name: 'Lãnh chúa biên cảnh', icon: 'ri-government-line', desc: 'Bắt đầu với một mảnh lãnh địa nhỏ gần nơi sinh; trở thành tiểu lãnh chúa fantasy kiểu light novel thư thả, vừa trêu ghẹo hầu gái và nữ tham mưu vừa quản lý lãnh thổ.', isCustom: false },
                         { id: 'amber_custom', worldviewId: WORLDVIEW_AMBER_ID, name: 'Mở đầu tự định nghĩa', icon: 'ri-quill-pen-line', desc: 'Viết chương mở đầu riêng của bạn theo thế giới quan Kiếm Hổ Phách.', isCustom: true }
@@ -20862,7 +20862,7 @@ Cầm chiếc lò sưởi vẫn còn hơi ấm từ lòng bàn tay nàng, nhìn 
 Phó Huy Ninh chớp mắt với bạn, chờ hồi đáp của bạn.
 
 \`\`\``,
-                    amber_monster_wandering: `Bạn đặt chân lên Vaunte với thân phận kẻ độc hành, kẻ rời đàn, thợ săn lang thang của phía Hoàng Hôn, hoặc một cá thể tạm thời rời khỏi biên chế vốn có. Bạn chưa chắc yếu ớt, cũng chưa chắc đang chạy trốn, nhưng lúc này thứ có thể dựa vào nhiều hơn là phán đoán của chính mình, sức mạnh của chính mình và khả năng nắm bắt cục diện. Ý chí Hoàng Hôn vẫn ở sau lưng bạn, còn xung đột giữa Trật Tự và Hoàng Hôn, địch ý của thế lực địa phương, đồng minh tiềm tàng và những cơ hội có thể lợi dụng đều sẽ nhanh chóng buộc bạn đưa ra lựa chọn đầu tiên.`,
+                    amber_monster_wandering: `Bạn đặt chân lên Vound với thân phận kẻ độc hành, kẻ rời đàn, thợ săn lang thang của phía Hoàng Hôn, hoặc một cá thể tạm thời rời khỏi biên chế vốn có. Bạn chưa chắc yếu ớt, cũng chưa chắc đang chạy trốn, nhưng lúc này thứ có thể dựa vào nhiều hơn là phán đoán của chính mình, sức mạnh của chính mình và khả năng nắm bắt cục diện. Ý chí Hoàng Hôn vẫn ở sau lưng bạn, còn xung đột giữa Trật Tự và Hoàng Hôn, địch ý của thế lực địa phương, đồng minh tiềm tàng và những cơ hội có thể lợi dụng đều sẽ nhanh chóng buộc bạn đưa ra lựa chọn đầu tiên.`,
                     amber_monster_pack: `Bạn không phải một mình, mà xuất phát từ một bộ tộc, tổ đàn, quân đoàn, đội tiên phong của phía Hoàng Hôn, hoặc một tổ chức dưới trướng tồn tại thượng vị. Nơi này có trật tự, cấp trên cấp dưới, phân công, mục tiêu và lợi ích của riêng mình; hành động của bạn cũng tự nhiên khảm vào một cục diện lớn hơn. Trước mắt, bộ chúng, đồng liêu hoặc cấp trên đã đặt một vấn đề cụ thể trước mặt bạn, và cách bạn ứng phó có thể quyết định vị trí của bạn trong thế lực này, cũng có thể thay đổi cách va chạm tiếp theo với phe Trật Tự.`
                 };
 
@@ -26412,7 +26412,7 @@ Thước điểm cuối đã tính điểm trừ bổ sung: 60 đến 69 đạt 
                         const bNum = Number(bKey);
                         const bothNumeric = Number.isFinite(aNum) && Number.isFinite(bNum);
                         if (bothNumeric) return aNum - bNum;
-                        return aKey.localeCompare(bKey, 'zh-Hans-CN');
+                        return aKey.localeCompare(bKey, 'vi');
                     });
                 };
 
