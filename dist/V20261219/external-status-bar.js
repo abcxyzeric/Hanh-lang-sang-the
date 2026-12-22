@@ -6811,7 +6811,7 @@ ${lockedSkillsJson}
       if (levelDiff !== 0) return levelDiff;
       const priceDiff = (parseInt(a.\u552E\u4EF7RP, 10) || 0) - (parseInt(b.\u552E\u4EF7RP, 10) || 0);
       if (priceDiff !== 0) return priceDiff;
-      return String(a.\u540D\u79F0 || '').localeCompare(String(b.\u540D\u79F0 || ''), 'zh-Hans-CN');
+      return String(a.\u540D\u79F0 || '').localeCompare(String(b.\u540D\u79F0 || ''), 'vi');
     });
   };
 
