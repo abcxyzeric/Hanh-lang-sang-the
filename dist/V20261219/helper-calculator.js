@@ -4937,52 +4937,80 @@
     // 经营产出日期检查与待办推送
     // ==========================================
 
-    // Hỗ trợ định dạng "năm", "năm tháng", "năm tháng ngày" (cả tiếng Việt và Trung) và "ngày DD/MM/YYYY"
+    // Hỗ trợ đầy đủ định dạng niên lịch Việt & Trung:
+    // - "DD/MM/YYYY" hoặc "[Tiền tố] ngày DD/MM/YYYY"
+    // - "[Tiền tố] ngày D tháng M năm YYYY" (vd: "Ngày 1 tháng 3 năm 1560", "Ngày 1 tháng 3 năm 2026")
+    // - "[Tiền tố] năm YYYY [tháng M] [ngày D]" (vd: "Năm 375", "Địa Hải lịch năm 807", "Gia Tĩnh năm 45 tháng 3 ngày 1")
+    // - "[Tiền tố] YYYY-MM-DD"
+    // - "[Tiền tố] YYYY年M月D日" hoặc "YYYY năm M tháng D ngày"
     const CALENDAR_DATE_REGEX = /^(.*?)(\d+)\s*(?:\u5E74|năm)(?:\s*(\d+)\s*(?:\u6708|tháng))?(?:\s*(\d+)\s*(?:\u65E5|ngày))?$/i;
-    const CALENDAR_VI_DMY_REGEX = /^(.*?)ngày\s*(\d{1,2})\/(\d{1,2})\/(\d{1,5})$/i;
+    const CALENDAR_VI_DMY_REGEX = /^(.*?)(?:ngày\s*)?(\d{1,2})\/(\d{1,2})\/(\d{1,5})$/i;
+    const CALENDAR_VI_LONG_DMY_REGEX = /^(.*?)ngày\s*(\d{1,2})\s*,?\s*tháng\s*(\d{1,2})\s*,?\s*năm\s*(\d{1,5})$/i;
+    const CALENDAR_VI_YMD_WORD_REGEX = /^(.*?)năm\s*(\d{1,5})(?:\s*,?\s*tháng\s*(\d{1,2}))?(?:\s*,?\s*ngày\s*(\d{1,2}))?$/i;
+    const CALENDAR_ISO_YMD_REGEX = /^(.*?)(\d{1,5})-(\d{1,2})-(\d{1,2})$/;
     const DAY_MS = 24 * 60 * 60 * 1000;
+
+    function buildParsedCalendarDate(rawPrefix, year, month, day, incomplete, raw) {
+        if (!Number.isFinite(year) || !Number.isFinite(month) || !Number.isFinite(day)) return null;
+        if (month < 1 || month > 12 || day < 1 || day > 31) return null;
+        const date = new Date(Date.UTC(2000, month - 1, day)); date.setUTCFullYear(year);
+        if (date.getUTCFullYear() !== year || date.getUTCMonth() !== (month - 1) || date.getUTCDate() !== day) {
+            return null;
+        }
+        const cleanRawPrefix = String(rawPrefix || '').replace(/[,\-:·]+\s*$/, '').trim();
+        let prefix = cleanRawPrefix || 'Lịch Arad';
+        if (prefix === '\u963F\u62C9\u5FB7\u5386') prefix = 'Lịch Arad';
+        const normalizedPrefix = cleanRawPrefix ? `${cleanRawPrefix} ` : '';
+        const normalized = incomplete ? `${normalizedPrefix}${year} năm ${month} tháng ${day} ngày` : raw;
+        return { prefix, rawPrefix: cleanRawPrefix, date, year, month, day, incomplete, normalized };
+    }
 
     function parseCalendarDate(text) {
         if (typeof text !== 'string') return null;
         const raw = text.trim();
         if (!raw) return null;
 
-        const dmy = raw.match(CALENDAR_VI_DMY_REGEX);
-        if (dmy) {
-            const rawPrefix = (dmy[1] || '').trim();
-            const prefix = rawPrefix === '\u963F\u62C9\u5FB7\u5386' ? 'Lịch Arad' : (rawPrefix || 'Lịch Arad');
-            const day = safeParseInt(dmy[2], NaN);
-            const month = safeParseInt(dmy[3], NaN);
-            const year = safeParseInt(dmy[4], NaN);
-            if (!Number.isFinite(year) || !Number.isFinite(month) || !Number.isFinite(day)) return null;
-            if (month < 1 || month > 12 || day < 1 || day > 31) return null;
-            const date = new Date(Date.UTC(year, month - 1, day));
-            if (date.getUTCFullYear() !== year || date.getUTCMonth() !== (month - 1) || date.getUTCDate() !== day) return null;
-            return { prefix, rawPrefix, date, year, month, day, incomplete: false, normalized: raw };
+        let m = raw.match(CALENDAR_VI_LONG_DMY_REGEX);
+        if (m) {
+            return buildParsedCalendarDate(m[1], safeParseInt(m[4], NaN), safeParseInt(m[3], NaN), safeParseInt(m[2], NaN), false, raw);
         }
 
-        const m = raw.match(CALENDAR_DATE_REGEX);
-        if (!m) return null;
+        m = raw.match(CALENDAR_VI_DMY_REGEX);
+        if (m) {
+            return buildParsedCalendarDate(m[1], safeParseInt(m[4], NaN), safeParseInt(m[3], NaN), safeParseInt(m[2], NaN), false, raw);
+        }
 
-        const rawPrefix = (m[1] || '').trim();
-        let prefix = rawPrefix || 'Lịch Arad';
-        if (prefix === '\u963F\u62C9\u5FB7\u5386') prefix = 'Lịch Arad';
-        const year = safeParseInt(m[2], NaN);
+        m = raw.match(CALENDAR_ISO_YMD_REGEX);
+        if (m) {
+            return buildParsedCalendarDate(m[1], safeParseInt(m[2], NaN), safeParseInt(m[3], NaN), safeParseInt(m[4], NaN), false, raw);
+        }
+
+        m = raw.match(CALENDAR_VI_YMD_WORD_REGEX);
+        if (m) {
+            const monthMissing = m[3] == null;
+            const dayMissing = m[4] == null;
+            return buildParsedCalendarDate(
+                m[1],
+                safeParseInt(m[2], NaN),
+                monthMissing ? 3 : safeParseInt(m[3], NaN),
+                dayMissing ? 1 : safeParseInt(m[4], NaN),
+                monthMissing || dayMissing,
+                raw
+            );
+        }
+
+        m = raw.match(CALENDAR_DATE_REGEX);
+        if (!m) return null;
         const monthMissing = m[3] == null;
         const dayMissing = m[4] == null;
-        const month = monthMissing ? 3 : safeParseInt(m[3], NaN);
-        const day = dayMissing ? 1 : safeParseInt(m[4], NaN);
-        if (!Number.isFinite(year) || !Number.isFinite(month) || !Number.isFinite(day)) return null;
-        if (month < 1 || month > 12 || day < 1 || day > 31) return null;
-
-        const date = new Date(Date.UTC(year, month - 1, day));
-        if (date.getUTCFullYear() !== year || date.getUTCMonth() !== (month - 1) || date.getUTCDate() !== day) {
-            return null;
-        }
-        const incomplete = monthMissing || dayMissing;
-        const normalizedPrefix = rawPrefix ? `${rawPrefix} ` : '';
-        const normalized = `${normalizedPrefix}${year} năm ${month} tháng ${day} ngày`;
-        return { prefix, rawPrefix, date, year, month, day, incomplete, normalized };
+        return buildParsedCalendarDate(
+            m[1],
+            safeParseInt(m[2], NaN),
+            monthMissing ? 3 : safeParseInt(m[3], NaN),
+            dayMissing ? 1 : safeParseInt(m[4], NaN),
+            monthMissing || dayMissing,
+            raw
+        );
     }
 
     function formatCalendarDate(prefix, date) {

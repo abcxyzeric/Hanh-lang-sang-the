@@ -2535,8 +2535,8 @@ const PHONE_WORLDVIEW_LABEL_ALIASES = {
     '\u7425\u73c0\u4e4b\u5251': 'Hổ Phách Chi Kiếm',
     'Kiếm Hổ Phách': 'Hổ Phách Chi Kiếm',
     '\u5927\u660e\u5fd7\u5f02': 'Đại Minh Chí Dị',
-    '\u5c60\u9f99\u4e0e\u90fd\u5e02\u65e5\u5e38': 'Đồ Long Và Đô Thị Thường Nhật',
-    'Đồ Long và Đô Thị Thường Nhật': 'Đồ Long Và Đô Thị Thường Nhật',
+    '\u5c60\u9f99\u4e0e\u90fd\u5e02\u65e5\u5e38': 'Đồ Long và Đô Thị Thường Nhật',
+    'Đồ Long Và Đô Thị Thường Nhật': 'Đồ Long và Đô Thị Thường Nhật',
     '\u8be1\u79d8\u5730\u6d77': 'Quỷ Bí Địa Hải',
     'Quỷ Bí Địa Hải': 'Quỷ Bí Địa Hải',
     'Địa Hải Quỷ Bí': 'Quỷ Bí Địa Hải'
@@ -12570,45 +12570,45 @@ $(window).on('unload', () => {
 const PHONE_WORLDVIEWS = [
     {
         id: 'corridor',
-        label: 'Hành lang Sáng thế',
+        label: 'Hành Lang Sáng Thế',
         icon: 'fa-dice',
-        open: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', '\u521b\u4e16\u56de\u5eca', 'DNF', 'NGNL', 'Tây huyễn', 'Tây Huyễn', '\u897f\u5e7b'],
-        close: ['SAO', 'Sword Art Online', 'Hổ Phách', '\u7425\u73c0', 'Đại Minh', '\u5927\u660e', 'Đô Thị', 'Đô thị', '\u90fd\u5e02', 'Địa Hải', '\u5730\u6d77']
+        open: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', 'Hành lang sáng thế', '\u521b\u4e16\u56de\u5eca', 'DNF', 'NGNL', 'Tây huyễn', 'Tây Huyễn', 'Fantasy phương Tây', 'Kỳ ảo phương Tây', '\u897f\u5e7b'],
+        close: ['SAO', 'Sword Art Online', 'Hổ Phách', '\u7425\u73c0', 'Đại Minh', '\u5927\u660e', 'Đô Thị', 'Đô thị', 'đô thị', 'Đồ Long', 'Long Tộc', '\u90fd\u5e02', 'Địa Hải', '\u5730\u6d77']
     },
     {
         id: 'sao',
         label: 'Sword Art Online',
         icon: 'fa-gamepad',
-        open: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', '\u521b\u4e16\u56de\u5eca', 'SAO', 'Sword Art Online', 'Tây huyễn', 'Tây Huyễn', '\u897f\u5e7b'],
-        close: ['Hổ Phách', '\u7425\u73c0', 'DNF', 'NGNL', 'Đại Minh', '\u5927\u660e', 'Đô Thị', 'Đô thị', '\u90fd\u5e02', 'Địa Hải', '\u5730\u6d77']
+        open: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', 'Hành lang sáng thế', '\u521b\u4e16\u56de\u5eca', 'SAO', 'Sword Art Online', 'Tây huyễn', 'Tây Huyễn', 'Fantasy phương Tây', 'Kỳ ảo phương Tây', '\u897f\u5e7b'],
+        close: ['Hổ Phách', '\u7425\u73c0', 'DNF', 'NGNL', 'Đại Minh', '\u5927\u660e', 'Đô Thị', 'Đô thị', 'đô thị', 'Đồ Long', 'Long Tộc', '\u90fd\u5e02', 'Địa Hải', '\u5730\u6d77']
     },
     {
         id: 'amber',
-        label: 'Hổ Phách Chi Kiếm',
+        label: 'Kiếm Hổ Phách',
         icon: 'fa-chess-rook',
-        open: ['Hổ Phách', 'Hổ Phách Chi Kiếm', 'Kiếm Hổ Phách', '\u7425\u73c0', 'Tây huyễn', 'Tây Huyễn', '\u897f\u5e7b'],
-        close: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', '\u521b\u4e16\u56de\u5eca', 'SAO', 'Sword Art Online', 'DNF', 'NGNL', 'Đại Minh', '\u5927\u660e', 'Đô Thị', 'Đô thị', '\u90fd\u5e02', 'Địa Hải', '\u5730\u6d77']
+        open: ['Hổ Phách', 'Hổ Phách Chi Kiếm', 'Kiếm Hổ Phách', '\u7425\u73c0', 'Tây huyễn', 'Tây Huyễn', 'Fantasy phương Tây', 'Kỳ ảo phương Tây', '\u897f\u5e7b'],
+        close: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', 'Hành lang sáng thế', '\u521b\u4e16\u56de\u5eca', 'SAO', 'Sword Art Online', 'DNF', 'NGNL', 'Đại Minh', '\u5927\u660e', 'Đô Thị', 'Đô thị', 'đô thị', 'Đồ Long', 'Long Tộc', '\u90fd\u5e02', 'Địa Hải', '\u5730\u6d77']
     },
     {
         id: 'jiuzhou',
         label: 'Đại Minh Chí Dị',
         icon: 'fa-dragon',
-        open: ['Đại Minh', 'Đại Minh Chí Dị', '\u5927\u660e'],
-        close: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', '\u521b\u4e16\u56de\u5eca', 'SAO', 'Sword Art Online', 'Hổ Phách', '\u7425\u73c0', 'DNF', 'NGNL', 'Tây huyễn', 'Tây Huyễn', '\u897f\u5e7b', 'Đô Thị', 'Đô thị', '\u90fd\u5e02', 'Địa Hải', '\u5730\u6d77']
+        open: ['Đại Minh', 'Đại Minh Chí Dị', 'Cửu Châu', '\u5927\u660e'],
+        close: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', 'Hành lang sáng thế', '\u521b\u4e16\u56de\u5eca', 'SAO', 'Sword Art Online', 'Hổ Phách', '\u7425\u73c0', 'DNF', 'NGNL', 'Tây huyễn', 'Tây Huyễn', 'Fantasy phương Tây', 'Kỳ ảo phương Tây', '\u897f\u5e7b', 'Đô Thị', 'Đô thị', 'đô thị', 'Đồ Long', 'Long Tộc', '\u90fd\u5e02', 'Địa Hải', '\u5730\u6d77']
     },
     {
         id: 'dragon',
-        label: 'Đồ Long Và Đô Thị Thường Nhật',
+        label: 'Đồ Long và Đô Thị Thường Nhật',
         icon: 'fa-cloud-showers-heavy',
-        open: ['Đô Thị', 'Đô thị', 'Đồ Long Và Đô Thị Thường Nhật', 'Đồ Long và Đô Thị Thường Nhật', '\u90fd\u5e02'],
-        close: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', '\u521b\u4e16\u56de\u5eca', 'SAO', 'Sword Art Online', 'Hổ Phách', '\u7425\u73c0', 'Đại Minh', '\u5927\u660e', 'DNF', 'NGNL', 'Tây huyễn', 'Tây Huyễn', '\u897f\u5e7b', 'Địa Hải', '\u5730\u6d77']
+        open: ['Đô Thị', 'Đô thị', 'đô thị', 'Đồ Long', 'Long Tộc', 'Đồ Long Và Đô Thị Thường Nhật', 'Đồ Long và Đô Thị Thường Nhật', '\u90fd\u5e02'],
+        close: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', 'Hành lang sáng thế', '\u521b\u4e16\u56de\u5eca', 'SAO', 'Sword Art Online', 'Hổ Phách', '\u7425\u73c0', 'Đại Minh', '\u5927\u660e', 'DNF', 'NGNL', 'Tây huyễn', 'Tây Huyễn', 'Fantasy phương Tây', 'Kỳ ảo phương Tây', '\u897f\u5e7b', 'Địa Hải', '\u5730\u6d77']
     },
     {
         id: 'earthsea',
         label: 'Quỷ Bí Địa Hải',
         icon: 'fa-ship',
         open: ['Địa Hải', 'Quỷ Bí Địa Hải', '\u5730\u6d77'],
-        close: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', '\u521b\u4e16\u56de\u5eca', 'SAO', 'Sword Art Online', 'Hổ Phách', '\u7425\u73c0', 'DNF', 'NGNL', 'Đại Minh', '\u5927\u660e', 'Đô Thị', 'Đô thị', '\u90fd\u5e02', 'Tây huyễn', 'Tây Huyễn', '\u897f\u5e7b']
+        close: ['Hành lang Sáng thế', 'Hành Lang Sáng Thế', 'Hành lang sáng thế', '\u521b\u4e16\u56de\u5eca', 'SAO', 'Sword Art Online', 'Hổ Phách', '\u7425\u73c0', 'DNF', 'NGNL', 'Đại Minh', '\u5927\u660e', 'Đô Thị', 'Đô thị', 'đô thị', 'Đồ Long', 'Long Tộc', '\u90fd\u5e02', 'Tây huyễn', 'Tây Huyễn', 'Fantasy phương Tây', 'Kỳ ảo phương Tây', '\u897f\u5e7b']
     }
 ];
 
@@ -12664,10 +12664,10 @@ async function phoneSetWorldviewVariable(label) {
         if (!mvuData.stat_data['\u7CFB\u7EDF\u914D\u7F6E']) mvuData.stat_data['\u7CFB\u7EDF\u914D\u7F6E'] = {};
         mvuData.stat_data['\u7CFB\u7EDF\u914D\u7F6E']['\u4E16\u754C\u89C2'] = label;
         // Giữ nhất quán với trang mở đầu: thế giới đô thị đồng thời khởi tạo niên lịch và diễn biến tương ứng.
-        if (normalizePhoneWorldviewLabel(label) === 'Đồ Long Và Đô Thị Thường Nhật') {
+        if (normalizePhoneWorldviewLabel(label) === 'Đồ Long và Đô Thị Thường Nhật') {
             if (!mvuData.stat_data['\u4E16\u754C\u4FE1\u606F']) mvuData.stat_data['\u4E16\u754C\u4FE1\u606F'] = {};
             mvuData.stat_data['\u4E16\u754C\u4FE1\u606F']['\u5E74\u5386'] = 'Năm 2026';
-            mvuData.stat_data['\u4E16\u754C\u4FE1\u606F']['\u4E16\u754C\u5267\u60C5'] = 'Đồ Long Và Đô Thị Thường Nhật';
+            mvuData.stat_data['\u4E16\u754C\u4FE1\u606F']['\u4E16\u754C\u5267\u60C5'] = 'Đồ Long và Đô Thị Thường Nhật';
         }
         await mvu.replaceMvuData(restorePhoneRuntimeData(mvuData), { type: 'message', message_id: 'latest' });
         return true;
@@ -12804,8 +12804,30 @@ async function phoneSwitchWorldview(targetId) {
             let entries = [];
             try { entries = (await TH.getWorldbook(wb)) || []; } catch (e) { continue; }
             let wbChanged = false;
+            const PHONE_PROTECTED_OFF_NAMES = new Set([
+                'Chuỗi nhiệm vụ - Ác Mộng【Hổ Phách】', '\u4efb\u52a1\u94fe - \u68a6\u9b47\u3010\u7425\u73c0\u3011',
+                'Dữ liệu tầng SAO', 'sao\u697c\u5c42\u8d44\u6599',
+                'Dữ liệu tải bản đồ', '\u5730\u56fe\u52a0\u8f7d\u8d44\u6599',
+                'Dữ liệu tĩnh bản đồ - Vound', '\u5730\u56fe\u9759\u6001\u8d44\u6599 - \u6c83\u6069\u5fb7',
+                'Dữ liệu chuỗi nhiệm vụ - Ác Mộng', '\u4efb\u52a1\u94fe-\u68a6\u9b47\u8d44\u6599',
+                'Dữ liệu tĩnh bản đồ - Chí dị', '\u5730\u56fe\u9759\u6001\u8d44\u6599 - \u5fd7\u5f02',
+                'Dữ liệu phụ bản Kinh Tủng Lạc Viên', '\u60ca\u609a\u4e50\u56ed\u526f\u672c\u8d44\u6599',
+                'Dữ liệu phụ bản Long Tộc', '\u9f99\u65cf\u526f\u672c\u8d44\u6599',
+                'Dữ liệu tĩnh bản đồ - Đô thị Long Tộc', '\u5730\u56fe\u9759\u6001\u8d44\u6599 - \u90fd\u5e02\u9f99\u65cf',
+                'Phụ bản Vound', '\u6c83\u6069\u5fb7\u526f\u672c',
+                'Dữ liệu tĩnh bản đồ - Quỷ Bí', '\u5730\u56fe\u9759\u6001\u8d44\u6599 - \u8be1\u79d8',
+                'Phụ bản Quỷ Bí Địa Hải', '\u8be1\u79d8\u526f\u672c'
+            ]);
             const updated = entries.map(entry => {
                 const name = String((entry && entry.name) || '');
+                if (PHONE_PROTECTED_OFF_NAMES.has(name)) {
+                    if (entry.enabled !== false) {
+                        wbChanged = true;
+                        changedEntries++;
+                        return { ...entry, enabled: false };
+                    }
+                    return entry;
+                }
                 const hasOpen = view.open.some(t => name.includes(t));
                 const hasClose = view.close.some(t => name.includes(t));
                 if (hasOpen || hasClose) {
